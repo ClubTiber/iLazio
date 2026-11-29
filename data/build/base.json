@@ -1,0 +1,4377 @@
+{
+ "origin": {
+  "id": "roma",
+  "name": "Roma (Piazza Venezia)",
+  "lat": 41.8955,
+  "lon": 12.4823
+ },
+ "zones": [
+  {
+   "id": "castelli",
+   "name": {
+    "it": "Castelli Romani",
+    "en": "Castelli Romani",
+    "es": "Castelli Romani"
+   }
+  },
+  {
+   "id": "tivoli",
+   "name": {
+    "it": "Tivoli, Prenestini e Aniene",
+    "en": "Tivoli, Prenestine hills & Aniene",
+    "es": "Tivoli, Prenestinos y Aniene"
+   }
+  },
+  {
+   "id": "simbruini",
+   "name": {
+    "it": "Subiaco e Monti Simbruini",
+    "en": "Subiaco & Simbruini mountains",
+    "es": "Subiaco y montes Simbruinos"
+   }
+  },
+  {
+   "id": "bracciano",
+   "name": {
+    "it": "Lago di Bracciano e Valle del Treja",
+    "en": "Lake Bracciano & Treja valley",
+    "es": "Lago de Bracciano y valle del Treja"
+   }
+  },
+  {
+   "id": "litorale",
+   "name": {
+    "it": "Litorale ed Etruria",
+    "en": "Coast & Etruria",
+    "es": "Litoral y Etruria"
+   }
+  },
+  {
+   "id": "sabina",
+   "name": {
+    "it": "Sabina e Valle del Tevere",
+    "en": "Sabina & Tiber valley",
+    "es": "Sabina y valle del Tíber"
+   }
+  },
+  {
+   "id": "tuscia",
+   "name": {
+    "it": "Tuscia viterbese",
+    "en": "Tuscia (Viterbo)",
+    "es": "Tuscia de Viterbo"
+   }
+  },
+  {
+   "id": "lepini",
+   "name": {
+    "it": "Monti Lepini e Agro Pontino",
+    "en": "Lepini mountains & Pontine plain",
+    "es": "Montes Lepinos y Agro Pontino"
+   }
+  },
+  {
+   "id": "ciociaria",
+   "name": {
+    "it": "Ciociaria",
+    "en": "Ciociaria",
+    "es": "Ciociaria"
+   }
+  },
+  {
+   "id": "ulisse",
+   "name": {
+    "it": "Riviera di Ulisse (costa sud)",
+    "en": "Riviera di Ulisse (south coast)",
+    "es": "Riviera de Ulises (costa sur)"
+   }
+  },
+  {
+   "id": "rieti",
+   "name": {
+    "it": "Rieti e Valle Santa",
+    "en": "Rieti & the Holy Valley",
+    "es": "Rieti y Valle Santo"
+   }
+  },
+  {
+   "id": "umbriasud",
+   "name": {
+    "it": "Umbria meridionale",
+    "en": "Southern Umbria",
+    "es": "Umbría meridional"
+   }
+  },
+  {
+   "id": "umbria",
+   "name": {
+    "it": "Umbria centrale",
+    "en": "Central Umbria",
+    "es": "Umbría central"
+   }
+  },
+  {
+   "id": "abruzzo",
+   "name": {
+    "it": "Abruzzo",
+    "en": "Abruzzo",
+    "es": "Abruzos"
+   }
+  },
+  {
+   "id": "toscana",
+   "name": {
+    "it": "Toscana del sud",
+    "en": "Southern Tuscany",
+    "es": "Toscana del sur"
+   }
+  },
+  {
+   "id": "campania",
+   "name": {
+    "it": "Campania",
+    "en": "Campania",
+    "es": "Campania"
+   }
+  },
+  {
+   "id": "marche",
+   "name": {
+    "it": "Marche",
+    "en": "Marche",
+    "es": "Marcas"
+   }
+  }
+ ],
+ "batches": {
+  "1": [
+   "castelli",
+   "tivoli",
+   "simbruini"
+  ],
+  "2": [
+   "bracciano",
+   "litorale",
+   "sabina"
+  ],
+  "3": [
+   "tuscia",
+   "lepini"
+  ],
+  "4": [
+   "ciociaria",
+   "ulisse",
+   "rieti"
+  ],
+  "5": [
+   "umbriasud",
+   "umbria",
+   "marche"
+  ],
+  "6": [
+   "abruzzo",
+   "toscana",
+   "campania"
+  ]
+ },
+ "places": [
+  {
+   "id": "frascati",
+   "name": "Frascati",
+   "zone": "castelli",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.80825,
+   "lon": 12.68037,
+   "min": 35,
+   "km": 22,
+   "extras": [],
+   "orig": {
+    "n": 1,
+    "pri": "B",
+    "visit_h": 3.0,
+    "min": 35,
+    "km": 20.0
+   }
+  },
+  {
+   "id": "grottaferrata",
+   "name": "Grottaferrata",
+   "zone": "castelli",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.78862,
+   "lon": 12.66674,
+   "min": 30,
+   "km": 21,
+   "extras": [],
+   "orig": {
+    "n": 2,
+    "pri": "B",
+    "visit_h": 2.0,
+    "min": 35,
+    "km": 22.0
+   }
+  },
+  {
+   "id": "castel-gandolfo",
+   "name": "Castel Gandolfo",
+   "zone": "castelli",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.74252,
+   "lon": 12.64888,
+   "min": 35,
+   "km": 24,
+   "extras": [],
+   "orig": {
+    "n": 3,
+    "pri": "A",
+    "visit_h": 3.0,
+    "min": 40,
+    "km": 25.0
+   }
+  },
+  {
+   "id": "albano",
+   "name": "Albano Laziale",
+   "zone": "castelli",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.72889,
+   "lon": 12.65827,
+   "min": 35,
+   "km": 25,
+   "extras": [],
+   "orig": {
+    "n": 4,
+    "pri": "C",
+    "visit_h": 2.0,
+    "min": 40,
+    "km": 25.0
+   }
+  },
+  {
+   "id": "ariccia",
+   "name": "Ariccia",
+   "zone": "castelli",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.72071,
+   "lon": 12.67135,
+   "min": 40,
+   "km": 27,
+   "extras": [],
+   "orig": {
+    "n": 5,
+    "pri": "A",
+    "visit_h": 2.5,
+    "min": 40,
+    "km": 26.0
+   }
+  },
+  {
+   "id": "rocca-di-papa",
+   "name": "Rocca di Papa",
+   "zone": "castelli",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.76076,
+   "lon": 12.70961,
+   "min": 45,
+   "km": 29,
+   "extras": [],
+   "orig": {
+    "n": 6,
+    "pri": "B",
+    "visit_h": 2.5,
+    "min": 45,
+    "km": 30.0
+   }
+  },
+  {
+   "id": "nemi",
+   "name": "Nemi",
+   "zone": "castelli",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.72002,
+   "lon": 12.7134,
+   "min": 50,
+   "km": 33,
+   "extras": [],
+   "orig": {
+    "n": 7,
+    "pri": "A",
+    "visit_h": 2.5,
+    "min": 50,
+    "km": 33.0
+   }
+  },
+  {
+   "id": "genzano",
+   "name": "Genzano di Roma",
+   "zone": "castelli",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.70676,
+   "lon": 12.68983,
+   "min": 45,
+   "km": 30,
+   "extras": [],
+   "orig": {
+    "n": 8,
+    "pri": "C",
+    "visit_h": 1.5,
+    "min": 35,
+    "km": 22.0
+   }
+  },
+  {
+   "id": "marino",
+   "name": "Marino",
+   "zone": "castelli",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.76979,
+   "lon": 12.65861,
+   "min": 40,
+   "km": 24,
+   "extras": [],
+   "orig": {
+    "n": 8,
+    "pri": "C",
+    "visit_h": 1.5,
+    "min": 35,
+    "km": 22.0
+   }
+  },
+  {
+   "id": "velletri",
+   "name": "Velletri",
+   "zone": "castelli",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.6867,
+   "lon": 12.77704,
+   "min": 55,
+   "km": 40,
+   "extras": [],
+   "orig": {
+    "n": 8,
+    "pri": "C",
+    "visit_h": 1.5,
+    "min": 35,
+    "km": 22.0
+   }
+  },
+  {
+   "id": "tivoli",
+   "name": "Tivoli",
+   "zone": "tivoli",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.96092,
+   "lon": 12.79888,
+   "min": 40,
+   "km": 34,
+   "extras": [
+    {
+     "name": "Villa Adriana",
+     "lat": 41.94078,
+     "lon": 12.77629
+    }
+   ],
+   "orig": {
+    "n": 9,
+    "pri": "A",
+    "visit_h": 8,
+    "min": 45,
+    "km": 30.0
+   }
+  },
+  {
+   "id": "palestrina",
+   "name": "Palestrina",
+   "zone": "tivoli",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.83897,
+   "lon": 12.89125,
+   "min": 50,
+   "km": 41,
+   "extras": [],
+   "orig": {
+    "n": 10,
+    "pri": "B",
+    "visit_h": 3.0,
+    "min": 50,
+    "km": 38.0
+   }
+  },
+  {
+   "id": "castel-madama",
+   "name": "Castel Madama",
+   "zone": "tivoli",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.97694,
+   "lon": 12.86919,
+   "min": 40,
+   "km": 41,
+   "extras": [],
+   "orig": {
+    "n": 11,
+    "pri": "C",
+    "visit_h": 1.5,
+    "min": 55,
+    "km": 40.0
+   }
+  },
+  {
+   "id": "genazzano",
+   "name": "Genazzano",
+   "zone": "tivoli",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.82967,
+   "lon": 12.97225,
+   "min": 60,
+   "km": 56,
+   "extras": [],
+   "orig": {
+    "n": 12,
+    "pri": "B",
+    "visit_h": 2.0,
+    "min": 60,
+    "km": 55.0
+   }
+  },
+  {
+   "id": "anticoli-corrado",
+   "name": "Anticoli Corrado",
+   "zone": "tivoli",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 42.00952,
+   "lon": 12.98909,
+   "min": 50,
+   "km": 56,
+   "extras": [],
+   "orig": {
+    "n": 13,
+    "pri": "B",
+    "visit_h": 1.5,
+    "min": 70,
+    "km": 55.0
+   }
+  },
+  {
+   "id": "guadagnolo",
+   "name": "Guadagnolo e Mentorella",
+   "zone": "tivoli",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.91368,
+   "lon": 12.92775,
+   "min": 75,
+   "km": 51,
+   "extras": [
+    {
+     "name": "Santuario della Mentorella",
+     "lat": 41.92142,
+     "lon": 12.93641
+    }
+   ],
+   "orig": {
+    "n": 14,
+    "pri": "B",
+    "visit_h": 2.0,
+    "min": 75,
+    "km": 55.0
+   }
+  },
+  {
+   "id": "olevano",
+   "name": "Olevano Romano",
+   "zone": "tivoli",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.86062,
+   "lon": 13.03309,
+   "min": 70,
+   "km": 68,
+   "extras": [],
+   "orig": {
+    "n": 15,
+    "pri": "B",
+    "visit_h": 2.0,
+    "min": 70,
+    "km": 60.0
+   }
+  },
+  {
+   "id": "arsoli",
+   "name": "Arsoli",
+   "zone": "tivoli",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 42.02971,
+   "lon": 13.02996,
+   "min": 60,
+   "km": 60,
+   "extras": [],
+   "orig": {
+    "n": 16,
+    "pri": "C",
+    "visit_h": 1.5,
+    "min": 60,
+    "km": 70.0
+   }
+  },
+  {
+   "id": "subiaco",
+   "name": "Subiaco",
+   "zone": "simbruini",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.92672,
+   "lon": 13.09443,
+   "min": 65,
+   "km": 72,
+   "extras": [
+    {
+     "name": "Sacro Speco",
+     "lat": 41.91687,
+     "lon": 13.11826
+    }
+   ],
+   "orig": {
+    "n": 17,
+    "pri": "A",
+    "visit_h": 5.0,
+    "min": 80,
+    "km": 75.0
+   }
+  },
+  {
+   "id": "cervara",
+   "name": "Cervara di Roma",
+   "zone": "simbruini",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.98822,
+   "lon": 13.06799,
+   "min": 70,
+   "km": 76,
+   "extras": [],
+   "orig": {
+    "n": 18,
+    "pri": "C",
+    "visit_h": 1.5,
+    "min": 95,
+    "km": 90.0
+   }
+  },
+  {
+   "id": "trevi",
+   "name": "Trevi nel Lazio",
+   "zone": "simbruini",
+   "region": "Lazio",
+   "prov": "FR",
+   "new": false,
+   "lat": 41.86296,
+   "lon": 13.24631,
+   "min": 85,
+   "km": 86,
+   "extras": [],
+   "orig": {
+    "n": 19,
+    "pri": "B",
+    "visit_h": 3.0,
+    "min": 110,
+    "km": 105.0
+   }
+  },
+  {
+   "id": "vallepietra",
+   "name": "Vallepietra",
+   "zone": "simbruini",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.92699,
+   "lon": 13.23067,
+   "min": 100,
+   "km": 96,
+   "extras": [],
+   "orig": {
+    "n": 20,
+    "pri": "C",
+    "visit_h": 2.0,
+    "min": 120,
+    "km": 115.0
+   }
+  },
+  {
+   "id": "monte-livata",
+   "name": "Monte Livata",
+   "zone": "simbruini",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": true,
+   "lat": 41.93978,
+   "lon": 13.14658,
+   "min": 80,
+   "km": 84,
+   "extras": [
+    {
+     "name": "Campo dell'Osso",
+     "lat": 41.94813,
+     "lon": 13.16653
+    }
+   ],
+   "orig": null
+  },
+  {
+   "id": "anguillara",
+   "name": "Anguillara Sabazia",
+   "zone": "bracciano",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 42.08371,
+   "lon": 12.28301,
+   "min": 45,
+   "km": 31,
+   "extras": [],
+   "orig": {
+    "n": 21,
+    "pri": "B",
+    "visit_h": 1.5,
+    "min": 45,
+    "km": 35.0
+   }
+  },
+  {
+   "id": "bracciano",
+   "name": "Bracciano",
+   "zone": "bracciano",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 42.1011,
+   "lon": 12.17386,
+   "min": 55,
+   "km": 41,
+   "extras": [],
+   "orig": {
+    "n": 22,
+    "pri": "B",
+    "visit_h": 3.0,
+    "min": 50,
+    "km": 40.0
+   }
+  },
+  {
+   "id": "trevignano",
+   "name": "Trevignano Romano",
+   "zone": "bracciano",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 42.15593,
+   "lon": 12.2462,
+   "min": 60,
+   "km": 51,
+   "extras": [],
+   "orig": {
+    "n": 23,
+    "pri": "B",
+    "visit_h": 2.0,
+    "min": 60,
+    "km": 50.0
+   }
+  },
+  {
+   "id": "monterano",
+   "name": "Monterano (rovine)",
+   "zone": "bracciano",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 42.13349,
+   "lon": 12.07688,
+   "min": 70,
+   "km": 51,
+   "extras": [],
+   "orig": {
+    "n": 24,
+    "pri": "B",
+    "visit_h": 2.0,
+    "min": 60,
+    "km": 60.0
+   }
+  },
+  {
+   "id": "calcata",
+   "name": "Calcata",
+   "zone": "bracciano",
+   "region": "Lazio",
+   "prov": "VT",
+   "new": false,
+   "lat": 42.21973,
+   "lon": 12.42594,
+   "min": 65,
+   "km": 55,
+   "extras": [],
+   "orig": {
+    "n": 25,
+    "pri": "A",
+    "visit_h": 2.0,
+    "min": 60,
+    "km": 45.0
+   }
+  },
+  {
+   "id": "mazzano",
+   "name": "Mazzano Romano",
+   "zone": "bracciano",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 42.20465,
+   "lon": 12.39963,
+   "min": 60,
+   "km": 47,
+   "extras": [
+    {
+     "name": "Cascate di Monte Gelato",
+     "lat": 42.18381,
+     "lon": 12.37915
+    }
+   ],
+   "orig": {
+    "n": 26,
+    "pri": "C",
+    "visit_h": 2.0,
+    "min": 55,
+    "km": 40.0
+   }
+  },
+  {
+   "id": "nepi",
+   "name": "Nepi",
+   "zone": "bracciano",
+   "region": "Lazio",
+   "prov": "VT",
+   "new": false,
+   "lat": 42.24282,
+   "lon": 12.34557,
+   "min": 60,
+   "km": 51,
+   "extras": [],
+   "orig": {
+    "n": 26,
+    "pri": "C",
+    "visit_h": 2.0,
+    "min": 55,
+    "km": 40.0
+   }
+  },
+  {
+   "id": "sutri",
+   "name": "Sutri",
+   "zone": "bracciano",
+   "region": "Lazio",
+   "prov": "VT",
+   "new": false,
+   "lat": 42.24702,
+   "lon": 12.21507,
+   "min": 60,
+   "km": 55,
+   "extras": [],
+   "orig": {
+    "n": 27,
+    "pri": "A",
+    "visit_h": 3.0,
+    "min": 55,
+    "km": 50.0
+   }
+  },
+  {
+   "id": "ronciglione",
+   "name": "Ronciglione",
+   "zone": "bracciano",
+   "region": "Lazio",
+   "prov": "VT",
+   "new": false,
+   "lat": 42.29024,
+   "lon": 12.21381,
+   "min": 65,
+   "km": 60,
+   "extras": [],
+   "orig": {
+    "n": 28,
+    "pri": "C",
+    "visit_h": 1.5,
+    "min": 60,
+    "km": 60.0
+   }
+  },
+  {
+   "id": "caprarola",
+   "name": "Caprarola",
+   "zone": "bracciano",
+   "region": "Lazio",
+   "prov": "VT",
+   "new": false,
+   "lat": 42.32662,
+   "lon": 12.23577,
+   "min": 75,
+   "km": 63,
+   "extras": [],
+   "orig": {
+    "n": 29,
+    "pri": "A",
+    "visit_h": 3.0,
+    "min": 70,
+    "km": 70.0
+   }
+  },
+  {
+   "id": "civita-castellana",
+   "name": "Civita Castellana",
+   "zone": "bracciano",
+   "region": "Lazio",
+   "prov": "VT",
+   "new": true,
+   "lat": 42.29523,
+   "lon": 12.40917,
+   "min": 70,
+   "km": 81,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "ostia-antica",
+   "name": "Ostia Antica",
+   "zone": "litorale",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": true,
+   "lat": 41.75364,
+   "lon": 12.28574,
+   "min": 40,
+   "km": 26,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "cerveteri",
+   "name": "Cerveteri e Ceri",
+   "zone": "litorale",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.99833,
+   "lon": 12.09915,
+   "min": 45,
+   "km": 43,
+   "extras": [
+    {
+     "name": "Ceri",
+     "lat": 41.99506,
+     "lon": 12.15336
+    },
+    {
+     "name": "Necropoli della Banditaccia",
+     "lat": 42.00404,
+     "lon": 12.09577
+    }
+   ],
+   "orig": {
+    "n": 30,
+    "pri": "A",
+    "visit_h": 3.0,
+    "min": 45,
+    "km": 45.0
+   }
+  },
+  {
+   "id": "santa-severa",
+   "name": "Santa Severa",
+   "zone": "litorale",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 42.016,
+   "lon": 11.95687,
+   "min": 50,
+   "km": 57,
+   "extras": [],
+   "orig": {
+    "n": 31,
+    "pri": "B",
+    "visit_h": 2.0,
+    "min": 50,
+    "km": 55.0
+   }
+  },
+  {
+   "id": "tolfa",
+   "name": "Tolfa e Allumiere",
+   "zone": "litorale",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 42.14961,
+   "lon": 11.9382,
+   "min": 75,
+   "km": 84,
+   "extras": [
+    {
+     "name": "Allumiere",
+     "lat": 42.15622,
+     "lon": 11.90383
+    }
+   ],
+   "orig": {
+    "n": 32,
+    "pri": "B",
+    "visit_h": 3.0,
+    "min": 70,
+    "km": 70.0
+   }
+  },
+  {
+   "id": "tarquinia",
+   "name": "Tarquinia",
+   "zone": "litorale",
+   "region": "Lazio",
+   "prov": "VT",
+   "new": false,
+   "lat": 42.25324,
+   "lon": 11.75917,
+   "min": 70,
+   "km": 90,
+   "extras": [],
+   "orig": {
+    "n": 41,
+    "pri": "A",
+    "visit_h": 4.0,
+    "min": 70,
+    "km": 95.0
+   }
+  },
+  {
+   "id": "vulci",
+   "name": "Vulci (parco archeologico)",
+   "zone": "litorale",
+   "region": "Lazio",
+   "prov": "VT",
+   "new": true,
+   "lat": 42.42429,
+   "lon": 11.62718,
+   "min": 100,
+   "km": 117,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "palombara",
+   "name": "Palombara Sabina",
+   "zone": "sabina",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 42.06663,
+   "lon": 12.76581,
+   "min": 55,
+   "km": 46,
+   "extras": [],
+   "orig": {
+    "n": 33,
+    "pri": "C",
+    "visit_h": 1.5,
+    "min": 50,
+    "km": 40.0
+   }
+  },
+  {
+   "id": "nerola",
+   "name": "Nerola",
+   "zone": "sabina",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 42.16088,
+   "lon": 12.78702,
+   "min": 55,
+   "km": 51,
+   "extras": [],
+   "orig": {
+    "n": 34,
+    "pri": "C",
+    "visit_h": 1.0,
+    "min": 50,
+    "km": 45.0
+   }
+  },
+  {
+   "id": "sant-oreste",
+   "name": "Sant'Oreste e Monte Soratte",
+   "zone": "sabina",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 42.23479,
+   "lon": 12.51891,
+   "min": 55,
+   "km": 60,
+   "extras": [],
+   "orig": {
+    "n": 35,
+    "pri": "C",
+    "visit_h": 2.0,
+    "min": 50,
+    "km": 45.0
+   }
+  },
+  {
+   "id": "nazzano",
+   "name": "Nazzano e Riserva Tevere-Farfa",
+   "zone": "sabina",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 42.22926,
+   "lon": 12.59764,
+   "min": 55,
+   "km": 49,
+   "extras": [],
+   "orig": {
+    "n": 36,
+    "pri": "C",
+    "visit_h": 2.0,
+    "min": 55,
+    "km": 50.0
+   }
+  },
+  {
+   "id": "farfa",
+   "name": "Farfa (Fara in Sabina)",
+   "zone": "sabina",
+   "region": "Lazio",
+   "prov": "RI",
+   "new": false,
+   "lat": 42.22165,
+   "lon": 12.71915,
+   "min": 55,
+   "km": 49,
+   "extras": [
+    {
+     "name": "Fara in Sabina",
+     "lat": 42.20956,
+     "lon": 12.72921
+    }
+   ],
+   "orig": {
+    "n": 70,
+    "pri": "A",
+    "visit_h": 2.0,
+    "min": 55,
+    "km": 55.0
+   }
+  },
+  {
+   "id": "torri-in-sabina",
+   "name": "Torri in Sabina",
+   "zone": "sabina",
+   "region": "Lazio",
+   "prov": "RI",
+   "new": false,
+   "lat": 42.35303,
+   "lon": 12.63857,
+   "min": 60,
+   "km": 68,
+   "extras": [],
+   "orig": {
+    "n": 71,
+    "pri": "C",
+    "visit_h": 1.5,
+    "min": 60,
+    "km": 60.0
+   }
+  },
+  {
+   "id": "poggio-mirteto",
+   "name": "Poggio Mirteto",
+   "zone": "sabina",
+   "region": "Lazio",
+   "prov": "RI",
+   "new": false,
+   "lat": 42.26804,
+   "lon": 12.66408,
+   "min": 60,
+   "km": 65,
+   "extras": [],
+   "orig": {
+    "n": 72,
+    "pri": "C",
+    "visit_h": 1.0,
+    "min": 60,
+    "km": 60.0
+   }
+  },
+  {
+   "id": "casperia",
+   "name": "Casperia",
+   "zone": "sabina",
+   "region": "Lazio",
+   "prov": "RI",
+   "new": false,
+   "lat": 42.33973,
+   "lon": 12.67078,
+   "min": 65,
+   "km": 70,
+   "extras": [],
+   "orig": {
+    "n": 73,
+    "pri": "A",
+    "visit_h": 2.0,
+    "min": 70,
+    "km": 65.0
+   }
+  },
+  {
+   "id": "roccantica",
+   "name": "Roccantica",
+   "zone": "sabina",
+   "region": "Lazio",
+   "prov": "RI",
+   "new": false,
+   "lat": 42.32073,
+   "lon": 12.69398,
+   "min": 65,
+   "km": 70,
+   "extras": [],
+   "orig": {
+    "n": 74,
+    "pri": "C",
+    "visit_h": 1.0,
+    "min": 80,
+    "km": 70.0
+   }
+  },
+  {
+   "id": "soriano",
+   "name": "Soriano nel Cimino",
+   "zone": "tuscia",
+   "region": "Lazio",
+   "prov": "VT",
+   "new": false,
+   "lat": 42.41825,
+   "lon": 12.23423,
+   "min": 80,
+   "km": 96,
+   "extras": [],
+   "orig": {
+    "n": 37,
+    "pri": "C",
+    "visit_h": 2.0,
+    "min": 75,
+    "km": 85.0
+   }
+  },
+  {
+   "id": "vignanello",
+   "name": "Vignanello",
+   "zone": "tuscia",
+   "region": "Lazio",
+   "prov": "VT",
+   "new": false,
+   "lat": 42.38343,
+   "lon": 12.27605,
+   "min": 80,
+   "km": 70,
+   "extras": [],
+   "orig": {
+    "n": 38,
+    "pri": "B",
+    "visit_h": 2.0,
+    "min": 80,
+    "km": 90.0
+   }
+  },
+  {
+   "id": "vitorchiano",
+   "name": "Vitorchiano",
+   "zone": "tuscia",
+   "region": "Lazio",
+   "prov": "VT",
+   "new": false,
+   "lat": 42.46543,
+   "lon": 12.17246,
+   "min": 80,
+   "km": 98,
+   "extras": [],
+   "orig": {
+    "n": 39,
+    "pri": "B",
+    "visit_h": 2.0,
+    "min": 80,
+    "km": 90.0
+   }
+  },
+  {
+   "id": "bomarzo",
+   "name": "Bomarzo (Sacro Bosco)",
+   "zone": "tuscia",
+   "region": "Lazio",
+   "prov": "VT",
+   "new": false,
+   "lat": 42.49027,
+   "lon": 12.24604,
+   "min": 75,
+   "km": 95,
+   "extras": [],
+   "orig": {
+    "n": 40,
+    "pri": "A",
+    "visit_h": 3.0,
+    "min": 85,
+    "km": 95.0
+   }
+  },
+  {
+   "id": "viterbo",
+   "name": "Viterbo",
+   "zone": "tuscia",
+   "region": "Lazio",
+   "prov": "VT",
+   "new": false,
+   "lat": 42.41684,
+   "lon": 12.10492,
+   "min": 90,
+   "km": 106,
+   "extras": [],
+   "orig": {
+    "n": 42,
+    "pri": "A",
+    "visit_h": 5.0,
+    "min": 80,
+    "km": 100.0
+   }
+  },
+  {
+   "id": "bagnaia",
+   "name": "Bagnaia (Villa Lante)",
+   "zone": "tuscia",
+   "region": "Lazio",
+   "prov": "VT",
+   "new": false,
+   "lat": 42.42455,
+   "lon": 12.1538,
+   "min": 85,
+   "km": 103,
+   "extras": [],
+   "orig": {
+    "n": 43,
+    "pri": "B",
+    "visit_h": 2.0,
+    "min": 85,
+    "km": 105.0
+   }
+  },
+  {
+   "id": "tuscania",
+   "name": "Tuscania",
+   "zone": "tuscia",
+   "region": "Lazio",
+   "prov": "VT",
+   "new": false,
+   "lat": 42.42021,
+   "lon": 11.87026,
+   "min": 95,
+   "km": 113,
+   "extras": [],
+   "orig": {
+    "n": 44,
+    "pri": "A",
+    "visit_h": 3.0,
+    "min": 90,
+    "km": 105.0
+   }
+  },
+  {
+   "id": "celleno",
+   "name": "Celleno",
+   "zone": "tuscia",
+   "region": "Lazio",
+   "prov": "VT",
+   "new": false,
+   "lat": 42.56307,
+   "lon": 12.1444,
+   "min": 100,
+   "km": 114,
+   "extras": [],
+   "orig": {
+    "n": 45,
+    "pri": "C",
+    "visit_h": 1.5,
+    "min": 95,
+    "km": 110.0
+   }
+  },
+  {
+   "id": "montefiascone",
+   "name": "Montefiascone",
+   "zone": "tuscia",
+   "region": "Lazio",
+   "prov": "VT",
+   "new": false,
+   "lat": 42.53792,
+   "lon": 12.031,
+   "min": 105,
+   "km": 118,
+   "extras": [],
+   "orig": {
+    "n": 46,
+    "pri": "C",
+    "visit_h": 2.0,
+    "min": 90,
+    "km": 115.0
+   }
+  },
+  {
+   "id": "civita",
+   "name": "Civita di Bagnoregio",
+   "zone": "tuscia",
+   "region": "Lazio",
+   "prov": "VT",
+   "new": false,
+   "lat": 42.62771,
+   "lon": 12.11368,
+   "min": 105,
+   "km": 118,
+   "extras": [
+    {
+     "name": "Belvedere di Lubriano",
+     "lat": 42.63623,
+     "lon": 12.10876
+    }
+   ],
+   "orig": {
+    "n": 48,
+    "pri": "A",
+    "visit_h": 2.5,
+    "min": 105,
+    "km": 130.0
+   }
+  },
+  {
+   "id": "bolsena",
+   "name": "Bolsena",
+   "zone": "tuscia",
+   "region": "Lazio",
+   "prov": "VT",
+   "new": false,
+   "lat": 42.64411,
+   "lon": 11.98496,
+   "min": 115,
+   "km": 142,
+   "extras": [],
+   "orig": {
+    "n": 49,
+    "pri": "B",
+    "visit_h": 3.0,
+    "min": 105,
+    "km": 130.0
+   }
+  },
+  {
+   "id": "cori",
+   "name": "Cori",
+   "zone": "lepini",
+   "region": "Lazio",
+   "prov": "LT",
+   "new": false,
+   "lat": 41.6431,
+   "lon": 12.91585,
+   "min": 70,
+   "km": 64,
+   "extras": [],
+   "orig": {
+    "n": 50,
+    "pri": "A",
+    "visit_h": 3.0,
+    "min": 65,
+    "km": 60.0
+   }
+  },
+  {
+   "id": "segni",
+   "name": "Segni",
+   "zone": "lepini",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.69144,
+   "lon": 13.02318,
+   "min": 60,
+   "km": 59,
+   "extras": [],
+   "orig": {
+    "n": 51,
+    "pri": "C",
+    "visit_h": 2.0,
+    "min": 60,
+    "km": 60.0
+   }
+  },
+  {
+   "id": "sermoneta",
+   "name": "Sermoneta",
+   "zone": "lepini",
+   "region": "Lazio",
+   "prov": "LT",
+   "new": false,
+   "lat": 41.54931,
+   "lon": 12.98489,
+   "min": 95,
+   "km": 86,
+   "extras": [],
+   "orig": {
+    "n": 52,
+    "pri": "A",
+    "visit_h": 3.0,
+    "min": 60,
+    "km": 70.0
+   }
+  },
+  {
+   "id": "ninfa",
+   "name": "Giardino di Ninfa",
+   "zone": "lepini",
+   "region": "Lazio",
+   "prov": "LT",
+   "new": false,
+   "lat": 41.58121,
+   "lon": 12.95448,
+   "min": 85,
+   "km": 75,
+   "extras": [],
+   "orig": {
+    "n": 53,
+    "pri": "A",
+    "visit_h": 2.0,
+    "min": 60,
+    "km": 70.0
+   }
+  },
+  {
+   "id": "norma",
+   "name": "Norma",
+   "zone": "lepini",
+   "region": "Lazio",
+   "prov": "LT",
+   "new": false,
+   "lat": 41.58596,
+   "lon": 12.97444,
+   "min": 85,
+   "km": 75,
+   "extras": [],
+   "orig": {
+    "n": 54,
+    "pri": "B",
+    "visit_h": 1.5,
+    "min": 70,
+    "km": 75.0
+   }
+  },
+  {
+   "id": "carpineto",
+   "name": "Carpineto Romano",
+   "zone": "lepini",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.60441,
+   "lon": 13.08478,
+   "min": 70,
+   "km": 72,
+   "extras": [],
+   "orig": {
+    "n": 55,
+    "pri": "C",
+    "visit_h": 1.5,
+    "min": 80,
+    "km": 75.0
+   }
+  },
+  {
+   "id": "bassiano",
+   "name": "Bassiano",
+   "zone": "lepini",
+   "region": "Lazio",
+   "prov": "LT",
+   "new": false,
+   "lat": 41.54976,
+   "lon": 13.03223,
+   "min": 100,
+   "km": 86,
+   "extras": [],
+   "orig": {
+    "n": 56,
+    "pri": "B",
+    "visit_h": 1.5,
+    "min": 80,
+    "km": 90.0
+   }
+  },
+  {
+   "id": "fossanova",
+   "name": "Abbazia di Fossanova (Priverno)",
+   "zone": "lepini",
+   "region": "Lazio",
+   "prov": "LT",
+   "new": false,
+   "lat": 41.43832,
+   "lon": 13.19565,
+   "min": 90,
+   "km": 108,
+   "extras": [],
+   "orig": {
+    "n": 57,
+    "pri": "B",
+    "visit_h": 2.0,
+    "min": 90,
+    "km": 100.0
+   }
+  },
+  {
+   "id": "nettuno",
+   "name": "Nettuno e Anzio",
+   "zone": "lepini",
+   "region": "Lazio",
+   "prov": "RM",
+   "new": false,
+   "lat": 41.45754,
+   "lon": 12.66142,
+   "min": 70,
+   "km": 65,
+   "extras": [],
+   "orig": {
+    "n": 58,
+    "pri": "C",
+    "visit_h": 2.0,
+    "min": 55,
+    "km": 55.0
+   }
+  },
+  {
+   "id": "anagni",
+   "name": "Anagni",
+   "zone": "ciociaria",
+   "region": "Lazio",
+   "prov": "FR",
+   "new": false,
+   "lat": 41.7447,
+   "lon": 13.15263,
+   "min": 60,
+   "km": 67,
+   "extras": [],
+   "orig": {
+    "n": 59,
+    "pri": "A",
+    "visit_h": 3.5,
+    "min": 55,
+    "km": 65.0
+   }
+  },
+  {
+   "id": "fiuggi",
+   "name": "Fiuggi",
+   "zone": "ciociaria",
+   "region": "Lazio",
+   "prov": "FR",
+   "new": false,
+   "lat": 41.79856,
+   "lon": 13.22049,
+   "min": 75,
+   "km": 82,
+   "extras": [],
+   "orig": {
+    "n": 60,
+    "pri": "C",
+    "visit_h": 2.0,
+    "min": 70,
+    "km": 80.0
+   }
+  },
+  {
+   "id": "ferentino",
+   "name": "Ferentino",
+   "zone": "ciociaria",
+   "region": "Lazio",
+   "prov": "FR",
+   "new": false,
+   "lat": 41.69222,
+   "lon": 13.2534,
+   "min": 65,
+   "km": 75,
+   "extras": [],
+   "orig": {
+    "n": 61,
+    "pri": "B",
+    "visit_h": 2.5,
+    "min": 65,
+    "km": 85.0
+   }
+  },
+  {
+   "id": "fumone",
+   "name": "Fumone",
+   "zone": "ciociaria",
+   "region": "Lazio",
+   "prov": "FR",
+   "new": false,
+   "lat": 41.72734,
+   "lon": 13.28991,
+   "min": 80,
+   "km": 83,
+   "extras": [],
+   "orig": {
+    "n": 62,
+    "pri": "A",
+    "visit_h": 2.0,
+    "min": 70,
+    "km": 90.0
+   }
+  },
+  {
+   "id": "alatri",
+   "name": "Alatri",
+   "zone": "ciociaria",
+   "region": "Lazio",
+   "prov": "FR",
+   "new": false,
+   "lat": 41.72657,
+   "lon": 13.34229,
+   "min": 85,
+   "km": 93,
+   "extras": [],
+   "orig": {
+    "n": 63,
+    "pri": "B",
+    "visit_h": 2.5,
+    "min": 80,
+    "km": 95.0
+   }
+  },
+  {
+   "id": "collepardo",
+   "name": "Collepardo e Certosa di Trisulti",
+   "zone": "ciociaria",
+   "region": "Lazio",
+   "prov": "FR",
+   "new": false,
+   "lat": 41.76432,
+   "lon": 13.3695,
+   "min": 90,
+   "km": 97,
+   "extras": [
+    {
+     "name": "Certosa di Trisulti",
+     "lat": 41.77951,
+     "lon": 13.3973
+    }
+   ],
+   "orig": {
+    "n": 64,
+    "pri": "B",
+    "visit_h": 3.5,
+    "min": 90,
+    "km": 100.0
+   }
+  },
+  {
+   "id": "veroli",
+   "name": "Veroli e Abbazia di Casamari",
+   "zone": "ciociaria",
+   "region": "Lazio",
+   "prov": "FR",
+   "new": false,
+   "lat": 41.69127,
+   "lon": 13.41763,
+   "min": 85,
+   "km": 97,
+   "extras": [
+    {
+     "name": "Abbazia di Casamari",
+     "lat": 41.67135,
+     "lon": 13.48754
+    }
+   ],
+   "orig": {
+    "n": 65,
+    "pri": "B",
+    "visit_h": 3.0,
+    "min": 85,
+    "km": 105.0
+   }
+  },
+  {
+   "id": "isola-del-liri",
+   "name": "Isola del Liri",
+   "zone": "ciociaria",
+   "region": "Lazio",
+   "prov": "FR",
+   "new": true,
+   "lat": 41.67925,
+   "lon": 13.57308,
+   "min": 90,
+   "km": 106,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "arpino",
+   "name": "Arpino",
+   "zone": "ciociaria",
+   "region": "Lazio",
+   "prov": "FR",
+   "new": true,
+   "lat": 41.64798,
+   "lon": 13.61014,
+   "min": 100,
+   "km": 112,
+   "extras": [
+    {
+     "name": "Civitavecchia di Arpino",
+     "lat": 41.64912,
+     "lon": 13.61779
+    }
+   ],
+   "orig": null
+  },
+  {
+   "id": "montecassino",
+   "name": "Abbazia di Montecassino",
+   "zone": "ciociaria",
+   "region": "Lazio",
+   "prov": "FR",
+   "new": true,
+   "lat": 41.49088,
+   "lon": 13.81376,
+   "min": 110,
+   "km": 140,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "pastena",
+   "name": "Grotte di Pastena e Falvaterra",
+   "zone": "ciociaria",
+   "region": "Lazio",
+   "prov": "FR",
+   "new": true,
+   "lat": 41.49667,
+   "lon": 13.48963,
+   "min": 95,
+   "km": 107,
+   "extras": [
+    {
+     "name": "Grotte di Falvaterra",
+     "lat": 41.50984,
+     "lon": 13.4952
+    }
+   ],
+   "orig": null
+  },
+  {
+   "id": "sabaudia",
+   "name": "Sabaudia e Parco del Circeo",
+   "zone": "ulisse",
+   "region": "Lazio",
+   "prov": "LT",
+   "new": true,
+   "lat": 41.30157,
+   "lon": 13.02587,
+   "min": 100,
+   "km": 98,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "san-felice-circeo",
+   "name": "San Felice Circeo",
+   "zone": "ulisse",
+   "region": "Lazio",
+   "prov": "LT",
+   "new": false,
+   "lat": 41.23262,
+   "lon": 13.0894,
+   "min": 110,
+   "km": 105,
+   "extras": [],
+   "orig": {
+    "n": 66,
+    "pri": "B",
+    "visit_h": 2.5,
+    "min": 90,
+    "km": 100.0
+   }
+  },
+  {
+   "id": "terracina",
+   "name": "Terracina",
+   "zone": "ulisse",
+   "region": "Lazio",
+   "prov": "LT",
+   "new": false,
+   "lat": 41.28712,
+   "lon": 13.2492,
+   "min": 110,
+   "km": 128,
+   "extras": [],
+   "orig": {
+    "n": 67,
+    "pri": "B",
+    "visit_h": 3.0,
+    "min": 90,
+    "km": 105.0
+   }
+  },
+  {
+   "id": "fondi",
+   "name": "Fondi",
+   "zone": "ulisse",
+   "region": "Lazio",
+   "prov": "LT",
+   "new": true,
+   "lat": 41.35729,
+   "lon": 13.43003,
+   "min": 130,
+   "km": 140,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "sperlonga",
+   "name": "Sperlonga",
+   "zone": "ulisse",
+   "region": "Lazio",
+   "prov": "LT",
+   "new": false,
+   "lat": 41.26021,
+   "lon": 13.43311,
+   "min": 135,
+   "km": 145,
+   "extras": [],
+   "orig": {
+    "n": 68,
+    "pri": "A",
+    "visit_h": 3.5,
+    "min": 110,
+    "km": 125.0
+   }
+  },
+  {
+   "id": "gaeta",
+   "name": "Gaeta",
+   "zone": "ulisse",
+   "region": "Lazio",
+   "prov": "LT",
+   "new": false,
+   "lat": 41.21831,
+   "lon": 13.56281,
+   "min": 140,
+   "km": 168,
+   "extras": [],
+   "orig": {
+    "n": 69,
+    "pri": "B",
+    "visit_h": 4.5,
+    "min": 120,
+    "km": 140.0
+   }
+  },
+  {
+   "id": "rieti",
+   "name": "Rieti",
+   "zone": "rieti",
+   "region": "Lazio",
+   "prov": "RI",
+   "new": false,
+   "lat": 42.40244,
+   "lon": 12.86046,
+   "min": 85,
+   "km": 81,
+   "extras": [],
+   "orig": {
+    "n": 75,
+    "pri": "B",
+    "visit_h": 3.0,
+    "min": 75,
+    "km": 85.0
+   }
+  },
+  {
+   "id": "castel-di-tora",
+   "name": "Castel di Tora (Lago del Turano)",
+   "zone": "rieti",
+   "region": "Lazio",
+   "prov": "RI",
+   "new": false,
+   "lat": 42.21525,
+   "lon": 12.9642,
+   "min": 75,
+   "km": 84,
+   "extras": [],
+   "orig": {
+    "n": 76,
+    "pri": "B",
+    "visit_h": 2.0,
+    "min": 90,
+    "km": 85.0
+   }
+  },
+  {
+   "id": "greccio",
+   "name": "Greccio",
+   "zone": "rieti",
+   "region": "Lazio",
+   "prov": "RI",
+   "new": false,
+   "lat": 42.46172,
+   "lon": 12.75133,
+   "min": 100,
+   "km": 96,
+   "extras": [],
+   "orig": {
+    "n": 77,
+    "pri": "A",
+    "visit_h": 2.5,
+    "min": 90,
+    "km": 95.0
+   }
+  },
+  {
+   "id": "labro",
+   "name": "Labro",
+   "zone": "rieti",
+   "region": "Lazio",
+   "prov": "RI",
+   "new": false,
+   "lat": 42.52601,
+   "lon": 12.80005,
+   "min": 105,
+   "km": 104,
+   "extras": [],
+   "orig": {
+    "n": 78,
+    "pri": "B",
+    "visit_h": 1.5,
+    "min": 105,
+    "km": 105.0
+   }
+  },
+  {
+   "id": "poggio-bustone",
+   "name": "Poggio Bustone",
+   "zone": "rieti",
+   "region": "Lazio",
+   "prov": "RI",
+   "new": false,
+   "lat": 42.50183,
+   "lon": 12.88818,
+   "min": 100,
+   "km": 97,
+   "extras": [],
+   "orig": {
+    "n": 79,
+    "pri": "C",
+    "visit_h": 1.5,
+    "min": 105,
+    "km": 110.0
+   }
+  },
+  {
+   "id": "leonessa",
+   "name": "Leonessa",
+   "zone": "rieti",
+   "region": "Lazio",
+   "prov": "RI",
+   "new": false,
+   "lat": 42.56315,
+   "lon": 12.96385,
+   "min": 120,
+   "km": 120,
+   "extras": [],
+   "orig": {
+    "n": 80,
+    "pri": "C",
+    "visit_h": 2.0,
+    "min": 120,
+    "km": 130.0
+   }
+  },
+  {
+   "id": "terminillo",
+   "name": "Terminillo",
+   "zone": "rieti",
+   "region": "Lazio",
+   "prov": "RI",
+   "new": true,
+   "lat": 42.46255,
+   "lon": 12.97789,
+   "min": 110,
+   "km": 103,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "otricoli",
+   "name": "Otricoli",
+   "zone": "umbriasud",
+   "region": "Umbria",
+   "prov": "TR",
+   "new": false,
+   "lat": 42.42301,
+   "lon": 12.47768,
+   "min": 60,
+   "km": 72,
+   "extras": [],
+   "orig": {
+    "n": 81,
+    "pri": "C",
+    "visit_h": 1.5,
+    "min": 60,
+    "km": 90.0
+   }
+  },
+  {
+   "id": "narni",
+   "name": "Narni",
+   "zone": "umbriasud",
+   "region": "Umbria",
+   "prov": "TR",
+   "new": false,
+   "lat": 42.51959,
+   "lon": 12.51523,
+   "min": 75,
+   "km": 87,
+   "extras": [
+    {
+     "name": "Stifone",
+     "lat": 42.49656,
+     "lon": 12.49494
+    }
+   ],
+   "orig": {
+    "n": 82,
+    "pri": "A",
+    "visit_h": 3.0,
+    "min": 70,
+    "km": 90.0
+   }
+  },
+  {
+   "id": "amelia",
+   "name": "Amelia",
+   "zone": "umbriasud",
+   "region": "Umbria",
+   "prov": "TR",
+   "new": false,
+   "lat": 42.55353,
+   "lon": 12.41678,
+   "min": 80,
+   "km": 95,
+   "extras": [],
+   "orig": {
+    "n": 83,
+    "pri": "B",
+    "visit_h": 2.5,
+    "min": 80,
+    "km": 100.0
+   }
+  },
+  {
+   "id": "marmore",
+   "name": "Cascata delle Marmore",
+   "zone": "umbriasud",
+   "region": "Umbria",
+   "prov": "TR",
+   "new": true,
+   "lat": 42.55116,
+   "lon": 12.71525,
+   "min": 100,
+   "km": 113,
+   "extras": [
+    {
+     "name": "Lago di Piediluco",
+     "lat": 42.53586,
+     "lon": 12.75471
+    }
+   ],
+   "orig": null
+  },
+  {
+   "id": "todi",
+   "name": "Todi",
+   "zone": "umbriasud",
+   "region": "Umbria",
+   "prov": "PG",
+   "new": false,
+   "lat": 42.78244,
+   "lon": 12.40626,
+   "min": 110,
+   "km": 135,
+   "extras": [],
+   "orig": {
+    "n": 84,
+    "pri": "A",
+    "visit_h": 3.0,
+    "min": 100,
+    "km": 130.0
+   }
+  },
+  {
+   "id": "spoleto",
+   "name": "Spoleto",
+   "zone": "umbriasud",
+   "region": "Umbria",
+   "prov": "PG",
+   "new": false,
+   "lat": 42.7343,
+   "lon": 12.7382,
+   "min": 115,
+   "km": 131,
+   "extras": [
+    {
+     "name": "Fonti del Clitunno",
+     "lat": 42.83285,
+     "lon": 12.7678
+    }
+   ],
+   "orig": {
+    "n": 85,
+    "pri": "A",
+    "visit_h": 5.0,
+    "min": 110,
+    "km": 130.0
+   }
+  },
+  {
+   "id": "orvieto",
+   "name": "Orvieto",
+   "zone": "umbriasud",
+   "region": "Umbria",
+   "prov": "TR",
+   "new": false,
+   "lat": 42.71862,
+   "lon": 12.10879,
+   "min": 95,
+   "km": 124,
+   "extras": [],
+   "orig": {
+    "n": 47,
+    "pri": "A",
+    "visit_h": 8,
+    "min": 85,
+    "km": 120.0
+   }
+  },
+  {
+   "id": "cascia",
+   "name": "Cascia e Roccaporena",
+   "zone": "umbriasud",
+   "region": "Umbria",
+   "prov": "PG",
+   "new": true,
+   "lat": 42.71701,
+   "lon": 13.0135,
+   "min": 135,
+   "km": 141,
+   "extras": [
+    {
+     "name": "Roccaporena",
+     "lat": 42.71445,
+     "lon": 12.96249
+    }
+   ],
+   "orig": null
+  },
+  {
+   "id": "norcia",
+   "name": "Norcia e Castelluccio",
+   "zone": "umbriasud",
+   "region": "Umbria",
+   "prov": "PG",
+   "new": true,
+   "lat": 42.79241,
+   "lon": 13.09293,
+   "min": 160,
+   "km": 161,
+   "extras": [
+    {
+     "name": "Castelluccio",
+     "lat": 42.82878,
+     "lon": 13.20765
+    }
+   ],
+   "orig": null
+  },
+  {
+   "id": "assisi",
+   "name": "Assisi",
+   "zone": "umbria",
+   "region": "Umbria",
+   "prov": "PG",
+   "new": true,
+   "lat": 43.0712,
+   "lon": 12.61467,
+   "min": 150,
+   "km": 183,
+   "extras": [
+    {
+     "name": "Eremo delle Carceri",
+     "lat": 43.06305,
+     "lon": 12.65213
+    }
+   ],
+   "orig": null
+  },
+  {
+   "id": "spello",
+   "name": "Spello",
+   "zone": "umbria",
+   "region": "Umbria",
+   "prov": "PG",
+   "new": true,
+   "lat": 43.01125,
+   "lon": 12.66066,
+   "min": 145,
+   "km": 164,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "bevagna",
+   "name": "Bevagna",
+   "zone": "umbria",
+   "region": "Umbria",
+   "prov": "PG",
+   "new": true,
+   "lat": 42.93408,
+   "lon": 12.60912,
+   "min": 135,
+   "km": 150,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "montefalco",
+   "name": "Montefalco",
+   "zone": "umbria",
+   "region": "Umbria",
+   "prov": "PG",
+   "new": true,
+   "lat": 42.89187,
+   "lon": 12.65007,
+   "min": 125,
+   "km": 147,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "deruta",
+   "name": "Deruta",
+   "zone": "umbria",
+   "region": "Umbria",
+   "prov": "PG",
+   "new": true,
+   "lat": 42.98229,
+   "lon": 12.41959,
+   "min": 125,
+   "km": 156,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "perugia",
+   "name": "Perugia",
+   "zone": "umbria",
+   "region": "Umbria",
+   "prov": "PG",
+   "new": true,
+   "lat": 43.10703,
+   "lon": 12.403,
+   "min": 140,
+   "km": 173,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "trasimeno",
+   "name": "Lago Trasimeno",
+   "zone": "umbria",
+   "region": "Umbria",
+   "prov": "PG",
+   "new": true,
+   "lat": 43.18474,
+   "lon": 12.13684,
+   "min": 150,
+   "km": 213,
+   "extras": [
+    {
+     "name": "Castiglione del Lago",
+     "lat": 43.12716,
+     "lon": 12.04521
+    },
+    {
+     "name": "Isola Maggiore",
+     "lat": 43.17533,
+     "lon": 12.09139
+    }
+   ],
+   "orig": null
+  },
+  {
+   "id": "gubbio",
+   "name": "Gubbio",
+   "zone": "umbria",
+   "region": "Umbria",
+   "prov": "PG",
+   "new": true,
+   "lat": 43.35176,
+   "lon": 12.5773,
+   "min": 175,
+   "km": 209,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "tagliacozzo",
+   "name": "Tagliacozzo",
+   "zone": "abruzzo",
+   "region": "Abruzzo",
+   "prov": "AQ",
+   "new": false,
+   "lat": 42.06457,
+   "lon": 13.23949,
+   "min": 75,
+   "km": 92,
+   "extras": [],
+   "orig": {
+    "n": 86,
+    "pri": "B",
+    "visit_h": 2.0,
+    "min": 70,
+    "km": 85.0
+   }
+  },
+  {
+   "id": "alba-fucens",
+   "name": "Alba Fucens",
+   "zone": "abruzzo",
+   "region": "Abruzzo",
+   "prov": "AQ",
+   "new": false,
+   "lat": 42.07983,
+   "lon": 13.41134,
+   "min": 80,
+   "km": 105,
+   "extras": [],
+   "orig": {
+    "n": 87,
+    "pri": "B",
+    "visit_h": 1.5,
+    "min": 85,
+    "km": 100.0
+   }
+  },
+  {
+   "id": "celano",
+   "name": "Celano e Gole di Celano",
+   "zone": "abruzzo",
+   "region": "Abruzzo",
+   "prov": "AQ",
+   "new": true,
+   "lat": 42.08432,
+   "lon": 13.54621,
+   "min": 85,
+   "km": 119,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "laquila",
+   "name": "L'Aquila",
+   "zone": "abruzzo",
+   "region": "Abruzzo",
+   "prov": "AQ",
+   "new": true,
+   "lat": 42.34275,
+   "lon": 13.4048,
+   "min": 85,
+   "km": 124,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "stiffe",
+   "name": "Grotte di Stiffe",
+   "zone": "abruzzo",
+   "region": "Abruzzo",
+   "prov": "AQ",
+   "new": true,
+   "lat": 42.25435,
+   "lon": 13.54129,
+   "min": 110,
+   "km": 139,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "campo-imperatore",
+   "name": "Campo Imperatore (Gran Sasso)",
+   "zone": "abruzzo",
+   "region": "Abruzzo",
+   "prov": "AQ",
+   "new": true,
+   "lat": 42.42601,
+   "lon": 13.52911,
+   "min": 95,
+   "km": 133,
+   "extras": [
+    {
+     "name": "Campo Imperatore",
+     "lat": 42.44305,
+     "lon": 13.55872
+    }
+   ],
+   "orig": null
+  },
+  {
+   "id": "sessanio",
+   "name": "Santo Stefano di Sessanio e Rocca Calascio",
+   "zone": "abruzzo",
+   "region": "Abruzzo",
+   "prov": "AQ",
+   "new": false,
+   "lat": 42.38297,
+   "lon": 13.65135,
+   "min": 125,
+   "km": 156,
+   "extras": [
+    {
+     "name": "Rocca Calascio",
+     "lat": 42.32803,
+     "lon": 13.69077
+    }
+   ],
+   "orig": {
+    "n": 89,
+    "pri": "B",
+    "visit_h": 4.0,
+    "min": 135,
+    "km": 170.0
+   }
+  },
+  {
+   "id": "sulmona",
+   "name": "Sulmona",
+   "zone": "abruzzo",
+   "region": "Abruzzo",
+   "prov": "AQ",
+   "new": true,
+   "lat": 42.04742,
+   "lon": 13.92701,
+   "min": 115,
+   "km": 162,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "scanno",
+   "name": "Scanno",
+   "zone": "abruzzo",
+   "region": "Abruzzo",
+   "prov": "AQ",
+   "new": false,
+   "lat": 41.88684,
+   "lon": 13.89562,
+   "min": 115,
+   "km": 158,
+   "extras": [
+    {
+     "name": "Gole del Sagittario",
+     "lat": 41.99663,
+     "lon": 13.80296
+    }
+   ],
+   "orig": {
+    "n": 88,
+    "pri": "A",
+    "visit_h": 8,
+    "min": 150,
+    "km": 160.0
+   }
+  },
+  {
+   "id": "pescasseroli",
+   "name": "Pescasseroli e Parco Nazionale d'Abruzzo",
+   "zone": "abruzzo",
+   "region": "Abruzzo",
+   "prov": "AQ",
+   "new": true,
+   "lat": 41.81225,
+   "lon": 13.78621,
+   "min": 125,
+   "km": 160,
+   "extras": [
+    {
+     "name": "Civitella Alfedena",
+     "lat": 41.77845,
+     "lon": 13.9033
+    },
+    {
+     "name": "Opi",
+     "lat": 41.77081,
+     "lon": 13.8556
+    }
+   ],
+   "orig": null
+  },
+  {
+   "id": "capalbio",
+   "name": "Capalbio e Giardino dei Tarocchi",
+   "zone": "toscana",
+   "region": "Toscana",
+   "prov": "GR",
+   "new": true,
+   "lat": 42.42577,
+   "lon": 11.46702,
+   "min": 100,
+   "km": 120,
+   "extras": [
+    {
+     "name": "Capalbio (borgo)",
+     "lat": 42.45488,
+     "lon": 11.41951
+    }
+   ],
+   "orig": null
+  },
+  {
+   "id": "pitigliano",
+   "name": "Pitigliano, Sorano e Sovana",
+   "zone": "toscana",
+   "region": "Toscana",
+   "prov": "GR",
+   "new": false,
+   "lat": 42.63483,
+   "lon": 11.67355,
+   "min": 135,
+   "km": 159,
+   "extras": [
+    {
+     "name": "Sorano",
+     "lat": 42.68147,
+     "lon": 11.71357
+    },
+    {
+     "name": "Sovana",
+     "lat": 42.65712,
+     "lon": 11.6463
+    }
+   ],
+   "orig": {
+    "n": 90,
+    "pri": "A",
+    "visit_h": 12,
+    "min": 150,
+    "km": 180.0
+   }
+  },
+  {
+   "id": "saturnia",
+   "name": "Saturnia (Cascate del Mulino)",
+   "zone": "toscana",
+   "region": "Toscana",
+   "prov": "GR",
+   "new": true,
+   "lat": 42.64826,
+   "lon": 11.51278,
+   "min": 130,
+   "km": 150,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "bagno-vignoni",
+   "name": "Bagno Vignoni e San Quirico d'Orcia",
+   "zone": "toscana",
+   "region": "Toscana",
+   "prov": "SI",
+   "new": true,
+   "lat": 43.02812,
+   "lon": 11.61868,
+   "min": 155,
+   "km": 190,
+   "extras": [
+    {
+     "name": "San Quirico d'Orcia",
+     "lat": 43.0604,
+     "lon": 11.60365
+    }
+   ],
+   "orig": null
+  },
+  {
+   "id": "pienza",
+   "name": "Pienza",
+   "zone": "toscana",
+   "region": "Toscana",
+   "prov": "SI",
+   "new": true,
+   "lat": 43.07655,
+   "lon": 11.67891,
+   "min": 150,
+   "km": 190,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "montepulciano",
+   "name": "Montepulciano",
+   "zone": "toscana",
+   "region": "Toscana",
+   "prov": "SI",
+   "new": true,
+   "lat": 43.09453,
+   "lon": 11.78268,
+   "min": 140,
+   "km": 178,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "montalcino",
+   "name": "Montalcino e Sant'Antimo",
+   "zone": "toscana",
+   "region": "Toscana",
+   "prov": "SI",
+   "new": true,
+   "lat": 43.05756,
+   "lon": 11.49028,
+   "min": 175,
+   "km": 206,
+   "extras": [
+    {
+     "name": "Abbazia di Sant'Antimo",
+     "lat": 42.99963,
+     "lon": 11.5157
+    }
+   ],
+   "orig": null
+  },
+  {
+   "id": "cortona",
+   "name": "Cortona",
+   "zone": "toscana",
+   "region": "Toscana",
+   "prov": "AR",
+   "new": true,
+   "lat": 43.2753,
+   "lon": 11.98506,
+   "min": 145,
+   "km": 203,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "siena",
+   "name": "Siena",
+   "zone": "toscana",
+   "region": "Toscana",
+   "prov": "SI",
+   "new": true,
+   "lat": 43.31822,
+   "lon": 11.3311,
+   "min": 170,
+   "km": 235,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "caserta",
+   "name": "Reggia di Caserta",
+   "zone": "campania",
+   "region": "Campania",
+   "prov": "CE",
+   "new": true,
+   "lat": 41.07316,
+   "lon": 14.3271,
+   "min": 130,
+   "km": 193,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "caserta-vecchia",
+   "name": "Casertavecchia e San Leucio",
+   "zone": "campania",
+   "region": "Campania",
+   "prov": "CE",
+   "new": true,
+   "lat": 41.09682,
+   "lon": 14.36713,
+   "min": 150,
+   "km": 203,
+   "extras": [
+    {
+     "name": "San Leucio",
+     "lat": 41.10105,
+     "lon": 14.31585
+    }
+   ],
+   "orig": null
+  },
+  {
+   "id": "pompei",
+   "name": "Pompei (scavi)",
+   "zone": "campania",
+   "region": "Campania",
+   "prov": "NA",
+   "new": true,
+   "lat": 40.74729,
+   "lon": 14.48016,
+   "min": 165,
+   "km": 237,
+   "extras": [],
+   "orig": null
+  },
+  {
+   "id": "ercolano",
+   "name": "Ercolano e Vesuvio",
+   "zone": "campania",
+   "region": "Campania",
+   "prov": "NA",
+   "new": true,
+   "lat": 40.8046,
+   "lon": 14.34729,
+   "min": 155,
+   "km": 223,
+   "extras": [
+    {
+     "name": "Vesuvio (cratere)",
+     "lat": 40.8214,
+     "lon": 14.4262
+    }
+   ],
+   "orig": null
+  },
+  {
+   "id": "frasassi",
+   "name": "Grotte di Frasassi (Genga)",
+   "zone": "marche",
+   "region": "Marche",
+   "prov": "AN",
+   "new": true,
+   "lat": 43.4028,
+   "lon": 12.96973,
+   "min": 195,
+   "km": 230,
+   "extras": [
+    {
+     "name": "Tempio del Valadier",
+     "lat": 43.40296,
+     "lon": 12.95446
+    }
+   ],
+   "orig": null
+  },
+  {
+   "id": "ascoli",
+   "name": "Ascoli Piceno",
+   "zone": "marche",
+   "region": "Marche",
+   "prov": "AP",
+   "new": true,
+   "lat": 42.85466,
+   "lon": 13.5755,
+   "min": 165,
+   "km": 211,
+   "extras": [],
+   "orig": null
+  }
+ ],
+ "trips": [
+  {
+   "id": "castelli-laghi",
+   "batch": 1,
+   "stops": [
+    "castel-gandolfo",
+    "ariccia",
+    "nemi"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 35,
+     "km": 24,
+     "from": "roma",
+     "to": "castel-gandolfo"
+    },
+    {
+     "min": 10,
+     "km": 4,
+     "from": "castel-gandolfo",
+     "to": "ariccia"
+    },
+    {
+     "min": 15,
+     "km": 8,
+     "from": "ariccia",
+     "to": "nemi"
+    },
+    {
+     "min": 45,
+     "km": 32,
+     "from": "nemi",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 105,
+   "drive_km": 68
+  },
+  {
+   "id": "castelli-tuscolo",
+   "batch": 1,
+   "stops": [
+    "frascati",
+    "grottaferrata",
+    "rocca-di-papa"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 35,
+     "km": 22,
+     "from": "roma",
+     "to": "frascati"
+    },
+    {
+     "min": 5,
+     "km": 4,
+     "from": "frascati",
+     "to": "grottaferrata"
+    },
+    {
+     "min": 15,
+     "km": 8,
+     "from": "grottaferrata",
+     "to": "rocca-di-papa"
+    },
+    {
+     "min": 40,
+     "km": 28,
+     "from": "rocca-di-papa",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 95,
+   "drive_km": 62
+  },
+  {
+   "id": "tivoli-ville",
+   "batch": 1,
+   "stops": [
+    "tivoli"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 40,
+     "km": 34,
+     "from": "roma",
+     "to": "tivoli"
+    },
+    {
+     "min": 40,
+     "km": 35,
+     "from": "tivoli",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 80,
+   "drive_km": 69
+  },
+  {
+   "id": "prenestini",
+   "batch": 1,
+   "stops": [
+    "palestrina",
+    "genazzano",
+    "olevano"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 50,
+     "km": 41,
+     "from": "roma",
+     "to": "palestrina"
+    },
+    {
+     "min": 15,
+     "km": 11,
+     "from": "palestrina",
+     "to": "genazzano"
+    },
+    {
+     "min": 15,
+     "km": 11,
+     "from": "genazzano",
+     "to": "olevano"
+    },
+    {
+     "min": 70,
+     "km": 69,
+     "from": "olevano",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 150,
+   "drive_km": 132
+  },
+  {
+   "id": "mentorella",
+   "batch": 1,
+   "stops": [
+    "palestrina",
+    "guadagnolo"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 50,
+     "km": 41,
+     "from": "roma",
+     "to": "palestrina"
+    },
+    {
+     "min": 30,
+     "km": 21,
+     "from": "palestrina",
+     "to": "guadagnolo"
+    },
+    {
+     "min": 75,
+     "km": 52,
+     "from": "guadagnolo",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 155,
+   "drive_km": 114
+  },
+  {
+   "id": "subiaco-benedetto",
+   "batch": 1,
+   "stops": [
+    "anticoli-corrado",
+    "subiaco"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 50,
+     "km": 56,
+     "from": "roma",
+     "to": "anticoli-corrado"
+    },
+    {
+     "min": 20,
+     "km": 20,
+     "from": "anticoli-corrado",
+     "to": "subiaco"
+    },
+    {
+     "min": 65,
+     "km": 73,
+     "from": "subiaco",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 135,
+   "drive_km": 149
+  },
+  {
+   "id": "simbruini-neve",
+   "batch": 1,
+   "stops": [
+    "subiaco",
+    "monte-livata"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 65,
+     "km": 72,
+     "from": "roma",
+     "to": "subiaco"
+    },
+    {
+     "min": 15,
+     "km": 13,
+     "from": "subiaco",
+     "to": "monte-livata"
+    },
+    {
+     "min": 85,
+     "km": 85,
+     "from": "monte-livata",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 165,
+   "drive_km": 170
+  },
+  {
+   "id": "bracciano-monterano",
+   "batch": 2,
+   "stops": [
+    "monterano",
+    "bracciano",
+    "trevignano"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 70,
+     "km": 51,
+     "from": "roma",
+     "to": "monterano"
+    },
+    {
+     "min": 15,
+     "km": 11,
+     "from": "monterano",
+     "to": "bracciano"
+    },
+    {
+     "min": 15,
+     "km": 13,
+     "from": "bracciano",
+     "to": "trevignano"
+    },
+    {
+     "min": 60,
+     "km": 50,
+     "from": "trevignano",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 160,
+   "drive_km": 125
+  },
+  {
+   "id": "treja",
+   "batch": 2,
+   "stops": [
+    "calcata",
+    "mazzano",
+    "nepi"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 65,
+     "km": 55,
+     "from": "roma",
+     "to": "calcata"
+    },
+    {
+     "min": 10,
+     "km": 5,
+     "from": "calcata",
+     "to": "mazzano"
+    },
+    {
+     "min": 20,
+     "km": 10,
+     "from": "mazzano",
+     "to": "nepi"
+    },
+    {
+     "min": 60,
+     "km": 51,
+     "from": "nepi",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 155,
+   "drive_km": 121
+  },
+  {
+   "id": "tuscia-farnese",
+   "batch": 2,
+   "stops": [
+    "sutri",
+    "caprarola",
+    "ronciglione"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 60,
+     "km": 55,
+     "from": "roma",
+     "to": "sutri"
+    },
+    {
+     "min": 15,
+     "km": 13,
+     "from": "sutri",
+     "to": "caprarola"
+    },
+    {
+     "min": 10,
+     "km": 8,
+     "from": "caprarola",
+     "to": "ronciglione"
+    },
+    {
+     "min": 65,
+     "km": 59,
+     "from": "ronciglione",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 150,
+   "drive_km": 135
+  },
+  {
+   "id": "ostia-antica",
+   "batch": 2,
+   "stops": [
+    "ostia-antica"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 40,
+     "km": 26,
+     "from": "roma",
+     "to": "ostia-antica"
+    },
+    {
+     "min": 40,
+     "km": 26,
+     "from": "ostia-antica",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 80,
+   "drive_km": 52
+  },
+  {
+   "id": "etruschi-mare",
+   "batch": 2,
+   "stops": [
+    "cerveteri",
+    "santa-severa"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 45,
+     "km": 43,
+     "from": "roma",
+     "to": "cerveteri"
+    },
+    {
+     "min": 15,
+     "km": 14,
+     "from": "cerveteri",
+     "to": "santa-severa"
+    },
+    {
+     "min": 50,
+     "km": 65,
+     "from": "santa-severa",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 110,
+   "drive_km": 122
+  },
+  {
+   "id": "tarquinia-tuscania",
+   "batch": 2,
+   "stops": [
+    "tarquinia",
+    "tuscania"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 70,
+     "km": 90,
+     "from": "roma",
+     "to": "tarquinia"
+    },
+    {
+     "min": 30,
+     "km": 26,
+     "from": "tarquinia",
+     "to": "tuscania"
+    },
+    {
+     "min": 100,
+     "km": 122,
+     "from": "tuscania",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 200,
+   "drive_km": 238
+  },
+  {
+   "id": "sabina-farfa",
+   "batch": 2,
+   "stops": [
+    "farfa",
+    "torri-in-sabina",
+    "casperia"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 55,
+     "km": 49,
+     "from": "roma",
+     "to": "farfa"
+    },
+    {
+     "min": 30,
+     "km": 28,
+     "from": "farfa",
+     "to": "torri-in-sabina"
+    },
+    {
+     "min": 15,
+     "km": 9,
+     "from": "torri-in-sabina",
+     "to": "casperia"
+    },
+    {
+     "min": 70,
+     "km": 72,
+     "from": "casperia",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 170,
+   "drive_km": 158
+  },
+  {
+   "id": "soratte",
+   "batch": 2,
+   "stops": [
+    "sant-oreste",
+    "civita-castellana"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 55,
+     "km": 60,
+     "from": "roma",
+     "to": "sant-oreste"
+    },
+    {
+     "min": 25,
+     "km": 18,
+     "from": "sant-oreste",
+     "to": "civita-castellana"
+    },
+    {
+     "min": 70,
+     "km": 63,
+     "from": "civita-castellana",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 150,
+   "drive_km": 141
+  },
+  {
+   "id": "tuscia-mostri",
+   "batch": 3,
+   "stops": [
+    "bomarzo",
+    "vitorchiano",
+    "viterbo"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 75,
+     "km": 95,
+     "from": "roma",
+     "to": "bomarzo"
+    },
+    {
+     "min": 15,
+     "km": 13,
+     "from": "bomarzo",
+     "to": "vitorchiano"
+    },
+    {
+     "min": 15,
+     "km": 12,
+     "from": "vitorchiano",
+     "to": "viterbo"
+    },
+    {
+     "min": 90,
+     "km": 108,
+     "from": "viterbo",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 195,
+   "drive_km": 228
+  },
+  {
+   "id": "orvieto-civita",
+   "batch": 3,
+   "stops": [
+    "orvieto",
+    "civita"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 95,
+     "km": 124,
+     "from": "roma",
+     "to": "orvieto"
+    },
+    {
+     "min": 30,
+     "km": 24,
+     "from": "orvieto",
+     "to": "civita"
+    },
+    {
+     "min": 105,
+     "km": 119,
+     "from": "civita",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 230,
+   "drive_km": 267
+  },
+  {
+   "id": "lepini-castelli",
+   "batch": 3,
+   "stops": [
+    "cori",
+    "norma",
+    "ninfa",
+    "sermoneta"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 70,
+     "km": 64,
+     "from": "roma",
+     "to": "cori"
+    },
+    {
+     "min": 20,
+     "km": 12,
+     "from": "cori",
+     "to": "norma"
+    },
+    {
+     "min": 15,
+     "km": 9,
+     "from": "norma",
+     "to": "ninfa"
+    },
+    {
+     "min": 15,
+     "km": 7,
+     "from": "ninfa",
+     "to": "sermoneta"
+    },
+    {
+     "min": 95,
+     "km": 86,
+     "from": "sermoneta",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 215,
+   "drive_km": 178
+  },
+  {
+   "id": "lepini-abbazie",
+   "batch": 3,
+   "stops": [
+    "bassiano",
+    "sermoneta",
+    "fossanova"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 100,
+     "km": 86,
+     "from": "roma",
+     "to": "bassiano"
+    },
+    {
+     "min": 15,
+     "km": 8,
+     "from": "bassiano",
+     "to": "sermoneta"
+    },
+    {
+     "min": 40,
+     "km": 34,
+     "from": "sermoneta",
+     "to": "fossanova"
+    },
+    {
+     "min": 95,
+     "km": 109,
+     "from": "fossanova",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 250,
+   "drive_km": 237
+  },
+  {
+   "id": "nettuno-anzio",
+   "batch": 3,
+   "stops": [
+    "nettuno"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 70,
+     "km": 65,
+     "from": "roma",
+     "to": "nettuno"
+    },
+    {
+     "min": 70,
+     "km": 65,
+     "from": "nettuno",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 140,
+   "drive_km": 130
+  },
+  {
+   "id": "ciociaria-papi",
+   "batch": 4,
+   "stops": [
+    "anagni",
+    "fumone",
+    "alatri"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 60,
+     "km": 67,
+     "from": "roma",
+     "to": "anagni"
+    },
+    {
+     "min": 35,
+     "km": 23,
+     "from": "anagni",
+     "to": "fumone"
+    },
+    {
+     "min": 15,
+     "km": 8,
+     "from": "fumone",
+     "to": "alatri"
+    },
+    {
+     "min": 85,
+     "km": 86,
+     "from": "alatri",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 195,
+   "drive_km": 184
+  },
+  {
+   "id": "ciociaria-certose",
+   "batch": 4,
+   "stops": [
+    "collepardo",
+    "veroli"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 90,
+     "km": 97,
+     "from": "roma",
+     "to": "collepardo"
+    },
+    {
+     "min": 25,
+     "km": 18,
+     "from": "collepardo",
+     "to": "veroli"
+    },
+    {
+     "min": 85,
+     "km": 98,
+     "from": "veroli",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 200,
+   "drive_km": 213
+  },
+  {
+   "id": "liri-arpino",
+   "batch": 4,
+   "stops": [
+    "isola-del-liri",
+    "arpino"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 90,
+     "km": 106,
+     "from": "roma",
+     "to": "isola-del-liri"
+    },
+    {
+     "min": 15,
+     "km": 7,
+     "from": "isola-del-liri",
+     "to": "arpino"
+    },
+    {
+     "min": 105,
+     "km": 116,
+     "from": "arpino",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 210,
+   "drive_km": 229
+  },
+  {
+   "id": "montecassino-pastena",
+   "batch": 4,
+   "stops": [
+    "montecassino",
+    "pastena"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 110,
+     "km": 140,
+     "from": "roma",
+     "to": "montecassino"
+    },
+    {
+     "min": 60,
+     "km": 51,
+     "from": "montecassino",
+     "to": "pastena"
+    },
+    {
+     "min": 100,
+     "km": 108,
+     "from": "pastena",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 270,
+   "drive_km": 299
+  },
+  {
+   "id": "circeo",
+   "batch": 4,
+   "stops": [
+    "sabaudia",
+    "san-felice-circeo",
+    "terracina"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 100,
+     "km": 98,
+     "from": "roma",
+     "to": "sabaudia"
+    },
+    {
+     "min": 15,
+     "km": 12,
+     "from": "sabaudia",
+     "to": "san-felice-circeo"
+    },
+    {
+     "min": 20,
+     "km": 18,
+     "from": "san-felice-circeo",
+     "to": "terracina"
+    },
+    {
+     "min": 115,
+     "km": 110,
+     "from": "terracina",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 250,
+   "drive_km": 238
+  },
+  {
+   "id": "sperlonga-gaeta",
+   "batch": 4,
+   "stops": [
+    "sperlonga",
+    "gaeta"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 135,
+     "km": 145,
+     "from": "roma",
+     "to": "sperlonga"
+    },
+    {
+     "min": 20,
+     "km": 16,
+     "from": "sperlonga",
+     "to": "gaeta"
+    },
+    {
+     "min": 145,
+     "km": 169,
+     "from": "gaeta",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 300,
+   "drive_km": 330
+  },
+  {
+   "id": "valle-santa",
+   "batch": 4,
+   "stops": [
+    "greccio",
+    "rieti",
+    "poggio-bustone"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 100,
+     "km": 96,
+     "from": "roma",
+     "to": "greccio"
+    },
+    {
+     "min": 25,
+     "km": 20,
+     "from": "greccio",
+     "to": "rieti"
+    },
+    {
+     "min": 20,
+     "km": 16,
+     "from": "rieti",
+     "to": "poggio-bustone"
+    },
+    {
+     "min": 105,
+     "km": 100,
+     "from": "poggio-bustone",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 250,
+   "drive_km": 232
+  },
+  {
+   "id": "terminillo-neve",
+   "batch": 4,
+   "stops": [
+    "terminillo"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 110,
+     "km": 103,
+     "from": "roma",
+     "to": "terminillo"
+    },
+    {
+     "min": 110,
+     "km": 106,
+     "from": "terminillo",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 220,
+   "drive_km": 209
+  },
+  {
+   "id": "narni-amelia",
+   "batch": 5,
+   "stops": [
+    "narni",
+    "amelia"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 75,
+     "km": 87,
+     "from": "roma",
+     "to": "narni"
+    },
+    {
+     "min": 20,
+     "km": 13,
+     "from": "narni",
+     "to": "amelia"
+    },
+    {
+     "min": 85,
+     "km": 97,
+     "from": "amelia",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 180,
+   "drive_km": 197
+  },
+  {
+   "id": "marmore-labro",
+   "batch": 5,
+   "stops": [
+    "marmore",
+    "labro"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 100,
+     "km": 113,
+     "from": "roma",
+     "to": "marmore"
+    },
+    {
+     "min": 15,
+     "km": 14,
+     "from": "marmore",
+     "to": "labro"
+    },
+    {
+     "min": 105,
+     "km": 107,
+     "from": "labro",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 220,
+   "drive_km": 234
+  },
+  {
+   "id": "todi-deruta",
+   "batch": 5,
+   "stops": [
+    "todi",
+    "deruta"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 110,
+     "km": 135,
+     "from": "roma",
+     "to": "todi"
+    },
+    {
+     "min": 25,
+     "km": 26,
+     "from": "todi",
+     "to": "deruta"
+    },
+    {
+     "min": 125,
+     "km": 157,
+     "from": "deruta",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 260,
+   "drive_km": 318
+  },
+  {
+   "id": "cascia-norcia",
+   "batch": 5,
+   "stops": [
+    "cascia",
+    "norcia"
+   ],
+   "days": 2,
+   "legs": [
+    {
+     "min": 135,
+     "km": 141,
+     "from": "roma",
+     "to": "cascia"
+    },
+    {
+     "min": 25,
+     "km": 21,
+     "from": "cascia",
+     "to": "norcia"
+    },
+    {
+     "min": 160,
+     "km": 164,
+     "from": "norcia",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 320,
+   "drive_km": 326
+  },
+  {
+   "id": "assisi-spello",
+   "batch": 5,
+   "stops": [
+    "assisi",
+    "spello"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 150,
+     "km": 183,
+     "from": "roma",
+     "to": "assisi"
+    },
+    {
+     "min": 15,
+     "km": 9,
+     "from": "assisi",
+     "to": "spello"
+    },
+    {
+     "min": 150,
+     "km": 166,
+     "from": "spello",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 315,
+   "drive_km": 358
+  },
+  {
+   "id": "spoleto-montefalco",
+   "batch": 5,
+   "stops": [
+    "spoleto",
+    "montefalco",
+    "bevagna"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 115,
+     "km": 131,
+     "from": "roma",
+     "to": "spoleto"
+    },
+    {
+     "min": 30,
+     "km": 22,
+     "from": "spoleto",
+     "to": "montefalco"
+    },
+    {
+     "min": 10,
+     "km": 7,
+     "from": "montefalco",
+     "to": "bevagna"
+    },
+    {
+     "min": 135,
+     "km": 152,
+     "from": "bevagna",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 290,
+   "drive_km": 312
+  },
+  {
+   "id": "perugia-trasimeno",
+   "batch": 5,
+   "stops": [
+    "perugia",
+    "trasimeno"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 140,
+     "km": 173,
+     "from": "roma",
+     "to": "perugia"
+    },
+    {
+     "min": 30,
+     "km": 32,
+     "from": "perugia",
+     "to": "trasimeno"
+    },
+    {
+     "min": 150,
+     "km": 215,
+     "from": "trasimeno",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 320,
+   "drive_km": 420
+  },
+  {
+   "id": "gubbio-frasassi",
+   "batch": 5,
+   "stops": [
+    "gubbio",
+    "frasassi"
+   ],
+   "days": 2,
+   "legs": [
+    {
+     "min": 175,
+     "km": 209,
+     "from": "roma",
+     "to": "gubbio"
+    },
+    {
+     "min": 50,
+     "km": 53,
+     "from": "gubbio",
+     "to": "frasassi"
+    },
+    {
+     "min": 190,
+     "km": 239,
+     "from": "frasassi",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 415,
+   "drive_km": 501
+  },
+  {
+   "id": "marsica",
+   "batch": 6,
+   "stops": [
+    "tagliacozzo",
+    "alba-fucens",
+    "celano"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 75,
+     "km": 92,
+     "from": "roma",
+     "to": "tagliacozzo"
+    },
+    {
+     "min": 30,
+     "km": 22,
+     "from": "tagliacozzo",
+     "to": "alba-fucens"
+    },
+    {
+     "min": 20,
+     "km": 18,
+     "from": "alba-fucens",
+     "to": "celano"
+    },
+    {
+     "min": 85,
+     "km": 121,
+     "from": "celano",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 210,
+   "drive_km": 253
+  },
+  {
+   "id": "gran-sasso",
+   "batch": 6,
+   "stops": [
+    "campo-imperatore",
+    "sessanio"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 95,
+     "km": 133,
+     "from": "roma",
+     "to": "campo-imperatore"
+    },
+    {
+     "min": 35,
+     "km": 23,
+     "from": "campo-imperatore",
+     "to": "sessanio"
+    },
+    {
+     "min": 130,
+     "km": 157,
+     "from": "sessanio",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 260,
+   "drive_km": 313
+  },
+  {
+   "id": "laquila-stiffe",
+   "batch": 6,
+   "stops": [
+    "laquila",
+    "stiffe"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 85,
+     "km": 124,
+     "from": "roma",
+     "to": "laquila"
+    },
+    {
+     "min": 25,
+     "km": 18,
+     "from": "laquila",
+     "to": "stiffe"
+    },
+    {
+     "min": 110,
+     "km": 141,
+     "from": "stiffe",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 220,
+   "drive_km": 283
+  },
+  {
+   "id": "scanno-sulmona",
+   "batch": 6,
+   "stops": [
+    "sulmona",
+    "scanno"
+   ],
+   "days": 2,
+   "legs": [
+    {
+     "min": 115,
+     "km": 162,
+     "from": "roma",
+     "to": "sulmona"
+    },
+    {
+     "min": 35,
+     "km": 34,
+     "from": "sulmona",
+     "to": "scanno"
+    },
+    {
+     "min": 115,
+     "km": 159,
+     "from": "scanno",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 265,
+   "drive_km": 355
+  },
+  {
+   "id": "parco-abruzzo",
+   "batch": 6,
+   "stops": [
+    "pescasseroli"
+   ],
+   "days": 2,
+   "legs": [
+    {
+     "min": 125,
+     "km": 160,
+     "from": "roma",
+     "to": "pescasseroli"
+    },
+    {
+     "min": 125,
+     "km": 165,
+     "from": "pescasseroli",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 250,
+   "drive_km": 325
+  },
+  {
+   "id": "maremma-tufo",
+   "batch": 6,
+   "stops": [
+    "pitigliano",
+    "saturnia"
+   ],
+   "days": 2,
+   "legs": [
+    {
+     "min": 135,
+     "km": 159,
+     "from": "roma",
+     "to": "pitigliano"
+    },
+    {
+     "min": 25,
+     "km": 23,
+     "from": "pitigliano",
+     "to": "saturnia"
+    },
+    {
+     "min": 135,
+     "km": 160,
+     "from": "saturnia",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 295,
+   "drive_km": 342
+  },
+  {
+   "id": "tarocchi-vulci",
+   "batch": 6,
+   "stops": [
+    "vulci",
+    "capalbio"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 100,
+     "km": 117,
+     "from": "roma",
+     "to": "vulci"
+    },
+    {
+     "min": 30,
+     "km": 26,
+     "from": "vulci",
+     "to": "capalbio"
+    },
+    {
+     "min": 100,
+     "km": 129,
+     "from": "capalbio",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 230,
+   "drive_km": 272
+  },
+  {
+   "id": "val-d-orcia",
+   "batch": 6,
+   "stops": [
+    "montepulciano",
+    "pienza",
+    "bagno-vignoni"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 140,
+     "km": 178,
+     "from": "roma",
+     "to": "montepulciano"
+    },
+    {
+     "min": 20,
+     "km": 14,
+     "from": "montepulciano",
+     "to": "pienza"
+    },
+    {
+     "min": 20,
+     "km": 14,
+     "from": "pienza",
+     "to": "bagno-vignoni"
+    },
+    {
+     "min": 155,
+     "km": 191,
+     "from": "bagno-vignoni",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 335,
+   "drive_km": 397
+  },
+  {
+   "id": "siena-montalcino",
+   "batch": 6,
+   "stops": [
+    "siena",
+    "montalcino"
+   ],
+   "days": 2,
+   "legs": [
+    {
+     "min": 170,
+     "km": 235,
+     "from": "roma",
+     "to": "siena"
+    },
+    {
+     "min": 60,
+     "km": 40,
+     "from": "siena",
+     "to": "montalcino"
+    },
+    {
+     "min": 175,
+     "km": 208,
+     "from": "montalcino",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 405,
+   "drive_km": 483
+  },
+  {
+   "id": "caserta",
+   "batch": 6,
+   "stops": [
+    "caserta",
+    "caserta-vecchia"
+   ],
+   "days": 1,
+   "legs": [
+    {
+     "min": 130,
+     "km": 193,
+     "from": "roma",
+     "to": "caserta"
+    },
+    {
+     "min": 25,
+     "km": 12,
+     "from": "caserta",
+     "to": "caserta-vecchia"
+    },
+    {
+     "min": 155,
+     "km": 204,
+     "from": "caserta-vecchia",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 310,
+   "drive_km": 409
+  },
+  {
+   "id": "pompei-vesuvio",
+   "batch": 6,
+   "stops": [
+    "pompei",
+    "ercolano"
+   ],
+   "days": 2,
+   "legs": [
+    {
+     "min": 165,
+     "km": 237,
+     "from": "roma",
+     "to": "pompei"
+    },
+    {
+     "min": 15,
+     "km": 16,
+     "from": "pompei",
+     "to": "ercolano"
+    },
+    {
+     "min": 160,
+     "km": 225,
+     "from": "ercolano",
+     "to": "roma"
+    }
+   ],
+   "drive_min": 340,
+   "drive_km": 478
+  }
+ ],
+ "method": "Coordinates: OpenStreetMap/Nominatim. Drive times: OSRM (OpenStreetMap), rounded to 5 min."
+}

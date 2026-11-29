@@ -1,0 +1,1163 @@
+{
+ "castelli-laghi": {
+  "stops": [
+   "castel-gandolfo",
+   "ariccia",
+   "nemi"
+  ],
+  "days": 1,
+  "themes": [
+   "lake",
+   "food",
+   "art",
+   "panorama",
+   "village"
+  ],
+  "kids": 2,
+  "effort": 1,
+  "cost": 9,
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11,
+   12
+  ],
+  "text": {
+   "it": {
+    "title": "Castelli Romani: il borgo del Papa, la porchetta di Ariccia e Nemi",
+    "pitch": "La giornata classica dei Castelli: il belvedere di Castel Gandolfo sul Lago Albano, il barocco e il pranzo in fraschetta ad Ariccia, il Lago di Nemi nel pomeriggio. Spostamenti brevi e tanta resa.",
+    "plan": [
+     {
+      "t": "08:30",
+      "d": "Partenza da Roma"
+     },
+     {
+      "t": "09:20",
+      "d": "Castel Gandolfo: piazza di Bernini e belvedere sul lago; Palazzo Apostolico solo se aperto e prenotato"
+     },
+     {
+      "t": "11:20",
+      "d": "Trasferimento ad Ariccia e visita guidata a Palazzo Chigi (turno delle 11:45)"
+     },
+     {
+      "t": "13:00",
+      "d": "Pranzo in fraschetta: porchetta, pane casereccio e assaggi"
+     },
+     {
+      "t": "14:15",
+      "d": "Ponte Monumentale e Piazza di Corte, poi partenza per Nemi"
+     },
+     {
+      "t": "15:15",
+      "d": "Nemi: belvedere, vicoli e dolci alle fragoline; chi ha gambe scende verso il lago"
+     },
+     {
+      "t": "16:45",
+      "d": "Partenza per Roma"
+     },
+     {
+      "t": "17:45",
+      "d": "Arrivo a Roma (con traffico anche verso le 18:30)"
+     }
+    ],
+    "kids": "Gara fotografica 'trova Bernini' tra Castel Gandolfo e Ariccia, pranzo in fraschetta (piace sempre) e discesa verso il lago a Nemi per sfogarsi.",
+    "lunch": "Fraschetta ad Ariccia: prenotare per il gruppo con menù fisso, soprattutto la domenica.",
+    "rain": "Palazzo Chigi e, se aperto, il Palazzo Apostolico di Castel Gandolfo; si salta la discesa al lago.",
+    "notes": [
+     "Museo delle Navi Romane di Nemi chiuso per lavori fino al 31/03/2027 (verificare)",
+     "Castel Gandolfo: con Papa Leone XIV in residenza le visite al palazzo possono cambiare, controllare su museivaticani.va",
+     "Palazzo Chigi chiuso il lunedì; gruppi oltre 15 persone prenotano per telefono"
+    ]
+   },
+   "en": {
+    "title": "Castelli Romani: the Pope's village, Ariccia's porchetta and Nemi",
+    "pitch": "The classic Castelli day: Castel Gandolfo's view over Lake Albano, Baroque art and a 'fraschetta' lunch in Ariccia, Lake Nemi in the afternoon. Short drives, big rewards.",
+    "plan": [
+     {
+      "t": "08:30",
+      "d": "Leave Rome"
+     },
+     {
+      "t": "09:20",
+      "d": "Castel Gandolfo: Bernini's square and lake viewpoint; Apostolic Palace only if open and booked"
+     },
+     {
+      "t": "11:20",
+      "d": "Drive to Ariccia and guided tour of Palazzo Chigi (11:45 slot)"
+     },
+     {
+      "t": "13:00",
+      "d": "Lunch in a fraschetta: porchetta, country bread and tasters"
+     },
+     {
+      "t": "14:15",
+      "d": "Ponte Monumentale and Piazza di Corte, then drive to Nemi"
+     },
+     {
+      "t": "15:15",
+      "d": "Nemi: viewpoint, lanes and strawberry sweets; the energetic walk down towards the lake"
+     },
+     {
+      "t": "16:45",
+      "d": "Leave for Rome"
+     },
+     {
+      "t": "17:45",
+      "d": "Back in Rome (with traffic, around 18:30)"
+     }
+    ],
+    "kids": "A 'find Bernini' photo contest between Castel Gandolfo and Ariccia, a fraschetta lunch (always a hit) and the walk down towards the lake at Nemi to let off steam.",
+    "lunch": "Fraschetta in Ariccia: book a set menu for the group, especially on Sundays.",
+    "rain": "Palazzo Chigi and, if open, Castel Gandolfo's Apostolic Palace; skip the walk down to the lake.",
+    "notes": [
+     "Nemi's Roman Ships Museum closed for works until 31/03/2027 (to be checked)",
+     "Castel Gandolfo: with Pope Leo XIV in residence palace visits may change; check museivaticani.va",
+     "Palazzo Chigi closed on Mondays; groups over 15 book by phone"
+    ]
+   },
+   "es": {
+    "title": "Castelli Romani: el pueblo del Papa, la porchetta de Ariccia y Nemi",
+    "pitch": "La jornada clásica de los Castelli: el mirador de Castel Gandolfo sobre el lago Albano, el barroco y la comida en fraschetta en Ariccia, el lago de Nemi por la tarde. Trayectos cortos y mucho rendimiento.",
+    "plan": [
+     {
+      "t": "08:30",
+      "d": "Salida de Roma"
+     },
+     {
+      "t": "09:20",
+      "d": "Castel Gandolfo: plaza de Bernini y mirador sobre el lago; Palacio Apostólico solo si está abierto y reservado"
+     },
+     {
+      "t": "11:20",
+      "d": "Traslado a Ariccia y visita guiada al Palazzo Chigi (turno de las 11:45)"
+     },
+     {
+      "t": "13:00",
+      "d": "Comida en fraschetta: porchetta, pan casero y degustación"
+     },
+     {
+      "t": "14:15",
+      "d": "Ponte Monumentale y Piazza di Corte, luego salida hacia Nemi"
+     },
+     {
+      "t": "15:15",
+      "d": "Nemi: mirador, callejas y dulces de fresitas; quien tenga piernas baja hacia el lago"
+     },
+     {
+      "t": "16:45",
+      "d": "Salida hacia Roma"
+     },
+     {
+      "t": "17:45",
+      "d": "Llegada a Roma (con tráfico, hacia las 18:30)"
+     }
+    ],
+    "kids": "Concurso de fotos 'encuentra a Bernini' entre Castel Gandolfo y Ariccia, comida en fraschetta (siempre gusta) y bajada hacia el lago en Nemi para desahogarse.",
+    "lunch": "Fraschetta en Ariccia: reservar menú cerrado para el grupo, sobre todo en domingo.",
+    "rain": "Palazzo Chigi y, si está abierto, el Palacio Apostólico de Castel Gandolfo; se omite la bajada al lago.",
+    "notes": [
+     "Museo de las Naves Romanas de Nemi cerrado por obras hasta el 31/03/2027 (a verificar)",
+     "Castel Gandolfo: con el papa León XIV en residencia las visitas al palacio pueden cambiar; comprobar en museivaticani.va",
+     "Palazzo Chigi cierra los lunes; grupos de más de 15 reservan por teléfono"
+    ]
+   }
+  }
+ },
+ "castelli-tuscolo": {
+  "stops": [
+   "frascati",
+   "grottaferrata",
+   "rocca-di-papa"
+  ],
+  "days": 1,
+  "themes": [
+   "history",
+   "roman",
+   "faith",
+   "panorama",
+   "hike"
+  ],
+  "kids": 2,
+  "effort": 2,
+  "cost": 0,
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "text": {
+   "it": {
+    "title": "Frascati, l'abbazia greca di Grottaferrata e la Via Sacra",
+    "pitch": "I Castelli 'alti': la terrazza su Roma di Frascati, mille anni di rito bizantino all'Abbazia di San Nilo e una camminata sulla Via Sacra romana sopra Rocca di Papa.",
+    "plan": [
+     {
+      "t": "08:30",
+      "d": "Partenza da Roma"
+     },
+     {
+      "t": "09:20",
+      "d": "Frascati: belvedere di Piazza Marconi, Villa Aldobrandini (esterno) e parco di Villa Torlonia"
+     },
+     {
+      "t": "11:00",
+      "d": "Trasferimento a Grottaferrata: Abbazia di San Nilo, chiesa e cortili (museo se aperto)"
+     },
+     {
+      "t": "12:45",
+      "d": "Pranzo a Grottaferrata o al sacco"
+     },
+     {
+      "t": "13:30",
+      "d": "Trasferimento a Rocca di Papa e salita nel centro storico fino alla Fortezza"
+     },
+     {
+      "t": "15:00",
+      "d": "Camminata su un tratto della Via Sacra verso Monte Cavo (partenza dai Campi d'Annibale), rientro prima del buio"
+     },
+     {
+      "t": "16:45",
+      "d": "Partenza per Roma"
+     },
+     {
+      "t": "17:45",
+      "d": "Arrivo a Roma"
+     }
+    ],
+    "kids": "La Via Sacra con le pietre originali romane nel bosco è il momento più atteso; all'abbazia chiedete ai monaci di spiegare le icone.",
+    "lunch": "Trattoria a Grottaferrata o pranzo al sacco ai Campi d'Annibale.",
+    "rain": "Più tempo all'abbazia (e al museo se aperto) e al Museo Tuscolano nelle Scuderie Aldobrandini di Frascati (orari da verificare); niente Via Sacra.",
+    "notes": [
+     "Nel weekend si può salire a Tuscolo al posto del centro di Frascati (aperture ridotte, da verificare)",
+     "Abbazia: abbigliamento adeguato; la domenica c'è la liturgia in rito bizantino",
+     "Rocca di Papa è più fredda e nebbiosa di Roma"
+    ]
+   },
+   "en": {
+    "title": "Frascati, Grottaferrata's Greek abbey and the Via Sacra",
+    "pitch": "The 'upper' Castelli: Frascati's terrace over Rome, a thousand years of Byzantine rite at San Nilo's abbey and a walk on the Roman Via Sacra above Rocca di Papa.",
+    "plan": [
+     {
+      "t": "08:30",
+      "d": "Leave Rome"
+     },
+     {
+      "t": "09:20",
+      "d": "Frascati: Piazza Marconi viewpoint, Villa Aldobrandini (outside) and Villa Torlonia park"
+     },
+     {
+      "t": "11:00",
+      "d": "Drive to Grottaferrata: San Nilo abbey, church and courtyards (museum if open)"
+     },
+     {
+      "t": "12:45",
+      "d": "Lunch in Grottaferrata or packed lunch"
+     },
+     {
+      "t": "13:30",
+      "d": "Drive to Rocca di Papa and climb through the old town to the Fortezza"
+     },
+     {
+      "t": "15:00",
+      "d": "Walk a stretch of the Via Sacra towards Monte Cavo (start at Campi d'Annibale), back before dark"
+     },
+     {
+      "t": "16:45",
+      "d": "Leave for Rome"
+     },
+     {
+      "t": "17:45",
+      "d": "Back in Rome"
+     }
+    ],
+    "kids": "The Via Sacra, with original Roman paving in the woods, is the most awaited moment; at the abbey ask the monks to explain the icons.",
+    "lunch": "Trattoria in Grottaferrata or a packed lunch at Campi d'Annibale.",
+    "rain": "More time at the abbey (and its museum if open) and at the Museo Tuscolano in Frascati's Scuderie Aldobrandini (hours to be checked); no Via Sacra.",
+    "notes": [
+     "At weekends you can go up to Tusculum instead of central Frascati (reduced opening, to be checked)",
+     "Abbey: proper dress; Byzantine-rite liturgy on Sundays",
+     "Rocca di Papa is colder and foggier than Rome"
+    ]
+   },
+   "es": {
+    "title": "Frascati, la abadía griega de Grottaferrata y la Via Sacra",
+    "pitch": "Los Castelli 'altos': el balcón sobre Roma de Frascati, mil años de rito bizantino en la Abadía de San Nilo y una caminata por la Via Sacra romana sobre Rocca di Papa.",
+    "plan": [
+     {
+      "t": "08:30",
+      "d": "Salida de Roma"
+     },
+     {
+      "t": "09:20",
+      "d": "Frascati: mirador de Piazza Marconi, Villa Aldobrandini (exterior) y parque de Villa Torlonia"
+     },
+     {
+      "t": "11:00",
+      "d": "Traslado a Grottaferrata: Abadía de San Nilo, iglesia y patios (museo si está abierto)"
+     },
+     {
+      "t": "12:45",
+      "d": "Comida en Grottaferrata o picnic"
+     },
+     {
+      "t": "13:30",
+      "d": "Traslado a Rocca di Papa y subida por el casco antiguo hasta la Fortezza"
+     },
+     {
+      "t": "15:00",
+      "d": "Caminata por un tramo de la Via Sacra hacia el Monte Cavo (salida desde Campi d'Annibale), vuelta antes de que oscurezca"
+     },
+     {
+      "t": "16:45",
+      "d": "Salida hacia Roma"
+     },
+     {
+      "t": "17:45",
+      "d": "Llegada a Roma"
+     }
+    ],
+    "kids": "La Via Sacra con sus piedras romanas originales en el bosque es el momento más esperado; en la abadía pedid a los monjes que expliquen los iconos.",
+    "lunch": "Trattoria en Grottaferrata o picnic en Campi d'Annibale.",
+    "rain": "Más tiempo en la abadía (y en el museo si abre) y en el Museo Tuscolano de las Scuderie Aldobrandini de Frascati (horario a verificar); sin Via Sacra.",
+    "notes": [
+     "El fin de semana se puede subir a Tusculum en lugar del centro de Frascati (apertura reducida, a verificar)",
+     "Abadía: ropa adecuada; los domingos hay liturgia en rito bizantino",
+     "Rocca di Papa es más fría y con más niebla que Roma"
+    ]
+   }
+  }
+ },
+ "tivoli-ville": {
+  "stops": [
+   "tivoli"
+  ],
+  "days": 1,
+  "themes": [
+   "garden",
+   "waterfall",
+   "art",
+   "roman"
+  ],
+  "kids": 3,
+  "effort": 2,
+  "cost": 3,
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "text": {
+   "it": {
+    "title": "Tivoli, giornata dell'acqua: Villa d'Este e Villa Gregoriana",
+    "pitch": "Le due ville di Tivoli raggiungibili a piedi l'una dall'altra: al mattino le fontane rinascimentali di Villa d'Este, al pomeriggio la gola e la Grande Cascata di Villa Gregoriana. Villa Adriana resta per un'altra gita.",
+    "plan": [
+     {
+      "t": "08:30",
+      "d": "Partenza da Roma (in alternativa treno da Roma Tiburtina)"
+     },
+     {
+      "t": "09:25",
+      "d": "Arrivo a Tivoli e parcheggio fuori dal centro"
+     },
+     {
+      "t": "09:30",
+      "d": "Villa d'Este: palazzo, Viale delle Cento Fontane, Fontana dell'Organo (giochi d'acqua a orari fissi)"
+     },
+     {
+      "t": "12:15",
+      "d": "Passeggiata nel centro storico verso la gola dell'Aniene"
+     },
+     {
+      "t": "13:00",
+      "d": "Pranzo in centro"
+     },
+     {
+      "t": "14:15",
+      "d": "Villa Gregoriana: discesa nella gola, Grande Cascata e grotte, risalita ai templi dell'acropoli"
+     },
+     {
+      "t": "16:15",
+      "d": "Partenza per Roma"
+     },
+     {
+      "t": "17:15",
+      "d": "Arrivo a Roma"
+     }
+    ],
+    "kids": "Gara a chi conta più fontane nel Viale delle Cento Fontane, poi l'avventura nella gola di Villa Gregoriana fino alla cascata (82 m di dislivello tra scale e sentieri).",
+    "lunch": "Pizzerie e trattorie nel centro di Tivoli, tra le due ville; con un gruppo meglio prenotare o portare panini.",
+    "rain": "Villa d'Este regge la pioggia leggera (il palazzo è al coperto); Villa Gregoriana diventa scivolosa: sostituirla con il Duomo e un giro nel centro storico.",
+    "notes": [
+     "Alternativa 'classica': mattina a Villa Adriana (almeno 2,5 ore, poca ombra) e pomeriggio a Villa d'Este; tra le due serve il mezzo o il bus",
+     "Villa d'Este il lunedì apre solo dalle 14:00; Villa Gregoriana chiude presto in inverno (orari FAI da verificare per dicembre–febbraio)",
+     "Villa d'Este e Villa Adriana gratis sotto i 18 anni; Villa Gregoriana €3 dai 6 ai 18 anni (da verificare)"
+    ]
+   },
+   "en": {
+    "title": "Tivoli water day: Villa d'Este and Villa Gregoriana",
+    "pitch": "Tivoli's two villas within walking distance of each other: Villa d'Este's Renaissance fountains in the morning, the gorge and Great Waterfall of Villa Gregoriana in the afternoon. Save Villa Adriana for another trip.",
+    "plan": [
+     {
+      "t": "08:30",
+      "d": "Leave Rome (or take the train from Roma Tiburtina)"
+     },
+     {
+      "t": "09:25",
+      "d": "Arrive in Tivoli and park outside the centre"
+     },
+     {
+      "t": "09:30",
+      "d": "Villa d'Este: palace, Avenue of the Hundred Fountains, Organ Fountain (water show at set times)"
+     },
+     {
+      "t": "12:15",
+      "d": "Walk through the old town towards the Aniene gorge"
+     },
+     {
+      "t": "13:00",
+      "d": "Lunch in the centre"
+     },
+     {
+      "t": "14:15",
+      "d": "Villa Gregoriana: down into the gorge, Great Waterfall and grottoes, back up to the acropolis temples"
+     },
+     {
+      "t": "16:15",
+      "d": "Leave for Rome"
+     },
+     {
+      "t": "17:15",
+      "d": "Back in Rome"
+     }
+    ],
+    "kids": "A contest to count the most fountains along the Avenue of the Hundred Fountains, then the adventure down Villa Gregoriana's gorge to the waterfall (82 m of steps and paths).",
+    "lunch": "Pizzerias and trattorias in central Tivoli, between the two villas; with a group, book or bring sandwiches.",
+    "rain": "Villa d'Este copes with light rain (the palace is indoors); Villa Gregoriana gets slippery: swap it for the cathedral and a walk in the old town.",
+    "notes": [
+     "'Classic' alternative: Villa Adriana in the morning (at least 2.5 hours, little shade) and Villa d'Este in the afternoon; you need your vehicle or the bus between them",
+     "Villa d'Este opens only from 14:00 on Mondays; Villa Gregoriana closes early in winter (FAI hours to be checked for December–February)",
+     "Villa d'Este and Villa Adriana free for under-18s; Villa Gregoriana €3 for ages 6–18 (to be checked)"
+    ]
+   },
+   "es": {
+    "title": "Tivoli, día del agua: Villa d'Este y Villa Gregoriana",
+    "pitch": "Las dos villas de Tivoli que se alcanzan a pie una desde la otra: por la mañana las fuentes renacentistas de Villa d'Este, por la tarde la garganta y la Gran Cascada de Villa Gregoriana. Villa Adriana queda para otra excursión.",
+    "plan": [
+     {
+      "t": "08:30",
+      "d": "Salida de Roma (o tren desde Roma Tiburtina)"
+     },
+     {
+      "t": "09:25",
+      "d": "Llegada a Tivoli y aparcamiento fuera del centro"
+     },
+     {
+      "t": "09:30",
+      "d": "Villa d'Este: palacio, Paseo de las Cien Fuentes, Fuente del Órgano (juego de agua a horas fijas)"
+     },
+     {
+      "t": "12:15",
+      "d": "Paseo por el casco antiguo hacia la garganta del Aniene"
+     },
+     {
+      "t": "13:00",
+      "d": "Comida en el centro"
+     },
+     {
+      "t": "14:15",
+      "d": "Villa Gregoriana: bajada a la garganta, Gran Cascada y grutas, subida a los templos de la acrópolis"
+     },
+     {
+      "t": "16:15",
+      "d": "Salida hacia Roma"
+     },
+     {
+      "t": "17:15",
+      "d": "Llegada a Roma"
+     }
+    ],
+    "kids": "Concurso a ver quién cuenta más fuentes en el Paseo de las Cien Fuentes y luego la aventura en la garganta de Villa Gregoriana hasta la cascada (82 m de desnivel entre escaleras y senderos).",
+    "lunch": "Pizzerías y trattorias en el centro de Tivoli, entre las dos villas; con un grupo, reservar o llevar bocadillos.",
+    "rain": "Villa d'Este aguanta la lluvia ligera (el palacio es cubierto); Villa Gregoriana se vuelve resbaladiza: sustituirla por la catedral y un paseo por el casco antiguo.",
+    "notes": [
+     "Alternativa 'clásica': mañana en Villa Adriana (al menos 2,5 horas, poca sombra) y tarde en Villa d'Este; entre ambas hace falta vehículo o autobús",
+     "Villa d'Este los lunes solo abre desde las 14:00; Villa Gregoriana cierra pronto en invierno (horario FAI a verificar para diciembre–febrero)",
+     "Villa d'Este y Villa Adriana gratis para menores de 18; Villa Gregoriana 3 € de 6 a 18 años (a verificar)"
+    ]
+   }
+  }
+ },
+ "prenestini": {
+  "stops": [
+   "palestrina",
+   "genazzano",
+   "olevano"
+  ],
+  "days": 1,
+  "themes": [
+   "roman",
+   "faith",
+   "medieval",
+   "art",
+   "village"
+  ],
+  "kids": 2,
+  "effort": 2,
+  "cost": 0,
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "text": {
+   "it": {
+    "title": "Monti Prenestini: il Mosaico del Nilo, Genazzano e Olevano dei pittori",
+    "pitch": "Archeologia romana spettacolare a Palestrina, il santuario mariano e il borgo dei Colonna a Genazzano, i paesaggi che incantavano i pittori dell'Ottocento a Olevano.",
+    "plan": [
+     {
+      "t": "08:15",
+      "d": "Partenza da Roma"
+     },
+     {
+      "t": "09:20",
+      "d": "Palestrina: Museo Archeologico Nazionale (Mosaico del Nilo) e terrazze del Santuario della Fortuna Primigenia"
+     },
+     {
+      "t": "11:50",
+      "d": "Trasferimento a Genazzano"
+     },
+     {
+      "t": "12:20",
+      "d": "Basilica della Madre del Buon Consiglio e centro medievale"
+     },
+     {
+      "t": "13:15",
+      "d": "Pranzo a Genazzano"
+     },
+     {
+      "t": "14:30",
+      "d": "Trasferimento a Olevano Romano"
+     },
+     {
+      "t": "15:00",
+      "d": "Olevano: passeggiata al bosco della Serpentara e belvedere sul paese"
+     },
+     {
+      "t": "16:30",
+      "d": "Partenza per Roma, arrivo verso le 17:45–18:15"
+     }
+    ],
+    "kids": "Safari nel Mosaico del Nilo a squadre, la leggenda della Madonna 'arrivata in volo' dall'Albania e una passeggiata nel bosco dei pittori con foto 'come un quadro'.",
+    "lunch": "Trattoria a Genazzano o pranzo al sacco; a Palestrina forni e bar per la merenda.",
+    "rain": "Più tempo al museo di Palestrina e alla basilica di Genazzano; Olevano si accorcia o si salta.",
+    "notes": [
+     "Museo e santuario di Palestrina chiusi il martedì",
+     "In inverno il santuario di Palestrina chiude alle 16:30: va visitato al mattino",
+     "Castello Colonna e Ninfeo di Bramante a Genazzano solo dall'esterno, salvo eventi"
+    ]
+   },
+   "en": {
+    "title": "Monti Prenestini: the Nile Mosaic, Genazzano and painters' Olevano",
+    "pitch": "Spectacular Roman archaeology in Palestrina, a Marian shrine and a Colonna village in Genazzano, and the landscapes that enchanted 19th-century painters in Olevano.",
+    "plan": [
+     {
+      "t": "08:15",
+      "d": "Leave Rome"
+     },
+     {
+      "t": "09:20",
+      "d": "Palestrina: National Archaeological Museum (Nile Mosaic) and terraces of the Sanctuary of Fortuna Primigenia"
+     },
+     {
+      "t": "11:50",
+      "d": "Drive to Genazzano"
+     },
+     {
+      "t": "12:20",
+      "d": "Basilica of the Madre del Buon Consiglio and medieval centre"
+     },
+     {
+      "t": "13:15",
+      "d": "Lunch in Genazzano"
+     },
+     {
+      "t": "14:30",
+      "d": "Drive to Olevano Romano"
+     },
+     {
+      "t": "15:00",
+      "d": "Olevano: walk to the Serpentara oak wood and village viewpoint"
+     },
+     {
+      "t": "16:30",
+      "d": "Leave for Rome, arriving around 17:45–18:15"
+     }
+    ],
+    "kids": "A team safari in the Nile Mosaic, the legend of the Madonna that 'flew' from Albania and a walk in the painters' wood taking 'picture-like' photos.",
+    "lunch": "Trattoria in Genazzano or a packed lunch; bakeries and bars in Palestrina for snacks.",
+    "rain": "More time in Palestrina's museum and Genazzano's basilica; shorten or skip Olevano.",
+    "notes": [
+     "Palestrina's museum and sanctuary closed on Tuesdays",
+     "In winter Palestrina's sanctuary closes at 16:30: visit it in the morning",
+     "Colonna Castle and Bramante's Nymphaeum in Genazzano only from outside, except during events"
+    ]
+   },
+   "es": {
+    "title": "Montes Prenestinos: Mosaico del Nilo, Genazzano y la Olevano pintada",
+    "pitch": "Arqueología romana espectacular en Palestrina, el santuario mariano y el pueblo de los Colonna en Genazzano, y los paisajes que fascinaban a los pintores del siglo XIX en Olevano.",
+    "plan": [
+     {
+      "t": "08:15",
+      "d": "Salida de Roma"
+     },
+     {
+      "t": "09:20",
+      "d": "Palestrina: Museo Arqueológico Nacional (Mosaico del Nilo) y terrazas del Santuario de la Fortuna Primigenia"
+     },
+     {
+      "t": "11:50",
+      "d": "Traslado a Genazzano"
+     },
+     {
+      "t": "12:20",
+      "d": "Basílica de la Madre del Buon Consiglio y centro medieval"
+     },
+     {
+      "t": "13:15",
+      "d": "Comida en Genazzano"
+     },
+     {
+      "t": "14:30",
+      "d": "Traslado a Olevano Romano"
+     },
+     {
+      "t": "15:00",
+      "d": "Olevano: paseo al bosque de la Serpentara y mirador del pueblo"
+     },
+     {
+      "t": "16:30",
+      "d": "Salida hacia Roma, llegada hacia las 17:45–18:15"
+     }
+    ],
+    "kids": "Safari por equipos en el Mosaico del Nilo, la leyenda de la Virgen 'llegada volando' desde Albania y un paseo por el bosque de los pintores haciendo fotos 'como un cuadro'.",
+    "lunch": "Trattoria en Genazzano o picnic; en Palestrina hornos y bares para la merienda.",
+    "rain": "Más tiempo en el museo de Palestrina y en la basílica de Genazzano; Olevano se acorta o se omite.",
+    "notes": [
+     "Museo y santuario de Palestrina cierran los martes",
+     "En invierno el santuario de Palestrina cierra a las 16:30: hay que verlo por la mañana",
+     "Castillo Colonna y Ninfeo de Bramante en Genazzano solo desde fuera, salvo eventos"
+    ]
+   }
+  }
+ },
+ "mentorella": {
+  "stops": [
+   "palestrina",
+   "guadagnolo"
+  ],
+  "days": 1,
+  "themes": [
+   "faith",
+   "roman",
+   "panorama",
+   "nature"
+  ],
+  "kids": 2,
+  "effort": 2,
+  "cost": 0,
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "text": {
+   "it": {
+    "title": "Da Palestrina alla Mentorella: archeologia e santuario sui monti",
+    "pitch": "Mattina tra le terrazze del santuario romano di Palestrina e il Mosaico del Nilo; pomeriggio in quota, al Santuario della Mentorella e a Guadagnolo, i luoghi di preghiera amati da Giovanni Paolo II.",
+    "plan": [
+     {
+      "t": "08:15",
+      "d": "Partenza da Roma"
+     },
+     {
+      "t": "09:20",
+      "d": "Palestrina: Museo Archeologico Nazionale e Santuario della Fortuna Primigenia"
+     },
+     {
+      "t": "12:15",
+      "d": "Pranzo a Palestrina (o al sacco)"
+     },
+     {
+      "t": "13:30",
+      "d": "Salita in montagna verso la Mentorella"
+     },
+     {
+      "t": "14:15",
+      "d": "Santuario della Mentorella: chiesa, grotta di San Benedetto, momento di preghiera"
+     },
+     {
+      "t": "15:30",
+      "d": "Guadagnolo: belvedere dalla parte alta del paese"
+     },
+     {
+      "t": "16:15",
+      "d": "Partenza per Roma"
+     },
+     {
+      "t": "17:45",
+      "d": "Arrivo a Roma"
+     }
+    ],
+    "kids": "La storia del cervo con la croce di Sant'Eustachio, la grotta di San Benedetto e il panorama da oltre 1.200 m, con brevi camminate tra i belvederi.",
+    "lunch": "A Palestrina in trattoria o al sacco; in quota i locali sono pochi.",
+    "rain": "Palestrina regge la pioggia (museo); con nebbia fitta in montagna meglio rinunciare alla salita e passare a Genazzano.",
+    "notes": [
+     "Strada stretta di montagna: in inverno ghiaccio e nebbia, scendere prima del buio",
+     "Museo e santuario di Palestrina chiusi il martedì",
+     "Orari delle messe da chiedere al santuario della Mentorella"
+    ]
+   },
+   "en": {
+    "title": "From Palestrina to the Mentorella: archaeology and a mountain shrine",
+    "pitch": "Morning among the terraces of Palestrina's Roman sanctuary and the Nile Mosaic; afternoon up high at the Mentorella Shrine and Guadagnolo, the places of prayer John Paul II loved.",
+    "plan": [
+     {
+      "t": "08:15",
+      "d": "Leave Rome"
+     },
+     {
+      "t": "09:20",
+      "d": "Palestrina: National Archaeological Museum and Sanctuary of Fortuna Primigenia"
+     },
+     {
+      "t": "12:15",
+      "d": "Lunch in Palestrina (or packed lunch)"
+     },
+     {
+      "t": "13:30",
+      "d": "Mountain drive up to the Mentorella"
+     },
+     {
+      "t": "14:15",
+      "d": "Mentorella Shrine: church, St Benedict's cave, a moment of prayer"
+     },
+     {
+      "t": "15:30",
+      "d": "Guadagnolo: viewpoint from the top of the village"
+     },
+     {
+      "t": "16:15",
+      "d": "Leave for Rome"
+     },
+     {
+      "t": "17:45",
+      "d": "Back in Rome"
+     }
+    ],
+    "kids": "The story of St Eustace's stag with the cross, St Benedict's cave and the view from over 1,200 m, with short walks between viewpoints.",
+    "lunch": "Trattoria or packed lunch in Palestrina; few places to eat up in the mountains.",
+    "rain": "Palestrina works in the rain (museum); in thick mountain fog skip the climb and go to Genazzano instead.",
+    "notes": [
+     "Narrow mountain road: ice and fog in winter, come down before dark",
+     "Palestrina's museum and sanctuary closed on Tuesdays",
+     "Ask the Mentorella shrine for Mass times"
+    ]
+   },
+   "es": {
+    "title": "De Palestrina a la Mentorella: arqueología y santuario en la montaña",
+    "pitch": "Mañana entre las terrazas del santuario romano de Palestrina y el Mosaico del Nilo; tarde en altura, en el Santuario de la Mentorella y en Guadagnolo, los lugares de oración que amaba Juan Pablo II.",
+    "plan": [
+     {
+      "t": "08:15",
+      "d": "Salida de Roma"
+     },
+     {
+      "t": "09:20",
+      "d": "Palestrina: Museo Arqueológico Nacional y Santuario de la Fortuna Primigenia"
+     },
+     {
+      "t": "12:15",
+      "d": "Comida en Palestrina (o picnic)"
+     },
+     {
+      "t": "13:30",
+      "d": "Subida por carretera de montaña hacia la Mentorella"
+     },
+     {
+      "t": "14:15",
+      "d": "Santuario de la Mentorella: iglesia, gruta de San Benito, momento de oración"
+     },
+     {
+      "t": "15:30",
+      "d": "Guadagnolo: mirador desde la parte alta del pueblo"
+     },
+     {
+      "t": "16:15",
+      "d": "Salida hacia Roma"
+     },
+     {
+      "t": "17:45",
+      "d": "Llegada a Roma"
+     }
+    ],
+    "kids": "La historia del ciervo con la cruz de San Eustaquio, la gruta de San Benito y el panorama desde más de 1.200 m, con paseos cortos entre miradores.",
+    "lunch": "En Palestrina en trattoria o picnic; arriba hay pocos locales.",
+    "rain": "Palestrina aguanta la lluvia (museo); con niebla espesa en la montaña mejor renunciar a la subida e ir a Genazzano.",
+    "notes": [
+     "Carretera de montaña estrecha: en invierno hielo y niebla, bajar antes de que oscurezca",
+     "Museo y santuario de Palestrina cierran los martes",
+     "Preguntar al santuario de la Mentorella el horario de misas"
+    ]
+   }
+  }
+ },
+ "subiaco-benedetto": {
+  "stops": [
+   "anticoli-corrado",
+   "subiaco"
+  ],
+  "days": 1,
+  "themes": [
+   "faith",
+   "medieval",
+   "nature",
+   "hike",
+   "art"
+  ],
+  "kids": 2,
+  "effort": 2,
+  "cost": 0,
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "text": {
+   "it": {
+    "title": "Sui passi di San Benedetto: Sacro Speco e Santa Scolastica",
+    "pitch": "Una giornata di fede e natura a Subiaco: il Sacro Speco aggrappato alla roccia, il sentiero e il laghetto sull'Aniene, i chiostri di Santa Scolastica. Sosta lungo la strada nel borgo degli artisti di Anticoli Corrado.",
+    "plan": [
+     {
+      "t": "08:00",
+      "d": "Partenza da Roma"
+     },
+     {
+      "t": "09:05",
+      "d": "Anticoli Corrado: breve passeggiata, piazza con la fontana di Arturo Martini e belvedere"
+     },
+     {
+      "t": "10:00",
+      "d": "Trasferimento a Subiaco"
+     },
+     {
+      "t": "10:35",
+      "d": "Sacro Speco: visita del monastero e della grotta di San Benedetto"
+     },
+     {
+      "t": "12:00",
+      "d": "A piedi verso il Laghetto di San Benedetto e la cascata (sentiero in discesa, poi risalita)"
+     },
+     {
+      "t": "13:00",
+      "d": "Pranzo al sacco lungo l'Aniene o in trattoria, poi passeggiata al Ponte di San Francesco"
+     },
+     {
+      "t": "15:30",
+      "d": "Monastero di Santa Scolastica: i tre chiostri e la storia della prima stampa"
+     },
+     {
+      "t": "16:45",
+      "d": "Partenza per Roma, arrivo verso le 18:00"
+     }
+    ],
+    "kids": "Il monastero nella roccia, il sentiero nel bosco e la cascata del laghetto fanno la giornata; a Santa Scolastica gioco 'trova le differenze' tra i tre chiostri.",
+    "lunch": "Pranzo al sacco lungo l'Aniene (tempo permettendo) o trattoria a Subiaco con carne alla brace.",
+    "rain": "Si visitano con calma i due monasteri (al coperto) e si salta il laghetto.",
+    "notes": [
+     "Monasteri a offerta libera, abbigliamento adeguato; la domenica mattina visite limitate per le messe",
+     "Gruppi: prenotare la visita guidata tramite i siti dei monasteri",
+     "Il museo di Anticoli apre alle 10: con questo orario si vede solo il paese"
+    ]
+   },
+   "en": {
+    "title": "In St Benedict's footsteps: Sacro Speco and Santa Scolastica",
+    "pitch": "A day of faith and nature in Subiaco: the Sacro Speco clinging to the rock, the path and little lake on the Aniene, the cloisters of Santa Scolastica. On the way, a stop in the artists' village of Anticoli Corrado.",
+    "plan": [
+     {
+      "t": "08:00",
+      "d": "Leave Rome"
+     },
+     {
+      "t": "09:05",
+      "d": "Anticoli Corrado: short stroll, square with Arturo Martini's fountain and viewpoint"
+     },
+     {
+      "t": "10:00",
+      "d": "Drive to Subiaco"
+     },
+     {
+      "t": "10:35",
+      "d": "Sacro Speco: visit the monastery and St Benedict's cave"
+     },
+     {
+      "t": "12:00",
+      "d": "Walk to St Benedict's Lake and waterfall (downhill path, then back up)"
+     },
+     {
+      "t": "13:00",
+      "d": "Packed lunch by the Aniene or trattoria, then a walk to the Ponte di San Francesco"
+     },
+     {
+      "t": "15:30",
+      "d": "Monastery of Santa Scolastica: the three cloisters and the story of the first printing press"
+     },
+     {
+      "t": "16:45",
+      "d": "Leave for Rome, back around 18:00"
+     }
+    ],
+    "kids": "The monastery in the rock, the woodland path and the lake's waterfall make the day; at Santa Scolastica play 'spot the differences' between the three cloisters.",
+    "lunch": "Packed lunch by the Aniene (weather permitting) or a Subiaco trattoria with grilled meat.",
+    "rain": "Take your time in the two monasteries (indoors) and skip the little lake.",
+    "notes": [
+     "Monasteries by free donation, proper dress; limited visits on Sunday mornings because of Mass",
+     "Groups: book the guided visit through the monasteries' websites",
+     "Anticoli's museum opens at 10: with this schedule you only see the village"
+    ]
+   },
+   "es": {
+    "title": "Tras los pasos de San Benito: Sacro Speco y Santa Escolástica",
+    "pitch": "Una jornada de fe y naturaleza en Subiaco: el Sacro Speco aferrado a la roca, el sendero y el laguito del Aniene, los claustros de Santa Escolástica. De camino, parada en el pueblo de los artistas, Anticoli Corrado.",
+    "plan": [
+     {
+      "t": "08:00",
+      "d": "Salida de Roma"
+     },
+     {
+      "t": "09:05",
+      "d": "Anticoli Corrado: paseo corto, plaza con la fuente de Arturo Martini y mirador"
+     },
+     {
+      "t": "10:00",
+      "d": "Traslado a Subiaco"
+     },
+     {
+      "t": "10:35",
+      "d": "Sacro Speco: visita del monasterio y de la gruta de San Benito"
+     },
+     {
+      "t": "12:00",
+      "d": "A pie hacia el Laguito de San Benito y la cascada (sendero de bajada y luego subida)"
+     },
+     {
+      "t": "13:00",
+      "d": "Picnic junto al Aniene o trattoria, luego paseo al Puente de San Francisco"
+     },
+     {
+      "t": "15:30",
+      "d": "Monasterio de Santa Escolástica: los tres claustros y la historia de la primera imprenta"
+     },
+     {
+      "t": "16:45",
+      "d": "Salida hacia Roma, llegada hacia las 18:00"
+     }
+    ],
+    "kids": "El monasterio en la roca, el sendero en el bosque y la cascada del laguito hacen el día; en Santa Escolástica, juego de 'encuentra las diferencias' entre los tres claustros.",
+    "lunch": "Picnic junto al Aniene (si el tiempo lo permite) o trattoria en Subiaco con carne a la brasa.",
+    "rain": "Se visitan con calma los dos monasterios (a cubierto) y se omite el laguito.",
+    "notes": [
+     "Monasterios con donativo libre, ropa adecuada; el domingo por la mañana visitas limitadas por las misas",
+     "Grupos: reservar la visita guiada en las webs de los monasterios",
+     "El museo de Anticoli abre a las 10: con este horario solo se ve el pueblo"
+    ]
+   }
+  }
+ },
+ "simbruini-neve": {
+  "stops": [
+   "subiaco",
+   "monte-livata"
+  ],
+  "days": 1,
+  "themes": [
+   "snow",
+   "faith",
+   "nature",
+   "panorama"
+  ],
+  "kids": 3,
+  "effort": 2,
+  "cost": 5,
+  "months": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "text": {
+   "it": {
+    "title": "Neve vicino a Roma: Subiaco e Monte Livata",
+    "pitch": "Una giornata sulla neve senza andare in Abruzzo: visita breve al Sacro Speco di Subiaco, poi su a Monte Livata per slittino, ciaspole e, se la neve c'è, qualche discesa sugli sci.",
+    "plan": [
+     {
+      "t": "08:00",
+      "d": "Partenza da Roma"
+     },
+     {
+      "t": "09:20",
+      "d": "Subiaco: visita breve al Sacro Speco (apre alle 9)"
+     },
+     {
+      "t": "10:30",
+      "d": "Salita a Monte Livata (gomme invernali o catene)"
+     },
+     {
+      "t": "11:00",
+      "d": "Neve: slittino, giochi e ciaspolata guidata nella faggeta (o sci se gli impianti sono aperti)"
+     },
+     {
+      "t": "13:00",
+      "d": "Pranzo al sacco o al bar in località, cioccolata calda"
+     },
+     {
+      "t": "14:00",
+      "d": "Fun bob su rotaia o passeggiata verso Campo dell'Osso"
+     },
+     {
+      "t": "15:45",
+      "d": "Discesa con la luce e rientro"
+     },
+     {
+      "t": "17:15",
+      "d": "Arrivo a Roma"
+     }
+    ],
+    "kids": "Battaglia di palle di neve, gare di slittino e ciaspolata nel bosco: la giornata che ricordano tutto l'anno.",
+    "lunch": "Pranzo al sacco (al caldo in un bar della località) o pizza in uno dei locali di Monte Livata.",
+    "rain": "Con pioggia o senza neve: visita completa di Sacro Speco e Santa Scolastica e breve passeggiata nella faggeta di Livata.",
+    "notes": [
+     "Neve non garantita: controllare webcam, bollettino e apertura impianti il giorno prima",
+     "Ciaspolate guidate e noleggi da prenotare; fun bob circa €5 a discesa (prezzo 2025)",
+     "D'estate la stessa gita funziona senza neve: faggete, fun bob e sentieri"
+    ]
+   },
+   "en": {
+    "title": "Snow near Rome: Subiaco and Monte Livata",
+    "pitch": "A day in the snow without going to Abruzzo: a short visit to Subiaco's Sacro Speco, then up to Monte Livata for sledging, snowshoeing and, if there's snow, a few ski runs.",
+    "plan": [
+     {
+      "t": "08:00",
+      "d": "Leave Rome"
+     },
+     {
+      "t": "09:20",
+      "d": "Subiaco: short visit to the Sacro Speco (opens at 9)"
+     },
+     {
+      "t": "10:30",
+      "d": "Drive up to Monte Livata (winter tyres or chains)"
+     },
+     {
+      "t": "11:00",
+      "d": "Snow: sledging, games and a guided snowshoe walk in the beech woods (or skiing if lifts are open)"
+     },
+     {
+      "t": "13:00",
+      "d": "Packed lunch or a bar in the resort, hot chocolate"
+     },
+     {
+      "t": "14:00",
+      "d": "Fun bob on rails or a walk towards Campo dell'Osso"
+     },
+     {
+      "t": "15:45",
+      "d": "Drive down in daylight and head home"
+     },
+     {
+      "t": "17:15",
+      "d": "Back in Rome"
+     }
+    ],
+    "kids": "Snowball fights, sledging races and a snowshoe walk in the woods: the day they'll remember all year.",
+    "lunch": "Packed lunch (indoors at a resort bar) or pizza at one of Monte Livata's restaurants.",
+    "rain": "In rain or without snow: full visit of the Sacro Speco and Santa Scolastica and a short walk in the Livata beech woods.",
+    "notes": [
+     "Snow isn't guaranteed: check webcams, snow report and lift opening the day before",
+     "Book guided snowshoe walks and rentals; fun bob about €5 per ride (2025 price)",
+     "In summer the same trip works without snow: beech woods, fun bob and trails"
+    ]
+   },
+   "es": {
+    "title": "Nieve cerca de Roma: Subiaco y Monte Livata",
+    "pitch": "Un día de nieve sin ir a los Abruzos: visita breve al Sacro Speco de Subiaco y luego subida a Monte Livata para trineo, raquetas y, si hay nieve, alguna bajada en esquís.",
+    "plan": [
+     {
+      "t": "08:00",
+      "d": "Salida de Roma"
+     },
+     {
+      "t": "09:20",
+      "d": "Subiaco: visita breve al Sacro Speco (abre a las 9)"
+     },
+     {
+      "t": "10:30",
+      "d": "Subida a Monte Livata (neumáticos de invierno o cadenas)"
+     },
+     {
+      "t": "11:00",
+      "d": "Nieve: trineo, juegos y ruta guiada con raquetas por el hayedo (o esquí si los remontes abren)"
+     },
+     {
+      "t": "13:00",
+      "d": "Picnic o bar en la estación, chocolate caliente"
+     },
+     {
+      "t": "14:00",
+      "d": "Fun bob sobre raíles o paseo hacia Campo dell'Osso"
+     },
+     {
+      "t": "15:45",
+      "d": "Bajada con luz y regreso"
+     },
+     {
+      "t": "17:15",
+      "d": "Llegada a Roma"
+     }
+    ],
+    "kids": "Guerra de bolas de nieve, carreras de trineo y ruta con raquetas por el bosque: el día que recordarán todo el año.",
+    "lunch": "Picnic (a cubierto en un bar de la estación) o pizza en uno de los locales de Monte Livata.",
+    "rain": "Con lluvia o sin nieve: visita completa del Sacro Speco y Santa Escolástica y paseo corto por el hayedo de Livata.",
+    "notes": [
+     "La nieve no está garantizada: comprobar webcams, parte de nieve y apertura de remontes el día antes",
+     "Reservar rutas guiadas con raquetas y alquileres; fun bob unos 5 € por bajada (precio 2025)",
+     "En verano la misma excursión funciona sin nieve: hayedos, fun bob y senderos"
+    ]
+   }
+  }
+ }
+}

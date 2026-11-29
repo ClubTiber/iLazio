@@ -1,0 +1,2491 @@
+{
+ "anagni": {
+  "priority": "A",
+  "visit_h": 3.5,
+  "themes": [
+   "medieval",
+   "faith",
+   "art",
+   "history",
+   "village"
+  ],
+  "kids": 2,
+  "effort": 2,
+  "cost": 4,
+  "free_u18": false,
+  "train": true,
+  "rain": true,
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11,
+   12
+  ],
+  "booking": true,
+  "web": [
+   "https://www.cattedraledianagni.it"
+  ],
+  "text": {
+   "it": {
+    "tagline": "La città dei papi e la cripta detta «Cappella Sistina del Medioevo»",
+    "summary": "Borgo medievale su un colle, patria di quattro papi e teatro dello «schiaffo» a Bonifacio VIII (1303). Il gioiello è la cripta di San Magno sotto la cattedrale, tutta affrescata nel Duecento, che si visita con il percorso del Museo della Cattedrale (MuCA).",
+    "see": [
+     "Cripta di San Magno: affreschi del XIII secolo e pavimento cosmatesco; inclusa nel percorso del MuCA, le luci si accendono a orari fissi",
+     "Cattedrale di Santa Maria: romanico-gotica, con pavimento cosmatesco e la statua di Bonifacio VIII sul fianco",
+     "Oratorio di San Thomas Becket, nel percorso del museo",
+     "Palazzo di Bonifacio VIII, dove la tradizione colloca lo «schiaffo di Anagni» (visita separata)",
+     "Palazzo Civico e le vie medievali del centro"
+    ],
+    "kids": "Raccontate prima lo «schiaffo»: un papa umiliato dagli inviati del re di Francia funziona sempre. In cripta, gioco «trova il dettaglio» (Ippocrate e Galeno, l'Apocalisse, il cosmo medievale); poi caccia al tesoro tra stemmi, bifore e portali del centro.",
+    "tips": [
+     "MuCA: prenotazione obbligatoria per tutti; i gruppi da 15 persone in su devono avere una guida (interna a pagamento o guida abilitata).",
+     "Biglietto €4 per ragazzi 11–18 anni e scolaresche (intero €10). Nessuna gratuità la prima domenica del mese: il museo è del Capitolo, non statale.",
+     "Durante le celebrazioni le visite sono sospese: controllate il calendario sul sito del museo.",
+     "Centro con ZTL: parcheggiate fuori dalle mura e salite a piedi. In treno: stazione Anagni-Fiuggi a valle, poi bus o taxi fino al centro (da verificare)."
+    ],
+    "food": "Trattorie ciociare in centro (fettuccine, abbacchio); con un gruppo conviene prenotare.",
+    "verdict": "Tra le mete medievali più importanti vicino a Roma: la cripta da sola vale la gita."
+   },
+   "en": {
+    "tagline": "City of the popes, with a crypt nicknamed the 'Sistine Chapel of the Middle Ages'",
+    "summary": "A medieval hill town, birthplace of four popes and scene of the famous 'slap' of Boniface VIII (1303). Its jewel is the crypt of San Magno under the cathedral, entirely frescoed in the 13th century, visited on the Cathedral Museum (MuCA) route.",
+    "see": [
+     "Crypt of San Magno: 13th-century frescoes and Cosmatesque floor; part of the MuCA route, lights switch on at set times",
+     "Cathedral of Santa Maria: Romanesque-Gothic, Cosmatesque floor, statue of Boniface VIII on its side wall",
+     "Oratory of St Thomas Becket, on the museum route",
+     "Palace of Boniface VIII, where tradition places the 'slap of Anagni' (separate visit)",
+     "Palazzo Civico and the medieval streets of the centre"
+    ],
+    "kids": "Tell the story of the 'slap' first: a pope humiliated by the French king's men always works. In the crypt, play 'spot the detail' (Hippocrates and Galen, the Apocalypse, the medieval cosmos); then a treasure hunt among coats of arms, mullioned windows and portals.",
+    "tips": [
+     "MuCA: booking compulsory for everyone; groups of 15 or more must have a guide (the museum's paid guide or a licensed guide).",
+     "Ticket €4 for ages 11–18 and school groups (full €10). No free first Sunday: the museum belongs to the Cathedral Chapter, it is not state-run.",
+     "Visits stop during services: check the calendar on the museum website.",
+     "Old town has a ZTL: park outside the walls and walk up. By train: Anagni-Fiuggi station is down in the valley, then bus or taxi to the centre (to be checked)."
+    ],
+    "food": "Ciociaria trattorias in the centre (fettuccine, lamb); book ahead with a group.",
+    "verdict": "One of the most important medieval sights near Rome: the crypt alone is worth the trip."
+   },
+   "es": {
+    "tagline": "La ciudad de los papas y la cripta llamada «Capilla Sixtina de la Edad Media»",
+    "summary": "Pueblo medieval sobre una colina, cuna de cuatro papas y escenario del famoso «bofetón» a Bonifacio VIII (1303). Su joya es la cripta de San Magno bajo la catedral, toda pintada al fresco en el siglo XIII, que se visita con el recorrido del Museo de la Catedral (MuCA).",
+    "see": [
+     "Cripta de San Magno: frescos del siglo XIII y suelo cosmatesco; incluida en el recorrido del MuCA, las luces se encienden a horas fijas",
+     "Catedral de Santa María: románico-gótica, suelo cosmatesco y estatua de Bonifacio VIII en el lateral",
+     "Oratorio de Santo Tomás Becket, dentro del recorrido del museo",
+     "Palacio de Bonifacio VIII, donde la tradición sitúa el «bofetón de Anagni» (visita aparte)",
+     "Palazzo Civico y las calles medievales del centro"
+    ],
+    "kids": "Contad antes la historia del «bofetón»: un papa humillado por los enviados del rey de Francia siempre engancha. En la cripta, juego de «encuentra el detalle» (Hipócrates y Galeno, el Apocalipsis, el cosmos medieval); luego, búsqueda del tesoro entre escudos, ventanas y portadas.",
+    "tips": [
+     "MuCA: reserva obligatoria para todos; los grupos de 15 o más personas deben ir con guía (del museo, de pago, o guía oficial).",
+     "Entrada 4 € para chicos de 11 a 18 años y grupos escolares (general 10 €). No es gratis el primer domingo: el museo es del Cabildo, no estatal.",
+     "Durante las celebraciones se suspenden las visitas: mirad el calendario en la web del museo.",
+     "Centro con ZTL: aparcad fuera de las murallas y subid a pie. En tren: estación Anagni-Fiuggi en el valle y luego bus o taxi hasta el centro (a verificar)."
+    ],
+    "food": "Trattorias ciociaras en el centro (fettuccine, cordero); con grupo, mejor reservar.",
+    "verdict": "De lo más importante en arte medieval cerca de Roma: solo la cripta ya justifica el viaje."
+   }
+  },
+  "verify": [
+   {
+    "it": "Turni e prezzi del MuCA, chiusure straordinarie (es. per celebrazioni)",
+    "en": "MuCA time slots, prices and special closures (e.g. for services)",
+    "es": "Turnos y precios del MuCA, cierres especiales (p. ej. por celebraciones)"
+   },
+   {
+    "it": "Orari e biglietto del Palazzo di Bonifacio VIII",
+    "en": "Palace of Boniface VIII hours and ticket",
+    "es": "Horario y entrada del Palacio de Bonifacio VIII"
+   },
+   {
+    "it": "Collegamento bus dalla stazione Anagni-Fiuggi al centro",
+    "en": "Bus link from Anagni-Fiuggi station to the centre",
+    "es": "Autobús de la estación Anagni-Fiuggi al centro"
+   }
+  ],
+  "sources": [
+   "https://www.cattedraledianagni.it/museo/orari-biglietti/",
+   "https://www.cattedraledianagni.it/museo/prenotazioni-visite/"
+  ]
+ },
+ "fiuggi": {
+  "priority": "C",
+  "visit_h": 1.5,
+  "themes": [
+   "village",
+   "medieval",
+   "garden"
+  ],
+  "kids": 1,
+  "effort": 2,
+  "cost": 0,
+  "free_u18": false,
+  "train": true,
+  "rain": false,
+  "months": [
+   4,
+   5,
+   6,
+   9,
+   10,
+   12
+  ],
+  "booking": false,
+  "web": [],
+  "text": {
+   "it": {
+    "tagline": "Città termale con un borgo medievale in alto: tranquilla, poco per i ragazzi",
+    "summary": "Fiuggi (fino al 1911 Anticoli di Campagna) è famosa per l'acqua della Fonte Bonifacio VIII, legata al papa di Anagni. In basso ci sono alberghi, viali e parchi termali; in cima al colle c'è Fiuggi Città, un piccolo borgo medievale di vicoli e archi.",
+    "see": [
+     "Fiuggi Città: il borgo antico sul colle, con vicoli, archi e piazzette",
+     "Fonte Bonifacio VIII: il parco della fonte termale (apertura e biglietto stagionali)",
+     "Viali e parchi della parte bassa, per una passeggiata",
+     "A dicembre: mercatini e iniziative natalizie"
+    ],
+    "kids": "Onestamente poco: una passeggiata nel borgo alto con una piccola caccia al tesoro tra i vicoli e un gelato. Funziona come sosta comoda (bar, servizi, parcheggi) dentro una gita ad Anagni o Fumone.",
+    "tips": [
+     "Borgo alto e zona termale sono separati: per Fiuggi Città parcheggiate in alto.",
+     "Raggiungibile da Roma anche con autobus regionali Cotral (orari da verificare).",
+     "Molti servizi seguono la stagione termale (primavera–autunno): d'inverno è molto tranquilla, salvo il periodo natalizio."
+    ],
+    "food": "Molte pizzerie e trattorie; nel borgo alto locali di cucina ciociara.",
+    "verdict": "Solo se siete già in zona: utile come tappa tecnica, non come meta."
+   },
+   "en": {
+    "tagline": "Spa town with a medieval hilltop village: quiet, not much for teens",
+    "summary": "Fiuggi (called Anticoli di Campagna until 1911) is famous for the water of the Fonte Bonifacio VIII spring, linked to the pope from Anagni. Down below are hotels, avenues and spa parks; on the hilltop sits Fiuggi Città, a small medieval village of alleys and arches.",
+    "see": [
+     "Fiuggi Città: the old hilltop village with alleys, arches and small squares",
+     "Fonte Bonifacio VIII: the spa spring park (seasonal opening and ticket)",
+     "Avenues and parks of the lower town for a stroll",
+     "In December: Christmas markets and events"
+    ],
+    "kids": "Honestly not much: a walk in the upper village with a mini treasure hunt and an ice cream. It works as a convenient stop (cafés, toilets, parking) on an Anagni or Fumone day.",
+    "tips": [
+     "The upper village and the spa area are separate: park up top for Fiuggi Città.",
+     "Also reachable from Rome by Cotral regional buses (timetable to be checked).",
+     "Many services follow the spa season (spring–autumn): in winter it is very quiet, except around Christmas."
+    ],
+    "food": "Plenty of pizzerias and trattorias; Ciociaria cooking in the upper village.",
+    "verdict": "Only if you are already nearby: a handy pit stop, not a destination."
+   },
+   "es": {
+    "tagline": "Ciudad termal con un pueblo medieval en lo alto: tranquila, poco para chicos",
+    "summary": "Fiuggi (hasta 1911 Anticoli di Campagna) es famosa por el agua de la Fonte Bonifacio VIII, ligada al papa de Anagni. Abajo hay hoteles, avenidas y parques termales; en lo alto de la colina está Fiuggi Città, un pequeño pueblo medieval de callejones y arcos.",
+    "see": [
+     "Fiuggi Città: el pueblo antiguo en la colina, con callejones, arcos y placitas",
+     "Fonte Bonifacio VIII: el parque del manantial termal (apertura y entrada de temporada)",
+     "Avenidas y parques de la parte baja para pasear",
+     "En diciembre: mercadillos y actividades navideñas"
+    ],
+    "kids": "Sinceramente, poco: un paseo por el pueblo alto con una pequeña búsqueda del tesoro y un helado. Sirve como parada cómoda (bares, baños, aparcamiento) dentro de una excursión a Anagni o Fumone.",
+    "tips": [
+     "Pueblo alto y zona termal están separados: para Fiuggi Città aparcad arriba.",
+     "También se llega desde Roma en autobuses regionales Cotral (horarios a verificar).",
+     "Muchos servicios siguen la temporada termal (primavera–otoño): en invierno está muy tranquila, salvo en Navidad."
+    ],
+    "food": "Muchas pizzerías y trattorias; en el pueblo alto, cocina ciociara.",
+    "verdict": "Solo si ya estáis por la zona: parada práctica, no destino."
+   }
+  },
+  "verify": [
+   {
+    "it": "Apertura e biglietto del parco della Fonte Bonifacio VIII",
+    "en": "Opening and ticket of the Fonte Bonifacio VIII park",
+    "es": "Apertura y entrada del parque Fonte Bonifacio VIII"
+   },
+   {
+    "it": "Date dei mercatini di Natale",
+    "en": "Christmas market dates",
+    "es": "Fechas de los mercadillos navideños"
+   }
+  ],
+  "sources": []
+ },
+ "ferentino": {
+  "priority": "B",
+  "visit_h": 2.5,
+  "themes": [
+   "roman",
+   "medieval",
+   "history",
+   "faith",
+   "village"
+  ],
+  "kids": 2,
+  "effort": 2,
+  "cost": 0,
+  "free_u18": false,
+  "train": false,
+  "rain": false,
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "booking": false,
+  "web": [],
+  "text": {
+   "it": {
+    "tagline": "Mura megalitiche, un mercato romano coperto e un'acropoli panoramica",
+    "summary": "Antica città degli Ernici e poi romana, Ferentino conserva mura in enormi blocchi poligonali, un'acropoli con la cattedrale e resti romani rari come il mercato coperto. Qui fu sepolto per la prima volta Celestino V, morto a Fumone nel 1296, prima della traslazione a L'Aquila.",
+    "see": [
+     "Acropoli: mura megalitiche, terrazza con l'Episcopio e la cattedrale (pavimento cosmatesco)",
+     "Mercato romano: grande ambiente coperto a volta di età romana",
+     "Porta Sanguinaria e il circuito delle mura",
+     "Testamento di Aulo Quintilio: iscrizione romana scolpita nella roccia",
+     "Chiese medievali legate alla memoria di Celestino V"
+    ],
+    "kids": "Le mura «ciclopiche» stupiscono: fate stimare il peso dei blocchi e immaginare come li hanno sollevati. Giro delle mura con mappa e piccole prove a squadre; mercato romano e iscrizione nella roccia sono buone tappe per un quiz.",
+    "tips": [
+     "Il centro è tutto in salita: parcheggiate in basso e salite a piedi.",
+     "Abbinatela a Fumone (dove morì Celestino V) per una giornata sul papa del «gran rifiuto».",
+     "Apertura della cattedrale e dei siti minori variabile (da verificare)."
+    ],
+    "food": "Trattorie nel centro storico; per il pranzo al sacco cercate una piazza ombreggiata o un'area verde fuori dalle mura.",
+    "verdict": "Sottovalutata: non sconvolge, ma mura e acropoli meritano una sosta combinata con Anagni o Fumone."
+   },
+   "en": {
+    "tagline": "Megalithic walls, a covered Roman market and a panoramic acropolis",
+    "summary": "An ancient Hernican, then Roman, town, Ferentino keeps walls of huge polygonal blocks, an acropolis with the cathedral and rare Roman remains such as the covered market. Pope Celestine V, who died at Fumone in 1296, was first buried here before being moved to L'Aquila.",
+    "see": [
+     "Acropolis: megalithic walls, terrace with the Bishop's palace and the cathedral (Cosmatesque floor)",
+     "Roman market: a large vaulted covered hall from Roman times",
+     "Porta Sanguinaria and the circuit of walls",
+     "Testament of Aulus Quintilius: a Roman inscription carved into the rock",
+     "Medieval churches linked to the memory of Celestine V"
+    ],
+    "kids": "The 'Cyclopean' walls amaze: have them guess the weight of the blocks and how they were lifted. Walk the walls with a map and small team challenges; the Roman market and the rock inscription make good quiz stops.",
+    "tips": [
+     "The old town is all uphill: park low and walk up.",
+     "Pair it with Fumone (where Celestine V died) for a day on the pope of the 'great refusal'.",
+     "Opening of the cathedral and minor sites varies (to be checked)."
+    ],
+    "food": "Trattorias in the old town; for a packed lunch, find a shady square or a green area outside the walls.",
+    "verdict": "Underrated: not spectacular, but walls and acropolis deserve a stop combined with Anagni or Fumone."
+   },
+   "es": {
+    "tagline": "Murallas megalíticas, un mercado romano cubierto y una acrópolis con vistas",
+    "summary": "Antigua ciudad de los hérnicos y luego romana, Ferentino conserva murallas de enormes bloques poligonales, una acrópolis con la catedral y restos romanos poco comunes como el mercado cubierto. Aquí fue enterrado primero Celestino V, muerto en Fumone en 1296, antes de su traslado a L'Aquila.",
+    "see": [
+     "Acrópolis: murallas megalíticas, terraza con el palacio episcopal y la catedral (suelo cosmatesco)",
+     "Mercado romano: gran sala abovedada cubierta de época romana",
+     "Porta Sanguinaria y el recorrido de las murallas",
+     "Testamento de Aulo Quintilio: inscripción romana tallada en la roca",
+     "Iglesias medievales ligadas a la memoria de Celestino V"
+    ],
+    "kids": "Las murallas «ciclópeas» impresionan: que calculen cuánto pesan los bloques y cómo los subieron. Vuelta a las murallas con mapa y pruebas por equipos; el mercado romano y la inscripción en la roca son buenas paradas para un concurso.",
+    "tips": [
+     "El centro es todo cuesta: aparcad abajo y subid a pie.",
+     "Combinadla con Fumone (donde murió Celestino V) para un día sobre el papa de la «gran renuncia».",
+     "Apertura de la catedral y de los sitios menores variable (a verificar)."
+    ],
+    "food": "Trattorias en el casco antiguo; para comer de bocadillo, buscad una plaza con sombra o una zona verde fuera de las murallas.",
+    "verdict": "Infravalorada: no deslumbra, pero murallas y acrópolis merecen una parada junto con Anagni o Fumone."
+   }
+  },
+  "verify": [
+   {
+    "it": "Orari della cattedrale e del mercato romano",
+    "en": "Cathedral and Roman market opening hours",
+    "es": "Horario de la catedral y del mercado romano"
+   }
+  ],
+  "sources": []
+ },
+ "fumone": {
+  "priority": "B",
+  "visit_h": 2,
+  "themes": [
+   "castle",
+   "medieval",
+   "faith",
+   "garden",
+   "panorama"
+  ],
+  "kids": 3,
+  "effort": 2,
+  "cost": 10,
+  "free_u18": false,
+  "train": false,
+  "rain": true,
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11,
+   12
+  ],
+  "booking": true,
+  "web": [
+   "https://www.castellodifumone.it"
+  ],
+  "text": {
+   "it": {
+    "tagline": "Il castello dove morì prigioniero Celestino V, tra giardini pensili e misteri",
+    "summary": "Borgo compatto in cima a un colle a cono, dominato dalla Rocca dei marchesi Longhi, ancora privata. Qui fu rinchiuso e morì nel 1296 papa Celestino V, il papa del «gran rifiuto». La visita guidata del castello dura circa 40 minuti.",
+    "see": [
+     "Santuario Celestiniano: la piccola cella-prigione dove morì Celestino V e la cappella del Settecento",
+     "Giardini pensili sui bastioni e camminamenti di ronda",
+     "Archivio nel mastio, con il corpicino imbalsamato di un bambino della famiglia Longhi (inizio Ottocento)",
+     "Sale degli Stemmi, degli Imperatori Romani e degli Antenati",
+     "Belvedere del borgo sulla valle"
+    ],
+    "kids": "È il castello «da film»: prigione, camminamenti, storie di fantasmi. La stanza con il bambino imbalsamato colpisce: avvisate i più sensibili. Prima della visita raccontate Celestino V (eremita, papa, dimissioni, prigionia) e fate discutere: «avreste rinunciato?».",
+    "tips": [
+     "Aperto tutti i giorni 10–13 e 15–19 (domenica orario continuato, d'estate fino alle 20); per i gruppi la prenotazione è consigliata.",
+     "Biglietto intorno ai €10 (da verificare); visita guidata di circa 40 minuti.",
+     "Borgo minuscolo e in salita: il pulmino resta fuori dal centro.",
+     "Abbigliamento rispettoso nel Santuario Celestiniano."
+    ],
+    "food": "Pochi locali nel borgo: meglio pranzare ad Alatri o Anagni, o al sacco.",
+    "verdict": "Piccolo ma memorabile: abbinatelo ad Anagni e Alatri, da solo non vale il viaggio."
+   },
+   "en": {
+    "tagline": "The castle where Pope Celestine V died a prisoner, with hanging gardens",
+    "summary": "A compact village on top of a cone-shaped hill, dominated by the castle of the Longhi marquises, still privately owned. Pope Celestine V, the pope of the 'great refusal', was locked up and died here in 1296. The guided castle tour takes about 40 minutes.",
+    "see": [
+     "Celestine Sanctuary: the tiny prison cell where Celestine V died and the 18th-century chapel",
+     "Hanging gardens on the bastions and the old patrol walkways",
+     "Archive in the keep, holding the small embalmed body of a Longhi family child (early 1800s)",
+     "Halls of the Coats of Arms, of the Roman Emperors and of the Ancestors",
+     "Village viewpoint over the valley"
+    ],
+    "kids": "A 'movie' castle: prison, walkways, ghost stories. The room with the embalmed child is striking: warn the more sensitive ones. Before the visit tell Celestine's story (hermit, pope, resignation, prison) and debate: 'would you have resigned?'.",
+    "tips": [
+     "Open daily 10–13 and 15–19 (Sunday non-stop, until 20 in summer); booking recommended for groups.",
+     "Ticket around €10 (to be checked); guided tour of about 40 minutes.",
+     "Tiny, steep village: the minibus stays outside the centre.",
+     "Respectful clothing in the Celestine Sanctuary."
+    ],
+    "food": "Few places in the village: better lunch in Alatri or Anagni, or a picnic.",
+    "verdict": "Small but memorable: pair it with Anagni and Alatri; not worth the trip on its own."
+   },
+   "es": {
+    "tagline": "El castillo donde murió prisionero Celestino V, con jardines colgantes",
+    "summary": "Pueblo compacto en lo alto de una colina en forma de cono, dominado por la fortaleza de los marqueses Longhi, aún privada. Aquí estuvo encerrado y murió en 1296 el papa Celestino V, el de la «gran renuncia». La visita guiada al castillo dura unos 40 minutos.",
+    "see": [
+     "Santuario Celestiniano: la pequeña celda-prisión donde murió Celestino V y la capilla del siglo XVIII",
+     "Jardines colgantes sobre los bastiones y caminos de ronda",
+     "Archivo en la torre del homenaje, con el cuerpecito embalsamado de un niño de la familia Longhi (principios del XIX)",
+     "Salas de los Escudos, de los Emperadores Romanos y de los Antepasados",
+     "Mirador del pueblo sobre el valle"
+    ],
+    "kids": "Es el castillo «de película»: prisión, caminos de ronda, historias de fantasmas. La sala del niño embalsamado impresiona: avisad a los más sensibles. Antes de la visita contad la historia de Celestino V (ermitaño, papa, renuncia, prisión) y abrid el debate: «¿habríais renunciado?».",
+    "tips": [
+     "Abierto todos los días 10–13 y 15–19 (domingo horario continuo, en verano hasta las 20); para grupos se recomienda reservar.",
+     "Entrada en torno a 10 € (a verificar); visita guiada de unos 40 minutos.",
+     "Pueblo diminuto y en cuesta: el minibús se queda fuera del centro.",
+     "Ropa respetuosa en el Santuario Celestiniano."
+    ],
+    "food": "Pocos locales en el pueblo: mejor comer en Alatri o Anagni, o de bocadillo.",
+    "verdict": "Pequeño pero memorable: combinadlo con Anagni y Alatri; solo no justifica el viaje."
+   }
+  },
+  "verify": [
+   {
+    "it": "Prezzo del biglietto e tariffe gruppi del castello",
+    "en": "Castle ticket price and group rates",
+    "es": "Precio de la entrada y tarifas de grupo del castillo"
+   },
+   {
+    "it": "Parcheggio per pulmini sotto il borgo",
+    "en": "Minibus parking below the village",
+    "es": "Aparcamiento para minibuses bajo el pueblo"
+   }
+  ],
+  "sources": [
+   "https://www.castellodifumone.it/visite-guidate/",
+   "https://museionline.info/musei/castello-di-fumone"
+  ]
+ },
+ "alatri": {
+  "priority": "B",
+  "visit_h": 2.5,
+  "themes": [
+   "history",
+   "medieval",
+   "faith",
+   "village",
+   "panorama"
+  ],
+  "kids": 2,
+  "effort": 2,
+  "cost": 2,
+  "free_u18": false,
+  "train": false,
+  "rain": false,
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "booking": false,
+  "web": [],
+  "text": {
+   "it": {
+    "tagline": "Un'acropoli di mura poligonali gigantesche e un Cristo dentro un labirinto",
+    "summary": "Alatri ha una delle acropoli in opera poligonale meglio conservate d'Italia: mura di blocchi enormi con porte monumentali e, in cima, la cattedrale. In centro, nel chiostro di San Francesco, c'è il misterioso affresco del «Cristo nel Labirinto», ritrovato per caso nel 1996.",
+    "see": [
+     "Acropoli (Civita): mura poligonali, Porta Maggiore e Porta Minore; accesso libero",
+     "Cattedrale di San Paolo sull'acropoli, con la reliquia dell'«Ostia incarnata»",
+     "Cristo nel Labirinto: affresco medievale in un'intercapedine del chiostro di San Francesco (biglietto)",
+     "Santa Maria Maggiore e il centro medievale"
+    ],
+    "kids": "Le mura sono un gioco perfetto: «quanto pesa questo blocco?», misure a passi, foto di gruppo davanti alla Porta Maggiore. Il labirinto dell'affresco ispira una sfida: ogni squadra disegna un labirinto da far risolvere all'altra.",
+    "tips": [
+     "Cristo nel Labirinto: circa €2 (€4 con il Museo civico), martedì–domenica (da verificare).",
+     "Si sale all'acropoli a piedi dal centro; parcheggiate fuori dal centro storico.",
+     "Venerdì Santo e Infiorata del Corpus Domini sono i momenti più sentiti dell'anno."
+    ],
+    "food": "Trattorie ciociare in centro; sull'acropoli ci si siede bene per una merenda.",
+    "verdict": "Più interessante della sua fama: ottimo «secondo tempo» dopo Anagni o Fumone."
+   },
+   "en": {
+    "tagline": "An acropolis of giant polygonal walls and a Christ inside a labyrinth",
+    "summary": "Alatri has one of the best-preserved polygonal-masonry acropolises in Italy: walls of huge blocks with monumental gates and the cathedral on top. In the centre, in the cloister of San Francesco, is the mysterious 'Christ in the Labyrinth' fresco, found by chance in 1996.",
+    "see": [
+     "Acropolis (Civita): polygonal walls, Porta Maggiore and Porta Minore; free access",
+     "Cathedral of San Paolo on the acropolis, with the 'Ostia incarnata' Eucharistic relic",
+     "Christ in the Labyrinth: medieval fresco in a narrow gap of the San Francesco cloister (ticket)",
+     "Santa Maria Maggiore and the medieval centre"
+    ],
+    "kids": "The walls are a perfect game: 'how heavy is this block?', measuring in steps, a group photo at Porta Maggiore. The fresco's labyrinth inspires a challenge: each team draws a maze for the other to solve.",
+    "tips": [
+     "Christ in the Labyrinth: about €2 (€4 with the Civic Museum), Tuesday–Sunday (to be checked).",
+     "Walk up to the acropolis from the centre; park outside the old town.",
+     "Good Friday and the Corpus Domini flower carpets are the most heartfelt events of the year."
+    ],
+    "food": "Ciociaria trattorias in the centre; the acropolis is a nice spot for a snack.",
+    "verdict": "More interesting than its fame suggests: a great 'second half' after Anagni or Fumone."
+   },
+   "es": {
+    "tagline": "Una acrópolis de murallas poligonales gigantes y un Cristo dentro de un laberinto",
+    "summary": "Alatri tiene una de las acrópolis de muralla poligonal mejor conservadas de Italia: bloques enormes, puertas monumentales y la catedral en lo alto. En el centro, en el claustro de San Francesco, está el misterioso fresco del «Cristo en el Laberinto», hallado por casualidad en 1996.",
+    "see": [
+     "Acrópolis (Civita): murallas poligonales, Porta Maggiore y Porta Minore; acceso libre",
+     "Catedral de San Paolo en la acrópolis, con la reliquia de la «Ostia encarnada»",
+     "Cristo en el Laberinto: fresco medieval en un hueco estrecho del claustro de San Francesco (entrada)",
+     "Santa Maria Maggiore y el centro medieval"
+    ],
+    "kids": "Las murallas son un juego perfecto: «¿cuánto pesa este bloque?», medir a pasos, foto de grupo ante la Porta Maggiore. El laberinto del fresco inspira un reto: cada equipo dibuja un laberinto para que lo resuelva el otro.",
+    "tips": [
+     "Cristo en el Laberinto: unos 2 € (4 € con el Museo cívico), de martes a domingo (a verificar).",
+     "A la acrópolis se sube a pie desde el centro; aparcad fuera del casco antiguo.",
+     "El Viernes Santo y la Infiorata del Corpus Domini son los momentos más vividos del año."
+    ],
+    "food": "Trattorias ciociaras en el centro; en la acrópolis se está bien para merendar.",
+    "verdict": "Más interesante de lo que dice su fama: un gran «segundo tiempo» tras Anagni o Fumone."
+   }
+  },
+  "verify": [
+   {
+    "it": "Orari e prezzo del Cristo nel Labirinto (tel. 0775 459009)",
+    "en": "Christ in the Labyrinth hours and price (tel. 0775 459009)",
+    "es": "Horario y precio del Cristo en el Laberinto (tel. 0775 459009)"
+   }
+  ],
+  "sources": [
+   "https://www.museionline.info/musei/cristo-nel-labirinto",
+   "https://fondoambiente.it/luoghi/il-cristo-nel-labirinto"
+  ]
+ },
+ "collepardo": {
+  "priority": "B",
+  "visit_h": 3.5,
+  "themes": [
+   "faith",
+   "nature",
+   "art",
+   "panorama"
+  ],
+  "kids": 2,
+  "effort": 2,
+  "cost": 2,
+  "free_u18": true,
+  "train": false,
+  "rain": true,
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "booking": true,
+  "web": [
+   "https://cultura.gov.it/luogo/certosa-di-trisulti",
+   "https://www.grottepastenacollepardo.it"
+  ],
+  "text": {
+   "it": {
+    "tagline": "Una certosa nel bosco, un'antica farmacia e una voragine larga 300 metri",
+    "summary": "Sui Monti Ernici, tra boschi di faggi e querce, la Certosa di Trisulti (fondata nel 1204) è oggi un sito statale con chiesa, chiostri e una spettacolare farmacia settecentesca. Vicino a Collepardo c'è il Pozzo d'Antullo, una dolina profonda circa 60 metri con alberi sul fondo.",
+    "see": [
+     "Certosa di Trisulti: chiesa di San Bartolomeo con i cori lignei, chiostri, refettorio",
+     "Farmacia del Settecento, con decorazioni pompeiane, trompe-l'oeil di Filippo Balbi e il giardino delle erbe",
+     "Pozzo d'Antullo: voragine carsica di circa 300 m di diametro, con un breve sentiero fino al bordo",
+     "Boschi intorno alla certosa per una passeggiata",
+     "Grotta di Collepardo (Regina Margherita): chiusa fino a nuova comunicazione"
+    ],
+    "kids": "Il Pozzo d'Antullo fa effetto: un buco nella montagna con un bosco dentro, e una leggenda (la Madonna che fece sprofondare l'aia). In certosa, caccia ai dettagli strani della farmacia (animali, figure buffe, simboli alchemici) e due minuti di «silenzio da monaci» nel chiostro.",
+    "tips": [
+     "Certosa: intero €5, ridotto €2; gratis sotto i 18 anni come nei siti statali e la prima domenica del mese. Chiusa il lunedì.",
+     "Orario: 16 ottobre–14 aprile 10–16; 16 aprile–15 ottobre 10–19 (ultimo ingresso mezz'ora prima). Visite guidate gratuite nel weekend solo su prenotazione (0775 47024).",
+     "Gruppi: massimo 15 persone per guida (25 con radioguide). Messa nei giorni festivi alle 11.",
+     "Pozzo d'Antullo: €2, aperto tutti i giorni. Parcheggio libero vicino alla certosa.",
+     "Strada di montagna: d'inverno controllate neve e ghiaccio."
+    ],
+    "food": "Pranzo al sacco nei boschi intorno alla certosa; a Collepardo qualche trattoria.",
+    "verdict": "Più natura e silenzio che borgo: bellissima in primavera e autunno, ora che la certosa è di nuovo visitabile con regolarità."
+   },
+   "en": {
+    "tagline": "A charterhouse in the woods, an old pharmacy and a 300-metre-wide sinkhole",
+    "summary": "In the Ernici mountains, among beech and oak woods, the Certosa di Trisulti (founded 1204) is now a state-run site with a church, cloisters and a spectacular 18th-century pharmacy. Near Collepardo is the Pozzo d'Antullo, a sinkhole about 60 m deep with trees growing at the bottom.",
+    "see": [
+     "Certosa di Trisulti: church of San Bartolomeo with carved wooden choirs, cloisters, refectory",
+     "18th-century pharmacy with Pompeian-style decoration, trompe-l'oeil by Filippo Balbi and the herb garden",
+     "Pozzo d'Antullo: karst sinkhole about 300 m across, with a short path to the rim",
+     "Woods around the charterhouse for a walk",
+     "Collepardo cave (Regina Margherita): closed until further notice"
+    ],
+    "kids": "The Pozzo d'Antullo is impressive: a hole in the mountain with a forest inside, plus a legend (the Virgin who made a threshing floor collapse). At the charterhouse, hunt for odd details in the pharmacy (animals, funny figures, alchemical symbols) and try two minutes of 'monk silence' in the cloister.",
+    "tips": [
+     "Charterhouse: full €5, reduced €2; free under 18 as at state sites, and on the first Sunday of the month. Closed on Mondays.",
+     "Hours: 16 Oct–14 Apr 10–16; 16 Apr–15 Oct 10–19 (last entry 30 min before). Free weekend guided tours by booking only (0775 47024).",
+     "Groups: max 15 people per guide (25 with radio headsets). Mass on Sundays and holidays at 11.",
+     "Pozzo d'Antullo: €2, open daily. Free parking near the charterhouse.",
+     "Mountain road: check for snow and ice in winter."
+    ],
+    "food": "Picnic in the woods around the charterhouse; a few trattorias in Collepardo.",
+    "verdict": "More nature and silence than village: lovely in spring and autumn, now that the charterhouse is regularly open again."
+   },
+   "es": {
+    "tagline": "Una cartuja en el bosque, una antigua farmacia y una sima de 300 metros",
+    "summary": "En los montes Ernici, entre hayedos y robledales, la Certosa di Trisulti (fundada en 1204) es hoy un sitio estatal con iglesia, claustros y una espectacular farmacia del siglo XVIII. Cerca de Collepardo está el Pozzo d'Antullo, una dolina de unos 60 m de profundidad con árboles en el fondo.",
+    "see": [
+     "Certosa di Trisulti: iglesia de San Bartolomeo con coros de madera, claustros, refectorio",
+     "Farmacia del siglo XVIII con decoración pompeyana, trampantojos de Filippo Balbi y el jardín de hierbas",
+     "Pozzo d'Antullo: sima kárstica de unos 300 m de diámetro, con un sendero corto hasta el borde",
+     "Bosques alrededor de la cartuja para pasear",
+     "Cueva de Collepardo (Regina Margherita): cerrada hasta nuevo aviso"
+    ],
+    "kids": "El Pozzo d'Antullo impresiona: un agujero en la montaña con un bosque dentro, y una leyenda (la Virgen que hundió una era). En la cartuja, búsqueda de detalles raros en la farmacia (animales, figuras cómicas, símbolos alquímicos) y dos minutos de «silencio de monje» en el claustro.",
+    "tips": [
+     "Cartuja: general 5 €, reducida 2 €; gratis para menores de 18 como en los sitios estatales y el primer domingo de mes. Cerrada los lunes.",
+     "Horario: 16 oct–14 abr 10–16; 16 abr–15 oct 10–19 (última entrada media hora antes). Visitas guiadas gratuitas el fin de semana solo con reserva (0775 47024).",
+     "Grupos: máximo 15 personas por guía (25 con radioguías). Misa los festivos a las 11.",
+     "Pozzo d'Antullo: 2 €, abierto todos los días. Aparcamiento gratuito junto a la cartuja.",
+     "Carretera de montaña: en invierno comprobad nieve y hielo."
+    ],
+    "food": "Comida de bocadillo en los bosques de la cartuja; en Collepardo hay alguna trattoria.",
+    "verdict": "Más naturaleza y silencio que pueblo: preciosa en primavera y otoño, ahora que la cartuja vuelve a abrir con regularidad."
+   }
+  },
+  "verify": [
+   {
+    "it": "Orari e chiusura del lunedì della Certosa; prenotazione visite guidate",
+    "en": "Charterhouse hours and Monday closure; guided tour booking",
+    "es": "Horario y cierre de los lunes de la cartuja; reserva de visitas guiadas"
+   },
+   {
+    "it": "Riapertura della Grotta di Collepardo",
+    "en": "Reopening of the Collepardo cave",
+    "es": "Reapertura de la cueva de Collepardo"
+   }
+  ],
+  "sources": [
+   "https://www.grottepastenacollepardo.it/certosa-di-trisulti/",
+   "https://www.grottepastenacollepardo.it/pozzo-dantullo/",
+   "https://www.grottepastenacollepardo.it/grotta-di-collepardo/",
+   "https://cultura.gov.it/luogo/certosa-di-trisulti"
+  ]
+ },
+ "veroli": {
+  "priority": "B",
+  "visit_h": 3,
+  "themes": [
+   "faith",
+   "medieval",
+   "art",
+   "village",
+   "panorama"
+  ],
+  "kids": 2,
+  "effort": 2,
+  "cost": 0,
+  "free_u18": false,
+  "train": false,
+  "rain": true,
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "booking": false,
+  "web": [
+   "https://cultura.gov.it/luogo/abbazia-di-casamari"
+  ],
+  "text": {
+   "it": {
+    "tagline": "Borgo in quota con una Scala Santa, e la grande abbazia gotica di Casamari",
+    "summary": "Veroli è un borgo medievale ben tenuto, con la Basilica di Santa Maria Salome e la sua Scala Santa, una biblioteca del Settecento e una rocca panoramica. A pochi chilometri sorge Casamari, abbazia cistercense gotica ancora abitata dai monaci.",
+    "see": [
+     "Abbazia di Casamari: chiesa gotica cistercense, chiostro, sala capitolare; farmacia e liquoreria dei monaci",
+     "Basilica di Santa Maria Salome con la Scala Santa settecentesca",
+     "Rocca di San Leucio: il punto più alto del paese, con vista sulla valle",
+     "Biblioteca Giovardiana (fondata nel 1773), di fronte alla basilica",
+     "Vicoli e scalinate del centro storico"
+    ],
+    "kids": "A Casamari, raccontate la giornata di un monaco (preghiera, lavoro, silenzio) e fate cercare nel chiostro i capitelli tutti diversi. A Veroli, salita alla Rocca con piccola sfida fotografica. Senza un filo conduttore i più grandi si annoiano.",
+    "tips": [
+     "Casamari: ingresso libero (offerta gradita), orientativamente 9–12 e 15–18; i gruppi che vogliono una visita guidata devono avvisare qualche giorno prima (0775 282371).",
+     "Abbazia viva: silenzio, spalle e gambe coperte, nessuna visita durante le funzioni.",
+     "Parcheggio libero vicino all'abbazia; a Veroli parcheggiate fuori dal centro e salite a piedi."
+    ],
+    "food": "Trattorie a Veroli; nel negozio dell'abbazia liquori e prodotti dei monaci.",
+    "verdict": "Bella giornata «di fede e pietra» per chi ama le abbazie; per i ragazzi serve una guida che racconti."
+   },
+   "en": {
+    "tagline": "A hilltop town with a Holy Stairs, plus the great Gothic abbey of Casamari",
+    "summary": "Veroli is a well-kept medieval town with the Basilica of Santa Maria Salome and its Holy Stairs, an 18th-century library and a panoramic fortress. A few kilometres away stands Casamari, a Gothic Cistercian abbey still lived in by monks.",
+    "see": [
+     "Casamari Abbey: Gothic Cistercian church, cloister, chapter house; the monks' pharmacy and liqueur shop",
+     "Basilica of Santa Maria Salome with its 18th-century Scala Santa (Holy Stairs)",
+     "Rocca di San Leucio: the town's highest point, with valley views",
+     "Biblioteca Giovardiana (founded 1773), opposite the basilica",
+     "Alleys and stairways of the old town"
+    ],
+    "kids": "At Casamari, describe a monk's day (prayer, work, silence) and have them find the different capitals in the cloister. In Veroli, climb to the Rocca with a small photo challenge. Without a storyline older teens get bored.",
+    "tips": [
+     "Casamari: free entry (donation welcome), roughly 9–12 and 15–18; groups wanting a guided tour must call a few days ahead (0775 282371).",
+     "A living abbey: silence, shoulders and legs covered, no visits during services.",
+     "Free parking near the abbey; in Veroli park outside the centre and walk up."
+    ],
+    "food": "Trattorias in Veroli; the abbey shop sells the monks' liqueurs and products.",
+    "verdict": "A fine 'faith and stone' day for abbey lovers; teens need a guide who tells the story."
+   },
+   "es": {
+    "tagline": "Pueblo en alto con una Escalera Santa y la gran abadía gótica de Casamari",
+    "summary": "Veroli es un pueblo medieval bien cuidado, con la Basílica de Santa Maria Salome y su Escalera Santa, una biblioteca del siglo XVIII y una fortaleza con vistas. A pocos kilómetros está Casamari, abadía cisterciense gótica todavía habitada por monjes.",
+    "see": [
+     "Abadía de Casamari: iglesia gótica cisterciense, claustro, sala capitular; farmacia y licorería de los monjes",
+     "Basílica de Santa Maria Salome con la Scala Santa (Escalera Santa) del siglo XVIII",
+     "Rocca di San Leucio: el punto más alto del pueblo, con vistas al valle",
+     "Biblioteca Giovardiana (fundada en 1773), frente a la basílica",
+     "Callejones y escalinatas del casco antiguo"
+    ],
+    "kids": "En Casamari, contad la jornada de un monje (oración, trabajo, silencio) y que busquen en el claustro los capiteles distintos. En Veroli, subida a la Rocca con un pequeño reto fotográfico. Sin hilo conductor, los mayores se aburren.",
+    "tips": [
+     "Casamari: entrada libre (se agradece un donativo), aprox. 9–12 y 15–18; los grupos que quieran visita guiada deben avisar unos días antes (0775 282371).",
+     "Abadía viva: silencio, hombros y piernas cubiertos, sin visitas durante los oficios.",
+     "Aparcamiento gratuito junto a la abadía; en Veroli aparcad fuera del centro y subid a pie."
+    ],
+    "food": "Trattorias en Veroli; en la tienda de la abadía, licores y productos de los monjes.",
+    "verdict": "Buen día de «fe y piedra» para amantes de abadías; los chicos necesitan un guía que cuente historias."
+   }
+  },
+  "verify": [
+   {
+    "it": "Orari di Casamari e del suo museo (fine settimana)",
+    "en": "Casamari and its museum opening hours (weekends)",
+    "es": "Horario de Casamari y de su museo (fines de semana)"
+   },
+   {
+    "it": "Visite alla Biblioteca Giovardiana",
+    "en": "Visits to the Biblioteca Giovardiana",
+    "es": "Visitas a la Biblioteca Giovardiana"
+   }
+  ],
+  "sources": [
+   "https://cultura.gov.it/luogo/abbazia-di-casamari",
+   "https://www.italia.it/it/lazio/veroli/basilica-di-santa-maria-salome-e-scala-santa"
+  ]
+ },
+ "isola-del-liri": {
+  "priority": "B",
+  "visit_h": 1.5,
+  "themes": [
+   "waterfall",
+   "village",
+   "history",
+   "nature"
+  ],
+  "kids": 2,
+  "effort": 1,
+  "cost": 0,
+  "free_u18": false,
+  "train": false,
+  "rain": false,
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "booking": false,
+  "web": [],
+  "text": {
+   "it": {
+    "tagline": "Una cascata di quasi 30 metri in pieno centro storico",
+    "summary": "Il Liri si divide in due rami e forma un'isola su cui sorge la cittadina: il ramo principale precipita accanto al Castello Boncompagni-Viscogliosi con la Cascata Grande, alta circa 27–30 metri, in mezzo alle case. Nell'Ottocento qui c'erano cartiere e lanifici, oggi archeologia industriale.",
+    "see": [
+     "Cascata Grande: il salto principale, a due passi dalla piazza (illuminato la sera)",
+     "Cascata del Valcatoio: il secondo ramo, più basso e a scivolo",
+     "Castello Boncompagni-Viscogliosi, affacciato sulla cascata (privato, aperto solo in alcune occasioni)",
+     "Passeggiata intorno all'«isola» e Parco fluviale lungo il fiume",
+     "Ex cartiere e Villa Nota-Pisani, con carte da parati prodotte in loco (solo visite guidate)"
+    ],
+    "kids": "La cascata in mezzo alle case fa sempre «wow», soprattutto in primavera quando il fiume è pieno. Giro dell'isola con mappa: ogni squadra trova i due rami, i ponti e le vecchie fabbriche; poi parlate di come l'acqua muoveva le cartiere.",
+    "tips": [
+     "Visita breve (un'ora o poco più): abbinatela ad Arpino, Casamari o Veroli.",
+     "Portata variabile: la cascata è al massimo in primavera e dopo le piogge.",
+     "Parcheggiate fuori dal centro: le vie intorno alla cascata sono strette e trafficate."
+    ],
+    "food": "Bar, pizzerie e gelaterie vicino alla cascata; panchine all'ombra nel Parco fluviale per il pranzo al sacco.",
+    "verdict": "Spettacolo rapido e gratuito: perfetto come prima tappa di una giornata in Valle del Liri."
+   },
+   "en": {
+    "tagline": "A waterfall almost 30 metres high right in the historic centre",
+    "summary": "The Liri river splits in two and forms an island on which the town stands: the main branch plunges beside the Boncompagni-Viscogliosi castle as the Cascata Grande, about 27–30 m high, among the houses. In the 1800s there were paper and wool mills here, now industrial heritage.",
+    "see": [
+     "Cascata Grande: the main falls, a few steps from the square (lit up in the evening)",
+     "Cascata del Valcatoio: the second branch, lower and sloping",
+     "Boncompagni-Viscogliosi castle above the falls (private, open only on some occasions)",
+     "Walk around the 'island' and the riverside park",
+     "Former paper mills and Villa Nota-Pisani, with locally made wallpapers (guided visits only)"
+    ],
+    "kids": "A waterfall among the houses always gets a 'wow', especially in spring when the river is full. Map walk around the island: each team finds both branches, the bridges and the old factories; then talk about how water powered the paper mills.",
+    "tips": [
+     "Short visit (an hour or a bit more): pair it with Arpino, Casamari or Veroli.",
+     "Flow varies: the falls are at their best in spring and after rain.",
+     "Park outside the centre: the streets around the falls are narrow and busy."
+    ],
+    "food": "Cafés, pizzerias and ice-cream shops near the falls; shady benches in the riverside park for a packed lunch.",
+    "verdict": "A quick, free spectacle: perfect as the first stop of a Liri valley day."
+   },
+   "es": {
+    "tagline": "Una cascada de casi 30 metros en pleno casco histórico",
+    "summary": "El río Liri se divide en dos brazos y forma una isla sobre la que se asienta el pueblo: el brazo principal cae junto al castillo Boncompagni-Viscogliosi formando la Cascata Grande, de unos 27–30 m, entre las casas. En el siglo XIX había aquí fábricas de papel y de lana, hoy patrimonio industrial.",
+    "see": [
+     "Cascata Grande: el salto principal, a dos pasos de la plaza (iluminado por la noche)",
+     "Cascata del Valcatoio: el segundo brazo, más bajo y en rampa",
+     "Castillo Boncompagni-Viscogliosi, asomado a la cascada (privado, abre solo en ocasiones)",
+     "Paseo alrededor de la «isla» y parque fluvial junto al río",
+     "Antiguas papeleras y Villa Nota-Pisani, con papeles pintados fabricados aquí (solo visitas guiadas)"
+    ],
+    "kids": "Una cascada entre las casas siempre arranca un «¡guau!», sobre todo en primavera con el río crecido. Vuelta a la isla con mapa: cada equipo encuentra los dos brazos, los puentes y las viejas fábricas; luego hablad de cómo el agua movía las papeleras.",
+    "tips": [
+     "Visita corta (una hora o poco más): combinadla con Arpino, Casamari o Veroli.",
+     "Caudal variable: la cascada luce más en primavera y después de las lluvias.",
+     "Aparcad fuera del centro: las calles junto a la cascada son estrechas y con tráfico."
+    ],
+    "food": "Bares, pizzerías y heladerías junto a la cascada; bancos a la sombra en el parque fluvial para comer de bocadillo.",
+    "verdict": "Espectáculo rápido y gratis: perfecto como primera parada de un día en el valle del Liri."
+   }
+  },
+  "verify": [
+   {
+    "it": "Aperture del Castello Boncompagni-Viscogliosi e di Villa Nota-Pisani",
+    "en": "Opening of the Boncompagni-Viscogliosi castle and Villa Nota-Pisani",
+    "es": "Apertura del castillo Boncompagni-Viscogliosi y de Villa Nota-Pisani"
+   },
+   {
+    "it": "Parcheggio per pulmini vicino al centro",
+    "en": "Minibus parking near the centre",
+    "es": "Aparcamiento para minibuses cerca del centro"
+   }
+  ],
+  "sources": [
+   "https://www.italia.it/it/lazio/frosinone/isola-del-liri",
+   "https://www.italia.it/it/lazio/frosinone/castello-boncompagni-viscogliosi",
+   "https://travel.thewom.it/italia/lazio/borgo-isola-liri.html"
+  ]
+ },
+ "arpino": {
+  "priority": "B",
+  "visit_h": 3,
+  "themes": [
+   "history",
+   "roman",
+   "medieval",
+   "panorama",
+   "village"
+  ],
+  "kids": 2,
+  "effort": 2,
+  "cost": 0,
+  "free_u18": true,
+  "train": false,
+  "rain": false,
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "booking": false,
+  "web": [
+   "https://direzioneregionalemuseilazio.cultura.gov.it/en/luoghi/torre-di-cicerone/"
+  ],
+  "text": {
+   "it": {
+    "tagline": "La città di Cicerone e una porta ad arco acuto di 2.500 anni fa",
+    "summary": "Arpino, patria di Cicerone e di Gaio Mario, ha una bella piazza e un centro di pietra. Sopra il paese, sull'acropoli di Civitavecchia, restano mura poligonali preromane con una rarissima porta ad arco a sesto acuto, alta circa 6 metri, e una torre medievale detta «di Cicerone».",
+    "see": [
+     "Acropoli di Civitavecchia: mura poligonali e l'arco a sesto acuto, unica porta di accesso all'antica cittadella (area all'aperto, accesso libero)",
+     "Torre di Cicerone: torre medievale (non legata a Cicerone) con una piccola sezione didattica; ingresso gratuito",
+     "Piazza del Municipio e il centro storico, con sculture di Umberto Mastroianni",
+     "Castello di Re Ladislao, sede della Fondazione Umberto Mastroianni (sculture del Novecento)"
+    ],
+    "kids": "Passare sotto un arco costruito secoli prima di Roma imperiale è una vera «macchina del tempo». Per i liceali: piccolo quiz in latino su Cicerone e Mario; ad Arpino ogni maggio si tiene il Certamen Ciceronianum, gara internazionale di traduzione dal latino per studenti delle superiori.",
+    "tips": [
+     "Torre di Cicerone: sabato e domenica 10–13 e 15–18; nei giorni feriali solo su prenotazione (329 7770903). Non accessibile a chi ha difficoltà motorie.",
+     "Civitavecchia è sopra il paese: si sale in auto o a piedi con una salita ripida (tempo da verificare).",
+     "Orari della Fondazione Mastroianni da verificare prima di andare."
+    ],
+    "food": "Trattorie in piazza e nei dintorni; sull'acropoli spazi all'aperto per il pranzo al sacco.",
+    "verdict": "Poco conosciuta e molto autentica: l'arco acuto vale la salita, soprattutto per chi studia latino e storia."
+   },
+   "en": {
+    "tagline": "Cicero's hometown and a pointed-arch gate built 2,500 years ago",
+    "summary": "Arpino, home town of Cicero and Gaius Marius, has a handsome square and a stone-built centre. Above the town, on the Civitavecchia acropolis, stand pre-Roman polygonal walls with a very rare pointed-arch gate about 6 m high, and a medieval tower called 'Cicero's Tower'.",
+    "see": [
+     "Civitavecchia acropolis: polygonal walls and the pointed arch, the only entrance to the ancient citadel (open-air area, free access)",
+     "Torre di Cicerone: medieval tower (not linked to Cicero) with a small exhibition; free entry",
+     "Piazza del Municipio and the old centre, with sculptures by Umberto Mastroianni",
+     "Castle of King Ladislaus, home of the Umberto Mastroianni Foundation (20th-century sculpture)"
+    ],
+    "kids": "Walking under an arch built long before imperial Rome is a real 'time machine'. For high-schoolers: a small Latin quiz on Cicero and Marius; every May Arpino hosts the Certamen Ciceronianum, an international Latin translation contest for secondary-school students.",
+    "tips": [
+     "Torre di Cicerone: Saturday and Sunday 10–13 and 15–18; on weekdays by booking only (329 7770903). Not accessible to people with reduced mobility.",
+     "Civitavecchia is above the town: go up by car or on foot via a steep climb (time to be checked).",
+     "Mastroianni Foundation hours to be checked before going."
+    ],
+    "food": "Trattorias on and around the square; open spaces on the acropolis for a picnic.",
+    "verdict": "Little known and very authentic: the pointed arch is worth the climb, especially for Latin and history students."
+   },
+   "es": {
+    "tagline": "La ciudad de Cicerón y una puerta de arco apuntado de hace 2.500 años",
+    "summary": "Arpino, patria de Cicerón y de Cayo Mario, tiene una bonita plaza y un centro de piedra. Sobre el pueblo, en la acrópolis de Civitavecchia, quedan murallas poligonales prerromanas con una rarísima puerta de arco apuntado de unos 6 m de alto y una torre medieval llamada «de Cicerón».",
+    "see": [
+     "Acrópolis de Civitavecchia: murallas poligonales y el arco apuntado, única puerta de la antigua ciudadela (zona al aire libre, acceso libre)",
+     "Torre di Cicerone: torre medieval (sin relación con Cicerón) con una pequeña sección didáctica; entrada gratuita",
+     "Piazza del Municipio y el casco antiguo, con esculturas de Umberto Mastroianni",
+     "Castillo del rey Ladislao, sede de la Fundación Umberto Mastroianni (escultura del siglo XX)"
+    ],
+    "kids": "Pasar bajo un arco construido mucho antes de la Roma imperial es una auténtica «máquina del tiempo». Para los de bachillerato: pequeño concurso en latín sobre Cicerón y Mario; cada mayo Arpino acoge el Certamen Ciceronianum, concurso internacional de traducción latina para estudiantes de secundaria.",
+    "tips": [
+     "Torre di Cicerone: sábado y domingo 10–13 y 15–18; entre semana solo con reserva (329 7770903). No accesible para personas con movilidad reducida.",
+     "Civitavecchia está por encima del pueblo: se sube en coche o a pie por una cuesta empinada (tiempo a verificar).",
+     "Horario de la Fundación Mastroianni a verificar antes de ir."
+    ],
+    "food": "Trattorias en la plaza y alrededores; espacios al aire libre en la acrópolis para comer de bocadillo.",
+    "verdict": "Poco conocida y muy auténtica: el arco apuntado merece la subida, sobre todo para quien estudia latín e historia."
+   }
+  },
+  "verify": [
+   {
+    "it": "Aperture della Torre di Cicerone e prenotazione nei giorni feriali",
+    "en": "Torre di Cicerone opening and weekday booking",
+    "es": "Apertura de la Torre di Cicerone y reserva entre semana"
+   },
+   {
+    "it": "Orari e biglietto della Fondazione Umberto Mastroianni",
+    "en": "Umberto Mastroianni Foundation hours and ticket",
+    "es": "Horario y entrada de la Fundación Umberto Mastroianni"
+   },
+   {
+    "it": "Percorso a piedi dal centro all'acropoli e parcheggio a Civitavecchia",
+    "en": "Walking route from the centre to the acropolis and parking at Civitavecchia",
+    "es": "Ruta a pie del centro a la acrópolis y aparcamiento en Civitavecchia"
+   }
+  ],
+  "sources": [
+   "https://direzioneregionalemuseilazio.cultura.gov.it/en/luoghi/torre-di-cicerone/",
+   "https://www.italia.it/it/lazio/arpino/acropoli-di-civitavecchia",
+   "https://www.italia.it/it/lazio/arpino/castello-di-re-ladislao"
+  ]
+ },
+ "montecassino": {
+  "priority": "A",
+  "visit_h": 3,
+  "themes": [
+   "faith",
+   "history",
+   "art",
+   "panorama"
+  ],
+  "kids": 2,
+  "effort": 1,
+  "cost": 0,
+  "free_u18": false,
+  "train": true,
+  "rain": true,
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11,
+   12
+  ],
+  "booking": true,
+  "web": [
+   "https://www.abbaziamontecassino.it"
+  ],
+  "text": {
+   "it": {
+    "tagline": "L'abbazia di San Benedetto, distrutta nel 1944 e ricostruita «com'era»",
+    "summary": "Fondata da San Benedetto intorno al 529 in cima al monte sopra Cassino, l'abbazia fu rasa al suolo dal bombardamento alleato del 15 febbraio 1944 e ricostruita fedelmente; Paolo VI la riconsacrò nel 1964 proclamando Benedetto patrono d'Europa. È una comunità monastica viva, con vista immensa sulla valle e i luoghi della battaglia.",
+    "see": [
+     "Basilica e tomba di San Benedetto e Santa Scolastica",
+     "Chiostri, con le statue di Benedetto e Scolastica, e la loggia panoramica sulla valle",
+     "Museo dell'abbazia: codici, paramenti, opere d'arte (aperto ogni giorno da aprile a ottobre, solo domenica e festivi da novembre a marzo)",
+     "Cimitero militare polacco, appena sotto l'abbazia, con il museo del 2° Corpo polacco",
+     "In città: Cimitero del Commonwealth e museo multimediale Historiale sulla battaglia di Cassino"
+    ],
+    "kids": "La storia del 1944 coinvolge molto: prima del viaggio mostrate le foto dell'abbazia in macerie e chiedete come l'avrebbero ricostruita. Al cimitero polacco (oltre mille tombe) un momento di silenzio e lettura delle età dei soldati, spesso ventenni. In abbazia, «Ora et labora»: cosa vuol dire oggi?",
+    "tips": [
+     "Abbazia: ingresso gratuito, tutti i giorni 9:30–17:30 da novembre a marzo e 9:30–18:30 da aprile a ottobre; visite sospese durante le celebrazioni.",
+     "Messa domenicale cantata in gregoriano alle 10:30; abbigliamento sobrio e silenzio in basilica.",
+     "Museo a pagamento (indicativamente €5, ridotto €3: da verificare); visite guidate per gruppi da prenotare (guide@abbaziamontecassino.org). Non aderisce alla «Domenica al museo».",
+     "Grande parcheggio gratuito all'ingresso. Senza mezzi propri: biglietto unico Trenitalia treno+bus fino a «Cassino Abbazia»."
+    ],
+    "food": "Area ristoro vicino al parcheggio e trattorie a Cassino; pranzo al sacco fuori dalle aree monastiche.",
+    "verdict": "Meta forte per fede e storia del Novecento: abbinata ai cimiteri di guerra lascia il segno anche nei ragazzi."
+   },
+   "en": {
+    "tagline": "St Benedict's abbey, destroyed in 1944 and rebuilt 'as it was'",
+    "summary": "Founded by St Benedict around 529 on the mountain above Cassino, the abbey was flattened by the Allied bombing of 15 February 1944 and faithfully rebuilt; Paul VI reconsecrated it in 1964, proclaiming Benedict patron of Europe. It is a living monastic community with a vast view over the valley and the battlefields.",
+    "see": [
+     "Basilica and tomb of St Benedict and St Scholastica",
+     "Cloisters with the statues of Benedict and Scholastica, and the panoramic loggia over the valley",
+     "Abbey museum: manuscripts, vestments, artworks (daily April–October, Sundays and holidays only November–March)",
+     "Polish War Cemetery just below the abbey, with the 2nd Polish Corps museum",
+     "In town: the Commonwealth War Cemetery and the Historiale multimedia museum on the battle of Cassino"
+    ],
+    "kids": "The 1944 story grips them: before the trip show photos of the abbey in ruins and ask how they would rebuild it. At the Polish cemetery (over a thousand graves) take a moment of silence and read the soldiers' ages, often around twenty. In the abbey: 'Ora et labora', what does it mean today?",
+    "tips": [
+     "Abbey: free entry, daily 9:30–17:30 November–March and 9:30–18:30 April–October; visits stop during services.",
+     "Sunday Mass sung in Gregorian chant at 10:30; modest clothing and silence in the basilica.",
+     "Museum has a fee (roughly €5, reduced €3: to be checked); book group guided tours (guide@abbaziamontecassino.org). No free first Sunday.",
+     "Large free car park at the entrance. Without a vehicle: a single Trenitalia train+bus ticket to 'Cassino Abbazia'."
+    ],
+    "food": "Snack area near the car park and trattorias in Cassino; picnic outside the monastic areas.",
+    "verdict": "A strong destination for faith and 20th-century history: with the war cemeteries it leaves a mark on teens too."
+   },
+   "es": {
+    "tagline": "La abadía de San Benito, destruida en 1944 y reconstruida «como era»",
+    "summary": "Fundada por San Benito hacia el año 529 en lo alto del monte sobre Cassino, la abadía fue arrasada por el bombardeo aliado del 15 de febrero de 1944 y reconstruida fielmente; Pablo VI la volvió a consagrar en 1964 y proclamó a Benito patrón de Europa. Es una comunidad monástica viva, con una vista inmensa sobre el valle y los lugares de la batalla.",
+    "see": [
+     "Basílica y tumba de San Benito y Santa Escolástica",
+     "Claustros con las estatuas de Benito y Escolástica, y la logia con vistas al valle",
+     "Museo de la abadía: códices, ornamentos, obras de arte (diario de abril a octubre; solo domingos y festivos de noviembre a marzo)",
+     "Cementerio militar polaco, justo debajo de la abadía, con el museo del 2.º Cuerpo polaco",
+     "En la ciudad: cementerio de la Commonwealth y museo multimedia Historiale sobre la batalla de Cassino"
+    ],
+    "kids": "La historia de 1944 engancha: antes del viaje enseñad fotos de la abadía en ruinas y preguntad cómo la reconstruirían. En el cementerio polaco (más de mil tumbas), un momento de silencio y leer las edades de los soldados, muchos de unos veinte años. En la abadía: «Ora et labora», ¿qué significa hoy?",
+    "tips": [
+     "Abadía: entrada gratuita, todos los días 9:30–17:30 de noviembre a marzo y 9:30–18:30 de abril a octubre; visitas suspendidas durante las celebraciones.",
+     "Misa dominical cantada en gregoriano a las 10:30; ropa sobria y silencio en la basílica.",
+     "Museo de pago (aprox. 5 €, reducida 3 €: a verificar); las visitas guiadas para grupos se reservan (guide@abbaziamontecassino.org). No es gratis el primer domingo.",
+     "Gran aparcamiento gratuito en la entrada. Sin vehículo: billete único Trenitalia tren+bus hasta «Cassino Abbazia»."
+    ],
+    "food": "Zona de bar junto al aparcamiento y trattorias en Cassino; bocadillo fuera de las zonas monásticas.",
+    "verdict": "Destino potente por fe e historia del siglo XX: con los cementerios de guerra deja huella también en los chicos."
+   }
+  },
+  "verify": [
+   {
+    "it": "Prezzi del museo e delle visite guidate per gruppi",
+    "en": "Museum and group guided tour prices",
+    "es": "Precios del museo y de las visitas guiadas para grupos"
+   },
+   {
+    "it": "Orari del bus stazione di Cassino–Abbazia",
+    "en": "Cassino station–Abbey bus timetable",
+    "es": "Horario del bus estación de Cassino–Abadía"
+   },
+   {
+    "it": "Orari del cimitero polacco e del suo museo; orari dell'Historiale",
+    "en": "Polish cemetery and museum hours; Historiale hours",
+    "es": "Horario del cementerio polaco y su museo; horario del Historiale"
+   }
+  ],
+  "sources": [
+   "https://www.abbaziamontecassino.it",
+   "https://direzioneregionalemuseilazio.cultura.gov.it/en/luoghi/monumento-nazionale-dellabbazia-di-montecassino/",
+   "https://www.trenitalia.com/it/regionale/collegamenti-regionale/scopri-l-abbazia-di-montecassino.html",
+   "https://www.italia.it/it/lazio/cassino/cimitero-militare-polacco",
+   "https://cultura.gov.it/luogo/museo-multimediale-historiale-di-cassino"
+  ]
+ },
+ "pastena": {
+  "priority": "B",
+  "visit_h": 2.5,
+  "themes": [
+   "underground",
+   "nature",
+   "hike"
+  ],
+  "kids": 3,
+  "effort": 2,
+  "cost": 8,
+  "free_u18": false,
+  "train": false,
+  "rain": true,
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "booking": true,
+  "web": [
+   "https://www.grottepastenacollepardo.it"
+  ],
+  "text": {
+   "it": {
+    "tagline": "Due grotte con fiumi sotterranei, laghetti e cascate: avventura vera",
+    "summary": "Le Grotte di Pastena, aperte ai turisti dal 1927, sono grotte di attraversamento con sale piene di stalattiti, un laghetto blu sotto una cascata e colonie di pipistrelli. Poco lontano, le Grotte di Falvaterra offrono una visita breve e percorsi speleo con muta e caschetto per i più avventurosi.",
+    "see": [
+     "Grotte di Pastena: Sala del Lago Blu con cascata di circa 10 m, Sala del Salice Piangente, Sala dei Pipistrelli (visita guidata di circa un'ora)",
+     "Museo della Civiltà Contadina e dell'Ulivo a Pastena, incluso nel biglietto delle grotte",
+     "Grotte di Falvaterra: visita turistica di circa 30 minuti nel ramo attivo e in quello fossile",
+     "Falvaterra speleo: percorsi di 2–3 ore con attrezzatura fornita, anche in acqua"
+    ],
+    "kids": "Fra i posti preferiti dai ragazzi: buio, acqua che scorre, pipistrelli e storie di briganti (nel 1868 l'ultima banda vi fu catturata). Per un gruppo sportivo dai 12–13 anni in su, il percorso speleo di Falvaterra è un'esperienza indimenticabile.",
+    "tips": [
+     "Pastena: solo visite guidate, gruppi di massimo 12 persone per guida; prenotazione fortemente consigliata (0776 546322). Biglietti: adulti €10, gruppi €8, scolaresche €7, bambini 6–12 anni €7.",
+     "Orario invernale (2 novembre–31 marzo) 10–16:25, ultima partenza alle 15; estivo (1 aprile–1 novembre) 9–19. Dopo forti piogge le grotte chiudono: dal 26 novembre 2026 sono chiuse per maltempo fino a nuove disposizioni.",
+     "Falvaterra: visita turistica €5 (€4 gruppi e scuole), partenze fisse senza prenotazione; speleo su prenotazione (€30–50). Solo contanti (da verificare).",
+     "Dentro fa fresco e c'è umidità: felpa e scarpe con suola antiscivolo."
+    ],
+    "food": "Area esterna alle grotte per il pranzo al sacco; trattorie a Pastena e Falvaterra.",
+    "verdict": "Una delle migliori esperienze «avventura» del Lazio per i ragazzi, se chiamate prima per verificare l'apertura."
+   },
+   "en": {
+    "tagline": "Two caves with underground rivers, pools and waterfalls: real adventure",
+    "summary": "The Pastena caves, open to visitors since 1927, are through-caves with halls full of stalactites, a blue pool under a waterfall and bat colonies. Nearby, the Falvaterra caves offer a short tour and wetsuit-and-helmet caving routes for the more adventurous.",
+    "see": [
+     "Pastena caves: Blue Lake hall with a waterfall of about 10 m, Weeping Willow hall, Bats' hall (guided tour of about an hour)",
+     "Museum of Peasant Life and the Olive Tree in Pastena, included in the cave ticket",
+     "Falvaterra caves: tourist visit of about 30 minutes in the active and fossil branches",
+     "Falvaterra caving: 2–3 hour routes with equipment provided, partly in water"
+    ],
+    "kids": "One of teens' favourite places: darkness, running water, bats and brigand stories (the last gang was captured here in 1868). For a sporty group aged 12–13 and up, the Falvaterra caving route is unforgettable.",
+    "tips": [
+     "Pastena: guided tours only, max 12 people per guide; booking strongly advised (0776 546322). Tickets: adults €10, groups €8, school groups €7, children 6–12 €7.",
+     "Winter hours (2 Nov–31 Mar) 10–16:25, last tour at 15:00; summer (1 Apr–1 Nov) 9–19. After heavy rain the caves close: since 26 November 2026 they are closed for bad weather until further notice.",
+     "Falvaterra: tourist visit €5 (€4 groups and schools), fixed departures without booking; caving by booking (€30–50). Cash only (to be checked).",
+     "It is cool and damp inside: bring a sweatshirt and non-slip shoes."
+    ],
+    "food": "Outdoor area at the caves for a packed lunch; trattorias in Pastena and Falvaterra.",
+    "verdict": "One of Lazio's best 'adventure' experiences for teens, as long as you phone ahead to check it is open."
+   },
+   "es": {
+    "tagline": "Dos cuevas con ríos subterráneos, lagos y cascadas: aventura de verdad",
+    "summary": "Las Grotte di Pastena, abiertas al turismo desde 1927, son cuevas de travesía con salas llenas de estalactitas, un lago azul bajo una cascada y colonias de murciélagos. Cerca, las Grotte di Falvaterra ofrecen una visita corta y recorridos de espeleología con neopreno y casco para los más aventureros.",
+    "see": [
+     "Grotte di Pastena: Sala del Lago Azul con cascada de unos 10 m, Sala del Sauce Llorón, Sala de los Murciélagos (visita guiada de una hora aprox.)",
+     "Museo de la Vida Campesina y del Olivo en Pastena, incluido en la entrada de las cuevas",
+     "Grotte di Falvaterra: visita turística de unos 30 minutos por el ramal activo y el fósil",
+     "Espeleología en Falvaterra: recorridos de 2–3 horas con equipo incluido, en parte por el agua"
+    ],
+    "kids": "De los sitios favoritos de los chicos: oscuridad, agua que corre, murciélagos e historias de bandoleros (la última banda fue capturada aquí en 1868). Para un grupo deportista de 12–13 años en adelante, la espeleología en Falvaterra es inolvidable.",
+    "tips": [
+     "Pastena: solo visitas guiadas, grupos de máximo 12 personas por guía; muy recomendable reservar (0776 546322). Entradas: adultos 10 €, grupos 8 €, escolares 7 €, niños de 6 a 12 años 7 €.",
+     "Horario de invierno (2 nov–31 mar) 10–16:25, última salida a las 15; de verano (1 abr–1 nov) 9–19. Tras lluvias fuertes cierran: desde el 26 de noviembre de 2026 están cerradas por mal tiempo hasta nuevo aviso.",
+     "Falvaterra: visita turística 5 € (4 € grupos y escuelas), salidas fijas sin reserva; espeleología con reserva (30–50 €). Solo efectivo (a verificar).",
+     "Dentro hace fresco y hay humedad: sudadera y calzado antideslizante."
+    ],
+    "food": "Zona exterior junto a las cuevas para comer de bocadillo; trattorias en Pastena y Falvaterra.",
+    "verdict": "Una de las mejores experiencias de «aventura» del Lacio para chicos, siempre que llaméis antes para confirmar que está abierta."
+   }
+  },
+  "verify": [
+   {
+    "it": "Riapertura delle Grotte di Pastena dopo la chiusura per maltempo del 26/11/2026",
+    "en": "Reopening of the Pastena caves after the bad-weather closure of 26/11/2026",
+    "es": "Reapertura de las Grotte di Pastena tras el cierre por mal tiempo del 26/11/2026"
+   },
+   {
+    "it": "Orari, prezzi e prenotazione delle Grotte di Falvaterra (visita e speleo), età minima",
+    "en": "Falvaterra caves hours, prices and booking (tour and caving), minimum age",
+    "es": "Horario, precios y reserva de las Grotte di Falvaterra (visita y espeleología), edad mínima"
+   }
+  ],
+  "sources": [
+   "https://www.grottepastenacollepardo.it/grotte-di-pastena/",
+   "https://www.grottepastenacollepardo.it/chiusura-grotte-di-pastena/",
+   "https://viaggiando-italia.it/grotte-di-falvaterra-prezzi-aperture-e-tutte-le-info-per-visitarle",
+   "https://regione.lazio.it/notizie/successo-presenze-Grotte-Pastena-Collepardo"
+  ]
+ },
+ "sabaudia": {
+  "priority": "B",
+  "visit_h": 3,
+  "themes": [
+   "nature",
+   "sea",
+   "lake",
+   "history"
+  ],
+  "kids": 2,
+  "effort": 1,
+  "cost": 0,
+  "free_u18": false,
+  "train": false,
+  "rain": false,
+  "months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "booking": false,
+  "web": [
+   "https://www.parcocirceo.it"
+  ],
+  "text": {
+   "it": {
+    "tagline": "Città razionalista tra lago, dune e la foresta del Parco del Circeo",
+    "summary": "Sabaudia fu costruita in pochi mesi negli anni Trenta, dopo la bonifica delle paludi pontine: architettura razionalista, piazze squadrate, torre civica. Intorno c'è il Parco Nazionale del Circeo: il lago di Paola, chilometri di dune selvagge sul mare e una foresta di pianura con aree picnic.",
+    "see": [
+     "Centro Visitatori e Museo del Parco: allestimento interattivo sui cinque ambienti del parco, ingresso gratuito",
+     "Lungolago di Paola e il cordone di dune sul mare",
+     "Piazza del Comune e architettura razionalista degli anni Trenta",
+     "Foresta del Circeo: sentieri e piste ciclabili, area faunistica di Cerasella con daini",
+     "Resti della villa di Domiziano sul lago (aperture straordinarie)"
+    ],
+    "kids": "Funziona all'aperto: biciclette lungo il lago o in foresta, gioco di orientamento tra le dune, ricerca di impronte e uccelli acquatici. Nel museo del parco si tocca e si ascolta. Parlate della bonifica: dove oggi c'è la città, cento anni fa c'era palude e malaria.",
+    "tips": [
+     "Museo del Parco (via Carlo Alberto 188): ingresso gratuito, aperto tutto l'anno 9–15 (da verificare).",
+     "Le dune sono protette: camminate solo sulle passerelle e sui varchi segnalati.",
+     "In luglio–agosto spiagge e parcheggi presi d'assalto; in primavera e a settembre è ideale."
+    ],
+    "food": "Aree picnic attrezzate nella foresta; bar e pizzerie in centro; d'estate chioschi sul lungomare.",
+    "verdict": "Bella giornata di natura facile; da sola è tranquilla, con San Felice e Terracina diventa una gita completa."
+   },
+   "en": {
+    "tagline": "A rationalist new town between lake, dunes and the Circeo forest",
+    "summary": "Sabaudia was built in a few months in the 1930s after the draining of the Pontine Marshes: rationalist architecture, square-cut piazzas, a civic tower. Around it lies the Circeo National Park: Lake Paola, kilometres of wild sea dunes and a lowland forest with picnic areas.",
+    "see": [
+     "Park Visitor Centre and Museum: interactive displays on the park's five habitats, free entry",
+     "Lake Paola shore and the line of dunes on the sea",
+     "Piazza del Comune and 1930s rationalist architecture",
+     "Circeo forest: trails and cycle paths, Cerasella wildlife area with fallow deer",
+     "Remains of Domitian's villa on the lake (special openings)"
+    ],
+    "kids": "Best outdoors: bikes along the lake or in the forest, an orienteering game in the dunes, looking for tracks and water birds. The park museum is hands-on. Talk about the land reclamation: where the town is now, a century ago there was marsh and malaria.",
+    "tips": [
+     "Park museum (via Carlo Alberto 188): free entry, open all year 9–15 (to be checked).",
+     "The dunes are protected: walk only on boardwalks and marked paths.",
+     "In July–August beaches and car parks are packed; spring and September are ideal."
+    ],
+    "food": "Equipped picnic areas in the forest; cafés and pizzerias in town; summer kiosks on the seafront.",
+    "verdict": "A nice easy nature day; quiet on its own, a full trip with San Felice and Terracina."
+   },
+   "es": {
+    "tagline": "Ciudad racionalista entre lago, dunas y el bosque del Parque del Circeo",
+    "summary": "Sabaudia se construyó en pocos meses en los años treinta, tras la desecación de las marismas pontinas: arquitectura racionalista, plazas cuadradas, torre cívica. Alrededor está el Parque Nacional del Circeo: el lago de Paola, kilómetros de dunas salvajes junto al mar y un bosque de llanura con zonas de picnic.",
+    "see": [
+     "Centro de Visitantes y Museo del Parque: montaje interactivo sobre los cinco ambientes del parque, entrada gratuita",
+     "Orilla del lago de Paola y el cordón de dunas junto al mar",
+     "Piazza del Comune y arquitectura racionalista de los años treinta",
+     "Bosque del Circeo: senderos y carriles bici, zona de fauna de Cerasella con gamos",
+     "Restos de la villa de Domiciano junto al lago (aperturas especiales)"
+    ],
+    "kids": "Funciona al aire libre: bicis junto al lago o por el bosque, juego de orientación entre las dunas, búsqueda de huellas y aves acuáticas. En el museo del parque se toca y se escucha. Hablad de la desecación: donde hoy está la ciudad, hace cien años había pantano y malaria.",
+    "tips": [
+     "Museo del Parque (via Carlo Alberto 188): entrada gratuita, abierto todo el año 9–15 (a verificar).",
+     "Las dunas están protegidas: caminad solo por pasarelas y accesos señalizados.",
+     "En julio–agosto playas y aparcamientos se llenan; primavera y septiembre son ideales."
+    ],
+    "food": "Zonas de picnic equipadas en el bosque; bares y pizzerías en el centro; en verano, chiringuitos en el paseo marítimo.",
+    "verdict": "Buen día de naturaleza fácil; sola es tranquila, con San Felice y Terracina se convierte en una excursión completa."
+   }
+  },
+  "verify": [
+   {
+    "it": "Orari del Centro Visitatori e Museo del Parco",
+    "en": "Park Visitor Centre and Museum hours",
+    "es": "Horario del Centro de Visitantes y Museo del Parque"
+   },
+   {
+    "it": "Noleggio biciclette per gruppi a Sabaudia",
+    "en": "Group bike hire in Sabaudia",
+    "es": "Alquiler de bicis para grupos en Sabaudia"
+   },
+   {
+    "it": "Date di apertura della villa di Domiziano",
+    "en": "Opening dates of Domitian's villa",
+    "es": "Fechas de apertura de la villa de Domiciano"
+   }
+  ],
+  "sources": [
+   "https://www.parcocirceo.it/centri-visita.php",
+   "https://www.parcocirceo.it/centri-visita-dettaglio.php?id=485",
+   "https://www.parcocirceo.it/centri-visita-dettaglio.php?id=486"
+  ]
+ },
+ "san-felice-circeo": {
+  "priority": "B",
+  "visit_h": 2.5,
+  "themes": [
+   "village",
+   "sea",
+   "panorama",
+   "hike",
+   "nature"
+  ],
+  "kids": 2,
+  "effort": 2,
+  "cost": 0,
+  "free_u18": false,
+  "train": false,
+  "rain": false,
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "booking": false,
+  "web": [],
+  "text": {
+   "it": {
+    "tagline": "Il borgo sul promontorio della maga Circe, tra mura antiche e sentieri sul mare",
+    "summary": "Il centro storico di San Felice sta sul fianco del Monte Circeo, il promontorio che la tradizione identifica con l'isola della maga Circe dell'Odissea. Mura poligonali, la Torre dei Templari, belvedere sul mare e i sentieri del Parco Nazionale del Circeo.",
+    "see": [
+     "Borgo antico: Torre dei Templari, Palazzo Baronale, mura in opera poligonale",
+     "Belvedere sul golfo e sulle isole pontine",
+     "Sentieri del promontorio: dal facile anello intorno al paese al duro Picco di Circe",
+     "Porto e lungomare",
+     "Grotta Guattari, dove fu trovato un cranio di Neanderthal (visitabile solo in aperture straordinarie)"
+    ],
+    "kids": "Leggete prima il canto di Circe dell'Odissea: poi «cercate» la maga sul promontorio. Per i più allenati (15+ anni) la salita al Picco di Circe è un trekking vero con vista enorme; per tutti va bene un anello breve con vista sul mare.",
+    "tips": [
+     "Picco di Circe: percorso impegnativo (dislivello di circa 600 m, 4–5 ore a/r, tratti rocciosi): scarponi, acqua, mai d'estate nelle ore calde.",
+     "Il borgo alto è piccolo e in salita: parcheggio limitato, d'estate a pagamento.",
+     "Grotta Guattari: aperture solo occasionali, da verificare con la Soprintendenza."
+    ],
+    "food": "Pesce al porto e trattorie nel borgo; panini da portare sui sentieri.",
+    "verdict": "Bel borgo e ottimi sentieri; per un gruppo dà il meglio dentro la giornata Sabaudia–Terracina."
+   },
+   "en": {
+    "tagline": "The village on the sorceress Circe's headland, with old walls and sea trails",
+    "summary": "San Felice's old centre sits on the side of Monte Circeo, the headland tradition identifies with the island of the sorceress Circe in the Odyssey. Polygonal walls, the Templars' Tower, sea viewpoints and the trails of the Circeo National Park.",
+    "see": [
+     "Old village: Torre dei Templari, Palazzo Baronale, polygonal walls",
+     "Viewpoint over the gulf and the Pontine islands",
+     "Headland trails: from the easy loop around the village to the tough Picco di Circe",
+     "Harbour and seafront",
+     "Grotta Guattari, where a Neanderthal skull was found (open only on special occasions)"
+    ],
+    "kids": "Read the Circe episode of the Odyssey first, then 'look for' the sorceress on the headland. For fit teens (15+) the climb to Picco di Circe is a real trek with a huge view; for everyone, a short loop with sea views works.",
+    "tips": [
+     "Picco di Circe: demanding route (about 600 m of ascent, 4–5 h return, rocky sections): boots, water, never in the summer heat.",
+     "The upper village is small and steep: limited parking, paid in summer.",
+     "Grotta Guattari: only occasional openings, to be checked with the Soprintendenza."
+    ],
+    "food": "Fish at the harbour and trattorias in the village; take sandwiches on the trails.",
+    "verdict": "Nice village and great trails; with a group it works best within the Sabaudia–Terracina day."
+   },
+   "es": {
+    "tagline": "El pueblo en el promontorio de la maga Circe, con murallas antiguas y senderos",
+    "summary": "El casco antiguo de San Felice está en la ladera del Monte Circeo, el promontorio que la tradición identifica con la isla de la maga Circe de la Odisea. Murallas poligonales, la Torre de los Templarios, miradores sobre el mar y los senderos del Parque Nacional del Circeo.",
+    "see": [
+     "Pueblo antiguo: Torre dei Templari, Palazzo Baronale, murallas poligonales",
+     "Mirador sobre el golfo y las islas pontinas",
+     "Senderos del promontorio: desde el bucle fácil alrededor del pueblo hasta el duro Picco di Circe",
+     "Puerto y paseo marítimo",
+     "Grotta Guattari, donde se halló un cráneo de neandertal (solo en aperturas especiales)"
+    ],
+    "kids": "Leed antes el canto de Circe de la Odisea y luego «buscad» a la maga en el promontorio. Para los más en forma (15+) la subida al Picco di Circe es un trekking de verdad con vistas enormes; para todos vale un bucle corto con vistas al mar.",
+    "tips": [
+     "Picco di Circe: ruta exigente (unos 600 m de desnivel, 4–5 h ida y vuelta, tramos rocosos): botas, agua, nunca con el calor del verano.",
+     "El pueblo alto es pequeño y en cuesta: aparcamiento escaso, de pago en verano.",
+     "Grotta Guattari: aperturas solo ocasionales, a verificar con la Soprintendenza."
+    ],
+    "food": "Pescado en el puerto y trattorias en el pueblo; bocadillos para los senderos.",
+    "verdict": "Bonito pueblo y muy buenos senderos; con grupo luce más dentro del día Sabaudia–Terracina."
+   }
+  },
+  "verify": [
+   {
+    "it": "Stato dei sentieri del promontorio e eventuali chiusure del Parco",
+    "en": "Headland trail conditions and any park closures",
+    "es": "Estado de los senderos del promontorio y posibles cierres del parque"
+   },
+   {
+    "it": "Aperture della Grotta Guattari",
+    "en": "Grotta Guattari openings",
+    "es": "Aperturas de la Grotta Guattari"
+   }
+  ],
+  "sources": [
+   "https://cultura.gov.it/evento/finalmente-grotta-guattari",
+   "https://www.ilturista.info/news/suggestivi-sentieri-promontorio-circeo/"
+  ]
+ },
+ "terracina": {
+  "priority": "B",
+  "visit_h": 3,
+  "themes": [
+   "roman",
+   "history",
+   "sea",
+   "panorama",
+   "medieval"
+  ],
+  "kids": 2,
+  "effort": 2,
+  "cost": 7,
+  "free_u18": false,
+  "train": false,
+  "rain": false,
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "booking": false,
+  "web": [],
+  "text": {
+   "it": {
+    "tagline": "Un tempio romano a picco sul mare e la Via Appia tagliata nella roccia",
+    "summary": "Terracina unisce un centro alto medievale costruito sul foro romano, con il basolato della Via Appia ancora in piazza, e il grande santuario di Monte Sant'Angelo (detto Tempio di Giove Anxur), terrazza ad arcate con vista dal Circeo a Gaeta.",
+    "see": [
+     "Tempio di Giove Anxur: santuario romano su arcate monumentali, con panorama sul golfo",
+     "Foro Emiliano con il basolato originale della Via Appia e il Duomo di San Cesareo",
+     "Pisco Montano: la rupe tagliata dai Romani per far passare l'Appia, con le tacche numerate dell'altezza",
+     "Centro storico alto e scorci sulle mura",
+     "Lungomare e porto"
+    ],
+    "kids": "Al Pisco Montano fate leggere i numeri romani incisi sulla parete (segnano quanto fu tagliata la roccia, fino a 120 piedi): convertite in metri. Al tempio, foto panoramica e domanda: perché costruire qui un santuario? Camminare sulle pietre dell'Appia in piazza piace sempre.",
+    "tips": [
+     "Tempio: biglietto indicativo €7 intero e €5 ridotto (da verificare); ci si arriva in auto o con un sentiero in salita dal centro alto.",
+     "Il tempio è esposto: in estate andateci presto o nel tardo pomeriggio.",
+     "Parcheggiate vicino al centro alto e muovetevi a piedi."
+    ],
+    "food": "Pesce e trattorie in centro e al porto; panchine sul lungomare per il pranzo al sacco.",
+    "verdict": "Molto buona per la storia romana «dal vivo»; dà il meglio abbinata a Sabaudia e San Felice."
+   },
+   "en": {
+    "tagline": "A Roman temple high above the sea and the Via Appia cut through the rock",
+    "summary": "Terracina combines a medieval upper town built on the Roman forum, with the Via Appia paving still in the square, and the great sanctuary of Monte Sant'Angelo (called the Temple of Jupiter Anxur), an arcaded terrace with views from Circeo to Gaeta.",
+    "see": [
+     "Temple of Jupiter Anxur: Roman sanctuary on monumental arches, with views over the gulf",
+     "Foro Emiliano with original Via Appia paving and the Cathedral of San Cesareo",
+     "Pisco Montano: the cliff the Romans cut to let the Appian Way through, with numbered height notches",
+     "Upper old town and views of the walls",
+     "Seafront and harbour"
+    ],
+    "kids": "At Pisco Montano have them read the Roman numerals carved on the cliff (they mark how deep the rock was cut, up to 120 feet) and convert to metres. At the temple: panoramic photo and the question 'why build a sanctuary here?'. Walking on the Appian Way stones in the square always works.",
+    "tips": [
+     "Temple: ticket roughly €7 full, €5 reduced (to be checked); reach it by car or by an uphill path from the upper town.",
+     "The temple is exposed: in summer go early or late afternoon.",
+     "Park near the upper town and get around on foot."
+    ],
+    "food": "Fish and trattorias in the centre and at the harbour; seafront benches for a packed lunch.",
+    "verdict": "Very good for 'live' Roman history; best combined with Sabaudia and San Felice."
+   },
+   "es": {
+    "tagline": "Un templo romano sobre el mar y la Vía Apia cortada en la roca",
+    "summary": "Terracina une un centro alto medieval construido sobre el foro romano, con el empedrado de la Vía Apia todavía en la plaza, y el gran santuario de Monte Sant'Angelo (llamado Templo de Júpiter Anxur), una terraza de arcos con vistas del Circeo a Gaeta.",
+    "see": [
+     "Templo de Júpiter Anxur: santuario romano sobre arcadas monumentales, con vistas al golfo",
+     "Foro Emiliano con el empedrado original de la Vía Apia y la catedral de San Cesareo",
+     "Pisco Montano: la roca que cortaron los romanos para pasar la Apia, con marcas numeradas de altura",
+     "Centro histórico alto y vistas de las murallas",
+     "Paseo marítimo y puerto"
+    ],
+    "kids": "En el Pisco Montano, que lean los números romanos grabados en la pared (marcan cuánto se cortó la roca, hasta 120 pies) y los pasen a metros. En el templo: foto panorámica y la pregunta «¿por qué un santuario aquí?». Caminar sobre las piedras de la Apia en la plaza siempre gusta.",
+    "tips": [
+     "Templo: entrada orientativa 7 € general y 5 € reducida (a verificar); se llega en coche o por un sendero en subida desde el centro alto.",
+     "El templo está muy expuesto: en verano id temprano o a última hora de la tarde.",
+     "Aparcad cerca del centro alto y moveos a pie."
+    ],
+    "food": "Pescado y trattorias en el centro y el puerto; bancos en el paseo marítimo para comer de bocadillo.",
+    "verdict": "Muy buena para ver historia romana «en directo»; mejor combinada con Sabaudia y San Felice."
+   }
+  },
+  "verify": [
+   {
+    "it": "Orari e prezzi del Tempio di Giove Anxur, tariffe gruppi",
+    "en": "Temple of Jupiter Anxur hours and prices, group rates",
+    "es": "Horario y precios del Templo de Júpiter Anxur, tarifas de grupo"
+   },
+   {
+    "it": "Accesso dei pulmini alla strada del tempio",
+    "en": "Minibus access on the temple road",
+    "es": "Acceso de minibuses a la carretera del templo"
+   }
+  ],
+  "sources": [
+   "https://www.italia.it/it/lazio/santuario-di-monte-sant-angelo-tempio-di-giove-anxur",
+   "https://museionline.info/lazio-musei-monumenti/tempio-di-giove-anxur"
+  ]
+ },
+ "fondi": {
+  "priority": "C",
+  "visit_h": 2,
+  "themes": [
+   "castle",
+   "medieval",
+   "history",
+   "roman"
+  ],
+  "kids": 1,
+  "effort": 1,
+  "cost": 2,
+  "free_u18": false,
+  "train": true,
+  "rain": true,
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "booking": false,
+  "web": [],
+  "text": {
+   "it": {
+    "tagline": "Un castello dei Caetani, la Via Appia in centro e l'antico quartiere ebraico",
+    "summary": "Fondi conserva la pianta a scacchiera della città romana, attraversata dalla Via Appia. Il Castello Caetani (XIV secolo) ospita il museo civico archeologico; nel centro c'è la Giudea, il quartiere della comunità ebraica medievale, con un piccolo museo nell'antica sinagoga.",
+    "see": [
+     "Castello Caetani: mastio, torre cilindrica e terrazza panoramica; dentro il Museo civico archeologico",
+     "La Giudea: vicoli del quartiere ebraico e il Museo del Medioevo Ebraico nella ex sinagoga",
+     "Centro a scacchiera romano lungo la Via Appia",
+     "Chiese medievali di San Pietro e Santa Maria Assunta"
+    ],
+    "kids": "Due storie da raccontare: nel 1378 nel castello fu eletto un antipapa (inizio dello Scisma d'Occidente) e Fondi fu chiamata «città di Satana»; nel 1534 il pirata Barbarossa assaltò la città per rapire Giulia Gonzaga, che fuggì di notte. Poi cercate sulla mappa le strade dritte della città romana.",
+    "tips": [
+     "Museo nel castello: biglietto €1,50; chiuso il mercoledì; orari divisi tra mattina e tardo pomeriggio (da verificare).",
+     "Stazione Fondi-Sperlonga sulla linea Roma–Napoli: si arriva anche in treno regionale e si va a piedi in centro (da verificare).",
+     "Orari del Museo del Medioevo Ebraico da verificare con il Comune."
+    ],
+    "food": "Trattorie in centro; zona di agrumi, ortaggi e mozzarella di bufala della piana.",
+    "verdict": "Interessante per chi ama la storia, ma è una sosta: abbinatela a Sperlonga o Terracina."
+   },
+   "en": {
+    "tagline": "A Caetani castle, the Via Appia downtown and an old Jewish quarter",
+    "summary": "Fondi keeps the grid plan of the Roman town, crossed by the Via Appia. The 14th-century Castello Caetani houses the civic archaeological museum; in the centre lies the Giudea, the quarter of the medieval Jewish community, with a small museum in the former synagogue.",
+    "see": [
+     "Castello Caetani: keep, round tower and panoramic terrace; inside, the Civic Archaeological Museum",
+     "The Giudea: alleys of the Jewish quarter and the Museum of the Jewish Middle Ages in the former synagogue",
+     "Roman grid-plan centre along the Via Appia",
+     "Medieval churches of San Pietro and Santa Maria Assunta"
+    ],
+    "kids": "Two stories to tell: in 1378 an antipope was elected in the castle (start of the Western Schism) and Fondi was called 'the city of Satan'; in 1534 the pirate Barbarossa raided the town to kidnap Giulia Gonzaga, who escaped at night. Then find the straight Roman streets on the map.",
+    "tips": [
+     "Castle museum: €1.50 ticket; closed on Wednesdays; hours split between morning and late afternoon (to be checked).",
+     "Fondi-Sperlonga station on the Rome–Naples line: you can come by regional train and walk to the centre (to be checked).",
+     "Museum of the Jewish Middle Ages hours to be checked with the town hall."
+    ],
+    "food": "Trattorias in the centre; the plain is known for citrus, vegetables and buffalo mozzarella.",
+    "verdict": "Interesting for history lovers, but it is a stop: pair it with Sperlonga or Terracina."
+   },
+   "es": {
+    "tagline": "Un castillo de los Caetani, la Vía Apia en el centro y el antiguo barrio judío",
+    "summary": "Fondi conserva la planta en cuadrícula de la ciudad romana, atravesada por la Vía Apia. El Castillo Caetani (siglo XIV) alberga el museo cívico arqueológico; en el centro está la Giudea, el barrio de la comunidad judía medieval, con un pequeño museo en la antigua sinagoga.",
+    "see": [
+     "Castillo Caetani: torre del homenaje, torre cilíndrica y terraza con vistas; dentro, el Museo cívico arqueológico",
+     "La Giudea: callejones del barrio judío y el Museo del Medievo Judío en la antigua sinagoga",
+     "Centro en cuadrícula romana a lo largo de la Vía Apia",
+     "Iglesias medievales de San Pietro y Santa Maria Assunta"
+    ],
+    "kids": "Dos historias para contar: en 1378 se eligió en el castillo a un antipapa (inicio del Cisma de Occidente) y a Fondi la llamaron «ciudad de Satanás»; en 1534 el pirata Barbarroja asaltó la ciudad para raptar a Giulia Gonzaga, que huyó de noche. Luego buscad en el mapa las calles rectas de la ciudad romana.",
+    "tips": [
+     "Museo del castillo: entrada 1,50 €; cerrado los miércoles; horario partido entre mañana y última hora de la tarde (a verificar).",
+     "Estación Fondi-Sperlonga en la línea Roma–Nápoles: se puede llegar en tren regional e ir a pie al centro (a verificar).",
+     "Horario del Museo del Medievo Judío a verificar con el Ayuntamiento."
+    ],
+    "food": "Trattorias en el centro; la llanura es conocida por cítricos, hortalizas y mozzarella de búfala.",
+    "verdict": "Interesante para amantes de la historia, pero es una parada: combinadla con Sperlonga o Terracina."
+   }
+  },
+  "verify": [
+   {
+    "it": "Orari del Museo civico nel Castello Caetani",
+    "en": "Civic Museum hours in Castello Caetani",
+    "es": "Horario del Museo cívico en el Castillo Caetani"
+   },
+   {
+    "it": "Orari e biglietto del Museo del Medioevo Ebraico",
+    "en": "Museum of the Jewish Middle Ages hours and ticket",
+    "es": "Horario y entrada del Museo del Medievo Judío"
+   }
+  ],
+  "sources": [
+   "https://cultura.gov.it/luogo/museo-civico-archeologico-di-fondi",
+   "https://www.italia.it/en/lazio/fondi/caetani-castle",
+   "https://www.italia.it/it/lazio/fondi/la-giudea",
+   "https://www.italia.it/it/lazio/fondi/museo-del-medioevo-ebraico"
+  ]
+ },
+ "sperlonga": {
+  "priority": "A",
+  "visit_h": 3.5,
+  "themes": [
+   "sea",
+   "village",
+   "roman",
+   "panorama"
+  ],
+  "kids": 2,
+  "effort": 2,
+  "cost": 0,
+  "free_u18": true,
+  "train": false,
+  "rain": false,
+  "months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "booking": true,
+  "web": [
+   "https://cultura.gov.it/luogo/museo-archeologico-nazionale-di-sperlonga-e-area-archeologica"
+  ],
+  "text": {
+   "it": {
+    "tagline": "Il borgo bianco sul mare e le statue dell'Odissea nella villa di Tiberio",
+    "summary": "Sperlonga è un borgo di case bianche, vicoli e scalette su uno sperone di roccia tra due spiagge. Sotto il paese c'è la villa dell'imperatore Tiberio con la sua grotta-triclinio, dove nel 1957 furono trovati i gruppi scultorei di Polifemo e di Scilla, oggi nel Museo archeologico nazionale.",
+    "see": [
+     "Museo archeologico nazionale: il gruppo dell'accecamento di Polifemo e la nave di Ulisse assalita da Scilla",
+     "Area archeologica della villa di Tiberio e la grotta (la grotta è temporaneamente chiusa per lavori)",
+     "Borgo bianco: vicoli, archi, belvedere e Torre Truglia",
+     "Spiagge di Ponente e di Levante ai due lati del paese"
+    ],
+    "kids": "Se hanno letto l'Odissea a scuola, il museo è un colpo: Polifemo gigante, Ulisse, Scilla. Fate rileggere l'episodio prima e poi trovate i personaggi nelle statue. Nel borgo, caccia fotografica tra vicoli e scalette; nei mesi caldi, pausa in spiaggia.",
+    "tips": [
+     "Museo e area archeologica statali: gratis sotto i 18 anni (intero €5); chiuso il lunedì. Ultimo ingresso all'area anticipato in inverno (alle 15 a novembre–dicembre).",
+     "Gruppi fino a 30 persone più la guida: prenotazione via email (drm-laz.sperlonga@cultura.gov.it).",
+     "Parcheggi limitati e a pagamento; in agosto il paese è invivibile, da aprile a giugno e a settembre–ottobre è perfetto.",
+     "Dal borgo al museo si scende verso la spiaggia: tante scale."
+    ],
+    "food": "Pizzerie e trattorie nel borgo e sulla spiaggia; pranzo al sacco sulla spiaggia fuori stagione.",
+    "verdict": "Tra i borghi di mare più belli d'Italia, ma è lontana: per una giornata piena abbinatela a Gaeta."
+   },
+   "en": {
+    "tagline": "The white seaside village and the Odyssey statues of Tiberius's villa",
+    "summary": "Sperlonga is a village of white houses, alleys and stairways on a rocky spur between two beaches. Below it lies Emperor Tiberius's villa with its dining cave, where in 1957 the sculpture groups of Polyphemus and Scylla were found, now in the National Archaeological Museum.",
+    "see": [
+     "National Archaeological Museum: the blinding of Polyphemus and Ulysses' ship attacked by Scylla",
+     "Archaeological area of Tiberius's villa and its cave (the cave is temporarily closed for works)",
+     "White village: alleys, arches, viewpoints and Torre Truglia",
+     "Ponente and Levante beaches on either side of the village"
+    ],
+    "kids": "If they have read the Odyssey at school, the museum is a hit: giant Polyphemus, Ulysses, Scylla. Reread the episode beforehand, then find the characters in the statues. In the village, a photo hunt through alleys and stairways; in warm months, a beach break.",
+    "tips": [
+     "State museum and archaeological area: free under 18 (full €5); closed on Mondays. Earlier last entry to the area in winter (15:00 in November–December).",
+     "Groups up to 30 plus a guide: book by email (drm-laz.sperlonga@cultura.gov.it).",
+     "Limited, paid parking; in August the village is unbearable, April–June and September–October are perfect.",
+     "From the village down to the museum near the beach: lots of steps."
+    ],
+    "food": "Pizzerias and trattorias in the village and on the beach; packed lunch on the beach off-season.",
+    "verdict": "One of Italy's loveliest seaside villages, but far: for a full day pair it with Gaeta."
+   },
+   "es": {
+    "tagline": "El pueblo blanco junto al mar y las estatuas de la Odisea en la villa de Tiberio",
+    "summary": "Sperlonga es un pueblo de casas blancas, callejones y escaleras sobre un espolón de roca entre dos playas. Debajo está la villa del emperador Tiberio con su cueva-comedor, donde en 1957 se hallaron los grupos escultóricos de Polifemo y de Escila, hoy en el Museo Arqueológico Nacional.",
+    "see": [
+     "Museo Arqueológico Nacional: el cegamiento de Polifemo y la nave de Ulises atacada por Escila",
+     "Zona arqueológica de la villa de Tiberio y la cueva (la cueva está cerrada temporalmente por obras)",
+     "Pueblo blanco: callejones, arcos, miradores y la Torre Truglia",
+     "Playas de Ponente y de Levante a ambos lados del pueblo"
+    ],
+    "kids": "Si han leído la Odisea en clase, el museo es un éxito: Polifemo gigante, Ulises, Escila. Releed el episodio antes y luego buscad a los personajes en las estatuas. En el pueblo, búsqueda fotográfica por callejones y escaleras; en los meses de calor, rato de playa.",
+    "tips": [
+     "Museo y zona arqueológica estatales: gratis para menores de 18 (general 5 €); cerrado los lunes. En invierno la última entrada a la zona es antes (a las 15 en noviembre–diciembre).",
+     "Grupos de hasta 30 personas más el guía: reserva por email (drm-laz.sperlonga@cultura.gov.it).",
+     "Aparcamiento escaso y de pago; en agosto es imposible, de abril a junio y en septiembre–octubre es perfecto.",
+     "Del pueblo al museo se baja hacia la playa: muchas escaleras."
+    ],
+    "food": "Pizzerías y trattorias en el pueblo y en la playa; fuera de temporada, bocadillo en la playa.",
+    "verdict": "De los pueblos de mar más bonitos de Italia, pero lejos: para un día completo, combinadlo con Gaeta."
+   }
+  },
+  "verify": [
+   {
+    "it": "Riapertura della Grotta di Tiberio (chiusa per manutenzione straordinaria)",
+    "en": "Reopening of Tiberius's cave (closed for extraordinary maintenance)",
+    "es": "Reapertura de la cueva de Tiberio (cerrada por mantenimiento extraordinario)"
+   },
+   {
+    "it": "Prezzo attuale del biglietto e orari invernali dell'area archeologica",
+    "en": "Current ticket price and winter hours of the archaeological area",
+    "es": "Precio actual de la entrada y horario de invierno de la zona arqueológica"
+   }
+  ],
+  "sources": [
+   "https://cultura.gov.it/luogo/museo-archeologico-nazionale-di-sperlonga-e-area-archeologica"
+  ]
+ },
+ "gaeta": {
+  "priority": "B",
+  "visit_h": 4.5,
+  "themes": [
+   "sea",
+   "faith",
+   "medieval",
+   "panorama",
+   "nature"
+  ],
+  "kids": 3,
+  "effort": 2,
+  "cost": 1,
+  "free_u18": false,
+  "train": false,
+  "rain": false,
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11,
+   12
+  ],
+  "booking": false,
+  "web": [],
+  "text": {
+   "it": {
+    "tagline": "La Montagna Spaccata, una grotta sul mare e un borgo medievale sul porto",
+    "summary": "Gaeta è una città di mare con un quartiere medievale (Sant'Erasmo) stretto attorno al porto e al castello. Il luogo più sorprendente è la Montagna Spaccata: un santuario costruito sopra una spaccatura nella roccia che, secondo la tradizione, si aprì alla morte di Cristo, con una scalinata che scende fino alla Grotta del Turco sul mare.",
+    "see": [
+     "Santuario della Montagna Spaccata: la fenditura nella roccia, la cappella del Crocifisso e la «mano del Turco»",
+     "Grotta del Turco: grotta marina raggiungibile con circa 275 gradini, riaperta nell'agosto 2025",
+     "Quartiere medievale di Sant'Erasmo, il Duomo con il campanile e il castello (dall'esterno)",
+     "Parco di Monte Orlando: sentieri, vecchie batterie e il Mausoleo di Munazio Planco",
+     "Lungomare e spiaggia di Serapo"
+    ],
+    "kids": "La spaccatura nella montagna, con la leggenda dell'impronta del «Turco incredulo», è un gran momento; poi giù per i gradini fino alla grotta sul mare. Sul Monte Orlando, breve trekking con caccia alle batterie militari e vista sul golfo.",
+    "tips": [
+     "Montagna Spaccata: ingresso libero al santuario, piccola offerta per la Grotta del Turco; orari indicativi martedì–domenica 9–12 e 14:30–17:30 (da verificare, tel. 0771 462068).",
+     "I gradini della grotta sono tanti e ripidi: non adatti a chi ha difficoltà motorie.",
+     "Santuario: silenzio e abbigliamento adeguato. A dicembre luminarie natalizie in città."
+    ],
+    "food": "Assaggiate la tiella (torta salata ripiena, anche di verdure) e le olive di Gaeta; pranzo al sacco sul Monte Orlando.",
+    "verdict": "Più città che borgo e lontana per un giorno, ma la Montagna Spaccata è unica: combinatela con Sperlonga."
+   },
+   "en": {
+    "tagline": "The Split Mountain, a sea cave and a medieval quarter on the harbour",
+    "summary": "Gaeta is a seaside town with a medieval quarter (Sant'Erasmo) huddled around the harbour and the castle. Its most surprising place is the Montagna Spaccata: a sanctuary built over a cleft in the rock that, tradition says, opened at Christ's death, with a stairway down to the Grotta del Turco on the sea.",
+    "see": [
+     "Montagna Spaccata sanctuary: the rock cleft, the Crucifix chapel and the 'Turk's hand'",
+     "Grotta del Turco: sea cave reached by about 275 steps, reopened in August 2025",
+     "Medieval Sant'Erasmo quarter, the cathedral bell tower and the castle (outside only)",
+     "Monte Orlando park: trails, old gun batteries and the Mausoleum of Munatius Plancus",
+     "Seafront and Serapo beach"
+    ],
+    "kids": "The crack in the mountain, with the legend of the 'unbelieving Turk's' handprint, is a big moment; then down the steps to the sea cave. On Monte Orlando, a short hike hunting for military batteries with views of the gulf.",
+    "tips": [
+     "Montagna Spaccata: free entry to the sanctuary, small donation for the Grotta del Turco; hours roughly Tuesday–Sunday 9–12 and 14:30–17:30 (to be checked, tel. 0771 462068).",
+     "The cave steps are many and steep: not suitable for people with reduced mobility.",
+     "Sanctuary: silence and appropriate clothing. In December the town has Christmas lights."
+    ],
+    "food": "Try tiella (a stuffed savoury pie, also with vegetables) and Gaeta olives; picnic on Monte Orlando.",
+    "verdict": "More town than village and far for a day, but the Split Mountain is unique: pair it with Sperlonga."
+   },
+   "es": {
+    "tagline": "La Montaña Partida, una cueva sobre el mar y un barrio medieval junto al puerto",
+    "summary": "Gaeta es una ciudad marinera con un barrio medieval (Sant'Erasmo) apiñado alrededor del puerto y del castillo. Su lugar más sorprendente es la Montagna Spaccata: un santuario construido sobre una grieta en la roca que, según la tradición, se abrió a la muerte de Cristo, con una escalinata que baja hasta la Grotta del Turco junto al mar.",
+    "see": [
+     "Santuario de la Montagna Spaccata: la grieta en la roca, la capilla del Crucifijo y la «mano del Turco»",
+     "Grotta del Turco: cueva marina a la que se baja por unos 275 escalones, reabierta en agosto de 2025",
+     "Barrio medieval de Sant'Erasmo, el campanario de la catedral y el castillo (por fuera)",
+     "Parque de Monte Orlando: senderos, antiguas baterías y el Mausoleo de Munacio Planco",
+     "Paseo marítimo y playa de Serapo"
+    ],
+    "kids": "La grieta en la montaña, con la leyenda de la huella del «turco incrédulo», es un gran momento; luego, escaleras abajo hasta la cueva sobre el mar. En el Monte Orlando, ruta corta buscando las baterías militares con vistas al golfo.",
+    "tips": [
+     "Montagna Spaccata: entrada libre al santuario, pequeño donativo para la Grotta del Turco; horario orientativo de martes a domingo 9–12 y 14:30–17:30 (a verificar, tel. 0771 462068).",
+     "Los escalones de la cueva son muchos y empinados: no aptos para personas con movilidad reducida.",
+     "Santuario: silencio y ropa adecuada. En diciembre, luces navideñas en la ciudad."
+    ],
+    "food": "Probad la tiella (empanada rellena, también de verduras) y las aceitunas de Gaeta; picnic en el Monte Orlando.",
+    "verdict": "Más ciudad que pueblo y lejos para un día, pero la Montaña Partida es única: combinadla con Sperlonga."
+   }
+  },
+  "verify": [
+   {
+    "it": "Orari del santuario e della Grotta del Turco (giorno di chiusura)",
+    "en": "Sanctuary and Grotta del Turco hours (closing day)",
+    "es": "Horario del santuario y de la Grotta del Turco (día de cierre)"
+   },
+   {
+    "it": "Parcheggio per pulmini alla Montagna Spaccata",
+    "en": "Minibus parking at the Montagna Spaccata",
+    "es": "Aparcamiento para minibuses en la Montagna Spaccata"
+   }
+  ],
+  "sources": [
+   "https://siviaggia.it/notizie/riapertura-grotta-del-turco-montagna-spaccata-gaeta/550496/",
+   "https://www.italia.it/en/lazio/gaeta/the-montagna-spaccata-and-the-grotta-del-turco"
+  ]
+ },
+ "rieti": {
+  "priority": "B",
+  "visit_h": 3,
+  "themes": [
+   "medieval",
+   "underground",
+   "faith",
+   "roman",
+   "history"
+  ],
+  "kids": 2,
+  "effort": 1,
+  "cost": null,
+  "free_u18": false,
+  "train": true,
+  "rain": true,
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11,
+   12
+  ],
+  "booking": true,
+  "web": [],
+  "text": {
+   "it": {
+    "tagline": "Il «centro d'Italia», una via romana sotterranea e la valle di San Francesco",
+    "summary": "Capoluogo della Sabina, Rieti ha un centro medievale raccolto, un palazzo papale duecentesco e, sotto le case di via Roma, i resti del viadotto romano della Via Salaria (Rieti Sotterranea). È anche la porta della Valle Santa, con i santuari francescani di Greccio, Fonte Colombo, La Foresta e Poggio Bustone.",
+    "see": [
+     "Rieti Sotterranea: il viadotto romano della Salaria e le cantine medievali sotto i palazzi (visita guidata)",
+     "Cattedrale e Palazzo Papale con la loggia e l'Arco del Vescovo",
+     "Piazza San Rufo con il monumento al «centro d'Italia»",
+     "Museo civico e Teatro Flavio Vespasiano",
+     "Santuari di Fonte Colombo e La Foresta, a pochi chilometri"
+    ],
+    "kids": "Rieti Sotterranea è la carta vincente: camminare sotto la città sulla vecchia strada romana. In piazza San Rufo foto «al centro esatto d'Italia» e mini-sfida di geografia; chi ha più senso dell'orientamento guida il gruppo al Palazzo Papale.",
+    "tips": [
+     "Rieti Sotterranea: visite guidate su prenotazione, in genere nel fine settimana (orari e prezzo da verificare); posti limitati per turno.",
+     "Senza auto: autobus regionali Cotral da Roma (orari da verificare).",
+     "Parcheggiate fuori dalle mura: il centro è compatto e si gira a piedi."
+    ],
+    "food": "Trattorie con cucina sabina e reatina (pasta fatta a mano, legumi, carni); bar e forni in centro.",
+    "verdict": "Città piacevole più che spettacolare: con il sotterraneo e un santuario della Valle Santa diventa una buona giornata."
+   },
+   "en": {
+    "tagline": "The 'centre of Italy', an underground Roman road and St Francis's valley",
+    "summary": "Capital of the Sabina, Rieti has a compact medieval centre, a 13th-century papal palace and, under the houses of via Roma, the remains of the Roman viaduct of the Via Salaria (Rieti Sotterranea). It is also the gateway to the Valle Santa, with the Franciscan sanctuaries of Greccio, Fonte Colombo, La Foresta and Poggio Bustone.",
+    "see": [
+     "Rieti Sotterranea: the Roman Salaria viaduct and medieval cellars under the palaces (guided tour)",
+     "Cathedral and Papal Palace with its loggia and the Bishop's Arch",
+     "Piazza San Rufo with the 'centre of Italy' monument",
+     "Civic Museum and Teatro Flavio Vespasiano",
+     "Sanctuaries of Fonte Colombo and La Foresta, a few kilometres away"
+    ],
+    "kids": "Rieti Sotterranea is the winning card: walking under the city on the old Roman road. In Piazza San Rufo, a photo 'at the exact centre of Italy' and a mini geography challenge; whoever has the best sense of direction leads the group to the Papal Palace.",
+    "tips": [
+     "Rieti Sotterranea: guided tours by booking, usually at weekends (times and price to be checked); limited places per tour.",
+     "Without a vehicle: Cotral regional buses from Rome (timetable to be checked).",
+     "Park outside the walls: the centre is compact and walkable."
+    ],
+    "food": "Trattorias with Sabine and Rieti cooking (handmade pasta, pulses, meat); cafés and bakeries in the centre.",
+    "verdict": "Pleasant rather than spectacular: with the underground and a Valle Santa sanctuary it makes a good day."
+   },
+   "es": {
+    "tagline": "El «centro de Italia», una vía romana subterránea y el valle de San Francisco",
+    "summary": "Capital de la Sabina, Rieti tiene un centro medieval recogido, un palacio papal del siglo XIII y, bajo las casas de la via Roma, los restos del viaducto romano de la Vía Salaria (Rieti Sotterranea). Es también la puerta del Valle Santo, con los santuarios franciscanos de Greccio, Fonte Colombo, La Foresta y Poggio Bustone.",
+    "see": [
+     "Rieti Sotterranea: el viaducto romano de la Salaria y bodegas medievales bajo los palacios (visita guiada)",
+     "Catedral y Palacio Papal con su logia y el Arco del Obispo",
+     "Piazza San Rufo con el monumento al «centro de Italia»",
+     "Museo cívico y Teatro Flavio Vespasiano",
+     "Santuarios de Fonte Colombo y La Foresta, a pocos kilómetros"
+    ],
+    "kids": "Rieti Sotterranea es la baza ganadora: caminar bajo la ciudad por la antigua calzada romana. En Piazza San Rufo, foto «en el centro exacto de Italia» y mini reto de geografía; quien mejor se oriente guía al grupo hasta el Palacio Papal.",
+    "tips": [
+     "Rieti Sotterranea: visitas guiadas con reserva, normalmente el fin de semana (horario y precio a verificar); plazas limitadas por turno.",
+     "Sin vehículo: autobuses regionales Cotral desde Roma (horarios a verificar).",
+     "Aparcad fuera de las murallas: el centro es compacto y se recorre a pie."
+    ],
+    "food": "Trattorias de cocina sabina y de Rieti (pasta casera, legumbres, carnes); bares y hornos en el centro.",
+    "verdict": "Ciudad agradable más que espectacular: con el subterráneo y un santuario del Valle Santo es un buen día."
+   }
+  },
+  "verify": [
+   {
+    "it": "Orari, prezzo e prenotazione di Rieti Sotterranea (anche per gruppi in settimana)",
+    "en": "Rieti Sotterranea times, price and booking (also weekday groups)",
+    "es": "Horario, precio y reserva de Rieti Sotterranea (también grupos entre semana)"
+   },
+   {
+    "it": "Orari del Museo civico e biglietto cumulativo",
+    "en": "Civic Museum hours and combined ticket",
+    "es": "Horario del Museo cívico y entrada combinada"
+   }
+  ],
+  "sources": [
+   "https://www.italia.it/en/lazio/rieti/underground-rieti",
+   "https://viaggiando-italia.it/rieti-sotterranea-alla-scoperta-dei-misteri-nascosti-nelle-profondita-del-mistero-e-della-storia"
+  ]
+ },
+ "castel-di-tora": {
+  "priority": "B",
+  "visit_h": 2.5,
+  "themes": [
+   "lake",
+   "village",
+   "hike",
+   "nature",
+   "panorama"
+  ],
+  "kids": 2,
+  "effort": 2,
+  "cost": 0,
+  "free_u18": false,
+  "train": false,
+  "rain": false,
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "booking": false,
+  "web": [],
+  "text": {
+   "it": {
+    "tagline": "Borgo di pietra sul Lago del Turano e un paese fantasma su un'isola-collina",
+    "summary": "Castel di Tora si allunga su un promontorio sopra il Lago del Turano, bacino artificiale creato negli anni Trenta. Di fronte, su una collina legata alla riva da un istmo sottile, ci sono le rovine di Monte Antuni, borgo abbandonato dopo la guerra: una camminata breve e suggestiva.",
+    "see": [
+     "Borgo: vicoli in salita, case di pietra, belvedere sul lago",
+     "Monte Antuni: rovine del borgo e del palazzo, raggiunte con un sentiero breve ma ripido dall'istmo",
+     "Passeggiata lungo il lago",
+     "Eremo di San Salvatore, nei dintorni"
+    ],
+    "kids": "Monte Antuni è perfetto per un gruppo: un «paese fantasma» da esplorare, con la storia di un borgo svuotato dalla guerra. Prima della salita dividete i ragazzi in squadre-reporter: ognuna racconta in un minuto cosa ha scoperto. Sul lago, sassi piatti e rimbalzi.",
+    "tips": [
+     "Monte Antuni: accesso spesso limitato o con visite guidate; informatevi prima presso Comune o Pro Loco. Scarpe chiuse con suola antiscivolo.",
+     "Borgo in salita con poco parcheggio: lasciate il pulmino all'ingresso del paese.",
+     "Sagre del paese: polentone a febbraio, strigliozzi a ottobre (date da verificare)."
+    ],
+    "food": "Trattorie con pasta fatta in casa (strigliozzi) e pesce di lago; prati e panchine sul lungolago per il pranzo al sacco.",
+    "verdict": "Bellissimo e quieto; con la salita ad Antuni diventa un'uscita piacevole anche per i ragazzi."
+   },
+   "en": {
+    "tagline": "Stone village on Lake Turano and a ghost village on an island-like hill",
+    "summary": "Castel di Tora stretches along a headland above Lake Turano, a reservoir created in the 1930s. Opposite, on a hill joined to the shore by a thin isthmus, are the ruins of Monte Antuni, a village abandoned after the war: a short, atmospheric walk.",
+    "see": [
+     "Village: steep alleys, stone houses, lake viewpoint",
+     "Monte Antuni: ruins of the village and palace, reached by a short but steep path from the isthmus",
+     "Lakeside walk",
+     "Hermitage of San Salvatore, nearby"
+    ],
+    "kids": "Monte Antuni is perfect for a group: a 'ghost village' to explore, with the story of a place emptied by war. Before the climb split them into reporter teams: each reports in one minute what it discovered. At the lake, flat stones and skimming contests.",
+    "tips": [
+     "Monte Antuni: access is often restricted or by guided tour; ask the town hall or Pro Loco first. Closed shoes with non-slip soles.",
+     "Steep village with little parking: leave the minibus at the entrance to the village.",
+     "Village food festivals: polenta in February, strigliozzi pasta in October (dates to be checked)."
+    ],
+    "food": "Trattorias with homemade pasta (strigliozzi) and lake fish; lakeside lawns and benches for a packed lunch.",
+    "verdict": "Beautiful and quiet; with the climb to Antuni it becomes an enjoyable outing for teens too."
+   },
+   "es": {
+    "tagline": "Pueblo de piedra sobre el lago del Turano y un pueblo fantasma en una colina-isla",
+    "summary": "Castel di Tora se extiende sobre un promontorio encima del lago del Turano, embalse creado en los años treinta. Enfrente, en una colina unida a la orilla por un istmo estrecho, están las ruinas de Monte Antuni, pueblo abandonado tras la guerra: un paseo corto y con mucho encanto.",
+    "see": [
+     "Pueblo: callejones en cuesta, casas de piedra, mirador sobre el lago",
+     "Monte Antuni: ruinas del pueblo y del palacio, por un sendero corto pero empinado desde el istmo",
+     "Paseo junto al lago",
+     "Ermita de San Salvatore, en los alrededores"
+    ],
+    "kids": "Monte Antuni es perfecto para un grupo: un «pueblo fantasma» que explorar, con la historia de un lugar vaciado por la guerra. Antes de subir, dividid a los chicos en equipos-reporteros: cada uno cuenta en un minuto lo que ha descubierto. En el lago, piedras planas y concurso de rebotes.",
+    "tips": [
+     "Monte Antuni: el acceso suele estar limitado o ser con visita guiada; informaos antes en el Ayuntamiento o la Pro Loco. Calzado cerrado antideslizante.",
+     "Pueblo en cuesta con poco aparcamiento: dejad el minibús a la entrada.",
+     "Fiestas gastronómicas: polentone en febrero, strigliozzi en octubre (fechas a verificar)."
+    ],
+    "food": "Trattorias con pasta casera (strigliozzi) y pescado de lago; praderas y bancos junto al lago para comer de bocadillo.",
+    "verdict": "Precioso y tranquilo; con la subida a Antuni se convierte en una salida agradable también para los chicos."
+   }
+  },
+  "verify": [
+   {
+    "it": "Modalità di accesso a Monte Antuni (visite guidate, chiusure)",
+    "en": "Access to Monte Antuni (guided tours, closures)",
+    "es": "Acceso a Monte Antuni (visitas guiadas, cierres)"
+   },
+   {
+    "it": "Date delle sagre del paese",
+    "en": "Village food festival dates",
+    "es": "Fechas de las fiestas gastronómicas"
+   }
+  ],
+  "sources": [
+   "https://www.italia.it/it/lazio/castel-di-tora/antico-borgo-di-monte-antuni",
+   "https://fondoambiente.it/luoghi/borgo-monte-antuni"
+  ]
+ },
+ "greccio": {
+  "priority": "A",
+  "visit_h": 2.5,
+  "themes": [
+   "faith",
+   "medieval",
+   "village",
+   "panorama"
+  ],
+  "kids": 2,
+  "effort": 2,
+  "cost": 0,
+  "free_u18": false,
+  "train": false,
+  "rain": true,
+  "months": [
+   4,
+   5,
+   6,
+   9,
+   10,
+   12,
+   1
+  ],
+  "booking": false,
+  "web": [],
+  "text": {
+   "it": {
+    "tagline": "Dove San Francesco inventò il presepe nel 1223: un santuario nella roccia",
+    "summary": "Nella notte di Natale del 1223 San Francesco celebrò a Greccio la nascita di Gesù con una mangiatoia, il bue e l'asino: il primo presepe. Il santuario, aggrappato alla roccia sopra la Valle Santa, conserva la grotta del presepe e gli ambienti poverissimi dei primi frati; qui nel 2019 papa Francesco firmò la lettera «Admirabile signum».",
+    "see": [
+     "Santuario francescano: la grotta del presepe con l'affresco della Natività, il dormitorio e il refettorio dei frati",
+     "Chiesa e belvedere sulla Valle Santa e sulla piana di Rieti",
+     "Borgo di Greccio, a qualche chilometro dal santuario",
+     "Museo Internazionale del Presepe, con presepi da tutto il mondo",
+     "Da fine novembre all'Epifania: mercatino natalizio e rievocazioni del primo presepe"
+    ],
+    "kids": "Raccontate la notte del 1223 sul posto e chiedete: perché Francesco volle «vedere con gli occhi» il Natale? Al museo, gara a trovare il presepe più strano e il paese di provenienza. Momento di silenzio nella grotta, poi gioco all'aperto sul piazzale.",
+    "tips": [
+     "Santuario a ingresso libero, aperto tutti i giorni (orari indicativi 9–18, da verificare); luogo di preghiera: silenzio e abbigliamento adeguato.",
+     "Museo del Presepe: biglietto intorno a €5 (ridotto €3), orari ridotti fuori dal periodo natalizio (da verificare, tel. 0746 740028).",
+     "A dicembre–gennaio molta affluenza nei weekend: arrivate presto. Mercatino 2026–27 previsto dal 28 novembre al 6 gennaio (da verificare).",
+     "Strada di accesso stretta e piazzale limitato per i pullman."
+    ],
+    "food": "Qualche trattoria nel borgo; pranzo al sacco sui prati vicino al santuario o a Rieti.",
+    "verdict": "Tra i luoghi di fede più toccanti del Lazio; a dicembre ha una magia particolare."
+   },
+   "en": {
+    "tagline": "Where St Francis invented the Nativity scene in 1223: a sanctuary in the rock",
+    "summary": "On Christmas night 1223 St Francis celebrated Jesus's birth at Greccio with a manger, an ox and a donkey: the first Nativity scene. The sanctuary, clinging to the rock above the Valle Santa, keeps the Nativity cave and the very poor rooms of the first friars; Pope Francis signed the letter 'Admirabile signum' here in 2019.",
+    "see": [
+     "Franciscan sanctuary: the Nativity cave with its fresco, the friars' dormitory and refectory",
+     "Church and viewpoint over the Valle Santa and the Rieti plain",
+     "Greccio village, a few kilometres from the sanctuary",
+     "International Nativity Museum, with cribs from all over the world",
+     "From late November to Epiphany: Christmas market and re-enactments of the first Nativity"
+    ],
+    "kids": "Tell the story of the night of 1223 on site and ask: why did Francis want to 'see with his own eyes' Christmas? At the museum, a race to find the strangest crib and its country. A moment of silence in the cave, then games outside on the square.",
+    "tips": [
+     "Sanctuary free, open daily (roughly 9–18, to be checked); a place of prayer: silence and appropriate clothing.",
+     "Nativity Museum: ticket around €5 (reduced €3), shorter hours outside the Christmas period (to be checked, tel. 0746 740028).",
+     "In December–January weekends are crowded: arrive early. 2026–27 market planned from 28 November to 6 January (to be checked).",
+     "Narrow access road and limited coach parking."
+    ],
+    "food": "A few trattorias in the village; picnic on the meadows near the sanctuary or in Rieti.",
+    "verdict": "One of the most moving faith sites in Lazio; in December it has a special magic."
+   },
+   "es": {
+    "tagline": "Donde San Francisco inventó el belén en 1223: un santuario en la roca",
+    "summary": "En la Nochebuena de 1223 San Francisco celebró en Greccio el nacimiento de Jesús con un pesebre, el buey y la mula: el primer belén. El santuario, aferrado a la roca sobre el Valle Santo, conserva la gruta del belén y las estancias pobrísimas de los primeros frailes; aquí firmó el papa Francisco en 2019 la carta «Admirabile signum».",
+    "see": [
+     "Santuario franciscano: la gruta del belén con el fresco de la Natividad, el dormitorio y el refectorio de los frailes",
+     "Iglesia y mirador sobre el Valle Santo y la llanura de Rieti",
+     "Pueblo de Greccio, a pocos kilómetros del santuario",
+     "Museo Internacional del Belén, con belenes de todo el mundo",
+     "De finales de noviembre a Reyes: mercadillo navideño y recreaciones del primer belén"
+    ],
+    "kids": "Contad allí mismo la noche de 1223 y preguntad: ¿por qué quiso Francisco «ver con sus ojos» la Navidad? En el museo, concurso para encontrar el belén más raro y su país. Un momento de silencio en la gruta y luego juegos al aire libre en la explanada.",
+    "tips": [
+     "Santuario de entrada libre, abierto todos los días (horario orientativo 9–18, a verificar); lugar de oración: silencio y ropa adecuada.",
+     "Museo del Belén: entrada en torno a 5 € (reducida 3 €), horario reducido fuera de Navidad (a verificar, tel. 0746 740028).",
+     "En diciembre–enero, mucha gente los fines de semana: llegad pronto. Mercadillo 2026–27 previsto del 28 de noviembre al 6 de enero (a verificar).",
+     "Carretera de acceso estrecha y poco aparcamiento para autocares."
+    ],
+    "food": "Alguna trattoria en el pueblo; bocadillo en los prados junto al santuario o en Rieti.",
+    "verdict": "De los lugares de fe más conmovedores del Lacio; en diciembre tiene una magia especial."
+   }
+  },
+  "verify": [
+   {
+    "it": "Orari del santuario e delle Messe",
+    "en": "Sanctuary and Mass times",
+    "es": "Horario del santuario y de las misas"
+   },
+   {
+    "it": "Orari e prezzi del Museo Internazionale del Presepe",
+    "en": "International Nativity Museum hours and prices",
+    "es": "Horario y precios del Museo Internacional del Belén"
+   },
+   {
+    "it": "Date delle rievocazioni del primo presepe e del mercatino",
+    "en": "Dates of the first-Nativity re-enactments and the market",
+    "es": "Fechas de las recreaciones del primer belén y del mercadillo"
+   }
+  ],
+  "sources": [
+   "https://www.italia.it/it/lazio/rieti/santuario-di-s--francesco-a-greccio",
+   "https://www.italia.it/it/lazio/greccio/museo-internazionale-del-presepe",
+   "https://www.museionline.info/lazio-musei-monumenti/museo-internazionale-del-presepe-di-greccio"
+  ]
+ },
+ "labro": {
+  "priority": "C",
+  "visit_h": 1,
+  "themes": [
+   "village",
+   "medieval",
+   "panorama"
+  ],
+  "kids": 1,
+  "effort": 2,
+  "cost": 0,
+  "free_u18": false,
+  "train": false,
+  "rain": false,
+  "months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "booking": false,
+  "web": [],
+  "text": {
+   "it": {
+    "tagline": "Borgo fortificato restaurato con cura, affacciato sul Lago di Piediluco",
+    "summary": "Labro è un piccolo borgo medievale in pietra, chiuso dal castello dei Nobili Vitelleschi e recuperato con un restauro attento: vicoli, archi e terrazze con vista sul Lago di Piediluco e sulle montagne tra Lazio e Umbria.",
+    "see": [
+     "Vicoli e archi del borgo, tutti in pietra",
+     "Castello Nobili Vitelleschi (privato: si vede dall'esterno, visite solo in occasioni particolari)",
+     "Belvedere sul Lago di Piediluco",
+     "Nei dintorni: Lago di Piediluco e Cascata delle Marmore, già in Umbria"
+    ],
+    "kids": "Poco da fare per i ragazzi: una passeggiata fotografica di un'ora con sfida «la foto più bella del lago». Ha senso solo dentro un giro più ampio (Valle Santa o Marmore).",
+    "tips": [
+     "Borgo pedonale e in salita: parcheggio all'ingresso del paese.",
+     "Castello privato: verificate eventuali aperture con il Comune.",
+     "Pochi servizi: portate acqua e merenda."
+    ],
+    "food": "Qualche locale nelle antiche cantine del borgo; altrimenti pranzo sul lago di Piediluco.",
+    "verdict": "Grazioso ma minuscolo: solo come sosta breve, non come meta per un gruppo."
+   },
+   "en": {
+    "tagline": "Carefully restored fortified village overlooking Lake Piediluco",
+    "summary": "Labro is a small medieval stone village, closed by the castle of the Nobili Vitelleschi and saved by a careful restoration: alleys, arches and terraces with views over Lake Piediluco and the mountains between Lazio and Umbria.",
+    "see": [
+     "The village's stone alleys and arches",
+     "Nobili Vitelleschi castle (private: seen from outside, visits only on special occasions)",
+     "Viewpoint over Lake Piediluco",
+     "Nearby: Lake Piediluco and the Marmore Falls, just inside Umbria"
+    ],
+    "kids": "Little for teens: an hour's photo walk with a 'best lake photo' challenge. It only makes sense within a wider tour (Valle Santa or Marmore).",
+    "tips": [
+     "Pedestrian, steep village: park at the entrance.",
+     "Private castle: check any openings with the town hall.",
+     "Few services: bring water and snacks."
+    ],
+    "food": "A few places in the village's old cellars; otherwise lunch by Lake Piediluco.",
+    "verdict": "Pretty but tiny: only as a short stop, not a group destination."
+   },
+   "es": {
+    "tagline": "Pueblo fortificado restaurado con mimo, asomado al lago de Piediluco",
+    "summary": "Labro es un pequeño pueblo medieval de piedra, cerrado por el castillo de los Nobili Vitelleschi y recuperado con una restauración cuidadosa: callejones, arcos y terrazas con vistas al lago de Piediluco y a las montañas entre el Lacio y Umbría.",
+    "see": [
+     "Callejones y arcos de piedra del pueblo",
+     "Castillo Nobili Vitelleschi (privado: se ve por fuera, visitas solo en ocasiones especiales)",
+     "Mirador sobre el lago de Piediluco",
+     "En los alrededores: lago de Piediluco y Cascada de las Mármoles (Marmore), ya en Umbría"
+    ],
+    "kids": "Poco para los chicos: un paseo fotográfico de una hora con el reto «la mejor foto del lago». Solo tiene sentido dentro de una ruta más amplia (Valle Santo o Marmore).",
+    "tips": [
+     "Pueblo peatonal y en cuesta: aparcamiento a la entrada.",
+     "Castillo privado: consultad posibles aperturas con el Ayuntamiento.",
+     "Pocos servicios: llevad agua y merienda."
+    ],
+    "food": "Algún local en las antiguas bodegas del pueblo; si no, comida junto al lago de Piediluco.",
+    "verdict": "Bonito pero diminuto: solo como parada breve, no como destino para un grupo."
+   }
+  },
+  "verify": [
+   {
+    "it": "Eventuali aperture del Castello Nobili Vitelleschi",
+    "en": "Any openings of the Nobili Vitelleschi castle",
+    "es": "Posibles aperturas del castillo Nobili Vitelleschi"
+   }
+  ],
+  "sources": [
+   "https://www.italia.it/it/lazio/labro/castello-nobile-vitelleschi"
+  ]
+ },
+ "poggio-bustone": {
+  "priority": "B",
+  "visit_h": 2,
+  "themes": [
+   "faith",
+   "hike",
+   "village",
+   "panorama"
+  ],
+  "kids": 2,
+  "effort": 3,
+  "cost": 0,
+  "free_u18": false,
+  "train": false,
+  "rain": false,
+  "months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "booking": false,
+  "web": [],
+  "text": {
+   "it": {
+    "tagline": "«Buongiorno, buona gente!»: il santuario francescano e la salita allo Speco",
+    "summary": "Secondo la tradizione San Francesco arrivò qui nel 1208 salutando gli abitanti con «Buongiorno, buona gente!». Il convento di San Giacomo è uno dei quattro santuari francescani della Valle Santa; sopra, un sentiero ripido con sei cappelle sale al Sacro Speco, la grotta dove Francesco pregava.",
+    "see": [
+     "Santuario e convento di San Giacomo, con chiostro e ricordi francescani",
+     "Sentiero del Sacro Speco: salita ripida nel bosco con sei cappelle seicentesche",
+     "Sacro Speco: la grotta-eremo e la vista sulla piana di Rieti",
+     "Il borgo sul fianco della montagna"
+    ],
+    "kids": "La salita allo Speco è una piccola impresa: fatela come pellegrinaggio, con una sosta e una breve lettura a ogni cappella. In cima, vista enorme e momento di silenzio. Per i ragazzi è più coinvolgente di una semplice visita in chiesa.",
+    "tips": [
+     "Sentiero allo Speco ripido e sassoso: scarpe da trekking, acqua; calcolate circa un'ora tra andata e ritorno (da verificare). Evitatelo con pioggia o ghiaccio.",
+     "Santuario: silenzio e abbigliamento adeguato; orari delle Messe da verificare.",
+     "A inizio ottobre il paese fa la sagra della porchetta (date da verificare)."
+    ],
+    "food": "Bar e trattorie in paese; pranzo al sacco vicino al santuario.",
+    "verdict": "Per un gruppo di fede è una tappa preziosa: santuario e salita insieme valgono la sosta nella Valle Santa."
+   },
+   "en": {
+    "tagline": "'Good morning, good people!': the Franciscan sanctuary and the climb to the Speco",
+    "summary": "Tradition says St Francis arrived here in 1208 greeting the villagers with 'Good morning, good people!'. The convent of San Giacomo is one of the four Franciscan sanctuaries of the Valle Santa; above it, a steep path with six chapels climbs to the Sacro Speco, the cave where Francis prayed.",
+    "see": [
+     "Sanctuary and convent of San Giacomo, with cloister and Franciscan memories",
+     "Sacro Speco path: a steep woodland climb with six 17th-century chapels",
+     "Sacro Speco: the hermit cave and the view over the Rieti plain",
+     "The village on the mountainside"
+    ],
+    "kids": "The climb to the Speco is a small feat: do it as a pilgrimage, with a pause and a short reading at each chapel. At the top, a huge view and a moment of silence. For teens it is more engaging than a simple church visit.",
+    "tips": [
+     "Speco path steep and stony: hiking shoes, water; allow about an hour up and down (to be checked). Avoid it in rain or ice.",
+     "Sanctuary: silence and appropriate clothing; Mass times to be checked.",
+     "In early October the village holds a porchetta festival (dates to be checked)."
+    ],
+    "food": "Cafés and trattorias in the village; packed lunch near the sanctuary.",
+    "verdict": "For a faith group a precious stop: sanctuary plus climb make it worth it within the Valle Santa."
+   },
+   "es": {
+    "tagline": "«¡Buenos días, buena gente!»: el santuario franciscano y la subida al Speco",
+    "summary": "Según la tradición, San Francisco llegó aquí en 1208 saludando a los vecinos con «¡Buenos días, buena gente!». El convento de San Giacomo es uno de los cuatro santuarios franciscanos del Valle Santo; encima, un sendero empinado con seis capillas sube al Sacro Speco, la cueva donde rezaba Francisco.",
+    "see": [
+     "Santuario y convento de San Giacomo, con claustro y recuerdos franciscanos",
+     "Sendero del Sacro Speco: subida empinada por el bosque con seis capillas del siglo XVII",
+     "Sacro Speco: la cueva-eremitorio y la vista sobre la llanura de Rieti",
+     "El pueblo en la ladera de la montaña"
+    ],
+    "kids": "La subida al Speco es una pequeña hazaña: hacedla como peregrinación, con una parada y una breve lectura en cada capilla. Arriba, vista enorme y un momento de silencio. Para los chicos es más motivador que una simple visita a una iglesia.",
+    "tips": [
+     "Sendero al Speco empinado y pedregoso: calzado de montaña, agua; calculad una hora ida y vuelta (a verificar). Evitadlo con lluvia o hielo.",
+     "Santuario: silencio y ropa adecuada; horario de misas a verificar.",
+     "A principios de octubre el pueblo celebra la fiesta de la porchetta (fechas a verificar)."
+    ],
+    "food": "Bares y trattorias en el pueblo; bocadillo cerca del santuario.",
+    "verdict": "Para un grupo de fe es una parada valiosa: santuario y subida juntos justifican la visita dentro del Valle Santo."
+   }
+  },
+  "verify": [
+   {
+    "it": "Tempo di salita e stato del sentiero al Sacro Speco",
+    "en": "Climb time and condition of the path to the Sacro Speco",
+    "es": "Tiempo de subida y estado del sendero al Sacro Speco"
+   },
+   {
+    "it": "Orari del santuario e delle Messe",
+    "en": "Sanctuary and Mass times",
+    "es": "Horario del santuario y de las misas"
+   }
+  ],
+  "sources": [
+   "https://www.italia.it/it/lazio/poggio-bustone/sacro-speco-di-san-francesco"
+  ]
+ },
+ "leonessa": {
+  "priority": "C",
+  "visit_h": 2,
+  "themes": [
+   "village",
+   "medieval",
+   "faith",
+   "snow",
+   "nature"
+  ],
+  "kids": 1,
+  "effort": 1,
+  "cost": 0,
+  "free_u18": false,
+  "train": false,
+  "rain": false,
+  "months": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   12
+  ],
+  "booking": false,
+  "web": [],
+  "text": {
+   "it": {
+    "tagline": "Paese di montagna su un altopiano, terra di San Giuseppe da Leonessa",
+    "summary": "Leonessa sta su un altopiano a circa 970 metri, ai piedi dei Monti Reatini. Il centro ha chiese medievali e il santuario di San Giuseppe da Leonessa, frate cappuccino del Cinquecento. D'estate è fresca e verde, d'inverno spesso innevata.",
+    "see": [
+     "Santuario di San Giuseppe da Leonessa, patrono del paese",
+     "Centro storico con piazza, fontane e chiese medievali",
+     "Altopiano e prati intorno al paese per passeggiate",
+     "Eventi: processione del Venerdì Santo, Palio del Velluto a fine giugno, sagra della patata in ottobre (date da verificare)"
+    ],
+    "kids": "Per i ragazzi conta la natura: d'estate prati per giocare a pallone e passeggiate fresche, d'inverno neve per slittino e battaglie di palle di neve. Il paese in sé interessa poco ai più grandi.",
+    "tips": [
+     "D'inverno ghiaccio e neve possibili: pneumatici invernali o catene a bordo.",
+     "La strada di valico verso il Terminillo (SP10) è spesso chiusa d'inverno: d'inverno arrivate dalla valle.",
+     "Pochi servizi fuori stagione: verificate in anticipo dove mangiare con il gruppo."
+    ],
+    "food": "La patata di Leonessa è il prodotto tipico; trattorie di montagna con carni e legumi.",
+    "verdict": "Tranquillo e lontano: ha senso d'estate come giornata fresca o abbinato alla neve del Terminillo."
+   },
+   "en": {
+    "tagline": "Mountain town on a plateau, home of St Joseph of Leonessa",
+    "summary": "Leonessa lies on a plateau at about 970 m, at the foot of the Reatini mountains. The centre has medieval churches and the sanctuary of St Joseph of Leonessa, a 16th-century Capuchin friar. In summer it is cool and green, in winter often snowy.",
+    "see": [
+     "Sanctuary of St Joseph of Leonessa, the town's patron",
+     "Old centre with square, fountains and medieval churches",
+     "Plateau and meadows around the town for walks",
+     "Events: Good Friday procession, Palio del Velluto in late June, potato festival in October (dates to be checked)"
+    ],
+    "kids": "For teens it is about nature: meadows for football and cool walks in summer, snow for sledging and snowball fights in winter. The town itself interests older teens little.",
+    "tips": [
+     "Ice and snow possible in winter: winter tyres or chains on board.",
+     "The pass road to Terminillo (SP10) is often closed in winter: come up from the valley.",
+     "Few services off-season: check in advance where to eat with the group."
+    ],
+    "food": "Leonessa potatoes are the local speciality; mountain trattorias with meat and pulses.",
+    "verdict": "Quiet and remote: worth it in summer as a cool day out or combined with Terminillo snow."
+   },
+   "es": {
+    "tagline": "Pueblo de montaña en un altiplano, tierra de San José de Leonessa",
+    "summary": "Leonessa está en un altiplano a unos 970 m, al pie de los montes Reatini. El centro tiene iglesias medievales y el santuario de San José de Leonessa, fraile capuchino del siglo XVI. En verano es fresco y verde; en invierno, a menudo nevado.",
+    "see": [
+     "Santuario de San José de Leonessa, patrón del pueblo",
+     "Casco antiguo con plaza, fuentes e iglesias medievales",
+     "Altiplano y praderas alrededor del pueblo para pasear",
+     "Eventos: procesión del Viernes Santo, Palio del Velluto a finales de junio, fiesta de la patata en octubre (fechas a verificar)"
+    ],
+    "kids": "Para los chicos cuenta la naturaleza: en verano praderas para jugar al fútbol y paseos frescos; en invierno nieve para trineo y guerras de bolas. El pueblo en sí interesa poco a los mayores.",
+    "tips": [
+     "En invierno, posible hielo y nieve: neumáticos de invierno o cadenas a bordo.",
+     "La carretera del puerto hacia el Terminillo (SP10) suele estar cerrada en invierno: subid desde el valle.",
+     "Pocos servicios fuera de temporada: comprobad antes dónde comer con el grupo."
+    ],
+    "food": "La patata de Leonessa es el producto típico; trattorias de montaña con carnes y legumbres.",
+    "verdict": "Tranquilo y apartado: tiene sentido en verano como día fresco o junto con la nieve del Terminillo."
+   }
+  },
+  "verify": [
+   {
+    "it": "Percorribilità invernale della SP10 Terminillo–Leonessa",
+    "en": "Winter status of the SP10 Terminillo–Leonessa road",
+    "es": "Estado invernal de la carretera SP10 Terminillo–Leonessa"
+   },
+   {
+    "it": "Date degli eventi (Palio del Velluto, sagra della patata)",
+    "en": "Event dates (Palio del Velluto, potato festival)",
+    "es": "Fechas de los eventos (Palio del Velluto, fiesta de la patata)"
+   }
+  ],
+  "sources": [
+   "https://www.terminillo.eu/"
+  ]
+ },
+ "terminillo": {
+  "priority": "A",
+  "visit_h": 5,
+  "themes": [
+   "snow",
+   "hike",
+   "nature",
+   "panorama"
+  ],
+  "kids": 3,
+  "effort": 2,
+  "cost": null,
+  "free_u18": false,
+  "train": false,
+  "rain": false,
+  "months": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9
+  ],
+  "booking": false,
+  "web": [],
+  "text": {
+   "it": {
+    "tagline": "«La montagna di Roma»: neve d'inverno, sentieri e rifugi d'estate",
+    "summary": "Il Terminillo (2.216 m) è la montagna più vicina a Roma con impianti da sci. Pian de' Valli, a circa 1.600 m, è il centro della stazione: piste, noleggi, scuole sci e prati innevati per lo slittino. D'estate diventa una meta di escursioni con rifugi e panorami su mezza Italia centrale.",
+    "see": [
+     "Pian de' Valli: impianti e piste da sci, noleggio di sci, slittini e ciaspole",
+     "Cinque Confini: anelli per lo sci di fondo",
+     "Rifugio Sebastiani (1.820 m), raggiungibile anche in auto quando la strada è aperta",
+     "Sentiero dei Pianeti da piazzale dei Tre Faggi, facile e didattico",
+     "D'estate: salita alla vetta passando per il Rifugio Rinaldi (3,5–4 ore ad anello)"
+    ],
+    "kids": "Una giornata sulla neve è tra le uscite più amate: slittino, ciaspolata nel bosco, battaglia di palle di neve, prima lezione di sci per chi non ha mai sciato. D'estate, trekking vero fino alla vetta per i più allenati e il Sentiero dei Pianeti per tutti.",
+    "tips": [
+     "Dal 15 novembre al 15 aprile sulla SS4bis è obbligatorio avere pneumatici invernali o catene a bordo; partite presto e scendete prima del buio e del ghiaccio.",
+     "Neve non garantita (quote medio-basse): controllate webcam e bollettino il giorno prima. Stagione 2026–27 prevista dal 26 dicembre a metà marzo (da verificare).",
+     "Prezzi di skipass e noleggi da chiedere prima: per un gruppo lo slittino è l'opzione più economica.",
+     "Abbigliamento da neve completo, guanti di ricambio, occhiali da sole e crema anche d'inverno."
+    ],
+    "food": "Bar, tavole calde e rifugi a Pian de' Valli e Campoforogna; pranzo al sacco caldo (thermos) per risparmiare.",
+    "verdict": "La neve «facile» più vicina a Roma: con buon innevamento è una giornata che i ragazzi ricordano."
+   },
+   "en": {
+    "tagline": "'Rome's mountain': snow in winter, trails and huts in summer",
+    "summary": "Terminillo (2,216 m) is the nearest mountain to Rome with ski lifts. Pian de' Valli, at about 1,600 m, is the heart of the resort: slopes, rentals, ski schools and snowy meadows for sledging. In summer it turns into a hiking destination with mountain huts and views over much of central Italy.",
+    "see": [
+     "Pian de' Valli: lifts and ski slopes, rental of skis, sledges and snowshoes",
+     "Cinque Confini: cross-country ski loops",
+     "Rifugio Sebastiani (1,820 m), also reachable by car when the road is open",
+     "Sentiero dei Pianeti (Planets Trail) from piazzale dei Tre Faggi, easy and educational",
+     "In summer: climb to the summit via Rifugio Rinaldi (3.5–4 h loop)"
+    ],
+    "kids": "A snow day is one of the best-loved outings: sledging, snowshoeing in the woods, snowball fights, a first ski lesson for those who have never skied. In summer, a real trek to the summit for the fittest and the Planets Trail for everyone.",
+    "tips": [
+     "From 15 November to 15 April winter tyres or chains on board are compulsory on the SS4bis; leave early and come down before dark and ice.",
+     "Snow not guaranteed (mid-low altitude): check webcams and forecasts the day before. 2026–27 season expected from 26 December to mid-March (to be checked).",
+     "Ask ski-pass and rental prices in advance: for a group, sledging is the cheapest option.",
+     "Full snow clothing, spare gloves, sunglasses and sunscreen even in winter."
+    ],
+    "food": "Cafés, snack bars and huts at Pian de' Valli and Campoforogna; a hot packed lunch (thermos) saves money.",
+    "verdict": "The nearest 'easy' snow to Rome: with good snow cover it is a day teens remember."
+   },
+   "es": {
+    "tagline": "«La montaña de Roma»: nieve en invierno, senderos y refugios en verano",
+    "summary": "El Terminillo (2.216 m) es la montaña con remontes más cercana a Roma. Pian de' Valli, a unos 1.600 m, es el centro de la estación: pistas, alquiler, escuelas de esquí y praderas nevadas para el trineo. En verano se convierte en destino de senderismo con refugios y vistas sobre media Italia central.",
+    "see": [
+     "Pian de' Valli: remontes y pistas de esquí, alquiler de esquís, trineos y raquetas",
+     "Cinque Confini: circuitos de esquí de fondo",
+     "Refugio Sebastiani (1.820 m), accesible también en coche cuando la carretera está abierta",
+     "Sentiero dei Pianeti (Sendero de los Planetas) desde la explanada de los Tre Faggi, fácil y didáctico",
+     "En verano: subida a la cumbre pasando por el Refugio Rinaldi (circular de 3,5–4 h)"
+    ],
+    "kids": "Un día de nieve es de las salidas más queridas: trineo, raquetas por el bosque, guerra de bolas, primera clase de esquí para quien nunca ha esquiado. En verano, trekking de verdad hasta la cumbre para los más en forma y el Sendero de los Planetas para todos.",
+    "tips": [
+     "Del 15 de noviembre al 15 de abril es obligatorio llevar neumáticos de invierno o cadenas en la SS4bis; salid pronto y bajad antes de que oscurezca y hiele.",
+     "Nieve no garantizada (cotas medias-bajas): mirad webcams y previsión el día antes. Temporada 2026–27 prevista del 26 de diciembre a mediados de marzo (a verificar).",
+     "Preguntad antes precios de forfait y alquiler: para un grupo, el trineo es la opción más barata.",
+     "Ropa de nieve completa, guantes de repuesto, gafas de sol y crema incluso en invierno."
+    ],
+    "food": "Bares, comida rápida y refugios en Pian de' Valli y Campoforogna; comida de casa caliente (termo) para ahorrar.",
+    "verdict": "La nieve «fácil» más cercana a Roma: con buena nieve es un día que los chicos recuerdan."
+   }
+  },
+  "verify": [
+   {
+    "it": "Apertura degli impianti, prezzi skipass e noleggi per gruppi",
+    "en": "Lift opening, ski-pass prices and group rentals",
+    "es": "Apertura de remontes, precios de forfait y alquiler para grupos"
+   },
+   {
+    "it": "Innevamento e percorribilità della SS4bis e della strada per il Rifugio Sebastiani",
+    "en": "Snow cover and road conditions on the SS4bis and the road to Rifugio Sebastiani",
+    "es": "Nieve y estado de la SS4bis y de la carretera al Refugio Sebastiani"
+   }
+  ],
+  "sources": [
+   "https://www.terminillo.eu/",
+   "https://www.terminillo.eu/escursioni/",
+   "https://www.terminillo.eu/sci-di-fondo/",
+   "https://it.snow-forecast.com/resorts/Terminillo"
+  ]
+ }
+}

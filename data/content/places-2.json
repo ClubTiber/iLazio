@@ -1,0 +1,2636 @@
+{
+  "anguillara": {
+    "priority": "C",
+    "visit_h": 1.5,
+    "themes": [
+      "lake",
+      "village",
+      "medieval"
+    ],
+    "kids": 1,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": true,
+    "train": false,
+    "rain": false,
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [
+      "https://www.comune.anguillara-sabazia.roma.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Borgo sul lago di Bracciano: lungolago e vista dalla Collegiata",
+        "summary": "Piccolo borgo medievale su un promontorio del lago di Bracciano, con vicoli in salita, una porta cinquecentesca e la Collegiata in cima. Il bello è il lungolago, comodo per una pausa o un picnic.",
+        "see": [
+          "Lungolago: passeggiata piana e spiaggette (in estate noleggi di kayak e pedalò, da verificare)",
+          "Porta cinquecentesca con l'orologio, ingresso al borgo vecchio",
+          "Collegiata di Santa Maria Assunta in cima al borgo, con terrazza sul lago",
+          "Vicoli del centro storico sul promontorio"
+        ],
+        "kids": "Poco da fare per i ragazzi oltre al lago: d'estate bagno e kayak, il resto dell'anno una caccia al tesoro fotografica nei vicoli e un picnic sulla riva. Se c'è tempo, il Museo dell'Aeronautica di Vigna di Valle è sulla strada per Bracciano.",
+        "tips": [
+          "Parcheggia vicino al lungolago e sali a piedi: il borgo è piccolo e in salita",
+          "Weekend estivi affollati; in inverno molti locali chiudono in settimana (da verificare)",
+          "La stazione FL3 di Anguillara è lontana dal lago: meglio il pulmino"
+        ],
+        "food": "Pesce di lago (coregone, latterini fritti) nelle trattorie del lungolago, oppure picnic sulla riva.",
+        "verdict": "Sosta piacevole di un'ora, non una meta: abbinalo a Bracciano e Trevignano."
+      },
+      "en": {
+        "tagline": "Village on Lake Bracciano: lakeside promenade and views from the Collegiata",
+        "summary": "A small medieval village on a promontory of Lake Bracciano, with uphill lanes, a 16th-century gate and the Collegiata church at the top. The real draw is the lakeside promenade, handy for a break or a picnic.",
+        "see": [
+          "Lakeside promenade: flat walk and small beaches (kayak and pedal-boat rental in summer, to be checked)",
+          "16th-century gate with its clock, the way into the old village",
+          "Collegiata di Santa Maria Assunta at the top, with a terrace over the lake",
+          "Lanes of the old town on the promontory"
+        ],
+        "kids": "Not much for teens beyond the lake: swimming and kayaks in summer; the rest of the year a photo treasure hunt in the lanes and a picnic on the shore. If time allows, the Air Force Museum at Vigna di Valle is on the way to Bracciano.",
+        "tips": [
+          "Park near the lakefront and walk up: the village is small and steep",
+          "Summer weekends are crowded; in winter many places close on weekdays (to be checked)",
+          "Anguillara's FL3 station is far from the lake: a minibus is better"
+        ],
+        "food": "Lake fish (coregone whitefish, fried latterini) in the lakeside trattorias, or a picnic on the shore.",
+        "verdict": "A pleasant one-hour stop, not a destination: pair it with Bracciano and Trevignano."
+      },
+      "es": {
+        "tagline": "Pueblo a orillas del lago de Bracciano: paseo y vistas desde la Collegiata",
+        "summary": "Pequeño pueblo medieval sobre un promontorio del lago de Bracciano, con callejas en cuesta, una puerta del siglo XVI y la Collegiata en lo alto. Lo mejor es el paseo junto al lago, ideal para una pausa o un picnic.",
+        "see": [
+          "Paseo del lago: llano, con pequeñas playas (alquiler de kayaks y patines en verano, a verificar)",
+          "Puerta del siglo XVI con reloj, entrada al pueblo viejo",
+          "Collegiata di Santa Maria Assunta en lo alto, con terraza sobre el lago",
+          "Callejas del casco antiguo sobre el promontorio"
+        ],
+        "kids": "Poco para los chicos aparte del lago: en verano baño y kayak; el resto del año, una gincana fotográfica por las callejas y un picnic en la orilla. Si hay tiempo, el Museo de la Aeronáutica de Vigna di Valle queda de camino a Bracciano.",
+        "tips": [
+          "Aparca junto al lago y sube a pie: el pueblo es pequeño y empinado",
+          "Fines de semana de verano muy concurridos; en invierno muchos locales cierran entre semana (a verificar)",
+          "La estación FL3 de Anguillara está lejos del lago: mejor en furgoneta"
+        ],
+        "food": "Pescado de lago (coregono, latterini fritos) en las trattorias del paseo, o picnic en la orilla.",
+        "verdict": "Una parada agradable de una hora, no un destino: combínalo con Bracciano y Trevignano."
+      }
+    },
+    "verify": [
+      {
+        "it": "Noleggi sul lago (kayak, pedalò): stagione e prezzi",
+        "en": "Lake rentals (kayak, pedal boats): season and prices",
+        "es": "Alquileres en el lago (kayak, patines): temporada y precios"
+      }
+    ],
+    "sources": [
+      "https://www.turismoroma.it/it/luoghi/museo-storico-dellaeronautica-militare-di-vigna-di-valle"
+    ]
+  },
+  "bracciano": {
+    "priority": "B",
+    "visit_h": 3,
+    "themes": [
+      "castle",
+      "lake",
+      "medieval",
+      "history"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": null,
+    "free_u18": false,
+    "train": true,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12
+    ],
+    "booking": true,
+    "web": [
+      "https://www.odescalchi.it",
+      "https://www.comune.bracciano.rm.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Il castello Orsini-Odescalchi sul lago, con armature e cammino di ronda",
+        "summary": "Bracciano è dominata dal Castello Orsini-Odescalchi (XV secolo), uno dei castelli rinascimentali meglio conservati d'Italia, ancora della famiglia Odescalchi. Sale affrescate, armi e il cammino di ronda con vista sul lago valgono la visita; il borgo intorno è piccolo e piacevole.",
+        "see": [
+          "Castello Orsini-Odescalchi: sale arredate, armature, cortili e cammino di ronda sulle mura",
+          "Centro storico in pietra vulcanica e belvedere sul lago",
+          "Museo Storico dell'Aeronautica Militare a Vigna di Valle: idrovolanti e aerei storici in riva al lago",
+          "Lungolago e spiagge (bagno d'estate)"
+        ],
+        "kids": "Il castello funziona bene con i ragazzi: torri, armature, merli e la vista dal cammino di ronda; preparate un quiz 'del cavaliere' da fare durante la visita. Il Museo dell'Aeronautica di Vigna di Valle, con hangar pieni di aerei e idrovolanti, è un ottimo complemento anche con la pioggia.",
+        "tips": [
+          "Castello privato: biglietto indicativamente 10–12 € (da verificare); visite guidate incluse in alcuni giorni festivi (da verificare)",
+          "Per i gruppi conviene contattare il castello prima (museo@odescalchi.it)",
+          "Treno FL3 da Roma: dalla stazione al castello circa 15 minuti a piedi, in salita",
+          "Museo dell'Aeronautica: chiuso il lunedì, ingresso dal varco militare sulla Via Circumlacuale (orari e biglietto da verificare)"
+        ],
+        "food": "Pesce di lago (coregone) nelle trattorie del borgo; picnic sul lungolago.",
+        "verdict": "Il castello da solo vale la gita; con il lago e Vigna di Valle diventa una giornata completa."
+      },
+      "en": {
+        "tagline": "The Orsini-Odescalchi castle above the lake, with armour and rampart walk",
+        "summary": "Bracciano is dominated by the 15th-century Orsini-Odescalchi Castle, one of Italy's best-preserved Renaissance castles and still owned by the Odescalchi family. Frescoed halls, weapons and the rampart walk with lake views make the visit; the village around it is small and pleasant.",
+        "see": [
+          "Orsini-Odescalchi Castle: furnished halls, armour, courtyards and the walkway on the walls",
+          "Old town in volcanic stone and a viewpoint over the lake",
+          "Italian Air Force Museum at Vigna di Valle: seaplanes and historic aircraft on the lakeshore",
+          "Lakeside promenade and beaches (swimming in summer)"
+        ],
+        "kids": "The castle works well with teens: towers, armour, battlements and the view from the rampart walk; prepare a 'knight's quiz' for the visit. The Air Force Museum at Vigna di Valle, with hangars full of planes and seaplanes, is a great add-on, also when it rains.",
+        "tips": [
+          "Private castle: ticket roughly €10–12 (to be checked); guided tours included on some holidays (to be checked)",
+          "Groups should contact the castle in advance (museo@odescalchi.it)",
+          "FL3 train from Rome: about 15 minutes' uphill walk from the station to the castle",
+          "Air Force Museum: closed Mondays, entrance through the military gate on Via Circumlacuale (hours and ticket to be checked)"
+        ],
+        "food": "Lake fish (coregone) in the village trattorias; picnic on the lakeshore.",
+        "verdict": "The castle alone is worth the trip; with the lake and Vigna di Valle it fills a whole day."
+      },
+      "es": {
+        "tagline": "El castillo Orsini-Odescalchi sobre el lago, con armaduras y camino de ronda",
+        "summary": "Bracciano está dominada por el Castillo Orsini-Odescalchi (siglo XV), uno de los castillos renacentistas mejor conservados de Italia y aún propiedad de los Odescalchi. Salas con frescos, armas y el camino de ronda con vista al lago justifican la visita; el pueblo es pequeño y agradable.",
+        "see": [
+          "Castillo Orsini-Odescalchi: salas amuebladas, armaduras, patios y camino de ronda sobre las murallas",
+          "Casco antiguo de piedra volcánica y mirador sobre el lago",
+          "Museo Histórico de la Aeronáutica Militar en Vigna di Valle: hidroaviones y aviones históricos junto al lago",
+          "Paseo del lago y playas (baño en verano)"
+        ],
+        "kids": "El castillo funciona muy bien con los chicos: torres, armaduras, almenas y la vista desde el camino de ronda; preparad un 'quiz del caballero' para la visita. El Museo de la Aeronáutica de Vigna di Valle, con hangares llenos de aviones e hidroaviones, es un gran complemento, también si llueve.",
+        "tips": [
+          "Castillo privado: entrada aprox. 10–12 € (a verificar); visitas guiadas incluidas algunos festivos (a verificar)",
+          "Para grupos conviene contactar antes con el castillo (museo@odescalchi.it)",
+          "Tren FL3 desde Roma: unos 15 minutos a pie y cuesta arriba de la estación al castillo",
+          "Museo de la Aeronáutica: cierra los lunes; entrada por el acceso militar en la Via Circumlacuale (horario y precio a verificar)"
+        ],
+        "food": "Pescado de lago (coregono) en las trattorias del pueblo; picnic junto al lago.",
+        "verdict": "Solo el castillo ya justifica la excursión; con el lago y Vigna di Valle es un día completo."
+      }
+    },
+    "verify": [
+      {
+        "it": "Prezzo del castello per ragazzi e gruppi, orari invernali",
+        "en": "Castle price for teens and groups, winter hours",
+        "es": "Precio del castillo para chicos y grupos, horario de invierno"
+      },
+      {
+        "it": "Museo dell'Aeronautica di Vigna di Valle: orari, ingresso, prenotazione gruppi",
+        "en": "Vigna di Valle Air Force Museum: hours, admission, group booking",
+        "es": "Museo de la Aeronáutica de Vigna di Valle: horario, entrada, reserva de grupos"
+      }
+    ],
+    "sources": [
+      "https://www.viaggiando-italia.it/hai-gia-visitato-il-castello-odescalchi-a-bracciano-info-prezzi-e-dettagli/",
+      "https://cultura.gov.it/luogo/castello-odescalchi",
+      "https://www.turismoroma.it/it/luoghi/museo-storico-dellaeronautica-militare-di-vigna-di-valle"
+    ]
+  },
+  "trevignano": {
+    "priority": "B",
+    "visit_h": 2,
+    "themes": [
+      "lake",
+      "village",
+      "medieval"
+    ],
+    "kids": 2,
+    "effort": 1,
+    "cost": 0,
+    "free_u18": true,
+    "train": false,
+    "rain": false,
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [
+      "https://www.comune.trevignanoromano.rm.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Il paese più tranquillo del lago di Bracciano, con il lungolago più lungo",
+        "summary": "Trevignano Romano (Bandiera Arancione del Touring) si allunga sulla riva nord del lago, con un centro medievale arroccato sotto i ruderi della Rocca. È il posto migliore del lago per camminare sull'acqua e, d'estate, fare il bagno.",
+        "see": [
+          "Lungolago: lunga passeggiata piana con spiagge e pontili",
+          "Centro medievale e ruderi della Rocca, con vista sul lago",
+          "Chiesa di Santa Maria Assunta, in alto nel borgo",
+          "Museo Civico Etrusco-Romano (piccolo, orari limitati: da verificare)"
+        ],
+        "kids": "D'estate bagno, kayak o SUP (noleggi da verificare) e partita a pallone sulla spiaggia. Fuori stagione la salita alla Rocca e un gelato sul lungolago bastano per un paio d'ore, non di più.",
+        "tips": [
+          "Parcheggi lungo il lago a pagamento nei weekend estivi (da verificare)",
+          "In estate il lungolago si riempie: arriva presto",
+          "Lungolago in piano; salita breve ma ripida verso la Rocca"
+        ],
+        "food": "Ristoranti di pesce di lago sul lungolago; prati e spiagge per il picnic.",
+        "verdict": "Ideale per il pomeriggio di una gita al lago, soprattutto da maggio a settembre."
+      },
+      "en": {
+        "tagline": "The quietest town on Lake Bracciano, with the longest lakeside promenade",
+        "summary": "Trevignano Romano (Touring Club 'Orange Flag') stretches along the north shore of the lake, with a medieval centre perched below the ruins of the Rocca. It is the best spot on the lake for a waterside walk and, in summer, a swim.",
+        "see": [
+          "Lakeside promenade: long flat walk with beaches and jetties",
+          "Medieval centre and ruins of the Rocca, with lake views",
+          "Church of Santa Maria Assunta, high in the village",
+          "Civic Etruscan-Roman Museum (small, limited hours: to be checked)"
+        ],
+        "kids": "In summer: swimming, kayak or SUP (rentals to be checked) and football on the beach. Off-season, the climb to the Rocca and an ice cream on the promenade fill a couple of hours, no more.",
+        "tips": [
+          "Paid parking along the lake on summer weekends (to be checked)",
+          "The promenade fills up in summer: arrive early",
+          "Flat along the lake; a short but steep climb to the Rocca"
+        ],
+        "food": "Lake-fish restaurants on the promenade; meadows and beaches for a picnic.",
+        "verdict": "Ideal for the afternoon of a lake day, especially May to September."
+      },
+      "es": {
+        "tagline": "El pueblo más tranquilo del lago de Bracciano, con el paseo más largo",
+        "summary": "Trevignano Romano (Bandera Naranja del Touring Club) se extiende por la orilla norte del lago, con un centro medieval encaramado bajo las ruinas de la Rocca. Es el mejor sitio del lago para pasear junto al agua y, en verano, bañarse.",
+        "see": [
+          "Paseo del lago: largo y llano, con playas y pantalanes",
+          "Centro medieval y ruinas de la Rocca, con vista al lago",
+          "Iglesia de Santa Maria Assunta, en lo alto del pueblo",
+          "Museo Cívico Etrusco-Romano (pequeño, horario limitado: a verificar)"
+        ],
+        "kids": "En verano: baño, kayak o SUP (alquileres a verificar) y partido de fútbol en la playa. Fuera de temporada, la subida a la Rocca y un helado en el paseo dan para un par de horas, no más.",
+        "tips": [
+          "Aparcamiento de pago junto al lago los fines de semana de verano (a verificar)",
+          "En verano el paseo se llena: llega pronto",
+          "Llano junto al lago; subida corta pero empinada hacia la Rocca"
+        ],
+        "food": "Restaurantes de pescado de lago en el paseo; prados y playas para el picnic.",
+        "verdict": "Ideal para la tarde de un día de lago, sobre todo de mayo a septiembre."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari del Museo Civico e noleggi estivi sul lago",
+        "en": "Civic Museum hours and summer lake rentals",
+        "es": "Horario del Museo Cívico y alquileres de verano en el lago"
+      }
+    ],
+    "sources": []
+  },
+  "monterano": {
+    "priority": "B",
+    "visit_h": 2.5,
+    "themes": [
+      "nature",
+      "hike",
+      "history",
+      "art"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": true,
+    "train": false,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [
+      "https://www.parchilazio.it/monterano"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Città fantasma nel bosco: rovine, fontana del Bernini e acque sulfuree",
+        "summary": "Monterano Antica è un paese abbandonato alla fine del Settecento, oggi dentro una riserva naturale: il palazzo baronale con la fontana del leone disegnata dal Bernini, il convento di San Bonaventura senza tetto, un acquedotto. Atmosfera unica, set di molti film.",
+        "see": [
+          "Palazzo Altieri con la fontana del leone (progetto del Bernini)",
+          "Chiesa e convento di San Bonaventura in rovina, con la fontana ottagonale",
+          "Acquedotto e resti delle mura sullo sperone di tufo",
+          "Riserva Naturale di Monterano: la Caldara, pozza sulfurea che ribolle, boschi e pascoli"
+        ],
+        "kids": "Esplorare una città fantasma è un'avventura: caccia al tesoro tra le rovine, foto 'da film' a San Bonaventura e il sentiero fino alla Caldara, con l'acqua che ribolle e l'odore di zolfo. Prati per giocare e fare picnic.",
+        "tips": [
+          "Accesso libero e gratuito; dal parcheggio sterrato alle rovine c'è una breve camminata",
+          "Scarpe da trekking: dopo la pioggia c'è molto fango",
+          "Nessun servizio tra le rovine: acqua e pranzo al sacco",
+          "Mucche e cavalli al pascolo brado: non avvicinarsi"
+        ],
+        "food": "Picnic sui prati della riserva; trattorie a Canale Monterano.",
+        "verdict": "Uno dei posti più sorprendenti vicino a Roma per un gruppo di ragazzi; abbinalo al lago di Bracciano."
+      },
+      "en": {
+        "tagline": "A ghost town in the woods: ruins, a Bernini fountain and sulphur springs",
+        "summary": "Monterano Antica is a village abandoned at the end of the 18th century, now inside a nature reserve: the baronial palace with Bernini's lion fountain, the roofless convent of San Bonaventura and an aqueduct. A unique atmosphere, used as a set for many films.",
+        "see": [
+          "Palazzo Altieri with the lion fountain (designed by Bernini)",
+          "Ruined church and convent of San Bonaventura, with its octagonal fountain",
+          "Aqueduct and remains of the walls on the tuff spur",
+          "Monterano Nature Reserve: the Caldara, a bubbling sulphur pool, woods and pastures"
+        ],
+        "kids": "Exploring a ghost town is an adventure: a treasure hunt among the ruins, 'movie' photos at San Bonaventura and the trail to the Caldara, with bubbling water and a smell of sulphur. Meadows for games and picnics.",
+        "tips": [
+          "Free, open access; a short walk from the dirt car park to the ruins",
+          "Hiking shoes: very muddy after rain",
+          "No facilities among the ruins: bring water and a packed lunch",
+          "Free-grazing cows and horses: keep your distance"
+        ],
+        "food": "Picnic on the reserve's meadows; trattorias in Canale Monterano.",
+        "verdict": "One of the most surprising places near Rome for a youth group; combine it with Lake Bracciano."
+      },
+      "es": {
+        "tagline": "Ciudad fantasma en el bosque: ruinas, fuente de Bernini y aguas sulfurosas",
+        "summary": "Monterano Antica es un pueblo abandonado a finales del siglo XVIII, hoy dentro de una reserva natural: el palacio baronal con la fuente del león diseñada por Bernini, el convento de San Bonaventura sin techo y un acueducto. Ambiente único, escenario de muchas películas.",
+        "see": [
+          "Palazzo Altieri con la fuente del león (proyecto de Bernini)",
+          "Iglesia y convento de San Bonaventura en ruinas, con la fuente octogonal",
+          "Acueducto y restos de murallas sobre el espolón de toba",
+          "Reserva Natural de Monterano: la Caldara, charca sulfurosa que burbujea, bosques y pastos"
+        ],
+        "kids": "Explorar una ciudad fantasma es una aventura: gincana entre las ruinas, fotos 'de película' en San Bonaventura y el sendero hasta la Caldara, con el agua que burbujea y olor a azufre. Prados para jugar y hacer picnic.",
+        "tips": [
+          "Acceso libre y gratuito; desde el aparcamiento de tierra a las ruinas hay un paseo corto",
+          "Calzado de montaña: tras la lluvia hay mucho barro",
+          "No hay servicios entre las ruinas: lleva agua y comida",
+          "Vacas y caballos sueltos: no acercarse"
+        ],
+        "food": "Picnic en los prados de la reserva; trattorias en Canale Monterano.",
+        "verdict": "Uno de los lugares más sorprendentes cerca de Roma para un grupo de chicos; combínalo con el lago de Bracciano."
+      }
+    },
+    "verify": [
+      {
+        "it": "Stato dei sentieri e del parcheggio dopo piogge forti",
+        "en": "Trail and car-park conditions after heavy rain",
+        "es": "Estado de senderos y aparcamiento tras lluvias fuertes"
+      }
+    ],
+    "sources": [
+      "https://www.parchilazio.it/monterano"
+    ]
+  },
+  "calcata": {
+    "priority": "B",
+    "visit_h": 2,
+    "themes": [
+      "village",
+      "nature",
+      "art",
+      "hike"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": true,
+    "train": false,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12
+    ],
+    "booking": false,
+    "web": [
+      "https://www.comune.calcata.vt.it",
+      "https://www.operabosco.eu"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Il borgo degli artisti su una rupe di tufo sopra la valle del Treja",
+        "summary": "Calcata è un minuscolo borgo su uno sperone di tufo, svuotato negli anni '30 e ripopolato dagli anni '70 da artisti e artigiani. Si gira in un'ora tra botteghe, gallerie e affacci sulla valle; il resto lo fa la natura del Parco Valle del Treja.",
+        "see": [
+          "Il borgo pedonale sulla rupe: vicoli, botteghe e affacci sul Treja",
+          "Opera Bosco: museo di arte contemporanea all'aperto nel bosco, con opere in materiali naturali",
+          "Sentiero che scende al fiume Treja e prosegue verso le cascate di Monte Gelato",
+          "Calcata Nuova, sull'altopiano: parcheggio e vista del borgo da fuori"
+        ],
+        "kids": "Il borgo da solo annoia presto i più grandi: meglio unire Opera Bosco (caccia alle opere nascoste nel bosco) e una camminata fino al fiume. Con un gruppo allenato si va a piedi da Calcata a Monte Gelato lungo il Treja.",
+        "tips": [
+          "Parcheggia fuori e sali a piedi: nel borgo non si entra in auto",
+          "Molto affollato nei weekend e festivi; in settimana molte botteghe chiuse (da verificare)",
+          "Opera Bosco: in inverno sab–dom 10–17, in settimana su prenotazione, chiuso dal 10 gennaio al 15 marzo; intero 10 €, studenti 8 €, 6–13 anni 6 €",
+          "Sentiero al fiume ripido e scivoloso dopo la pioggia"
+        ],
+        "food": "Locande e piccoli ristoranti nel borgo; picnic lungo il Treja.",
+        "verdict": "Originale ma piccolo: va abbinato a Monte Gelato o a Nepi, da solo non vale il viaggio."
+      },
+      "en": {
+        "tagline": "The artists' village on a tuff crag above the Treja valley",
+        "summary": "Calcata is a tiny village on a tuff spur, emptied in the 1930s and repopulated from the 1970s by artists and craftspeople. You see it in an hour among workshops, galleries and views over the valley; the Valle del Treja park does the rest.",
+        "see": [
+          "The car-free village on the crag: lanes, workshops and views over the Treja",
+          "Opera Bosco: open-air contemporary art museum in the woods, works made of natural materials",
+          "Trail down to the Treja river and on towards the Monte Gelato waterfalls",
+          "Calcata Nuova on the plateau: parking and a view of the old village"
+        ],
+        "kids": "The village alone soon bores older teens: add Opera Bosco (hunting for artworks hidden in the woods) and a walk down to the river. A fit group can hike from Calcata to Monte Gelato along the Treja.",
+        "tips": [
+          "Park outside and walk up: no cars in the village",
+          "Very busy at weekends and holidays; many workshops closed on weekdays (to be checked)",
+          "Opera Bosco: in winter Sat–Sun 10–17, weekdays by booking, closed 10 Jan–15 Mar; adults €10, students €8, ages 6–13 €6",
+          "The trail to the river is steep and slippery after rain"
+        ],
+        "food": "Small inns and restaurants in the village; picnic along the Treja.",
+        "verdict": "Original but small: pair it with Monte Gelato or Nepi; not worth the trip alone."
+      },
+      "es": {
+        "tagline": "El pueblo de los artistas sobre una peña de toba en el valle del Treja",
+        "summary": "Calcata es un pueblo diminuto sobre un espolón de toba, vaciado en los años 30 y repoblado desde los 70 por artistas y artesanos. Se recorre en una hora entre talleres, galerías y miradores; el resto lo pone la naturaleza del Parque Valle del Treja.",
+        "see": [
+          "El pueblo peatonal sobre la peña: callejas, talleres y vistas al Treja",
+          "Opera Bosco: museo de arte contemporáneo al aire libre en el bosque, con obras de materiales naturales",
+          "Sendero que baja al río Treja y sigue hacia las cascadas de Monte Gelato",
+          "Calcata Nuova, en la meseta: aparcamiento y vista del pueblo desde fuera"
+        ],
+        "kids": "El pueblo solo aburre pronto a los mayores: mejor sumar Opera Bosco (buscar las obras escondidas en el bosque) y un paseo hasta el río. Con un grupo en forma se puede ir a pie de Calcata a Monte Gelato por el Treja.",
+        "tips": [
+          "Aparca fuera y sube a pie: en el pueblo no entran coches",
+          "Muy concurrido los fines de semana y festivos; entre semana muchos talleres cerrados (a verificar)",
+          "Opera Bosco: en invierno sáb–dom 10–17, entre semana con reserva, cerrado del 10 de enero al 15 de marzo; entrada 10 €, estudiantes 8 €, 6–13 años 6 €",
+          "El sendero al río es empinado y resbaladizo tras la lluvia"
+        ],
+        "food": "Posadas y pequeños restaurantes en el pueblo; picnic junto al Treja.",
+        "verdict": "Original pero pequeño: combínalo con Monte Gelato o Nepi; solo no justifica el viaje."
+      }
+    },
+    "verify": [
+      {
+        "it": "Aperture di Opera Bosco e tariffe per gruppi",
+        "en": "Opera Bosco opening days and group rates",
+        "es": "Apertura de Opera Bosco y tarifas para grupos"
+      }
+    ],
+    "sources": [
+      "https://www.operabosco.eu",
+      "https://www.parchilazio.it/valledeltreja"
+    ]
+  },
+  "mazzano": {
+    "priority": "B",
+    "visit_h": 2.5,
+    "themes": [
+      "waterfall",
+      "nature",
+      "hike",
+      "village"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": true,
+    "train": false,
+    "rain": false,
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [
+      "https://www.parchilazio.it/valledeltreja",
+      "https://www.comune.mazzanoromano.rm.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Le cascate di Monte Gelato e un borgo di tufo nella valle del Treja",
+        "summary": "Mazzano Romano è un borgo medievale su tufo, poco turistico; il vero motivo per venire sono le Cascate di Monte Gelato, nel Parco Valle del Treja: salti d'acqua, pozze, i resti di un mulino e di una villa romana in mezzo al bosco.",
+        "see": [
+          "Cascate di Monte Gelato: cascatelle e pozze sul Treja, con i resti del vecchio mulino",
+          "Sentiero lungo il Treja verso Calcata, tra forre e boschi",
+          "Borgo medievale di Mazzano sullo sperone di tufo",
+          "Area archeologica di Narce (insediamento falisco), per chi ama l'archeologia"
+        ],
+        "kids": "Uno dei posti migliori per un picnic di gruppo: prati, acqua, sassi da saltare e boschi. Giochi a squadre o orienteering nel parco e, per i più grandi, una camminata lungo il fiume verso Calcata.",
+        "tips": [
+          "Nei weekend estivi è presissimo: arriva presto o vai in settimana",
+          "Il parcheggio di Monte Gelato può essere a pagamento in alta stagione (da verificare)",
+          "A fine ottobre 2026 è stata rimossa la passerella galleggiante di Monte Gelato: controlla i percorsi sul sito del parco",
+          "Rocce scivolose; il bagno non è sorvegliato"
+        ],
+        "food": "Picnic sui prati di Monte Gelato; trattorie a Mazzano e Calcata.",
+        "verdict": "Natura facile e scenografica a un'ora da Roma: ottima con i ragazzi, soprattutto da aprile a ottobre."
+      },
+      "en": {
+        "tagline": "The Monte Gelato waterfalls and a tuff village in the Treja valley",
+        "summary": "Mazzano Romano is a quiet medieval village on tuff; the real reason to come is the Monte Gelato waterfalls in the Valle del Treja park: cascades, pools and the remains of a mill and a Roman villa in the woods.",
+        "see": [
+          "Monte Gelato waterfalls: cascades and pools on the Treja, with the old mill ruins",
+          "Trail along the Treja towards Calcata, through gorges and woods",
+          "Mazzano's medieval village on its tuff spur",
+          "Narce archaeological area (Faliscan settlement), for archaeology fans"
+        ],
+        "kids": "One of the best spots for a group picnic: meadows, water, stepping stones and woods. Team games or orienteering in the park and, for older teens, a riverside walk towards Calcata.",
+        "tips": [
+          "Packed on summer weekends: arrive early or go on a weekday",
+          "Parking at Monte Gelato may be paid in high season (to be checked)",
+          "The floating footbridge at Monte Gelato was removed in late October 2026: check routes on the park website",
+          "Slippery rocks; swimming is unsupervised"
+        ],
+        "food": "Picnic on the Monte Gelato meadows; trattorias in Mazzano and Calcata.",
+        "verdict": "Easy, scenic nature an hour from Rome: great with teens, especially April to October."
+      },
+      "es": {
+        "tagline": "Las cascadas de Monte Gelato y un pueblo de toba en el valle del Treja",
+        "summary": "Mazzano Romano es un pueblo medieval de toba, poco turístico; el verdadero motivo para venir son las Cascadas de Monte Gelato, en el Parque Valle del Treja: saltos de agua, pozas y restos de un molino y de una villa romana en el bosque.",
+        "see": [
+          "Cascadas de Monte Gelato: cascadas y pozas en el Treja, con las ruinas del viejo molino",
+          "Sendero por el Treja hacia Calcata, entre gargantas y bosques",
+          "Pueblo medieval de Mazzano sobre el espolón de toba",
+          "Zona arqueológica de Narce (asentamiento falisco), para los aficionados"
+        ],
+        "kids": "Uno de los mejores sitios para un picnic en grupo: prados, agua, piedras para saltar y bosque. Juegos por equipos u orientación en el parque y, para los mayores, una caminata por el río hacia Calcata.",
+        "tips": [
+          "Los fines de semana de verano está a rebosar: llega pronto o ve entre semana",
+          "El aparcamiento de Monte Gelato puede ser de pago en temporada alta (a verificar)",
+          "A finales de octubre de 2026 se retiró la pasarela flotante de Monte Gelato: consulta los recorridos en la web del parque",
+          "Rocas resbaladizas; el baño no está vigilado"
+        ],
+        "food": "Picnic en los prados de Monte Gelato; trattorias en Mazzano y Calcata.",
+        "verdict": "Naturaleza fácil y vistosa a una hora de Roma: estupenda con chicos, sobre todo de abril a octubre."
+      }
+    },
+    "verify": [
+      {
+        "it": "Percorsi aperti a Monte Gelato e parcheggio",
+        "en": "Open trails and parking at Monte Gelato",
+        "es": "Senderos abiertos y aparcamiento en Monte Gelato"
+      }
+    ],
+    "sources": [
+      "https://www.parchilazio.it/valledeltreja"
+    ]
+  },
+  "nepi": {
+    "priority": "C",
+    "visit_h": 2,
+    "themes": [
+      "castle",
+      "medieval",
+      "waterfall",
+      "underground"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": null,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": true,
+    "web": [
+      "https://www.comune.nepi.vt.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Il forte dei Borgia, una cascata sotto le mura e la 'città dell'acqua'",
+        "summary": "Nepi, antica città falisca, è nota per la sua acqua minerale e per il Forte dei Borgia, dove visse Lucrezia Borgia. Sotto le mura del forte c'è una cascata; in centro duomo, palazzo comunale e una catacomba paleocristiana.",
+        "see": [
+          "Forte dei Borgia (Rocca): mura e torri rinascimentali, visite accompagnate (da verificare)",
+          "Cascata dei Cavaterra, proprio sotto il forte",
+          "Duomo e Palazzo Comunale con la loggia, in piazza",
+          "Catacomba di Santa Savinilla (IV secolo), visitabile su richiesta (da verificare)",
+          "Nei dintorni: le mura romane di Falerii Novi, ad accesso libero"
+        ],
+        "kids": "Le storie dei Borgia, le mura del forte e la cascata sotto la rupe tengono viva l'attenzione; la catacomba piace se è aperta. A giugno il Palio dei Borgia porta cortei e giochi in costume (date da verificare).",
+        "tips": [
+          "Orari del forte e della catacomba poco chiari: telefona prima al Museo civico",
+          "Le fonti indicano visite al forte soprattutto nel weekend, per gruppi anche in altre date su prenotazione (da verificare)",
+          "Centro piccolo e quasi piano; scalini e sentierino per la cascata"
+        ],
+        "food": "Salumi e pecorino della Tuscia (a maggio sagra del pecorino e del salame cotto); trattorie in centro.",
+        "verdict": "Buona tappa di un'ora e mezza nella giornata del Treja, non una meta a sé."
+      },
+      "en": {
+        "tagline": "The Borgia fortress, a waterfall below the walls and a 'town of water'",
+        "summary": "Nepi, an ancient Faliscan town, is known for its mineral water and for the Borgia Fortress, where Lucrezia Borgia lived. A waterfall drops right below the fortress walls; in the centre there are the cathedral, the town hall and an early Christian catacomb.",
+        "see": [
+          "Forte dei Borgia (Rocca): Renaissance walls and towers, accompanied visits (to be checked)",
+          "Cascata dei Cavaterra, right below the fortress",
+          "Cathedral and town hall with its loggia, on the main square",
+          "Catacomb of Santa Savinilla (4th century), visits on request (to be checked)",
+          "Nearby: the Roman walls of Falerii Novi, open access"
+        ],
+        "kids": "Borgia stories, the fortress walls and the waterfall under the cliff keep teens interested; the catacomb is a hit if open. In June the Palio dei Borgia brings parades and games in costume (dates to be checked).",
+        "tips": [
+          "Fortress and catacomb hours are unclear: call the Civic Museum first",
+          "Sources mention fortress visits mainly at weekends, for groups also on other dates by booking (to be checked)",
+          "Small, mostly flat centre; steps and a short path to the waterfall"
+        ],
+        "food": "Tuscia cured meats and pecorino (pecorino and salame cotto festival in May); trattorias in the centre.",
+        "verdict": "A good 90-minute stop on a Treja valley day, not a destination in itself."
+      },
+      "es": {
+        "tagline": "La fortaleza de los Borgia, una cascada bajo las murallas y la 'ciudad del agua'",
+        "summary": "Nepi, antigua ciudad falisca, es conocida por su agua mineral y por el Forte dei Borgia, donde vivió Lucrecia Borgia. Bajo las murallas del fuerte hay una cascada; en el centro, catedral, ayuntamiento y una catacumba paleocristiana.",
+        "see": [
+          "Forte dei Borgia (Rocca): murallas y torres renacentistas, visitas acompañadas (a verificar)",
+          "Cascata dei Cavaterra, justo debajo del fuerte",
+          "Catedral y Palazzo Comunale con su logia, en la plaza",
+          "Catacumba de Santa Savinilla (siglo IV), visitable a petición (a verificar)",
+          "Cerca: las murallas romanas de Falerii Novi, de acceso libre"
+        ],
+        "kids": "Las historias de los Borgia, las murallas y la cascada bajo la roca mantienen la atención; la catacumba gusta si está abierta. En junio el Palio dei Borgia trae desfiles y juegos de época (fechas a verificar).",
+        "tips": [
+          "Horarios del fuerte y la catacumba poco claros: llama antes al Museo cívico",
+          "Las fuentes indican visitas al fuerte sobre todo el fin de semana, para grupos también otros días con reserva (a verificar)",
+          "Centro pequeño y casi llano; escalones y un sendero corto a la cascada"
+        ],
+        "food": "Embutidos y pecorino de la Tuscia (en mayo, fiesta del pecorino y del salame cotto); trattorias en el centro.",
+        "verdict": "Buena parada de hora y media en el día del Treja, no un destino en sí."
+      }
+    },
+    "verify": [
+      {
+        "it": "Visite al Forte dei Borgia: giorni, orari, biglietto, prenotazione gruppi",
+        "en": "Borgia Fortress visits: days, hours, ticket, group booking",
+        "es": "Visitas al Forte dei Borgia: días, horario, entrada, reserva de grupos"
+      },
+      {
+        "it": "Apertura della Catacomba di Santa Savinilla",
+        "en": "Opening of the Santa Savinilla catacomb",
+        "es": "Apertura de la catacumba de Santa Savinilla"
+      }
+    ],
+    "sources": [
+      "https://www.italia.it/it/lazio/nepi/forte-dei-borgia",
+      "https://www.museionline.info/lazio-musei-monumenti/catacomba-di-santa-savinilla",
+      "https://www.museionline.info/tipologie-museo/area-archeologica-di-faleri-novi"
+    ]
+  },
+  "sutri": {
+    "priority": "A",
+    "visit_h": 3,
+    "themes": [
+      "roman",
+      "etruscan",
+      "underground",
+      "medieval",
+      "faith"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 5,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12
+    ],
+    "booking": true,
+    "web": [
+      "https://cultura.gov.it/luogo/area-archeologica-di-sutri"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Anfiteatro scavato nel tufo, tombe etrusche e un mitreo diventato chiesa",
+        "summary": "Sutri, tappa della Via Francigena su uno sperone di tufo, ha un parco archeologico unico: un anfiteatro romano interamente scavato nella roccia, una parete di tombe etrusche e il Mitreo trasformato nella chiesa della Madonna del Parto. Il borgo è curato e poco affollato.",
+        "see": [
+          "Anfiteatro romano scavato nel tufo",
+          "Necropoli etrusca rupestre di fronte all'anfiteatro",
+          "Mitreo / Madonna del Parto: tempio di Mitra diventato chiesa, con affreschi medievali",
+          "Duomo romanico con pavimento cosmatesco e cripta",
+          "Palazzo Doebbing (museo e mostre) e il parco di Villa Savorelli"
+        ],
+        "kids": "L'anfiteatro è perfetto per un gioco 'dei gladiatori' (senza combattimenti!) e per capire come si scavava il tufo; le tombe etrusche e la chiesa-grotta incuriosiscono. Un breve tratto di Via Francigena dà un tocco da pellegrini.",
+        "tips": [
+          "Chiuso il lunedì",
+          "Da novembre a marzo, nei weekend e festivi, accesso solo con visita guidata (anfiteatro–necropoli–mitreo, circa 40 min, max 20 persone per turno): prenota online",
+          "Anfiteatro 5 € secondo la scheda MiC; biglietti combinati con mitreo e Palazzo Doebbing (Sutri Pass) da verificare",
+          "Parcheggio lungo la Via Cassia, vicino al parco archeologico"
+        ],
+        "food": "Fagioli di Sutri (sagra a fine agosto), nocciole e olio della Tuscia.",
+        "verdict": "Una delle migliori combinazioni storia + borgo della zona: merita il viaggio."
+      },
+      "en": {
+        "tagline": "A tuff-carved amphitheatre, Etruscan tombs and a Mithraeum turned church",
+        "summary": "Sutri, a Via Francigena stage on a tuff spur, has a unique archaeological park: a Roman amphitheatre carved entirely out of the rock, a cliff of Etruscan tombs and the Mithraeum turned into the church of the Madonna del Parto. The village is well kept and rarely crowded.",
+        "see": [
+          "Roman amphitheatre carved into the tuff",
+          "Rock-cut Etruscan necropolis facing the amphitheatre",
+          "Mithraeum / Madonna del Parto: a temple of Mithras turned church, with medieval frescoes",
+          "Romanesque cathedral with Cosmatesque floor and crypt",
+          "Palazzo Doebbing (museum and exhibitions) and the Villa Savorelli park"
+        ],
+        "kids": "The amphitheatre is perfect for a 'gladiator' game (no fighting!) and for seeing how tuff was carved; the Etruscan tombs and the cave-church spark curiosity. A short stretch of the Via Francigena adds a pilgrim touch.",
+        "tips": [
+          "Closed Mondays",
+          "November to March, at weekends and on holidays, entry only with a guided tour (amphitheatre–necropolis–Mithraeum, about 40 min, max 20 people per slot): book online",
+          "Amphitheatre €5 according to the Ministry listing; combined tickets with the Mithraeum and Palazzo Doebbing (Sutri Pass) to be checked",
+          "Parking along the Via Cassia, next to the archaeological park"
+        ],
+        "food": "Sutri beans (festival in late August), hazelnuts and Tuscia olive oil.",
+        "verdict": "One of the best history-plus-village combinations in the area: worth the trip."
+      },
+      "es": {
+        "tagline": "Anfiteatro excavado en la toba, tumbas etruscas y un mitreo convertido en iglesia",
+        "summary": "Sutri, etapa de la Via Francigena sobre un espolón de toba, tiene un parque arqueológico único: un anfiteatro romano excavado por completo en la roca, una pared de tumbas etruscas y el Mitreo convertido en la iglesia de la Madonna del Parto. El pueblo está cuidado y hay poca gente.",
+        "see": [
+          "Anfiteatro romano excavado en la toba",
+          "Necrópolis etrusca rupestre frente al anfiteatro",
+          "Mitreo / Madonna del Parto: templo de Mitra convertido en iglesia, con frescos medievales",
+          "Catedral románica con suelo cosmatesco y cripta",
+          "Palazzo Doebbing (museo y exposiciones) y el parque de Villa Savorelli"
+        ],
+        "kids": "El anfiteatro es perfecto para un juego 'de gladiadores' (¡sin peleas!) y para entender cómo se excavaba la toba; las tumbas etruscas y la iglesia-cueva despiertan curiosidad. Un tramo corto de la Via Francigena da un toque de peregrinos.",
+        "tips": [
+          "Cierra los lunes",
+          "De noviembre a marzo, fines de semana y festivos, solo con visita guiada (anfiteatro–necrópolis–mitreo, unos 40 min, máx. 20 personas por turno): reserva online",
+          "Anfiteatro 5 € según la ficha del Ministerio; entradas combinadas con el mitreo y Palazzo Doebbing (Sutri Pass) a verificar",
+          "Aparcamiento junto a la Via Cassia, al lado del parque arqueológico"
+        ],
+        "food": "Alubias de Sutri (fiesta a finales de agosto), avellanas y aceite de la Tuscia.",
+        "verdict": "Una de las mejores combinaciones de historia y pueblo de la zona: merece el viaje."
+      }
+    },
+    "verify": [
+      {
+        "it": "Prezzi aggiornati (anfiteatro, mitreo, Sutri Pass) e gratuità per minori",
+        "en": "Current prices (amphitheatre, Mithraeum, Sutri Pass) and free entry for minors",
+        "es": "Precios actuales (anfiteatro, mitreo, Sutri Pass) y gratuidad para menores"
+      },
+      {
+        "it": "Turni delle visite guidate invernali e prenotazione gruppi",
+        "en": "Winter guided-tour slots and group booking",
+        "es": "Turnos de visitas guiadas en invierno y reserva de grupos"
+      }
+    ],
+    "sources": [
+      "https://cultura.gov.it/luogo/area-archeologica-di-sutri",
+      "https://www.italia.it/it/lazio/sutri/anfiteatro-romano"
+    ]
+  },
+  "ronciglione": {
+    "priority": "C",
+    "visit_h": 1.5,
+    "themes": [
+      "village",
+      "lake",
+      "nature",
+      "medieval"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": true,
+    "train": false,
+    "rain": false,
+    "months": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [
+      "https://www.comune.ronciglione.vt.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Borgo sulla forra e porta del Lago di Vico, famoso per il Carnevale",
+        "summary": "Ronciglione ha un centro rinascimentale e un borgo medievale affacciato su una forra, a due passi dal Lago di Vico, un piccolo lago vulcanico circondato da boschi. È noto soprattutto per il Carnevale storico di gennaio–febbraio.",
+        "see": [
+          "Borgo medievale sulla forra e la Fontana degli Unicorni",
+          "Duomo e corso rinascimentale",
+          "Lago di Vico (Riserva Naturale): sponde per picnic e passeggiate",
+          "Monte Venere e Monte Fogliano: faggete e sentieri sopra il lago"
+        ],
+        "kids": "Il Carnevale con carri e corse è una festa vera per i ragazzi (domeniche tra gennaio e febbraio, date da verificare). Il resto dell'anno: picnic e giochi sulle sponde del Lago di Vico o una camminata nella faggeta.",
+        "tips": [
+          "Nelle domeniche di Carnevale l'accesso al centro è a pagamento (10 € nel 2026, da verificare)",
+          "D'estate al lago ci sono spiagge attrezzate; in inverno è deserto e ventoso",
+          "Parcheggio fuori dal centro storico"
+        ],
+        "food": "Nocciole dei Monti Cimini e castagne; trattorie in paese o picnic al lago.",
+        "verdict": "Sosta breve sulla strada per Caprarola; il lago la rende piacevole."
+      },
+      "en": {
+        "tagline": "A village on a gorge and gateway to Lake Vico, famous for its Carnival",
+        "summary": "Ronciglione has a Renaissance centre and a medieval quarter overlooking a gorge, close to Lake Vico, a small volcanic lake ringed by woods. It is best known for its historic Carnival in January–February.",
+        "see": [
+          "Medieval quarter on the gorge and the Fontana degli Unicorni (unicorn fountain)",
+          "Cathedral and Renaissance main street",
+          "Lake Vico (Nature Reserve): shores for picnics and walks",
+          "Monte Venere and Monte Fogliano: beech woods and trails above the lake"
+        ],
+        "kids": "The Carnival with floats and races is a real party for teens (Sundays between January and February, dates to be checked). The rest of the year: picnic and games on the shores of Lake Vico or a walk in the beech wood.",
+        "tips": [
+          "On Carnival Sundays access to the centre is paid (€10 in 2026, to be checked)",
+          "In summer the lake has equipped beaches; in winter it is empty and windy",
+          "Park outside the historic centre"
+        ],
+        "food": "Monti Cimini hazelnuts and chestnuts; trattorias in town or a picnic by the lake.",
+        "verdict": "A short stop on the way to Caprarola; the lake makes it pleasant."
+      },
+      "es": {
+        "tagline": "Pueblo sobre una garganta y puerta del lago de Vico, famoso por su Carnaval",
+        "summary": "Ronciglione tiene un centro renacentista y un barrio medieval asomado a una garganta, junto al lago de Vico, un pequeño lago volcánico rodeado de bosques. Es conocido sobre todo por su Carnaval histórico de enero–febrero.",
+        "see": [
+          "Barrio medieval sobre la garganta y la Fontana degli Unicorni (fuente de los unicornios)",
+          "Catedral y calle principal renacentista",
+          "Lago de Vico (Reserva Natural): orillas para picnic y paseos",
+          "Monte Venere y Monte Fogliano: hayedos y senderos sobre el lago"
+        ],
+        "kids": "El Carnaval con carrozas y carreras es una fiesta de verdad para los chicos (domingos entre enero y febrero, fechas a verificar). El resto del año: picnic y juegos a orillas del lago de Vico o un paseo por el hayedo.",
+        "tips": [
+          "Los domingos de Carnaval el acceso al centro es de pago (10 € en 2026, a verificar)",
+          "En verano el lago tiene playas equipadas; en invierno está desierto y hace viento",
+          "Aparca fuera del casco histórico"
+        ],
+        "food": "Avellanas de los Montes Cimini y castañas; trattorias en el pueblo o picnic en el lago.",
+        "verdict": "Parada breve camino de Caprarola; el lago la hace agradable."
+      }
+    },
+    "verify": [
+      {
+        "it": "Date e biglietto del Carnevale 2027",
+        "en": "2027 Carnival dates and ticket",
+        "es": "Fechas y entrada del Carnaval 2027"
+      }
+    ],
+    "sources": []
+  },
+  "caprarola": {
+    "priority": "A",
+    "visit_h": 3,
+    "themes": [
+      "art",
+      "garden",
+      "history",
+      "panorama"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": true,
+    "train": false,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "booking": true,
+    "web": [
+      "https://cultura.gov.it/luogo/palazzo-farnese"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Palazzo Farnese: villa pentagonale con la Scala Regia e la sala delle mappe",
+        "summary": "Il Palazzo Farnese di Caprarola, progettato dal Vignola per il cardinale Alessandro Farnese, è una villa-fortezza pentagonale con sale interamente affrescate e giardini all'italiana. È un museo statale: gratis per i minori di 18 anni.",
+        "see": [
+          "Scala Regia: grande scala a chiocciola affrescata",
+          "Sala del Mappamondo: carte geografiche dipinte del mondo conosciuto nel Cinquecento",
+          "Sala dei Fasti Farnesiani e appartamenti affrescati",
+          "Cortile circolare",
+          "Giardini e Palazzina del Piacere sopra il palazzo (orario ridotto in inverno)"
+        ],
+        "kids": "Con una buona guida funziona: nella Sala del Mappamondo i ragazzi possono cercare cosa manca o è sbagliato nelle carte del Cinquecento, e la Scala Regia fa effetto. Nei giardini si respira e si fanno foto di gruppo; i più piccoli si stancano nelle sale affrescate.",
+        "tips": [
+          "Chiuso il lunedì; palazzo 8:30–19:30 (biglietteria fino alle 18:45)",
+          "Giardini a novembre–dicembre e gennaio fino alle 16 (ultimo ingresso 15): d'inverno visitali per primi",
+          "Intero 10 €, ridotto 2 € (18–25 anni), gratis sotto i 18 e la prima domenica del mese",
+          "Gruppi: max 35 persone + guida; nel weekend prenotazione telefonica obbligatoria (0761 646052, lun–ven 9–19)"
+        ],
+        "food": "Nocciole dei Monti Cimini (sagra a fine agosto) e castagne in autunno; trattorie lungo la via principale.",
+        "verdict": "Il palazzo rinascimentale più spettacolare vicino a Roma: merita il viaggio, meglio con una guida."
+      },
+      "en": {
+        "tagline": "Palazzo Farnese: a pentagonal villa with the Scala Regia and the map room",
+        "summary": "Palazzo Farnese at Caprarola, designed by Vignola for Cardinal Alessandro Farnese, is a pentagonal villa-fortress with fully frescoed halls and Italian gardens. It is a state museum: free for under-18s.",
+        "see": [
+          "Scala Regia: a grand frescoed spiral staircase",
+          "Sala del Mappamondo: painted maps of the world as known in the 16th century",
+          "Sala dei Fasti Farnesiani and the frescoed apartments",
+          "Circular courtyard",
+          "Gardens and Palazzina del Piacere above the palace (shorter hours in winter)"
+        ],
+        "kids": "It works with a good guide: in the map room teens can look for what is missing or wrong on 16th-century maps, and the Scala Regia is impressive. The gardens are for fresh air and group photos; younger kids tire in the frescoed halls.",
+        "tips": [
+          "Closed Mondays; palace 8:30–19:30 (ticket office until 18:45)",
+          "Gardens in November–January until 16:00 (last entry 15:00): in winter visit them first",
+          "Full €10, reduced €2 (ages 18–25), free under 18 and on the first Sunday of the month",
+          "Groups: max 35 people + guide; at weekends phone booking is required (0761 646052, Mon–Fri 9–19)"
+        ],
+        "food": "Monti Cimini hazelnuts (festival in late August) and autumn chestnuts; trattorias along the main street.",
+        "verdict": "The most spectacular Renaissance palace near Rome: worth the trip, best with a guide."
+      },
+      "es": {
+        "tagline": "Palazzo Farnese: villa pentagonal con la Scala Regia y la sala de los mapas",
+        "summary": "El Palazzo Farnese de Caprarola, proyectado por Vignola para el cardenal Alessandro Farnese, es una villa-fortaleza pentagonal con salas cubiertas de frescos y jardines a la italiana. Es un museo estatal: gratis para menores de 18 años.",
+        "see": [
+          "Scala Regia: gran escalera de caracol con frescos",
+          "Sala del Mappamondo: mapas pintados del mundo conocido en el siglo XVI",
+          "Sala dei Fasti Farnesiani y apartamentos con frescos",
+          "Patio circular",
+          "Jardines y Palazzina del Piacere sobre el palacio (horario reducido en invierno)"
+        ],
+        "kids": "Con un buen guía funciona: en la sala de los mapas los chicos pueden buscar qué falta o está mal en los mapas del siglo XVI, y la Scala Regia impresiona. Los jardines sirven para respirar y hacer fotos de grupo; los pequeños se cansan en las salas.",
+        "tips": [
+          "Cierra los lunes; palacio 8:30–19:30 (taquilla hasta las 18:45)",
+          "Jardines de noviembre a enero hasta las 16:00 (última entrada 15:00): en invierno visítalos primero",
+          "Entrada 10 €, reducida 2 € (18–25 años), gratis menores de 18 y el primer domingo de mes",
+          "Grupos: máx. 35 personas + guía; los fines de semana reserva telefónica obligatoria (0761 646052, lun–vie 9–19)"
+        ],
+        "food": "Avellanas de los Montes Cimini (fiesta a finales de agosto) y castañas en otoño; trattorias en la calle principal.",
+        "verdict": "El palacio renacentista más espectacular cerca de Roma: merece el viaje, mejor con guía."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari dei giardini nel mese della visita",
+        "en": "Garden hours in the month of your visit",
+        "es": "Horario de los jardines en el mes de la visita"
+      }
+    ],
+    "sources": [
+      "https://cultura.gov.it/luogo/palazzo-farnese"
+    ]
+  },
+  "civita-castellana": {
+    "priority": "B",
+    "visit_h": 2,
+    "themes": [
+      "history",
+      "medieval",
+      "art",
+      "castle"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": true,
+    "train": false,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": true,
+    "web": [
+      "https://direzioneregionalemuseilazio.cultura.gov.it/en/luoghi/museo-archeologico-dellagro-falisco-forte-sangallo/"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Forte Sangallo con le prigioni, il portico cosmatesco e le mura di Falerii Novi",
+        "summary": "Civita Castellana, sull'antica Falerii dei Falisci, sorge su un altopiano di tufo tra forre profonde. Da vedere il Forte Sangallo, fortezza papale rinascimentale che ospita il Museo Archeologico dell'Agro Falisco, e il Duomo con il portico dei Cosmati del 1210; a pochi km le mura romane di Falerii Novi.",
+        "see": [
+          "Forte Sangallo: fortezza rinascimentale voluta dai papi, cortili, sala rotonda e prigioni storiche",
+          "Museo Archeologico dell'Agro Falisco: ceramiche e reperti dei Falisci",
+          "Duomo di Santa Maria Maggiore con il portico dei Cosmati (1210)",
+          "Forre e ponti intorno all'altopiano",
+          "Falerii Novi: circa 2 km di mura romane con la Porta di Giove e l'abbazia di Santa Maria di Falleri"
+        ],
+        "kids": "Le prigioni storiche e i cortili della fortezza piacciono più del museo; Falerii Novi è perfetta per camminare lungo le mura e fare picnic tra le rovine. Il museo è breve (45–60 minuti), adatto anche ai più piccoli.",
+        "tips": [
+          "Forte: mar–dom 8:30–19:00 (ultimo ingresso 18:00), chiuso il lunedì",
+          "Biglietto 5 €, ridotto 2 €; gratis sotto i 18 anni (museo statale) e la prima domenica del mese",
+          "Gruppi: max 25 persone + guida, prenotazione caldamente consigliata via email al museo",
+          "Nel forte non ci sono bar né fontanelle; il 'Museo Grande' è chiuso per lavori",
+          "Falerii Novi è ad accesso libero; l'abbazia apre di solito nel weekend (da verificare)"
+        ],
+        "food": "Trattorie in centro; picnic a Falerii Novi tra le mura.",
+        "verdict": "Buona tappa culturale, meno nota di quanto meriti: ideale in coppia con il Soratte."
+      },
+      "en": {
+        "tagline": "Forte Sangallo and its prisons, a Cosmatesque portico and the walls of Falerii Novi",
+        "summary": "Civita Castellana, on the site of ancient Faliscan Falerii, sits on a tuff plateau between deep gorges. Highlights are Forte Sangallo, a Renaissance papal fortress housing the Agro Falisco Archaeological Museum, and the cathedral with its 1210 Cosmati portico; a few km away stand the Roman walls of Falerii Novi.",
+        "see": [
+          "Forte Sangallo: Renaissance fortress built for the popes, courtyards, round hall and historic prisons",
+          "Agro Falisco Archaeological Museum: Faliscan pottery and finds",
+          "Cathedral of Santa Maria Maggiore with the Cosmati portico (1210)",
+          "Gorges and bridges around the plateau",
+          "Falerii Novi: about 2 km of Roman walls with the Porta di Giove and the abbey of Santa Maria di Falleri"
+        ],
+        "kids": "The historic prisons and fortress courtyards beat the museum; Falerii Novi is perfect for walking along the walls and picnicking among ruins. The museum is short (45–60 minutes), fine for younger kids too.",
+        "tips": [
+          "Fortress: Tue–Sun 8:30–19:00 (last entry 18:00), closed Mondays",
+          "Ticket €5, reduced €2; free under 18 (state museum) and on the first Sunday of the month",
+          "Groups: max 25 people + guide, booking by email to the museum strongly recommended",
+          "No café or drinking fountains inside the fortress; the 'Museo Grande' is closed for works",
+          "Falerii Novi is open access; the abbey usually opens at weekends (to be checked)"
+        ],
+        "food": "Trattorias in the centre; picnic among the walls of Falerii Novi.",
+        "verdict": "A good cultural stop, less known than it deserves: ideal paired with Monte Soratte."
+      },
+      "es": {
+        "tagline": "Forte Sangallo con sus prisiones, el pórtico cosmatesco y las murallas de Falerii Novi",
+        "summary": "Civita Castellana, sobre la antigua Falerii de los faliscos, se alza en una meseta de toba entre gargantas profundas. Destacan el Forte Sangallo, fortaleza papal renacentista que alberga el Museo Arqueológico del Agro Falisco, y la catedral con el pórtico de los Cosmati de 1210; a pocos km, las murallas romanas de Falerii Novi.",
+        "see": [
+          "Forte Sangallo: fortaleza renacentista mandada construir por los papas, patios, sala redonda y prisiones históricas",
+          "Museo Arqueológico del Agro Falisco: cerámicas y hallazgos faliscos",
+          "Catedral de Santa Maria Maggiore con el pórtico de los Cosmati (1210)",
+          "Gargantas y puentes alrededor de la meseta",
+          "Falerii Novi: unos 2 km de murallas romanas con la Porta di Giove y la abadía de Santa Maria di Falleri"
+        ],
+        "kids": "Las prisiones históricas y los patios de la fortaleza gustan más que el museo; Falerii Novi es perfecta para caminar junto a las murallas y hacer picnic entre ruinas. El museo es corto (45–60 minutos), apto también para los pequeños.",
+        "tips": [
+          "Fuerte: mar–dom 8:30–19:00 (última entrada 18:00), cierra los lunes",
+          "Entrada 5 €, reducida 2 €; gratis menores de 18 (museo estatal) y el primer domingo de mes",
+          "Grupos: máx. 25 personas + guía, muy recomendable reservar por email con el museo",
+          "Dentro del fuerte no hay bar ni fuentes; el 'Museo Grande' está cerrado por obras",
+          "Falerii Novi es de acceso libre; la abadía suele abrir los fines de semana (a verificar)"
+        ],
+        "food": "Trattorias en el centro; picnic entre las murallas de Falerii Novi.",
+        "verdict": "Buena parada cultural, menos conocida de lo que merece: ideal junto al Soratte."
+      }
+    },
+    "verify": [
+      {
+        "it": "Apertura delle prigioni e dei percorsi del forte nel giorno della visita",
+        "en": "Opening of the prisons and fortress routes on the day",
+        "es": "Apertura de las prisiones y recorridos del fuerte ese día"
+      },
+      {
+        "it": "Orari dell'abbazia di Santa Maria di Falleri",
+        "en": "Opening hours of the Santa Maria di Falleri abbey",
+        "es": "Horario de la abadía de Santa Maria di Falleri"
+      }
+    ],
+    "sources": [
+      "https://direzioneregionalemuseilazio.cultura.gov.it/en/luoghi/museo-archeologico-dellagro-falisco-forte-sangallo/",
+      "https://cultura.gov.it/luogo/museo-archeologico-dell-agro-falisco-forte-sangallo",
+      "https://www.museionline.info/tipologie-museo/area-archeologica-di-faleri-novi"
+    ]
+  },
+  "ostia-antica": {
+    "priority": "A",
+    "visit_h": 4,
+    "themes": [
+      "roman",
+      "history",
+      "faith",
+      "castle"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": true,
+    "train": true,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [
+      "https://ostiaantica.cultura.gov.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Il porto di Roma antica: teatro, mosaici, terme e case a più piani",
+        "summary": "Il Parco archeologico di Ostia antica conserva un'intera città romana: strade, case a più piani, terme, botteghe, il teatro e i mosaici delle corporazioni. Accanto, il piccolo borgo medievale con il Castello di Giulio II e la chiesa di Sant'Aurea, legata a Santa Monica.",
+        "see": [
+          "Decumano Massimo e Teatro: si sale sulle gradinate",
+          "Piazzale delle Corporazioni: mosaici con navi, pesci ed elefanti degli uffici dei commercianti",
+          "Terme di Nettuno, Thermopolium (il 'bar' romano) e latrine pubbliche",
+          "Foro con il Capitolium, insulae a più piani e la sinagoga, tra le più antiche d'Europa",
+          "Museo Ostiense: statue e sarcofagi",
+          "Borgo: Castello di Giulio II e Sant'Aurea; a Ostia morì nel 387 Santa Monica, madre di Sant'Agostino"
+        ],
+        "kids": "È la 'Pompei' vicino a Roma ed è grande: si entra nelle case, si sale sul teatro, ci si siede sulle latrine collettive e si cercano gli animali nei mosaici. Organizzate una caccia al tesoro a squadre con mappa e punti di ritrovo fissi, o un 'mercato romano' nel Piazzale delle Corporazioni; audioguida per ragazzi 5 €.",
+        "tips": [
+          "Chiuso il lunedì; dal 25 ottobre a fine febbraio 8:30–16:30, marzo fino alle 17:15, aprile–settembre fino alle 19 (ultimo ingresso un'ora prima)",
+          "Cumulativo 18 € (valido 8 giorni: include castello, Museo delle Navi e Porti imperiali); gratis sotto i 18 anni e la prima domenica del mese, 2 € per cittadini UE 18–25",
+          "In treno: linea Roma–Lido da Porta San Paolo (metro Piramide) fino alla stazione Ostia Antica, poi pochi minuti a piedi",
+          "Poca ombra e basolato irregolare: cappello, acqua e scarpe comode",
+          "Il Castello di Giulio II ha orari propri e più ridotti (da verificare)"
+        ],
+        "food": "Trattorie nel borgo di Ostia Antica o pizza al taglio al Lido; per il picnic chiedere all'ingresso dove è consentito (da verificare).",
+        "verdict": "Una delle migliori gite in assoluto con i ragazzi: vicina, grande, concreta."
+      },
+      "en": {
+        "tagline": "Ancient Rome's port: theatre, mosaics, baths and multi-storey houses",
+        "summary": "The Ostia Antica archaeological park preserves a whole Roman town: streets, multi-storey houses, baths, shops, the theatre and the mosaics of the trade guilds. Next to it is the small medieval village with the Castle of Julius II and the church of Sant'Aurea, linked to Saint Monica.",
+        "see": [
+          "Decumanus Maximus and the Theatre: you can climb the tiers",
+          "Piazzale delle Corporazioni: mosaics of ships, fish and elephants outside the merchants' offices",
+          "Baths of Neptune, the Thermopolium (a Roman 'bar') and the public latrines",
+          "Forum with the Capitolium, multi-storey insulae and the synagogue, one of the oldest in Europe",
+          "Museo Ostiense: statues and sarcophagi",
+          "Village: Castle of Julius II and Sant'Aurea; Saint Monica, mother of Saint Augustine, died in Ostia in 387"
+        ],
+        "kids": "It is the 'Pompeii' next to Rome, and it is big: you walk into houses, climb the theatre, sit on the shared latrines and look for animals in the mosaics. Run a team treasure hunt with a map and fixed meeting points, or a 'Roman market' in the Piazzale delle Corporazioni; kids' audio guide €5.",
+        "tips": [
+          "Closed Mondays; 25 October to end of February 8:30–16:30, March until 17:15, April–September until 19:00 (last entry one hour before)",
+          "Combined ticket €18 (valid 8 days: includes the castle, the Ship Museum and the Imperial Ports); free under 18 and on the first Sunday of the month, €2 for EU citizens 18–25",
+          "By train: Roma–Lido line from Porta San Paolo (metro Piramide) to Ostia Antica station, then a few minutes' walk",
+          "Little shade and uneven Roman paving: hat, water and comfortable shoes",
+          "The Castle of Julius II has its own, shorter opening hours (to be checked)"
+        ],
+        "food": "Trattorias in Ostia Antica village or pizza by the slice at the Lido; ask at the entrance where picnics are allowed (to be checked).",
+        "verdict": "One of the best outings of all with teens: close, big and hands-on."
+      },
+      "es": {
+        "tagline": "El puerto de la Roma antigua: teatro, mosaicos, termas y casas de varios pisos",
+        "summary": "El Parque arqueológico de Ostia antica conserva una ciudad romana entera: calles, casas de varios pisos, termas, tiendas, el teatro y los mosaicos de los gremios. Al lado, el pequeño pueblo medieval con el Castillo de Julio II y la iglesia de Sant'Aurea, ligada a Santa Mónica.",
+        "see": [
+          "Decumano Máximo y Teatro: se puede subir a las gradas",
+          "Piazzale delle Corporazioni: mosaicos con barcos, peces y elefantes ante las oficinas de los comerciantes",
+          "Termas de Neptuno, Thermopolium (el 'bar' romano) y letrinas públicas",
+          "Foro con el Capitolium, insulae de varios pisos y la sinagoga, una de las más antiguas de Europa",
+          "Museo Ostiense: estatuas y sarcófagos",
+          "Pueblo: Castillo de Julio II y Sant'Aurea; en Ostia murió en 387 Santa Mónica, madre de San Agustín"
+        ],
+        "kids": "Es la 'Pompeya' junto a Roma, y es grande: se entra en las casas, se sube al teatro, se sientan en las letrinas colectivas y se buscan animales en los mosaicos. Organizad una gincana por equipos con mapa y puntos de encuentro fijos, o un 'mercado romano' en el Piazzale delle Corporazioni; audioguía infantil 5 €.",
+        "tips": [
+          "Cierra los lunes; del 25 de octubre a finales de febrero 8:30–16:30, marzo hasta las 17:15, abril–septiembre hasta las 19:00 (última entrada una hora antes)",
+          "Entrada combinada 18 € (válida 8 días: incluye castillo, Museo de las Naves y Puertos imperiales); gratis menores de 18 y el primer domingo de mes, 2 € ciudadanos UE de 18–25",
+          "En tren: línea Roma–Lido desde Porta San Paolo (metro Piramide) hasta la estación Ostia Antica, luego unos minutos a pie",
+          "Poca sombra y empedrado irregular: gorra, agua y calzado cómodo",
+          "El Castillo de Julio II tiene horario propio y más reducido (a verificar)"
+        ],
+        "food": "Trattorias en el pueblo de Ostia Antica o pizza al corte en el Lido; para el picnic, preguntar en la entrada dónde se permite (a verificar).",
+        "verdict": "Una de las mejores excursiones con chicos: cerca, grande y muy concreta."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari del Castello di Giulio II e del Museo Ostiense",
+        "en": "Opening hours of the Castle of Julius II and the Museo Ostiense",
+        "es": "Horario del Castillo de Julio II y del Museo Ostiense"
+      },
+      {
+        "it": "Dove è consentito il picnic nel parco",
+        "en": "Where picnics are allowed in the park",
+        "es": "Dónde se permite el picnic en el parque"
+      }
+    ],
+    "sources": [
+      "https://ostiaantica.cultura.gov.it/en/info/archaeological-area-of-ostia-antica-visitor-information",
+      "https://cultura.gov.it/luogo/castello-di-giulio-ii"
+    ]
+  },
+  "cerveteri": {
+    "priority": "A",
+    "visit_h": 3.5,
+    "themes": [
+      "etruscan",
+      "underground",
+      "history",
+      "village"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": true,
+    "train": true,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12
+    ],
+    "booking": false,
+    "web": [
+      "https://pact.cultura.gov.it",
+      "https://www.comune.cerveteri.rm.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "La 'città dei morti' etrusca: tumuli in cui si entra, sito UNESCO",
+        "summary": "La Necropoli della Banditaccia (UNESCO dal 2004) è una vera città di tombe etrusche: grandi tumuli in tufo con camere scavate come case e vie con i solchi dei carri. Il Museo Nazionale Cerite nel borgo e il minuscolo Ceri completano la giornata.",
+        "see": [
+          "Necropoli della Banditaccia: tumuli, vie sepolcrali e tombe da esplorare (es. Tomba dei Rilievi, con oggetti di casa scolpiti)",
+          "Museo Nazionale Cerite nel Castello Ruspoli, nel centro storico",
+          "Borgo medievale di Cerveteri",
+          "Ceri: minuscolo borgo su una rupe di tufo con il santuario della Madonna di Ceri e i suoi affreschi medievali"
+        ],
+        "kids": "Entrare nei tumuli con la torcia del telefono è un'esperienza che i ragazzi ricordano: si cammina in una 'città' con strade e case dei morti. Caccia al tesoro tra le tombe (trova letti, sedie e scudi scolpiti nella roccia) e picnic nei dintorni.",
+        "tips": [
+          "Chiuso il lunedì; necropoli in inverno (25 ott 2026–27 mar 2027) 9–17, ultimo ingresso 16",
+          "Gratis sotto i 18 anni; adulti 13 € museo + necropoli (valido 30 giorni), 2 € per UE 18–25",
+          "Può chiudere per maltempo: telefonare prima (06 9940001)",
+          "Dal 21 novembre 2026 al 2 maggio 2027 navetta dalla stazione Cerveteri-Ladispoli ai siti (da verificare)",
+          "Gruppi fino a 35 persone; le scuole devono avvisare via email con l'elenco dei partecipanti"
+        ],
+        "food": "Vino dei Colli Ceriti e olio nuovo (festa a dicembre, da verificare); trattorie nel borgo o picnic.",
+        "verdict": "Imperdibile per capire gli Etruschi, e piace davvero ai ragazzi."
+      },
+      "en": {
+        "tagline": "The Etruscan 'city of the dead': burial mounds you can walk into, UNESCO site",
+        "summary": "The Banditaccia Necropolis (UNESCO since 2004) is a real city of Etruscan tombs: large tuff mounds with chambers carved like houses and streets with cart ruts. The National Museum in the village and tiny Ceri round off the day.",
+        "see": [
+          "Banditaccia Necropolis: mounds, burial streets and tombs to explore (e.g. Tomb of the Reliefs, with carved household objects)",
+          "Museo Nazionale Cerite in Castello Ruspoli, in the old town",
+          "Medieval centre of Cerveteri",
+          "Ceri: a tiny village on a tuff crag with the sanctuary of the Madonna di Ceri and its medieval frescoes"
+        ],
+        "kids": "Walking into the mounds by phone torchlight is something teens remember: you stroll through a 'city' with streets and houses of the dead. Treasure hunt among the tombs (find beds, chairs and shields carved in the rock) and a picnic nearby.",
+        "tips": [
+          "Closed Mondays; necropolis in winter (25 Oct 2026–27 Mar 2027) 9–17, last entry 16:00",
+          "Free under 18; adults €13 museum + necropolis (valid 30 days), €2 for EU citizens 18–25",
+          "May close in bad weather: call first (06 9940001)",
+          "From 21 November 2026 to 2 May 2027 a shuttle runs from Cerveteri-Ladispoli station to the sites (to be checked)",
+          "Groups up to 35 people; schools must notify by email with a list of participants"
+        ],
+        "food": "Colli Ceriti wine and new olive oil (festival in December, to be checked); trattorias in the village or a picnic.",
+        "verdict": "A must for understanding the Etruscans, and teens genuinely like it."
+      },
+      "es": {
+        "tagline": "La 'ciudad de los muertos' etrusca: túmulos en los que se entra, sitio UNESCO",
+        "summary": "La Necrópolis de la Banditaccia (UNESCO desde 2004) es una auténtica ciudad de tumbas etruscas: grandes túmulos de toba con cámaras excavadas como casas y calles con las huellas de los carros. El Museo Nacional en el pueblo y el diminuto Ceri completan el día.",
+        "see": [
+          "Necrópolis de la Banditaccia: túmulos, vías sepulcrales y tumbas para explorar (p. ej. Tumba de los Relieves, con objetos domésticos esculpidos)",
+          "Museo Nazionale Cerite en el Castillo Ruspoli, en el casco antiguo",
+          "Centro medieval de Cerveteri",
+          "Ceri: pueblo diminuto sobre una peña de toba con el santuario de la Madonna di Ceri y sus frescos medievales"
+        ],
+        "kids": "Entrar en los túmulos con la linterna del móvil es algo que los chicos recuerdan: se camina por una 'ciudad' con calles y casas de los muertos. Gincana entre las tumbas (encontrar camas, sillas y escudos tallados en la roca) y picnic cerca.",
+        "tips": [
+          "Cierra los lunes; necrópolis en invierno (25 oct 2026–27 mar 2027) 9–17, última entrada 16:00",
+          "Gratis menores de 18; adultos 13 € museo + necrópolis (válida 30 días), 2 € ciudadanos UE de 18–25",
+          "Puede cerrar por mal tiempo: llama antes (06 9940001)",
+          "Del 21 de noviembre de 2026 al 2 de mayo de 2027 hay lanzadera desde la estación Cerveteri-Ladispoli a los sitios (a verificar)",
+          "Grupos de hasta 35 personas; los colegios deben avisar por email con la lista de participantes"
+        ],
+        "food": "Vino de los Colli Ceriti y aceite nuevo (fiesta en diciembre, a verificar); trattorias en el pueblo o picnic.",
+        "verdict": "Imprescindible para entender a los etruscos, y a los chicos les gusta de verdad."
+      }
+    },
+    "verify": [
+      {
+        "it": "Navetta dalla stazione e orari invernali della necropoli",
+        "en": "Station shuttle and winter necropolis hours",
+        "es": "Lanzadera desde la estación y horario de invierno de la necrópolis"
+      }
+    ],
+    "sources": [
+      "https://pact.cultura.gov.it/orari-tariffe-e-abbonamenti/",
+      "https://pact.cultura.gov.it/ingresso-delle-scuole-ai-siti-del-pact/",
+      "https://cultura.gov.it/luogo/necropoli-della-banditaccia"
+    ]
+  },
+  "santa-severa": {
+    "priority": "B",
+    "visit_h": 2.5,
+    "themes": [
+      "castle",
+      "sea",
+      "history",
+      "etruscan"
+    ],
+    "kids": 3,
+    "effort": 1,
+    "cost": 8,
+    "free_u18": false,
+    "train": true,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12
+    ],
+    "booking": false,
+    "web": [
+      "https://www.castellodisantasevera.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Un castello sulla spiaggia, con torre saracena e museo del mare",
+        "summary": "Il Castello di Santa Severa sorge direttamente sul mare, sul sito dell'antico porto etrusco di Pyrgi. Dentro le mura ci sono un piccolo borgo, la Torre Saracena e i musei del castello e del mare e della navigazione antica.",
+        "see": [
+          "Rocca e Torre Saracena, con vista sul mare",
+          "Borgo e cortili dentro le mura",
+          "Museo del Mare e della Navigazione Antica",
+          "Area archeologica di Pyrgi, antico porto e santuario etrusco",
+          "Spiagge ai lati del castello"
+        ],
+        "kids": "Castello + spiaggia è una combinazione vincente: salita sulla torre, giro delle mura e poi giochi sulla sabbia (d'estate bagno). A dicembre di solito c'è un villaggio di Natale nel castello (da verificare).",
+        "tips": [
+          "Orario invernale dal 1° novembre: mar–ven 9–16, sab–dom e festivi 10–17 (lunedì chiuso, da verificare)",
+          "Biglietto integrato 8 €, ridotto 6 € (6–14 anni); conviene comprarlo online",
+          "Treno da Roma fino alla stazione di Santa Severa, poi circa 20 minuti a piedi",
+          "In inverno è tranquillo ma ventoso: giacca antivento"
+        ],
+        "food": "Ristoranti di pesce sul lungomare; picnic sulla spiaggia fuori stagione.",
+        "verdict": "Mezza giornata facile e divertente, perfetta dopo Cerveteri."
+      },
+      "en": {
+        "tagline": "A castle on the beach, with a Saracen tower and a sea museum",
+        "summary": "Santa Severa Castle stands right on the sea, on the site of the ancient Etruscan port of Pyrgi. Inside the walls there is a small village, the Saracen Tower and the castle museum plus the Museum of the Sea and Ancient Navigation.",
+        "see": [
+          "Fortress and Saracen Tower, with sea views",
+          "Village and courtyards inside the walls",
+          "Museum of the Sea and Ancient Navigation",
+          "Pyrgi archaeological area, the ancient Etruscan port and sanctuary",
+          "Beaches on both sides of the castle"
+        ],
+        "kids": "Castle plus beach is a winning combination: climb the tower, walk the walls, then games on the sand (swimming in summer). In December there is usually a Christmas village in the castle (to be checked).",
+        "tips": [
+          "Winter hours from 1 November: Tue–Fri 9–16, Sat–Sun and holidays 10–17 (closed Mondays, to be checked)",
+          "Integrated ticket €8, reduced €6 (ages 6–14); best bought online",
+          "Train from Rome to Santa Severa station, then about 20 minutes on foot",
+          "Quiet but windy in winter: bring a windproof jacket"
+        ],
+        "food": "Fish restaurants on the seafront; picnic on the beach off-season.",
+        "verdict": "An easy, fun half day, perfect after Cerveteri."
+      },
+      "es": {
+        "tagline": "Un castillo en la playa, con torre sarracena y museo del mar",
+        "summary": "El Castillo de Santa Severa se alza sobre el mar, en el lugar del antiguo puerto etrusco de Pyrgi. Dentro de las murallas hay un pequeño burgo, la Torre Sarracena y los museos del castillo y del Mar y la Navegación Antigua.",
+        "see": [
+          "Fortaleza y Torre Sarracena, con vistas al mar",
+          "Burgo y patios dentro de las murallas",
+          "Museo del Mar y de la Navegación Antigua",
+          "Zona arqueológica de Pyrgi, antiguo puerto y santuario etrusco",
+          "Playas a ambos lados del castillo"
+        ],
+        "kids": "Castillo + playa es una combinación ganadora: subir a la torre, recorrer las murallas y luego juegos en la arena (baño en verano). En diciembre suele haber un pueblo navideño en el castillo (a verificar).",
+        "tips": [
+          "Horario de invierno desde el 1 de noviembre: mar–vie 9–16, sáb–dom y festivos 10–17 (lunes cerrado, a verificar)",
+          "Entrada integrada 8 €, reducida 6 € (6–14 años); mejor comprarla online",
+          "Tren desde Roma hasta la estación de Santa Severa, luego unos 20 minutos a pie",
+          "En invierno es tranquilo pero ventoso: chaqueta cortavientos"
+        ],
+        "food": "Restaurantes de pescado en el paseo marítimo; picnic en la playa fuera de temporada.",
+        "verdict": "Media jornada fácil y divertida, perfecta después de Cerveteri."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orario invernale 2026-27 e giorno di chiusura del castello",
+        "en": "2026-27 winter hours and closing day of the castle",
+        "es": "Horario de invierno 2026-27 y día de cierre del castillo"
+      },
+      {
+        "it": "Tariffe per gruppi e visite per scuole",
+        "en": "Group rates and school visits",
+        "es": "Tarifas para grupos y visitas escolares"
+      }
+    ],
+    "sources": [
+      "https://www.castellodisantasevera.it/en/?p=4974",
+      "https://www.coopculture.it/en/poi/castle-of-santa-severa/"
+    ]
+  },
+  "tolfa": {
+    "priority": "C",
+    "visit_h": 3,
+    "themes": [
+      "village",
+      "nature",
+      "hike",
+      "panorama",
+      "food"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": true,
+    "train": false,
+    "rain": false,
+    "months": [
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [
+      "https://www.comune.tolfa.rm.it",
+      "https://www.comune.allumiere.rm.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Monti della Tolfa: borghi di butteri, cavalli, faggete e antiche miniere",
+        "summary": "Tolfa e Allumiere sono due borghi dei Monti della Tolfa, terra di butteri, cavalli e delle cave di allume che arricchirono i papi dal Quattrocento. Poco turistici e autentici, valgono soprattutto per paesaggio, cibo e camminate.",
+        "see": [
+          "Tolfa: borgo a semicerchio sotto i ruderi della Rocca, con vista fino al mare",
+          "Allumiere: Palazzo della Camera Apostolica con il museo civico",
+          "Antiche cave di allume (XV–XVI secolo) nei dintorni",
+          "Faggeta di Allumiere e pascoli con cavalli tolfetani e vacche maremmane"
+        ],
+        "kids": "Interessano soprattutto all'aperto: camminata nella faggeta, picnic, magari una passeggiata a cavallo presso un maneggio o agriturismo (da verificare). Il borgo da solo annoia presto.",
+        "tips": [
+          "Strada di montagna con curve: attenzione a chi soffre l'auto",
+          "Musei civici con orari limitati: chiamare prima (da verificare)",
+          "In inverno nebbia e freddo; meglio primavera e autunno"
+        ],
+        "food": "Bistecca e prosciutto tolfetano, sagre estive; borse 'catana' in cuoio degli artigiani locali.",
+        "verdict": "Per chi cerca natura e autenticità, non monumenti: tappa secondaria."
+      },
+      "en": {
+        "tagline": "Tolfa Hills: cowboy villages, horses, beech woods and old mines",
+        "summary": "Tolfa and Allumiere are two villages in the Tolfa Hills, land of butteri (Italian cowboys), horses and the alum quarries that made the popes rich from the 15th century. Authentic and off the tourist trail, they are mainly about landscape, food and walks.",
+        "see": [
+          "Tolfa: a semicircular village below the ruins of the Rocca, with views to the sea",
+          "Allumiere: Palazzo della Camera Apostolica with the civic museum",
+          "Old alum quarries (15th–16th century) nearby",
+          "Allumiere beech wood and pastures with Tolfa horses and Maremma cattle"
+        ],
+        "kids": "Best outdoors: a walk in the beech wood, a picnic, maybe a horse ride at a riding stable or agriturismo (to be checked). The village alone soon bores them.",
+        "tips": [
+          "Winding mountain road: watch out for carsickness",
+          "Civic museums have limited hours: call first (to be checked)",
+          "Foggy and cold in winter; spring and autumn are better"
+        ],
+        "food": "Tolfa steak and ham, summer food festivals; 'catana' leather bags from local craftsmen.",
+        "verdict": "For nature and authenticity, not monuments: a secondary stop."
+      },
+      "es": {
+        "tagline": "Montes de la Tolfa: pueblos de vaqueros, caballos, hayedos y viejas minas",
+        "summary": "Tolfa y Allumiere son dos pueblos de los Montes de la Tolfa, tierra de butteri (vaqueros), caballos y de las canteras de alumbre que enriquecieron a los papas desde el siglo XV. Poco turísticos y auténticos, valen sobre todo por el paisaje, la comida y las caminatas.",
+        "see": [
+          "Tolfa: pueblo en semicírculo bajo las ruinas de la Rocca, con vistas hasta el mar",
+          "Allumiere: Palazzo della Camera Apostolica con el museo cívico",
+          "Antiguas canteras de alumbre (siglos XV–XVI) en los alrededores",
+          "Hayedo de Allumiere y pastos con caballos tolfetanos y vacas maremmanas"
+        ],
+        "kids": "Interesan sobre todo al aire libre: paseo por el hayedo, picnic, quizá una ruta a caballo en un picadero o agroturismo (a verificar). El pueblo solo aburre pronto.",
+        "tips": [
+          "Carretera de montaña con curvas: cuidado con quien se marea",
+          "Museos cívicos con horario limitado: llama antes (a verificar)",
+          "En invierno niebla y frío; mejor primavera y otoño"
+        ],
+        "food": "Bistec y jamón tolfetanos, fiestas gastronómicas en verano; bolsos de cuero 'catana' de artesanos locales.",
+        "verdict": "Para quien busca naturaleza y autenticidad, no monumentos: parada secundaria."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari dei musei civici di Tolfa e Allumiere",
+        "en": "Opening hours of the Tolfa and Allumiere civic museums",
+        "es": "Horario de los museos cívicos de Tolfa y Allumiere"
+      },
+      {
+        "it": "Maneggi o agriturismi con passeggiate a cavallo per gruppi",
+        "en": "Riding stables or agriturismi offering group horse rides",
+        "es": "Picaderos o agroturismos con rutas a caballo para grupos"
+      }
+    ],
+    "sources": []
+  },
+  "tarquinia": {
+    "priority": "A",
+    "visit_h": 4,
+    "themes": [
+      "etruscan",
+      "underground",
+      "medieval",
+      "art",
+      "history"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": true,
+    "train": true,
+    "rain": true,
+    "months": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12
+    ],
+    "booking": false,
+    "web": [
+      "https://pact.cultura.gov.it",
+      "https://www.comune.tarquinia.vt.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Tombe etrusche dipinte, i Cavalli Alati e un borgo medievale di torri",
+        "summary": "Tarquinia custodisce la più importante necropoli etrusca dipinta (Monterozzi, UNESCO): tombe scavate nella roccia con banchetti, danze, cacce e giochi affrescati. In centro il Museo Nazionale Tarquiniense, in Palazzo Vitelleschi, espone i celebri Cavalli Alati.",
+        "see": [
+          "Necropoli dei Monterozzi: si scende in molte tombe dipinte, viste da dietro un vetro (aperture a rotazione)",
+          "Museo Nazionale Tarquiniense in Palazzo Vitelleschi: Cavalli Alati in terracotta e sarcofagi",
+          "Centro medievale con torri e la chiesa romanica di Santa Maria in Castello",
+          "Lido di Tarquinia e Saline, per una passeggiata sul mare"
+        ],
+        "kids": "Le pitture delle tombe sono un 'fumetto' etrusco: atleti, giocolieri, pescatori, banchetti. Date ai ragazzi una lista di scene da trovare; i Cavalli Alati sono il gran finale. Tombe e museo funzionano anche con la pioggia.",
+        "tips": [
+          "Chiuso il lunedì; necropoli in inverno (25 ott 2026–27 mar 2027) 9–17, ultimo ingresso 16; museo 9–19:30",
+          "Gratis sotto i 18 anni; adulti 13 € museo + necropoli (30 giorni), circuito con Cerveteri 21 €",
+          "Museo e necropoli distano circa 2 km: pulmino o 25 minuti a piedi",
+          "La necropoli può chiudere per maltempo: telefonare prima (0766 856308)",
+          "Dal 21 novembre 2026 al 2 maggio 2027 navetta dalla stazione di Tarquinia (da verificare)"
+        ],
+        "food": "Pesce al Lido di Tarquinia o trattorie nel centro storico.",
+        "verdict": "Una delle mete migliori del Lazio per arte e storia: merita il viaggio."
+      },
+      "en": {
+        "tagline": "Painted Etruscan tombs, the Winged Horses and a medieval town of towers",
+        "summary": "Tarquinia holds the most important painted Etruscan necropolis (Monterozzi, UNESCO): rock-cut tombs frescoed with banquets, dances, hunts and games. In the centre, the National Museum in Palazzo Vitelleschi displays the famous Winged Horses.",
+        "see": [
+          "Monterozzi Necropolis: you go down into many painted tombs, viewed through glass (openings rotate)",
+          "National Museum in Palazzo Vitelleschi: the terracotta Winged Horses and sarcophagi",
+          "Medieval centre with towers and the Romanesque church of Santa Maria in Castello",
+          "Tarquinia Lido and the salt pans, for a seaside walk"
+        ],
+        "kids": "The tomb paintings are an Etruscan 'comic strip': athletes, jugglers, fishermen, banquets. Give teens a list of scenes to spot; the Winged Horses are the grand finale. Tombs and museum also work in the rain.",
+        "tips": [
+          "Closed Mondays; necropolis in winter (25 Oct 2026–27 Mar 2027) 9–17, last entry 16:00; museum 9–19:30",
+          "Free under 18; adults €13 museum + necropolis (30 days), circuit with Cerveteri €21",
+          "Museum and necropolis are about 2 km apart: minibus or a 25-minute walk",
+          "The necropolis may close in bad weather: call first (0766 856308)",
+          "From 21 November 2026 to 2 May 2027 a shuttle runs from Tarquinia station (to be checked)"
+        ],
+        "food": "Fish at Tarquinia Lido or trattorias in the old town.",
+        "verdict": "One of Lazio's best destinations for art and history: worth the trip."
+      },
+      "es": {
+        "tagline": "Tumbas etruscas pintadas, los Caballos Alados y un pueblo medieval de torres",
+        "summary": "Tarquinia guarda la necrópolis etrusca pintada más importante (Monterozzi, UNESCO): tumbas excavadas en la roca con banquetes, danzas, cacerías y juegos al fresco. En el centro, el Museo Nacional del Palazzo Vitelleschi expone los célebres Caballos Alados.",
+        "see": [
+          "Necrópolis de Monterozzi: se baja a muchas tumbas pintadas, vistas tras un cristal (aperturas rotativas)",
+          "Museo Nacional en el Palazzo Vitelleschi: los Caballos Alados de terracota y sarcófagos",
+          "Centro medieval con torres y la iglesia románica de Santa Maria in Castello",
+          "Lido de Tarquinia y salinas, para un paseo junto al mar"
+        ],
+        "kids": "Las pinturas de las tumbas son un 'cómic' etrusco: atletas, malabaristas, pescadores, banquetes. Dad a los chicos una lista de escenas que encontrar; los Caballos Alados son el gran final. Tumbas y museo funcionan también con lluvia.",
+        "tips": [
+          "Cierra los lunes; necrópolis en invierno (25 oct 2026–27 mar 2027) 9–17, última entrada 16:00; museo 9–19:30",
+          "Gratis menores de 18; adultos 13 € museo + necrópolis (30 días), circuito con Cerveteri 21 €",
+          "Museo y necrópolis están a unos 2 km: furgoneta o 25 minutos a pie",
+          "La necrópolis puede cerrar por mal tiempo: llama antes (0766 856308)",
+          "Del 21 de noviembre de 2026 al 2 de mayo de 2027 hay lanzadera desde la estación de Tarquinia (a verificar)"
+        ],
+        "food": "Pescado en el Lido de Tarquinia o trattorias en el casco antiguo.",
+        "verdict": "Uno de los mejores destinos del Lacio para arte e historia: merece el viaje."
+      }
+    },
+    "verify": [
+      {
+        "it": "Tombe aperte nel giorno della visita (la Tomba Pallottino è chiusa per manutenzione)",
+        "en": "Tombs open on the day (the Pallottino Tomb is closed for maintenance)",
+        "es": "Tumbas abiertas ese día (la Tumba Pallottino está cerrada por mantenimiento)"
+      }
+    ],
+    "sources": [
+      "https://pact.cultura.gov.it/orari-tariffe-e-abbonamenti/",
+      "https://pact.cultura.gov.it",
+      "https://cultura.gov.it/luogo/necropoli-dei-monterozzi-di-tarquinia"
+    ]
+  },
+  "vulci": {
+    "priority": "A",
+    "visit_h": 4,
+    "themes": [
+      "etruscan",
+      "nature",
+      "roman",
+      "hike",
+      "waterfall"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 10,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "booking": true,
+    "web": [
+      "https://www.vulci.it",
+      "https://cultura.gov.it/luogo/museo-archeologico-nazionale-di-vulci"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Città etrusca, un ponte sulla forra del Fiora e un laghetto con cascata",
+        "summary": "Il Parco Naturalistico Archeologico di Vulci unisce i resti di una grande città etrusco-romana, necropoli famose e la valle del fiume Fiora, con il Ponte dell'Abbadia sospeso sulla forra e il Laghetto del Pellicone. Il Castello dell'Abbadia ospita il Museo Archeologico Nazionale.",
+        "see": [
+          "Ponte dell'Abbadia (detto anche del Diavolo): arcata antica, rifatta nel Medioevo, alta sul Fiora",
+          "Castello dell'Abbadia con il Museo Archeologico Nazionale di Vulci (biglietto a parte)",
+          "Città antica: decumano, domus del Criptoportico, templi e mitreo",
+          "Necropoli: Tomba François e grandi tumuli, visitabili con guida (da verificare)",
+          "Laghetto del Pellicone: pozza naturale con cascatella tra rocce vulcaniche",
+          "Sentieri lungo il Fiora tra vacche maremmane e cavalli"
+        ],
+        "kids": "Una giornata 'avventura': attraversare il ponte sopra la forra, entrare nel criptoportico sotterraneo, camminare fino al Laghetto del Pellicone (anello di circa 3 km) e, d'estate, rinfrescarsi dove consentito. Possibili trekking, bici e visite guidate per gruppi su prenotazione.",
+        "tips": [
+          "Orari: gen–mar e ott–dic 9–17, apr–giu e set 9–18, lug–ago 9–19; chiuso 25 dicembre e 1° gennaio",
+          "Biglietto del parco intorno a 10 € intero (dato 2025); riduzioni per ragazzi e gruppi da verificare",
+          "Gruppi e scuole: visite guidate da prenotare per telefono almeno 48 ore prima",
+          "Balneazione al Pellicone regolata secondo stagione e condizioni del fiume: informarsi sul posto",
+          "Scarpe da trekking, acqua e cappello: poca ombra d'estate"
+        ],
+        "food": "Picnic nel parco; degustazioni su prenotazione al Casaletto Mengarelli; olio di Canino.",
+        "verdict": "Archeologia e natura insieme, lontano dalle folle: vale il viaggio, meglio da aprile a ottobre."
+      },
+      "en": {
+        "tagline": "An Etruscan city, a bridge over the Fiora gorge and a pool with a waterfall",
+        "summary": "The Vulci Nature and Archaeological Park combines the remains of a large Etruscan-Roman city, famous necropolises and the Fiora river valley, with the Ponte dell'Abbadia spanning the gorge and the Laghetto del Pellicone. The Abbadia Castle houses the National Archaeological Museum.",
+        "see": [
+          "Ponte dell'Abbadia (also called Devil's Bridge): an ancient arch, rebuilt in the Middle Ages, high above the Fiora",
+          "Abbadia Castle with the National Archaeological Museum of Vulci (separate ticket)",
+          "Ancient city: decumanus, Domus of the Cryptoporticus, temples and Mithraeum",
+          "Necropolises: François Tomb and large burial mounds, guided visits (to be checked)",
+          "Laghetto del Pellicone: a natural pool with a small waterfall among volcanic rocks",
+          "Trails along the Fiora among Maremma cattle and horses"
+        ],
+        "kids": "An 'adventure' day: cross the bridge over the gorge, walk into the underground cryptoporticus, hike to the Laghetto del Pellicone (loop of about 3 km) and, in summer, cool off where allowed. Trekking, bike tours and guided group visits can be booked.",
+        "tips": [
+          "Hours: Jan–Mar and Oct–Dec 9–17, Apr–Jun and Sep 9–18, Jul–Aug 9–19; closed 25 December and 1 January",
+          "Park ticket around €10 full price (2025 data); youth and group reductions to be checked",
+          "Groups and schools: book guided visits by phone at least 48 hours ahead",
+          "Swimming at the Pellicone depends on season and river conditions: ask on site",
+          "Hiking shoes, water and a hat: little shade in summer"
+        ],
+        "food": "Picnic in the park; tastings at the Casaletto Mengarelli by booking; Canino olive oil.",
+        "verdict": "Archaeology and nature together, far from the crowds: worth the trip, best April to October."
+      },
+      "es": {
+        "tagline": "Ciudad etrusca, un puente sobre la garganta del Fiora y una poza con cascada",
+        "summary": "El Parque Naturalístico Arqueológico de Vulci une los restos de una gran ciudad etrusco-romana, necrópolis famosas y el valle del río Fiora, con el Ponte dell'Abbadia sobre la garganta y el Laghetto del Pellicone. El Castillo de la Abbadia alberga el Museo Arqueológico Nacional.",
+        "see": [
+          "Ponte dell'Abbadia (también llamado del Diablo): arco antiguo, rehecho en la Edad Media, muy alto sobre el Fiora",
+          "Castillo de la Abbadia con el Museo Arqueológico Nacional de Vulci (entrada aparte)",
+          "Ciudad antigua: decumano, domus del Criptopórtico, templos y mitreo",
+          "Necrópolis: Tumba François y grandes túmulos, visitables con guía (a verificar)",
+          "Laghetto del Pellicone: poza natural con pequeña cascada entre rocas volcánicas",
+          "Senderos junto al Fiora entre vacas maremmanas y caballos"
+        ],
+        "kids": "Un día de 'aventura': cruzar el puente sobre la garganta, entrar en el criptopórtico subterráneo, caminar hasta el Laghetto del Pellicone (circuito de unos 3 km) y, en verano, refrescarse donde se permita. Se pueden reservar trekking, rutas en bici y visitas guiadas para grupos.",
+        "tips": [
+          "Horario: ene–mar y oct–dic 9–17, abr–jun y sep 9–18, jul–ago 9–19; cerrado el 25 de diciembre y el 1 de enero",
+          "Entrada al parque alrededor de 10 € (dato de 2025); reducciones para jóvenes y grupos a verificar",
+          "Grupos y colegios: reservar la visita guiada por teléfono con al menos 48 horas",
+          "El baño en el Pellicone depende de la temporada y del estado del río: preguntar allí",
+          "Calzado de montaña, agua y gorra: poca sombra en verano"
+        ],
+        "food": "Picnic en el parque; degustaciones con reserva en el Casaletto Mengarelli; aceite de Canino.",
+        "verdict": "Arqueología y naturaleza juntas, lejos de las multitudes: merece el viaje, mejor de abril a octubre."
+      }
+    },
+    "verify": [
+      {
+        "it": "Prezzo attuale del parco e riduzioni per ragazzi/gruppi",
+        "en": "Current park price and youth/group reductions",
+        "es": "Precio actual del parque y reducciones para jóvenes/grupos"
+      },
+      {
+        "it": "Orari e biglietto del Museo nel Castello dell'Abbadia",
+        "en": "Hours and ticket of the museum in the Abbadia Castle",
+        "es": "Horario y entrada del museo del Castillo de la Abbadia"
+      },
+      {
+        "it": "Regole di balneazione al Laghetto del Pellicone",
+        "en": "Swimming rules at the Laghetto del Pellicone",
+        "es": "Normas de baño en el Laghetto del Pellicone"
+      }
+    ],
+    "sources": [
+      "https://www.turismoroma.it/it/luoghi/parco-naturalistico-archeologico-di-vulci",
+      "https://cultura.gov.it/evento/apertura-festiva-a-vulci-25-aprile",
+      "https://www.italia.it/it/lazio/montalto-di-castro/parco-naturalistico-archeologioco-di-vulci"
+    ]
+  },
+  "palombara": {
+    "priority": "C",
+    "visit_h": 1.5,
+    "themes": [
+      "castle",
+      "medieval",
+      "village",
+      "faith",
+      "hike"
+    ],
+    "kids": 1,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": true,
+    "train": false,
+    "rain": false,
+    "months": [
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [],
+    "text": {
+      "it": {
+        "tagline": "Borgo a spirale sotto il Castello Savelli, ai piedi del Monte Gennaro",
+        "summary": "Palombara Sabina si avvolge a spirale intorno al colle del Castello Savelli, ai piedi dei Monti Lucretili. Il castello apre solo in alcune occasioni; nei dintorni c'è l'abbazia romanica di San Giovanni in Argentella, nel bosco.",
+        "see": [
+          "Borgo medievale a spirale fino al Castello Savelli (aperture saltuarie, da verificare)",
+          "Abbazia di San Giovanni in Argentella: chiesa romanica immersa nel bosco",
+          "Castrum di Castiglione: ruderi di un villaggio medievale fortificato",
+          "Sentieri verso il Monte Gennaro (Parco dei Monti Lucretili)"
+        ],
+        "kids": "Il borgo si gira in un'ora; per i ragazzi è più interessante un'escursione verso il Monte Gennaro (gruppi allenati, giornata intera) o l'esplorazione dei ruderi di Castiglione.",
+        "tips": [
+          "Castello: le fonti parlano di aperture domenicali o su prenotazione, ma sono poco affidabili: chiamare prima",
+          "San Giovanni in Argentella: di solito sabato pomeriggio e domenica; gruppi in settimana su appuntamento (da verificare)",
+          "A giugno c'è la Sagra delle Cerase (ciliegie)"
+        ],
+        "food": "Ciliegie a giugno e olio Sabina DOP; trattorie in paese.",
+        "verdict": "Tappa secondaria: ha senso solo con l'abbazia o con un'escursione."
+      },
+      "en": {
+        "tagline": "A spiral village below the Savelli Castle, at the foot of Monte Gennaro",
+        "summary": "Palombara Sabina winds in a spiral around the hill of the Savelli Castle, at the foot of the Monti Lucretili. The castle opens only occasionally; nearby is the Romanesque abbey of San Giovanni in Argentella, in the woods.",
+        "see": [
+          "Spiral medieval village up to the Savelli Castle (occasional openings, to be checked)",
+          "Abbey of San Giovanni in Argentella: a Romanesque church in the woods",
+          "Castrum di Castiglione: ruins of a fortified medieval village",
+          "Trails towards Monte Gennaro (Monti Lucretili Park)"
+        ],
+        "kids": "The village takes an hour; for teens a hike towards Monte Gennaro (fit groups, full day) or exploring the Castiglione ruins is more interesting.",
+        "tips": [
+          "Castle: sources mention Sunday openings or visits by booking, but are unreliable: call first",
+          "San Giovanni in Argentella: usually Saturday afternoon and Sunday; groups on weekdays by appointment (to be checked)",
+          "In June there is the Sagra delle Cerase (cherry festival)"
+        ],
+        "food": "Cherries in June and Sabina DOP olive oil; trattorias in the village.",
+        "verdict": "A secondary stop: worth it only with the abbey or a hike."
+      },
+      "es": {
+        "tagline": "Pueblo en espiral bajo el Castillo Savelli, al pie del Monte Gennaro",
+        "summary": "Palombara Sabina se enrosca en espiral alrededor del cerro del Castillo Savelli, al pie de los Montes Lucretili. El castillo abre solo en ocasiones; cerca está la abadía románica de San Giovanni in Argentella, en el bosque.",
+        "see": [
+          "Pueblo medieval en espiral hasta el Castillo Savelli (aperturas ocasionales, a verificar)",
+          "Abadía de San Giovanni in Argentella: iglesia románica en el bosque",
+          "Castrum di Castiglione: ruinas de un pueblo medieval fortificado",
+          "Senderos hacia el Monte Gennaro (Parque de los Montes Lucretili)"
+        ],
+        "kids": "El pueblo se ve en una hora; para los chicos es más interesante una excursión hacia el Monte Gennaro (grupos en forma, día completo) o explorar las ruinas de Castiglione.",
+        "tips": [
+          "Castillo: las fuentes hablan de aperturas en domingo o con reserva, pero son poco fiables: llama antes",
+          "San Giovanni in Argentella: normalmente sábado por la tarde y domingo; grupos entre semana con cita (a verificar)",
+          "En junio se celebra la Sagra delle Cerase (fiesta de la cereza)"
+        ],
+        "food": "Cerezas en junio y aceite Sabina DOP; trattorias en el pueblo.",
+        "verdict": "Parada secundaria: solo tiene sentido con la abadía o una excursión."
+      }
+    },
+    "verify": [
+      {
+        "it": "Aperture del Castello Savelli",
+        "en": "Savelli Castle openings",
+        "es": "Aperturas del Castillo Savelli"
+      },
+      {
+        "it": "Orari dell'abbazia di San Giovanni in Argentella (chiusa in agosto secondo alcune fonti)",
+        "en": "Opening hours of San Giovanni in Argentella (closed in August according to some sources)",
+        "es": "Horario de San Giovanni in Argentella (cerrada en agosto según algunas fuentes)"
+      }
+    ],
+    "sources": [
+      "https://www.museionline.info/lazio-musei-monumenti/castello-savelli-torlonia",
+      "https://www.museionline.info/lazio-musei-monumenti/abbazia-di-san-giovanni-in-argentella",
+      "https://www.italia.it/it/lazio/palombara-sabina/castrum-di-castiglione"
+    ]
+  },
+  "nerola": {
+    "priority": "C",
+    "visit_h": 1,
+    "themes": [
+      "castle",
+      "village",
+      "food"
+    ],
+    "kids": 1,
+    "effort": 1,
+    "cost": 0,
+    "free_u18": true,
+    "train": false,
+    "rain": false,
+    "months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [],
+    "text": {
+      "it": {
+        "tagline": "Piccolo borgo con un castello Orsini, olio Sabina e un nome… profumato",
+        "summary": "Nerola è un piccolo borgo della Sabina romana dominato dal Castello Orsini, oggi struttura ricettiva privata. Curiosità: l'essenza di neroli (fiori d'arancio) prende il nome da una principessa di Nerola del Seicento.",
+        "see": [
+          "Castello Orsini, dall'esterno (oggi hotel ed eventi, da verificare)",
+          "Vicoli del borgo vecchio",
+          "Uliveti della Sabina e panorami sui Monti Lucretili"
+        ],
+        "kids": "Poco o nulla per i ragazzi: al massimo la storia del profumo di neroli e una passeggiata breve.",
+        "tips": [
+          "Il castello non è un museo: visita solo dall'esterno",
+          "Sosta di mezz'ora, utile di passaggio verso Farfa o Palombara"
+        ],
+        "food": "Olio extravergine Sabina DOP nei frantoi della zona.",
+        "verdict": "Solo se ci passi davanti."
+      },
+      "en": {
+        "tagline": "A small village with an Orsini castle, Sabina oil and a… fragrant name",
+        "summary": "Nerola is a small village in the Roman Sabina dominated by the Orsini Castle, now a private hotel and venue. Fun fact: neroli essence (orange blossom oil) is named after a 17th-century princess of Nerola.",
+        "see": [
+          "Orsini Castle, from outside (now a hotel and events venue, to be checked)",
+          "Lanes of the old village",
+          "Sabina olive groves and views of the Monti Lucretili"
+        ],
+        "kids": "Little or nothing for teens: at most the story of neroli perfume and a short walk.",
+        "tips": [
+          "The castle is not a museum: outside view only",
+          "A half-hour stop, handy on the way to Farfa or Palombara"
+        ],
+        "food": "Sabina DOP extra-virgin olive oil from local mills.",
+        "verdict": "Only if you are driving past."
+      },
+      "es": {
+        "tagline": "Pueblo pequeño con un castillo Orsini, aceite Sabina y un nombre… perfumado",
+        "summary": "Nerola es un pequeño pueblo de la Sabina romana dominado por el Castillo Orsini, hoy hotel privado. Curiosidad: la esencia de neroli (flor de azahar) debe su nombre a una princesa de Nerola del siglo XVII.",
+        "see": [
+          "Castillo Orsini, desde fuera (hoy hotel y eventos, a verificar)",
+          "Callejas del pueblo viejo",
+          "Olivares de la Sabina y vistas a los Montes Lucretili"
+        ],
+        "kids": "Poco o nada para los chicos: como mucho la historia del perfume de neroli y un paseo corto.",
+        "tips": [
+          "El castillo no es un museo: solo se ve por fuera",
+          "Parada de media hora, útil de paso hacia Farfa o Palombara"
+        ],
+        "food": "Aceite de oliva virgen extra Sabina DOP de las almazaras de la zona.",
+        "verdict": "Solo si pasas por delante."
+      }
+    },
+    "verify": [
+      {
+        "it": "Accessibilità del Castello Orsini ai visitatori",
+        "en": "Whether the Orsini Castle admits visitors",
+        "es": "Si el Castillo Orsini admite visitas"
+      }
+    ],
+    "sources": []
+  },
+  "sant-oreste": {
+    "priority": "B",
+    "visit_h": 4,
+    "themes": [
+      "hike",
+      "panorama",
+      "underground",
+      "faith",
+      "history"
+    ],
+    "kids": 3,
+    "effort": 3,
+    "cost": 8,
+    "free_u18": false,
+    "train": false,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": true,
+    "web": [
+      "https://bunkersoratte.it",
+      "https://www.parchilazio.it/montesoratte"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Monte Soratte: eremi in vetta e il bunker della Seconda guerra mondiale",
+        "summary": "Sant'Oreste è il paese ai piedi del Monte Soratte, montagna isolata e riserva naturale con eremi sul crinale, fino a San Silvestro in vetta. Dentro la montagna c'è il Bunker del Soratte: chilometri di gallerie costruite dal 1937, usate dai tedeschi nel 1943–44 e poi pensate come rifugio antiatomico.",
+        "see": [
+          "Bunker del Soratte: visite guidate nelle gallerie, a piedi o con il trenino Decauville",
+          "Sentiero degli eremi fino a San Silvestro in vetta (691 m), con panorama sulla valle del Tevere",
+          "Riserva Naturale del Monte Soratte: boschi e i 'Meri', profonde voragini carsiche",
+          "Centro medievale di Sant'Oreste"
+        ],
+        "kids": "Gallerie sotterranee e storia della guerra: il bunker è tra le visite che i ragazzi apprezzano di più. La salita agli eremi è una vera escursione (anello di circa 9 km, quasi 500 m di dislivello, 3 ore) con un panorama premio in vetta.",
+        "tips": [
+          "Bunker: visite nelle date del calendario ufficiale (soprattutto weekend) e sempre su prenotazione; visita guidata 12 €, ridotto 8 € (7–17 anni); trenino 10 € / 6 € (11–17), biglietti del trenino solo il giorno stesso",
+          "Gruppi: aperture straordinarie su richiesta (visita a piedi con almeno 10 paganti a tariffa intera), pagamento anticipato con bonifico; prenotazioni@bunkersoratte.it",
+          "Nelle gallerie di solito fa fresco: portare una felpa",
+          "Sentiero con tratti esposti vicino alla vetta e senza acqua: scarpe da trekking e borraccia"
+        ],
+        "food": "Trattorie in paese; picnic vicino agli eremi.",
+        "verdict": "Molto più di un complemento: escursione + bunker sono una giornata ottima per i ragazzi."
+      },
+      "en": {
+        "tagline": "Monte Soratte: hermitages on the summit and a World War II bunker",
+        "summary": "Sant'Oreste is the village at the foot of Monte Soratte, an isolated mountain and nature reserve with hermitages along the ridge up to San Silvestro on the summit. Inside the mountain is the Soratte Bunker: kilometres of tunnels built from 1937, used by the Germans in 1943–44 and later planned as a nuclear shelter.",
+        "see": [
+          "Bunker del Soratte: guided tours of the tunnels, on foot or on the Decauville mini-train",
+          "Hermitage trail up to San Silvestro on the summit (691 m), with views over the Tiber valley",
+          "Monte Soratte Nature Reserve: woods and the 'Meri', deep karst sinkholes",
+          "Medieval centre of Sant'Oreste"
+        ],
+        "kids": "Underground tunnels and war history: the bunker is one of the visits teens like most. The climb to the hermitages is a real hike (loop of about 9 km, almost 500 m of ascent, 3 hours) with a reward view at the top.",
+        "tips": [
+          "Bunker: tours on the official calendar dates (mostly weekends), always by booking; guided tour €12, reduced €8 (ages 7–17); train €10 / €6 (11–17), train tickets on the day only",
+          "Groups: special openings on request (walking tour with at least 10 full-price payers), advance payment by bank transfer; prenotazioni@bunkersoratte.it",
+          "The tunnels are usually cool: bring a sweatshirt",
+          "Exposed stretches near the summit and no water on the trail: hiking shoes and a water bottle"
+        ],
+        "food": "Trattorias in the village; picnic near the hermitages.",
+        "verdict": "Much more than an add-on: hike plus bunker make a great day for teens."
+      },
+      "es": {
+        "tagline": "Monte Soratte: ermitas en la cima y el búnker de la Segunda Guerra Mundial",
+        "summary": "Sant'Oreste es el pueblo al pie del Monte Soratte, montaña aislada y reserva natural con ermitas en la cresta hasta San Silvestro en la cima. Dentro de la montaña está el Búnker del Soratte: kilómetros de galerías construidas desde 1937, usadas por los alemanes en 1943–44 y luego pensadas como refugio antiatómico.",
+        "see": [
+          "Bunker del Soratte: visitas guiadas por las galerías, a pie o en el trenecito Decauville",
+          "Sendero de las ermitas hasta San Silvestro en la cima (691 m), con vista al valle del Tíber",
+          "Reserva Natural del Monte Soratte: bosques y los 'Meri', simas cársticas profundas",
+          "Centro medieval de Sant'Oreste"
+        ],
+        "kids": "Galerías subterráneas e historia de la guerra: el búnker es de las visitas que más gustan a los chicos. La subida a las ermitas es una excursión de verdad (circuito de unos 9 km, casi 500 m de desnivel, 3 horas) con vistas de premio en la cima.",
+        "tips": [
+          "Búnker: visitas en las fechas del calendario oficial (sobre todo fines de semana) y siempre con reserva; visita guiada 12 €, reducida 8 € (7–17 años); tren 10 € / 6 € (11–17), billetes del tren solo el mismo día",
+          "Grupos: aperturas extraordinarias a petición (visita a pie con al menos 10 entradas completas), pago anticipado por transferencia; prenotazioni@bunkersoratte.it",
+          "En las galerías suele hacer fresco: lleva una sudadera",
+          "Tramos expuestos cerca de la cima y sin agua en el sendero: calzado de montaña y cantimplora"
+        ],
+        "food": "Trattorias en el pueblo; picnic cerca de las ermitas.",
+        "verdict": "Mucho más que un complemento: excursión + búnker son un día estupendo para los chicos."
+      }
+    },
+    "verify": [
+      {
+        "it": "Date del calendario visite del bunker e condizioni per gruppi",
+        "en": "Bunker tour calendar dates and group conditions",
+        "es": "Fechas del calendario de visitas del búnker y condiciones para grupos"
+      },
+      {
+        "it": "Durata della visita guidata al bunker",
+        "en": "Length of the guided bunker tour",
+        "es": "Duración de la visita guiada al búnker"
+      },
+      {
+        "it": "Stato dei sentieri CAI della riserva",
+        "en": "Condition of the reserve's CAI trails",
+        "es": "Estado de los senderos CAI de la reserva"
+      }
+    ],
+    "sources": [
+      "https://bunkersoratte.it/per-i-gruppi/",
+      "https://bunkersoratte.it/tipologia-dei-biglietti/",
+      "https://www.parchilazio.it/montesoratte",
+      "https://www.komoot.com/smarttour/5336307"
+    ]
+  },
+  "nazzano": {
+    "priority": "C",
+    "visit_h": 2.5,
+    "themes": [
+      "nature",
+      "hike",
+      "village"
+    ],
+    "kids": 2,
+    "effort": 1,
+    "cost": 0,
+    "free_u18": true,
+    "train": false,
+    "rain": false,
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      9,
+      10,
+      11,
+      12
+    ],
+    "booking": false,
+    "web": [
+      "https://www.parchilazio.it/nazzanoteverefarfa",
+      "https://comune.nazzano.rm.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Riserva Tevere-Farfa: aironi, canoe e sentieri sul fiume",
+        "summary": "Nazzano è un piccolo borgo sopra il Tevere; sotto si apre la Riserva Naturale Nazzano Tevere-Farfa, una zona umida dove il fiume rallenta e svernano aironi, cormorani e anatre. È una meta da aria aperta, non da monumenti.",
+        "see": [
+          "Sentiero lungo il Tevere tra Nazzano e Torrita Tiberina (circa 2 km per tratta)",
+          "Capanni per il birdwatching sulla zona umida",
+          "Tevere Point: noleggio di canoe, kayak e bici",
+          "Battello sul fiume (stagionale, da verificare)",
+          "Borgo di Nazzano affacciato sulla valle"
+        ],
+        "kids": "Binocoli e scheda degli uccelli da riconoscere: funziona anche con i più grandi se si gioca a punti. In canoa o in battello, quando attivi, diventa un'avventura.",
+        "tips": [
+          "Sentieri ad accesso libero; battello e attività con prenotazione in alcuni periodi (da verificare)",
+          "Percorso in piano, adatto a tutti; in inverno nebbia e umidità",
+          "Dall'A1 uscita Fiano Romano, poi indicazioni per Nazzano o Torrita Tiberina"
+        ],
+        "food": "Picnic nelle aree della riserva; trattorie a Nazzano.",
+        "verdict": "Buona per mezza giornata di natura tranquilla; poco altro."
+      },
+      "en": {
+        "tagline": "Tevere-Farfa Reserve: herons, canoes and riverside trails",
+        "summary": "Nazzano is a small village above the Tiber; below it lies the Nazzano Tevere-Farfa Nature Reserve, a wetland where the river slows down and herons, cormorants and ducks spend the winter. It is an outdoor destination, not a monument one.",
+        "see": [
+          "Riverside trail between Nazzano and Torrita Tiberina (about 2 km each way)",
+          "Birdwatching hides over the wetland",
+          "Tevere Point: canoe, kayak and bike rental",
+          "River boat trips (seasonal, to be checked)",
+          "Nazzano village overlooking the valley"
+        ],
+        "kids": "Binoculars and a bird ID sheet: works even with older teens if you make it a points game. By canoe or boat, when running, it becomes an adventure.",
+        "tips": [
+          "Trails are open access; boat trips and activities need booking at certain times (to be checked)",
+          "Flat route, fine for everyone; foggy and damp in winter",
+          "From the A1 take the Fiano Romano exit, then follow signs to Nazzano or Torrita Tiberina"
+        ],
+        "food": "Picnic in the reserve's areas; trattorias in Nazzano.",
+        "verdict": "Good for a quiet half day in nature; not much else."
+      },
+      "es": {
+        "tagline": "Reserva Tevere-Farfa: garzas, canoas y senderos junto al río",
+        "summary": "Nazzano es un pueblo pequeño sobre el Tíber; abajo se abre la Reserva Natural Nazzano Tevere-Farfa, un humedal donde el río se remansa y pasan el invierno garzas, cormoranes y patos. Es un destino de aire libre, no de monumentos.",
+        "see": [
+          "Sendero junto al Tíber entre Nazzano y Torrita Tiberina (unos 2 km por tramo)",
+          "Observatorios de aves sobre el humedal",
+          "Tevere Point: alquiler de canoas, kayaks y bicis",
+          "Barco por el río (de temporada, a verificar)",
+          "Pueblo de Nazzano asomado al valle"
+        ],
+        "kids": "Prismáticos y una ficha de aves para identificar: funciona incluso con los mayores si se juega por puntos. En canoa o en barco, cuando funcionan, se convierte en aventura.",
+        "tips": [
+          "Senderos de acceso libre; barco y actividades con reserva en algunas épocas (a verificar)",
+          "Recorrido llano, apto para todos; en invierno niebla y humedad",
+          "Desde la A1 salida Fiano Romano, luego indicaciones a Nazzano o Torrita Tiberina"
+        ],
+        "food": "Picnic en las áreas de la reserva; trattorias en Nazzano.",
+        "verdict": "Buena para media jornada de naturaleza tranquila; poco más."
+      }
+    },
+    "verify": [
+      {
+        "it": "Battello e noleggi del Tevere Point: periodi, prezzi, prenotazione gruppi",
+        "en": "Boat trips and Tevere Point rentals: season, prices, group booking",
+        "es": "Barco y alquileres del Tevere Point: temporada, precios, reserva de grupos"
+      }
+    ],
+    "sources": [
+      "https://www.italia.it/it/lazio/riserva-naturale-di-nazzaro-tevere-farfa",
+      "https://www.turismoroma.it/it/node/52290"
+    ]
+  },
+  "farfa": {
+    "priority": "A",
+    "visit_h": 2.5,
+    "themes": [
+      "faith",
+      "medieval",
+      "art",
+      "village"
+    ],
+    "kids": 2,
+    "effort": 1,
+    "cost": 6,
+    "free_u18": false,
+    "train": false,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12
+    ],
+    "booking": true,
+    "web": [
+      "https://www.abbaziadifarfa.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Abbazia benedettina tra le più antiche d'Italia e un borgo di botteghe",
+        "summary": "L'Abbazia di Santa Maria di Farfa, potente abbazia imperiale nel Medioevo, è ancora abitata dai monaci benedettini. Si visita con le guide dell'abbazia: basilica con affreschi degli Zuccari e di Orazio Gentileschi, chiostri, cripta; fuori, il minuscolo borgo nato per la fiera medievale.",
+        "see": [
+          "Basilica rinascimentale con affreschi dei fratelli Zuccari e di Orazio Gentileschi",
+          "Chiostro longobardo e chiostro rinascimentale dei Farnese, cripta con sarcofago romano",
+          "Antico refettorio affrescato e sale con le 12 scene del Chronicon Farfense illustrate da Lele Luzzati",
+          "Borgo di Farfa: botteghe, erboristeria e liquori dei monaci",
+          "Fara in Sabina, borgo in collina sopra l'abbazia"
+        ],
+        "kids": "La visita guidata (circa un'ora) funziona se preparata: monaci, manoscritti, la vita secondo la Regola di San Benedetto. Per i gruppi si possono chiedere laboratori di scrittura medievale; poi tempo libero nel borgo.",
+        "tips": [
+          "Visita solo con guida: 10, 11, 12 e 15, 16 (con l'ora legale 15:30, 16:30); lunedì chiuso",
+          "Gruppi dalle 10 persone in su: prenotazione obbligatoria con il modulo sul sito, valida solo dopo email di conferma",
+          "Biglietto 6,50 € singoli, 6 € gruppi, 5,50 € parrocchie, 5 € scuole; visita guidata del borgo 2,50 €",
+          "Messe: feriali 7:30; domenica 9, 10:30, 12, 18. Abbigliamento adeguato e silenzio durante le celebrazioni",
+          "La sala espositiva della Biblioteca statale è chiusa per lavori"
+        ],
+        "food": "Caffetteria 'Taverna del monaco' e trattorie nel borgo; olio Sabina DOP.",
+        "verdict": "Il luogo di fede e storia più importante della Sabina: merita la gita, ancora meglio con Casperia."
+      },
+      "en": {
+        "tagline": "One of Italy's oldest Benedictine abbeys and a village of little shops",
+        "summary": "The Abbey of Santa Maria di Farfa, a powerful imperial abbey in the Middle Ages, is still home to Benedictine monks. Visits are led by the abbey's guides: a basilica frescoed by the Zuccari brothers and Orazio Gentileschi, cloisters and crypt; outside, the tiny village built for the medieval fair.",
+        "see": [
+          "Renaissance basilica with frescoes by the Zuccari brothers and Orazio Gentileschi",
+          "Lombard cloister and the Farnese Renaissance cloister, crypt with a Roman sarcophagus",
+          "Old frescoed refectory and rooms with the 12 scenes of the Chronicon Farfense illustrated by Lele Luzzati",
+          "Farfa village: little shops, the monks' herbal shop and liqueurs",
+          "Fara in Sabina, a hilltop village above the abbey"
+        ],
+        "kids": "The guided tour (about one hour) works if prepared: monks, manuscripts, life under the Rule of Saint Benedict. Groups can ask for medieval writing workshops; then free time in the village.",
+        "tips": [
+          "Guided visits only: 10, 11, 12 and 15, 16 (in summer time 15:30, 16:30); closed Mondays",
+          "Groups of 10 or more: booking required through the form on the website, valid only after a confirmation email",
+          "Ticket €6.50 individuals, €6 groups, €5.50 parishes, €5 schools; guided tour of the village €2.50",
+          "Masses: weekdays 7:30; Sundays 9, 10:30, 12, 18. Modest dress and silence during services",
+          "The State Library exhibition room is closed for works"
+        ],
+        "food": "'Taverna del monaco' café and trattorias in the village; Sabina DOP olive oil.",
+        "verdict": "The most important place of faith and history in the Sabina: worth the trip, even better with Casperia."
+      },
+      "es": {
+        "tagline": "Una de las abadías benedictinas más antiguas de Italia y un pueblo de tiendas",
+        "summary": "La Abadía de Santa Maria di Farfa, poderosa abadía imperial en la Edad Media, sigue habitada por monjes benedictinos. Se visita con los guías de la abadía: basílica con frescos de los hermanos Zuccari y de Orazio Gentileschi, claustros y cripta; fuera, el diminuto pueblo nacido para la feria medieval.",
+        "see": [
+          "Basílica renacentista con frescos de los hermanos Zuccari y de Orazio Gentileschi",
+          "Claustro longobardo y claustro renacentista de los Farnese, cripta con sarcófago romano",
+          "Antiguo refectorio con frescos y salas con las 12 escenas del Chronicon Farfense ilustradas por Lele Luzzati",
+          "Pueblo de Farfa: tiendas, herboristería y licores de los monjes",
+          "Fara in Sabina, pueblo en la colina sobre la abadía"
+        ],
+        "kids": "La visita guiada (una hora aprox.) funciona si se prepara: monjes, manuscritos, la vida según la Regla de San Benito. Los grupos pueden pedir talleres de escritura medieval; luego tiempo libre en el pueblo.",
+        "tips": [
+          "Solo visitas guiadas: 10, 11, 12 y 15, 16 (en horario de verano 15:30, 16:30); lunes cerrado",
+          "Grupos de 10 o más: reserva obligatoria con el formulario de la web, válida solo tras email de confirmación",
+          "Entrada 6,50 € individual, 6 € grupos, 5,50 € parroquias, 5 € colegios; visita guiada del pueblo 2,50 €",
+          "Misas: laborables 7:30; domingos 9, 10:30, 12, 18. Ropa adecuada y silencio durante las celebraciones",
+          "La sala de exposición de la Biblioteca estatal está cerrada por obras"
+        ],
+        "food": "Cafetería 'Taverna del monaco' y trattorias en el pueblo; aceite Sabina DOP.",
+        "verdict": "El lugar de fe e historia más importante de la Sabina: merece la excursión, mejor aún con Casperia."
+      }
+    },
+    "verify": [
+      {
+        "it": "Tariffa per gruppi giovanili/associazioni confermata nell'email di prenotazione",
+        "en": "Rate for youth groups/associations as confirmed in the booking email",
+        "es": "Tarifa para grupos juveniles/asociaciones confirmada en el email de reserva"
+      }
+    ],
+    "sources": [
+      "https://www.abbaziadifarfa.it/attivita-servizi/visitare-abbazia-di-farfa"
+    ]
+  },
+  "torri-in-sabina": {
+    "priority": "C",
+    "visit_h": 1.5,
+    "themes": [
+      "faith",
+      "art",
+      "medieval",
+      "village"
+    ],
+    "kids": 1,
+    "effort": 1,
+    "cost": 0,
+    "free_u18": true,
+    "train": false,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [
+      "https://comune.torriinsabina.ri.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Vescovio: l'antica cattedrale della Sabina con affreschi medievali",
+        "summary": "Il motivo per fermarsi è il Santuario di Santa Maria in Vescovio (o della Lode), antica cattedrale della Sabina costruita sui resti della città romana di Forum Novum, in aperta campagna. Dentro, grandi cicli di affreschi medievali.",
+        "see": [
+          "Santa Maria in Vescovio: storie dell'Antico e Nuovo Testamento e il Giudizio Universale in controfacciata, attribuito alla cerchia di Pietro Cavallini",
+          "Resti di Forum Novum nei campi intorno alla chiesa",
+          "Borgo di Torri in Sabina, piccolo e tranquillo"
+        ],
+        "kids": "Con i ragazzi funziona come 'fumetto della Bibbia': ognuno cerca una scena e la racconta agli altri. Poi picnic tra gli ulivi. Tappa breve.",
+        "tips": [
+          "Le fonti indicano apertura tutti i giorni dalle 8/9 alle 20, ma va confermata per telefono",
+          "Luogo di culto: abbigliamento adeguato e silenzio durante le celebrazioni",
+          "Vescovio è a qualche km dal paese: si arriva in auto o pulmino"
+        ],
+        "food": "Picnic tra gli ulivi; olio Sabina DOP nei frantoi.",
+        "verdict": "Piccolo gioiello d'arte sacra: tappa di 45 minuti, non di più."
+      },
+      "en": {
+        "tagline": "Vescovio: the old cathedral of the Sabina with medieval frescoes",
+        "summary": "The reason to stop is the Sanctuary of Santa Maria in Vescovio (or 'della Lode'), the old cathedral of the Sabina built on the remains of the Roman town of Forum Novum, out in the countryside. Inside are large medieval fresco cycles.",
+        "see": [
+          "Santa Maria in Vescovio: Old and New Testament scenes and the Last Judgement on the entrance wall, attributed to Pietro Cavallini's circle",
+          "Remains of Forum Novum in the fields around the church",
+          "Torri in Sabina village, small and quiet"
+        ],
+        "kids": "With teens it works as a 'Bible comic strip': each finds a scene and tells it to the others. Then a picnic among the olive trees. A short stop.",
+        "tips": [
+          "Sources give daily opening from 8/9 to 20, but confirm by phone",
+          "Place of worship: modest dress and silence during services",
+          "Vescovio is a few km from the village: reach it by car or minibus"
+        ],
+        "food": "Picnic among the olive trees; Sabina DOP oil from local mills.",
+        "verdict": "A small gem of sacred art: a 45-minute stop, no more."
+      },
+      "es": {
+        "tagline": "Vescovio: la antigua catedral de la Sabina con frescos medievales",
+        "summary": "El motivo para parar es el Santuario de Santa Maria in Vescovio (o 'della Lode'), antigua catedral de la Sabina construida sobre los restos de la ciudad romana de Forum Novum, en pleno campo. Dentro, grandes ciclos de frescos medievales.",
+        "see": [
+          "Santa Maria in Vescovio: escenas del Antiguo y Nuevo Testamento y el Juicio Final en la contrafachada, atribuido al círculo de Pietro Cavallini",
+          "Restos de Forum Novum en los campos alrededor de la iglesia",
+          "Pueblo de Torri in Sabina, pequeño y tranquilo"
+        ],
+        "kids": "Con los chicos funciona como 'cómic de la Biblia': cada uno busca una escena y se la cuenta a los demás. Luego picnic entre olivos. Parada breve.",
+        "tips": [
+          "Las fuentes indican apertura diaria de 8/9 a 20, pero confírmalo por teléfono",
+          "Lugar de culto: ropa adecuada y silencio durante las celebraciones",
+          "Vescovio está a unos km del pueblo: se llega en coche o furgoneta"
+        ],
+        "food": "Picnic entre olivos; aceite Sabina DOP de las almazaras.",
+        "verdict": "Pequeña joya de arte sacro: parada de 45 minutos, no más."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari di apertura del santuario di Vescovio",
+        "en": "Opening hours of the Vescovio sanctuary",
+        "es": "Horario del santuario de Vescovio"
+      }
+    ],
+    "sources": [
+      "https://www.museionline.info/musei/santuario-santa-maria-della-lode",
+      "https://www.italia.it/it/lazio/torri-in-sabina/santuario-di-santa-maria-assunta-in-vescovio",
+      "https://fondoambiente.it/luoghi/santuario-santa-maria-assunta-in-vescovio"
+    ]
+  },
+  "poggio-mirteto": {
+    "priority": "C",
+    "visit_h": 1,
+    "themes": [
+      "village",
+      "faith",
+      "history"
+    ],
+    "kids": 1,
+    "effort": 1,
+    "cost": 0,
+    "free_u18": true,
+    "train": false,
+    "rain": false,
+    "months": [
+      2,
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [
+      "https://comune.poggiomirteto.ri.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Piazza grande e sede vescovile della Sabina, famosa per il Carnevalone",
+        "summary": "Poggio Mirteto è il centro più vivace della bassa Sabina e sede della diocesi di Sabina–Poggio Mirteto, con un centro storico cinto da una doppia cerchia di mura. Si visita in un'ora; a febbraio c'è il Carnevalone Poggiano.",
+        "see": [
+          "Piazza Martiri della Libertà, il grande salotto del paese",
+          "Cattedrale di Santa Maria Assunta",
+          "Porte e tratti della doppia cinta muraria (XIII e XV–XVI secolo)"
+        ],
+        "kids": "Poco per i ragazzi, salvo il Carnevalone di febbraio con carri e sfilate (date da verificare).",
+        "tips": [
+          "Buona sosta per caffè, servizi o pranzo durante una giornata in Sabina",
+          "Parcheggio fuori dalle mura",
+          "La stazione FL1 è a valle, lontana dal centro"
+        ],
+        "food": "Bruschetta con olio nuovo (sagra durante il Carnevale) e trattorie in piazza.",
+        "verdict": "Utile come sosta logistica, non come meta."
+      },
+      "en": {
+        "tagline": "A grand square and the Sabina's bishop's seat, known for its Carnival",
+        "summary": "Poggio Mirteto is the liveliest town of the lower Sabina and seat of the diocese of Sabina–Poggio Mirteto, with an old centre inside a double ring of walls. It takes an hour; in February there is the Carnevalone Poggiano.",
+        "see": [
+          "Piazza Martiri della Libertà, the town's grand square",
+          "Cathedral of Santa Maria Assunta",
+          "Gates and stretches of the double walls (13th and 15th–16th century)"
+        ],
+        "kids": "Little for teens, except the February Carnevalone with floats and parades (dates to be checked).",
+        "tips": [
+          "A good stop for coffee, toilets or lunch on a Sabina day",
+          "Park outside the walls",
+          "The FL1 station is down in the valley, far from the centre"
+        ],
+        "food": "Bruschetta with new olive oil (festival during Carnival) and trattorias on the square.",
+        "verdict": "Useful as a logistics stop, not a destination."
+      },
+      "es": {
+        "tagline": "Gran plaza y sede episcopal de la Sabina, famosa por su Carnevalone",
+        "summary": "Poggio Mirteto es el pueblo más animado de la baja Sabina y sede de la diócesis de Sabina–Poggio Mirteto, con un casco antiguo dentro de una doble muralla. Se visita en una hora; en febrero se celebra el Carnevalone Poggiano.",
+        "see": [
+          "Piazza Martiri della Libertà, la gran plaza del pueblo",
+          "Catedral de Santa Maria Assunta",
+          "Puertas y tramos de la doble muralla (siglos XIII y XV–XVI)"
+        ],
+        "kids": "Poco para los chicos, salvo el Carnevalone de febrero con carrozas y desfiles (fechas a verificar).",
+        "tips": [
+          "Buena parada para café, aseos o comida en un día por la Sabina",
+          "Aparca fuera de las murallas",
+          "La estación FL1 está en el valle, lejos del centro"
+        ],
+        "food": "Bruschetta con aceite nuevo (fiesta durante el Carnaval) y trattorias en la plaza.",
+        "verdict": "Útil como parada logística, no como destino."
+      }
+    },
+    "verify": [
+      {
+        "it": "Date del Carnevalone 2027",
+        "en": "2027 Carnevalone dates",
+        "es": "Fechas del Carnevalone 2027"
+      }
+    ],
+    "sources": []
+  },
+  "casperia": {
+    "priority": "B",
+    "visit_h": 2,
+    "themes": [
+      "village",
+      "medieval",
+      "panorama",
+      "hike"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": true,
+    "train": false,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12
+    ],
+    "booking": false,
+    "web": [
+      "https://www.comune.casperia.ri.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Borgo senza auto, vicoli ad anello e scalinate sopra gli ulivi",
+        "summary": "Casperia (fino al 1947 Aspra) è un borgo medievale compatto e chiuso al traffico, con vicoli ad anello e scalinate che salgono fino alla chiesa di San Giovanni Battista. Pochissimi turisti e grandi viste sulla Sabina.",
+        "see": [
+          "Vicoli concentrici e scalinate del borgo, tutto pedonale",
+          "Chiesa di San Giovanni Battista in cima, con il campanile e un presepe monumentale",
+          "Belvedere sulla valle e sugli uliveti",
+          "Sentieri del Cammino di Casperia verso Roccantica"
+        ],
+        "kids": "Il labirinto di vicoli è ideale per una caccia al tesoro fotografica a squadre; poi pranzo e una breve camminata tra gli ulivi.",
+        "tips": [
+          "Si lascia il mezzo fuori dalle mura: tutto a piedi, in salita e su scale",
+          "A Natale presepi e iniziative nel borgo (date da verificare)",
+          "Poco da fare oltre il borgo: abbinarlo a Farfa"
+        ],
+        "food": "Stringozzi (pasta fatta a mano, sagra ad agosto) e olio Sabina DOP.",
+        "verdict": "Tra i borghi più belli della Sabina, ma piccolo: perfetto in coppia con Farfa."
+      },
+      "en": {
+        "tagline": "A car-free village of ring-shaped lanes and stairways above the olive groves",
+        "summary": "Casperia (called Aspra until 1947) is a compact, car-free medieval village with ring-shaped lanes and stairways climbing to the church of San Giovanni Battista. Very few tourists and wide views over the Sabina.",
+        "see": [
+          "Concentric lanes and stairways, all pedestrian",
+          "Church of San Giovanni Battista at the top, with its bell tower and a large nativity scene",
+          "Viewpoint over the valley and olive groves",
+          "Trails of the Cammino di Casperia towards Roccantica"
+        ],
+        "kids": "The maze of lanes is ideal for a team photo treasure hunt; then lunch and a short walk among the olive trees.",
+        "tips": [
+          "Vehicles stay outside the walls: everything on foot, uphill and on stairs",
+          "At Christmas nativity scenes and events in the village (dates to be checked)",
+          "Little to do beyond the village: pair it with Farfa"
+        ],
+        "food": "Stringozzi (handmade pasta, festival in August) and Sabina DOP olive oil.",
+        "verdict": "One of the prettiest villages in the Sabina, but small: perfect paired with Farfa."
+      },
+      "es": {
+        "tagline": "Pueblo sin coches, callejas en anillo y escalinatas sobre los olivos",
+        "summary": "Casperia (hasta 1947 Aspra) es un pueblo medieval compacto y cerrado al tráfico, con callejas en anillo y escalinatas que suben hasta la iglesia de San Giovanni Battista. Poquísimos turistas y grandes vistas sobre la Sabina.",
+        "see": [
+          "Callejas concéntricas y escalinatas, todo peatonal",
+          "Iglesia de San Giovanni Battista en lo alto, con su campanario y un gran belén",
+          "Mirador sobre el valle y los olivares",
+          "Senderos del Cammino di Casperia hacia Roccantica"
+        ],
+        "kids": "El laberinto de callejas es ideal para una gincana fotográfica por equipos; luego comida y un paseo corto entre olivos.",
+        "tips": [
+          "El vehículo se queda fuera de las murallas: todo a pie, en cuesta y con escaleras",
+          "En Navidad, belenes y actividades en el pueblo (fechas a verificar)",
+          "Poco que hacer aparte del pueblo: combínalo con Farfa"
+        ],
+        "food": "Stringozzi (pasta hecha a mano, fiesta en agosto) y aceite Sabina DOP.",
+        "verdict": "De los pueblos más bonitos de la Sabina, pero pequeño: perfecto junto a Farfa."
+      }
+    },
+    "verify": [
+      {
+        "it": "Eventi natalizi a Casperia (date)",
+        "en": "Christmas events in Casperia (dates)",
+        "es": "Eventos navideños en Casperia (fechas)"
+      }
+    ],
+    "sources": [
+      "https://italia.it/en/lazio/casperia",
+      "https://www.komoot.com/guide/533809/attractions-around-casperia"
+    ]
+  },
+  "roccantica": {
+    "priority": "C",
+    "visit_h": 1.5,
+    "themes": [
+      "village",
+      "hike",
+      "waterfall",
+      "panorama"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": true,
+    "train": false,
+    "rain": false,
+    "months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [
+      "https://www.comune.roccantica.ri.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Borgo arroccato su uno sperone, con sentieri verso eremi e cascate",
+        "summary": "Roccantica è un piccolo borgo di montagna su uno sperone roccioso dei Monti Sabini, con i resti della rocca e una vista ampia sulla valle. Si gira in poco tempo; il bello sono i sentieri intorno.",
+        "see": [
+          "Borgo medievale e resti della rocca",
+          "Belvedere sulla valle, con vista sulla residenza estiva del Pontificio Seminario Romano Maggiore, simile a un castello",
+          "Anello dell'Eremo di San Leonardo e delle Pozze del Diavolo, con cascatelle (circa 12 km, per gruppi allenati)"
+        ],
+        "kids": "Per i ragazzi solo con l'escursione: il sentiero verso le Pozze del Diavolo, con le cascatelle, è una bella giornata nella natura. Il borgo da solo dura mezz'ora.",
+        "tips": [
+          "Strada stretta e in salita: verificare l'accesso con il pulmino",
+          "Nessun servizio lungo i sentieri: acqua e pranzo al sacco",
+          "Controllare lo stato dei sentieri con il Comune o il CAI prima di partire"
+        ],
+        "food": "Picnic lungo i sentieri; trattorie nei paesi vicini come Casperia.",
+        "verdict": "Solo per chi ama camminare; altrimenti si può saltare."
+      },
+      "en": {
+        "tagline": "A village perched on a rocky spur, with trails to hermitages and waterfalls",
+        "summary": "Roccantica is a small mountain village on a rocky spur of the Sabine hills, with the remains of its fortress and a wide view over the valley. You see it quickly; the trails around it are the real draw.",
+        "see": [
+          "Medieval village and the remains of the fortress",
+          "Viewpoint over the valley, facing the castle-like summer residence of the Pontifical Roman Major Seminary",
+          "Loop to the Hermitage of San Leonardo and the Pozze del Diavolo, with small waterfalls (about 12 km, for fit groups)"
+        ],
+        "kids": "Only worthwhile for teens with the hike: the trail to the Pozze del Diavolo and its small waterfalls makes a fine day in nature. The village alone takes half an hour.",
+        "tips": [
+          "Narrow, steep road: check minibus access",
+          "No facilities on the trails: bring water and a packed lunch",
+          "Check trail conditions with the Comune or CAI before going"
+        ],
+        "food": "Picnic along the trails; trattorias in nearby villages such as Casperia.",
+        "verdict": "Only for walkers; otherwise skip it."
+      },
+      "es": {
+        "tagline": "Pueblo encaramado en un espolón, con senderos a ermitas y cascadas",
+        "summary": "Roccantica es un pequeño pueblo de montaña sobre un espolón rocoso de los montes Sabinos, con los restos de su fortaleza y una amplia vista sobre el valle. Se recorre enseguida; lo bueno son los senderos de alrededor.",
+        "see": [
+          "Pueblo medieval y restos de la fortaleza",
+          "Mirador sobre el valle, frente a la residencia de verano del Pontificio Seminario Romano Mayor, con aspecto de castillo",
+          "Circuito de la Ermita de San Leonardo y las Pozze del Diavolo, con pequeñas cascadas (unos 12 km, para grupos en forma)"
+        ],
+        "kids": "Para los chicos solo con la excursión: el sendero a las Pozze del Diavolo, con sus cascadas, es un buen día de naturaleza. El pueblo solo dura media hora.",
+        "tips": [
+          "Carretera estrecha y empinada: comprobar el acceso en furgoneta",
+          "Sin servicios en los senderos: agua y comida",
+          "Consultar el estado de los senderos con el Ayuntamiento o el CAI antes de ir"
+        ],
+        "food": "Picnic en los senderos; trattorias en pueblos cercanos como Casperia.",
+        "verdict": "Solo para quien disfruta caminando; si no, se puede saltar."
+      }
+    },
+    "verify": [
+      {
+        "it": "Percorribilità dell'anello San Leonardo – Pozze del Diavolo",
+        "en": "Condition of the San Leonardo – Pozze del Diavolo loop",
+        "es": "Estado del circuito San Leonardo – Pozze del Diavolo"
+      }
+    ],
+    "sources": [
+      "https://geosabina.it/en/roccantica/copia-viewpoint-of-roccantica/",
+      "https://italyplanner.com/roccantica.html"
+    ]
+  }
+}

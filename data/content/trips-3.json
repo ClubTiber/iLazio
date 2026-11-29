@@ -1,0 +1,381 @@
+{
+  "tuscia-mostri": {
+    "stops": ["bomarzo", "vitorchiano", "viterbo"],
+    "days": 1,
+    "themes": ["garden", "medieval", "village", "art"],
+    "kids": 3,
+    "effort": 2,
+    "cost": 25,
+    "months": [3, 4, 5, 6, 9, 10, 11],
+    "text": {
+      "it": {
+        "title": "Tuscia dei mostri: Sacro Bosco di Bomarzo, Vitorchiano e Viterbo",
+        "pitch": "Si parte con l'effetto sorpresa dei mostri di pietra di Bomarzo, si passa dal borgo di peperino di Vitorchiano con il suo moai e si chiude nella Viterbo dei Papi. Il percorso più vario e divertente della Tuscia per i ragazzi.",
+        "plan": [
+          {"t": "08:00", "d": "Partenza da Roma"},
+          {"t": "09:30", "d": "Bomarzo, Sacro Bosco: caccia ai mostri a squadre con la mappa (Orco, Casa pendente, Drago, Elefante)"},
+          {"t": "11:30", "d": "Partenza per Vitorchiano"},
+          {"t": "12:00", "d": "Vitorchiano: giro del borgo sul peperino, belvedere sulla forra e foto di gruppo con il moai"},
+          {"t": "13:00", "d": "Pranzo al sacco o in trattoria a Vitorchiano"},
+          {"t": "14:30", "d": "Viterbo: Palazzo dei Papi e Loggia, poi quartiere di San Pellegrino (o visita a Viterbo Sotterranea)"},
+          {"t": "17:30", "d": "Partenza da Viterbo; arrivo a Roma verso le 19:15"}
+        ],
+        "kids": "Bomarzo è il pezzo forte: dividete i ragazzi in squadre con la mappa e una lista di mostri e iscrizioni da trovare. A Viterbo la storia del conclave chiuso a chiave e i cunicoli di Viterbo Sotterranea tengono alta l'attenzione.",
+        "lunch": "Pranzo al sacco al belvedere di Vitorchiano o trattoria (prenotare per i gruppi); in alternativa picnic nell'area attrezzata del Sacro Bosco prima di ripartire.",
+        "rain": "Con la pioggia il Sacro Bosco diventa fangoso: accorciarlo e dare più tempo a Viterbo (Palazzo dei Papi, Museo Nazionale Etrusco, Viterbo Sotterranea).",
+        "notes": [
+          "Sacro Bosco: gruppi da almeno 30 persone 13 €, GREST/oratori estivi 10 € con lettera firmata e prenotazione almeno 5 giorni prima",
+          "Da novembre a febbraio il Sacro Bosco chiude alle 17 e fa buio presto: rispettare gli orari",
+          "Viterbo: centro in ZTL, scendere dal mezzo fuori dalle mura; prezzo e prenotazione del Palazzo dei Papi da verificare"
+        ]
+      },
+      "en": {
+        "title": "Tuscia of monsters: Bomarzo's Sacro Bosco, Vitorchiano and Viterbo",
+        "pitch": "Start with the surprise of Bomarzo's stone monsters, stop at the peperino village of Vitorchiano with its moai, and finish in Viterbo, the city of the Popes. The most varied and fun Tuscia route for teenagers.",
+        "plan": [
+          {"t": "08:00", "d": "Depart Rome"},
+          {"t": "09:30", "d": "Bomarzo, Sacro Bosco: team monster hunt with the map (Ogre, Leaning House, Dragon, Elephant)"},
+          {"t": "11:30", "d": "Drive to Vitorchiano"},
+          {"t": "12:00", "d": "Vitorchiano: walk around the peperino village, gorge viewpoint and group photo with the moai"},
+          {"t": "13:00", "d": "Packed lunch or trattoria in Vitorchiano"},
+          {"t": "14:30", "d": "Viterbo: Palazzo dei Papi and Loggia, then the San Pellegrino quarter (or a Viterbo Sotterranea tour)"},
+          {"t": "17:30", "d": "Leave Viterbo; back in Rome around 19:15"}
+        ],
+        "kids": "Bomarzo is the highlight: split the kids into teams with the map and a list of monsters and inscriptions to find. In Viterbo the story of the locked-in conclave and the tunnels of Viterbo Sotterranea keep attention high.",
+        "lunch": "Packed lunch at the Vitorchiano viewpoint or a trattoria (book for groups); alternatively a picnic in the Sacro Bosco's picnic area before leaving.",
+        "rain": "In the rain the Sacro Bosco gets muddy: shorten it and give Viterbo more time (Palazzo dei Papi, National Etruscan Museum, Viterbo Sotterranea).",
+        "notes": [
+          "Sacro Bosco: groups of 30+ €13, summer parish camps (GREST) €10 with a signed letter and booking at least 5 days ahead",
+          "From November to February the Sacro Bosco closes at 17:00 and it gets dark early: stick to the timetable",
+          "Viterbo: the centre is a ZTL, drop off outside the walls; check Palazzo dei Papi price and booking"
+        ]
+      },
+      "es": {
+        "title": "Tuscia de los monstruos: Sacro Bosco de Bomarzo, Vitorchiano y Viterbo",
+        "pitch": "Se empieza con la sorpresa de los monstruos de piedra de Bomarzo, se pasa por el pueblo de peperino de Vitorchiano con su moai y se termina en Viterbo, la ciudad de los Papas. La ruta más variada y divertida de la Tuscia para los chavales.",
+        "plan": [
+          {"t": "08:00", "d": "Salida de Roma"},
+          {"t": "09:30", "d": "Bomarzo, Sacro Bosco: caza de monstruos por equipos con el mapa (Ogro, Casa inclinada, Dragón, Elefante)"},
+          {"t": "11:30", "d": "Salida hacia Vitorchiano"},
+          {"t": "12:00", "d": "Vitorchiano: paseo por el pueblo de peperino, mirador sobre el barranco y foto de grupo con el moai"},
+          {"t": "13:00", "d": "Picnic o trattoria en Vitorchiano"},
+          {"t": "14:30", "d": "Viterbo: Palazzo dei Papi y Logia, luego el barrio de San Pellegrino (o visita a Viterbo Sotterranea)"},
+          {"t": "17:30", "d": "Salida de Viterbo; llegada a Roma hacia las 19:15"}
+        ],
+        "kids": "Bomarzo es lo mejor: divide a los chavales en equipos con el mapa y una lista de monstruos e inscripciones que encontrar. En Viterbo, la historia del cónclave encerrado con llave y los túneles de Viterbo Sotterranea mantienen la atención.",
+        "lunch": "Picnic en el mirador de Vitorchiano o trattoria (reservar para grupos); como alternativa, picnic en la zona equipada del Sacro Bosco antes de salir.",
+        "rain": "Con lluvia el Sacro Bosco se llena de barro: acortarlo y dar más tiempo a Viterbo (Palazzo dei Papi, Museo Nacional Etrusco, Viterbo Sotterranea).",
+        "notes": [
+          "Sacro Bosco: grupos de al menos 30 personas 13 €, GREST/campamentos parroquiales 10 € con carta firmada y reserva con al menos 5 días",
+          "De noviembre a febrero el Sacro Bosco cierra a las 17 y oscurece pronto: respetad los horarios",
+          "Viterbo: centro con ZTL, bajar del vehículo fuera de las murallas; precio y reserva del Palazzo dei Papi a verificar"
+        ]
+      }
+    }
+  },
+  "orvieto-civita": {
+    "stops": ["orvieto", "civita"],
+    "days": 1,
+    "themes": ["medieval", "faith", "underground", "panorama", "village"],
+    "kids": 3,
+    "effort": 2,
+    "cost": 18,
+    "months": [3, 4, 5, 6, 9, 10, 11],
+    "text": {
+      "it": {
+        "title": "Orvieto e Civita di Bagnoregio: due città sul tufo in un giorno",
+        "pitch": "Mattina a Orvieto, tra il Duomo con la Cappella del Corporale e la discesa nel Pozzo di San Patrizio; pomeriggio a Civita, la «città che muore», raggiungibile solo a piedi su un lungo ponte. Due città sospese sul tufo, tra fede, sottosuolo e panorami.",
+        "plan": [
+          {"t": "08:00", "d": "Partenza da Roma"},
+          {"t": "09:50", "d": "Orvieto: parcheggio in basso e salita in funicolare alla rupe"},
+          {"t": "10:15", "d": "Duomo: facciata a mosaico, Cappella di San Brizio (Signorelli) e Cappella del Corporale, legata al miracolo di Bolsena"},
+          {"t": "11:30", "d": "Pozzo di San Patrizio: circa 54 m di profondità, 248 gradini a scendere e altrettanti a salire su due rampe che non si incrociano"},
+          {"t": "13:00", "d": "Pranzo a Orvieto (pizza al taglio o pranzo al sacco ai giardini della Fortezza Albornoz)"},
+          {"t": "15:15", "d": "Civita di Bagnoregio: dal parcheggio di Bagnoregio a piedi o in navetta, traversata del ponte e giro del borgo"},
+          {"t": "16:45", "d": "Partenza da Civita"},
+          {"t": "18:45", "d": "Arrivo a Roma"}
+        ],
+        "kids": "Il Pozzo di San Patrizio, con le due scale a chiocciola che non si incontrano mai, e la traversata del ponte di Civita sono i momenti che i ragazzi ricordano. Sfida: contare i gradini del pozzo e indovinare l'altezza della rupe di Civita.",
+        "lunch": "A Orvieto pizza al taglio o panini da mangiare ai giardini della Fortezza Albornoz, vicino alla funicolare.",
+        "rain": "Con la pioggia restare più a lungo a Orvieto (Duomo, Orvieto Underground, musei) e ridurre Civita a una breve visita o alla vista dal belvedere.",
+        "notes": [
+          "Costi indicativi: Duomo 8 € (gratis fino a 10 anni), Civita 5 €, Pozzo di San Patrizio pochi euro con ridotto per minorenni (prezzo da verificare)",
+          "Civita nei weekend è affollatissima: meglio un giorno feriale; in inverno fa buio presto, lasciare Civita entro le 17",
+          "Orvieto ha il treno da Roma, ma per Civita serve un mezzo proprio"
+        ]
+      },
+      "en": {
+        "title": "Orvieto and Civita di Bagnoregio: two towns on tuff in one day",
+        "pitch": "Morning in Orvieto, with the Cathedral and its Corporal Chapel and the descent into St Patrick's Well; afternoon in Civita, «the dying town», reachable only on foot over a long bridge. Two towns perched on tuff, mixing faith, underground and views.",
+        "plan": [
+          {"t": "08:00", "d": "Depart Rome"},
+          {"t": "09:50", "d": "Orvieto: park below and ride the funicular up to the cliff top"},
+          {"t": "10:15", "d": "Cathedral: mosaic façade, San Brizio Chapel (Signorelli) and the Corporal Chapel, linked to the miracle of Bolsena"},
+          {"t": "11:30", "d": "St Patrick's Well (Pozzo di San Patrizio): about 54 m deep, 248 steps down and as many up on two ramps that never meet"},
+          {"t": "13:00", "d": "Lunch in Orvieto (pizza by the slice or packed lunch in the Fortezza Albornoz gardens)"},
+          {"t": "15:15", "d": "Civita di Bagnoregio: from the Bagnoregio car park on foot or by shuttle, cross the bridge and explore the village"},
+          {"t": "16:45", "d": "Leave Civita"},
+          {"t": "18:45", "d": "Back in Rome"}
+        ],
+        "kids": "St Patrick's Well, with its two spiral staircases that never meet, and the walk over Civita's bridge are what the kids remember. Challenge: count the steps of the well and guess the height of Civita's cliff.",
+        "lunch": "In Orvieto, pizza by the slice or sandwiches eaten in the Fortezza Albornoz gardens next to the funicular.",
+        "rain": "In the rain stay longer in Orvieto (Cathedral, Orvieto Underground, museums) and cut Civita to a short visit or the view from the viewpoint.",
+        "notes": [
+          "Indicative costs: Cathedral €8 (free up to age 10), Civita €5, St Patrick's Well a few euros with a reduced rate for minors (price to be checked)",
+          "Civita is packed at weekends: a weekday is better; in winter it gets dark early, leave Civita by 17:00",
+          "Orvieto has trains from Rome, but Civita needs your own transport"
+        ]
+      },
+      "es": {
+        "title": "Orvieto y Civita di Bagnoregio: dos ciudades sobre toba en un día",
+        "pitch": "Mañana en Orvieto, entre la catedral con la Capilla del Corporal y la bajada al Pozo de San Patricio; tarde en Civita, «la ciudad que muere», a la que solo se llega a pie por un largo puente. Dos ciudades suspendidas sobre la toba, entre fe, subsuelo y vistas.",
+        "plan": [
+          {"t": "08:00", "d": "Salida de Roma"},
+          {"t": "09:50", "d": "Orvieto: aparcamiento abajo y subida en funicular a la roca"},
+          {"t": "10:15", "d": "Catedral: fachada de mosaicos, Capilla de San Brizio (Signorelli) y Capilla del Corporal, ligada al milagro de Bolsena"},
+          {"t": "11:30", "d": "Pozo de San Patricio: unos 54 m de profundidad, 248 escalones de bajada y otros tantos de subida por dos rampas que no se cruzan"},
+          {"t": "13:00", "d": "Comida en Orvieto (pizza al corte o picnic en los jardines de la Fortezza Albornoz)"},
+          {"t": "15:15", "d": "Civita di Bagnoregio: desde el aparcamiento de Bagnoregio a pie o en lanzadera, cruce del puente y paseo por el pueblo"},
+          {"t": "16:45", "d": "Salida de Civita"},
+          {"t": "18:45", "d": "Llegada a Roma"}
+        ],
+        "kids": "El Pozo de San Patricio, con sus dos escaleras de caracol que nunca se encuentran, y el cruce del puente de Civita son lo que los chavales recuerdan. Reto: contar los escalones del pozo y adivinar la altura de la roca de Civita.",
+        "lunch": "En Orvieto, pizza al corte o bocadillos para comer en los jardines de la Fortezza Albornoz, junto al funicular.",
+        "rain": "Con lluvia, quedarse más en Orvieto (catedral, Orvieto Underground, museos) y reducir Civita a una visita corta o a la vista desde el mirador.",
+        "notes": [
+          "Costes orientativos: catedral 8 € (gratis hasta 10 años), Civita 5 €, Pozo de San Patricio pocos euros con reducida para menores (precio a verificar)",
+          "Civita los fines de semana está llenísima: mejor entre semana; en invierno oscurece pronto, salir de Civita antes de las 17",
+          "Orvieto tiene tren desde Roma, pero para Civita hace falta vehículo propio"
+        ]
+      }
+    }
+  },
+  "lepini-castelli": {
+    "stops": ["cori", "norma", "ninfa", "sermoneta"],
+    "days": 1,
+    "themes": ["medieval", "garden", "roman", "castle", "panorama"],
+    "kids": 3,
+    "effort": 2,
+    "cost": 24,
+    "months": [4, 5, 6, 9, 10],
+    "text": {
+      "it": {
+        "title": "Monti Lepini: templi di Cori, rovine di Norba, Ninfa e Sermoneta",
+        "pitch": "Quattro tappe vicine: il tempio romano di Cori, le rovine di Norba a picco sulla pianura, il Giardino di Ninfa (quando è aperto) e il castello di Sermoneta. Se Ninfa è chiusa, la giornata funziona lo stesso con l'Abbazia di Valvisciolo.",
+        "plan": [
+          {"t": "08:00", "d": "Partenza da Roma"},
+          {"t": "09:25", "d": "Cori: salita al Tempio di Ercole, mura poligonali e vicoli di Cori a monte"},
+          {"t": "11:50", "d": "Norma: parco archeologico di Norba e belvedere sul Giardino di Ninfa"},
+          {"t": "13:00", "d": "Pranzo al sacco nei prati di Norba"},
+          {"t": "14:00", "d": "Giardino di Ninfa, visita guidata su prenotazione. Se è chiuso: Abbazia di Valvisciolo (chiostro e quadrato del Sator)"},
+          {"t": "15:45", "d": "Sermoneta: Castello Caetani con visita guidata e giro del borgo"},
+          {"t": "17:30", "d": "Partenza da Sermoneta"},
+          {"t": "19:15", "d": "Arrivo a Roma"}
+        ],
+        "kids": "Norba è il posto dove i ragazzi possono correre ed esplorare mura, porte e acropoli; il castello di Sermoneta chiude la giornata con torri e camminamenti. A Valvisciolo, sfida a decifrare il quadrato magico del Sator.",
+        "lunch": "Pranzo al sacco nei prati di Norba con vista sulla pianura (poca ombra: cappelli e acqua); in alternativa trattorie a Norma o Sermoneta.",
+        "rain": "Se piove, accorciare Norba, puntare su Ninfa (le visite si fanno anche con la pioggia) o su Valvisciolo, e chiudere con gli interni del Castello Caetani.",
+        "notes": [
+          "Ninfa apre solo in giornate selezionate tra fine marzo e inizio novembre, con prenotazione online obbligatoria (15,75 €); calendario 2027 non ancora pubblicato. I gruppi organizzati possono chiedere una visita guidata fuori calendario",
+          "Piano B se Ninfa è chiusa: Abbazia di Valvisciolo (gratuita, vicino a Sermoneta) e più tempo a Norba e nel borgo di Sermoneta",
+          "Castello Caetani: visite guidate solo nei giorni di apertura (soprattutto weekend e festivi), circa 8 € con prenotazione online; verificare l'orario dell'ultima visita"
+        ]
+      },
+      "en": {
+        "title": "Lepini mountains: Cori's temple, Norba's ruins, Ninfa and Sermoneta",
+        "pitch": "Four nearby stops: Cori's Roman temple, the ruins of Norba high above the plain, the Giardino di Ninfa (when open) and Sermoneta castle. If Ninfa is closed, the day still works with Valvisciolo Abbey.",
+        "plan": [
+          {"t": "08:00", "d": "Depart Rome"},
+          {"t": "09:25", "d": "Cori: climb to the Temple of Hercules, polygonal walls and alleys of upper Cori"},
+          {"t": "11:50", "d": "Norma: archaeological park of Norba and viewpoint over the Giardino di Ninfa"},
+          {"t": "13:00", "d": "Packed lunch in the Norba meadows"},
+          {"t": "14:00", "d": "Giardino di Ninfa, guided visit by booking. If closed: Valvisciolo Abbey (cloister and Sator square)"},
+          {"t": "15:45", "d": "Sermoneta: Caetani Castle guided tour and walk through the village"},
+          {"t": "17:30", "d": "Leave Sermoneta"},
+          {"t": "19:15", "d": "Back in Rome"}
+        ],
+        "kids": "Norba is where the kids can run and explore walls, gates and the acropolis; Sermoneta castle ends the day with towers and walkways. At Valvisciolo, challenge them to decode the Sator magic square.",
+        "lunch": "Packed lunch in the Norba meadows overlooking the plain (little shade: hats and water); alternatively trattorias in Norma or Sermoneta.",
+        "rain": "If it rains, shorten Norba, focus on Ninfa (tours run in the rain) or Valvisciolo, and finish with the interiors of the Caetani Castle.",
+        "notes": [
+          "Ninfa opens only on selected days between late March and early November, with mandatory online booking (€15.75); the 2027 calendar is not out yet. Organised groups can request an off-calendar guided visit",
+          "Plan B if Ninfa is closed: Valvisciolo Abbey (free, near Sermoneta) and more time at Norba and in Sermoneta village",
+          "Caetani Castle: guided tours only on opening days (mainly weekends and holidays), about €8 booked online; check the time of the last tour"
+        ]
+      },
+      "es": {
+        "title": "Montes Lepinos: templo de Cori, ruinas de Norba, Ninfa y Sermoneta",
+        "pitch": "Cuatro paradas cercanas: el templo romano de Cori, las ruinas de Norba colgadas sobre la llanura, el Giardino di Ninfa (cuando abre) y el castillo de Sermoneta. Si Ninfa está cerrado, el día funciona igual con la Abadía de Valvisciolo.",
+        "plan": [
+          {"t": "08:00", "d": "Salida de Roma"},
+          {"t": "09:25", "d": "Cori: subida al Templo de Hércules, murallas poligonales y callejuelas de Cori alta"},
+          {"t": "11:50", "d": "Norma: parque arqueológico de Norba y mirador sobre el Giardino di Ninfa"},
+          {"t": "13:00", "d": "Picnic en los prados de Norba"},
+          {"t": "14:00", "d": "Giardino di Ninfa, visita guiada con reserva. Si está cerrado: Abadía de Valvisciolo (claustro y cuadrado Sator)"},
+          {"t": "15:45", "d": "Sermoneta: Castillo Caetani con visita guiada y paseo por el pueblo"},
+          {"t": "17:30", "d": "Salida de Sermoneta"},
+          {"t": "19:15", "d": "Llegada a Roma"}
+        ],
+        "kids": "Norba es donde los chavales pueden correr y explorar murallas, puertas y acrópolis; el castillo de Sermoneta cierra el día con torres y adarves. En Valvisciolo, reto: descifrar el cuadrado mágico Sator.",
+        "lunch": "Picnic en los prados de Norba con vistas a la llanura (poca sombra: gorras y agua); como alternativa, trattorias en Norma o Sermoneta.",
+        "rain": "Si llueve, acortar Norba, apostar por Ninfa (las visitas se hacen también con lluvia) o por Valvisciolo, y terminar con los interiores del Castillo Caetani.",
+        "notes": [
+          "Ninfa solo abre en días seleccionados entre finales de marzo y principios de noviembre, con reserva online obligatoria (15,75 €); el calendario 2027 aún no está publicado. Los grupos organizados pueden pedir una visita guiada fuera de calendario",
+          "Plan B si Ninfa está cerrado: Abadía de Valvisciolo (gratis, cerca de Sermoneta) y más tiempo en Norba y en el pueblo de Sermoneta",
+          "Castillo Caetani: visitas guiadas solo en días de apertura (sobre todo fines de semana y festivos), unos 8 € con reserva online; comprobar la hora de la última visita"
+        ]
+      }
+    }
+  },
+  "lepini-abbazie": {
+    "stops": ["bassiano", "sermoneta", "fossanova"],
+    "days": 1,
+    "themes": ["faith", "medieval", "castle", "village"],
+    "kids": 2,
+    "effort": 2,
+    "cost": 8,
+    "months": [3, 4, 5, 6, 9, 10, 11],
+    "text": {
+      "it": {
+        "title": "Lepini di fede: Bassiano, Valvisciolo, Sermoneta e Fossanova",
+        "pitch": "Una giornata sulle tracce dei monaci cistercensi: il borgo a chiocciola di Bassiano, l'Abbazia di Valvisciolo, il castello e il borgo di Sermoneta e, nel pomeriggio, Fossanova, dove morì San Tommaso d'Aquino.",
+        "plan": [
+          {"t": "08:00", "d": "Partenza da Roma"},
+          {"t": "09:55", "d": "Bassiano: giro del borgo a chiocciola e delle mura medievali"},
+          {"t": "11:00", "d": "Abbazia di Valvisciolo, sulla strada per Sermoneta: chiesa cistercense, chiostro e quadrato del Sator"},
+          {"t": "12:00", "d": "Sermoneta: giro del borgo, poi pranzo verso le 13:00"},
+          {"t": "14:00", "d": "Castello Caetani: visita guidata a torri, mura e sale"},
+          {"t": "16:10", "d": "Abbazia di Fossanova: chiesa gotica, chiostro e stanza dove morì San Tommaso d'Aquino"},
+          {"t": "17:15", "d": "Partenza da Fossanova; arrivo a Roma verso le 19:05"}
+        ],
+        "kids": "Il castello di Sermoneta è il momento più movimentato; a Valvisciolo e Fossanova funziona una caccia ai dettagli (capitelli, simboli, il quadrato del Sator) e il racconto della vita dei monaci e di San Tommaso.",
+        "lunch": "Trattorie nel borgo di Sermoneta (prenotare per i gruppi) o pranzo al sacco fuori dalle mura.",
+        "rain": "Con la pioggia saltare il giro delle mura di Bassiano e allungare le visite al coperto: Castello Caetani, chiese abbaziali e chiostri.",
+        "notes": [
+          "Abbazie attive: silenzio, abbigliamento adeguato, niente visita alla chiesa durante le funzioni (orari delle Messe da verificare)",
+          "Castello Caetani: visite guidate solo nei giorni di apertura, circa 8 € con prenotazione online",
+          "Fossanova: ingresso gratuito, visite guidate su prenotazione telefonica per gruppi di almeno 10 persone; orari da verificare"
+        ]
+      },
+      "en": {
+        "title": "Lepini faith trail: Bassiano, Valvisciolo, Sermoneta and Fossanova",
+        "pitch": "A day following the Cistercian monks: the spiral village of Bassiano, Valvisciolo Abbey, Sermoneta's castle and village and, in the afternoon, Fossanova, where Saint Thomas Aquinas died.",
+        "plan": [
+          {"t": "08:00", "d": "Depart Rome"},
+          {"t": "09:55", "d": "Bassiano: walk around the spiral village and its medieval walls"},
+          {"t": "11:00", "d": "Valvisciolo Abbey, on the road to Sermoneta: Cistercian church, cloister and Sator square"},
+          {"t": "12:00", "d": "Sermoneta: walk through the village, then lunch around 13:00"},
+          {"t": "14:00", "d": "Caetani Castle: guided tour of towers, walls and rooms"},
+          {"t": "16:10", "d": "Fossanova Abbey: Gothic church, cloister and the room where Saint Thomas Aquinas died"},
+          {"t": "17:15", "d": "Leave Fossanova; back in Rome around 19:05"}
+        ],
+        "kids": "Sermoneta castle is the liveliest moment; at Valvisciolo and Fossanova a detail hunt works well (capitals, symbols, the Sator square), along with stories of monastic life and Saint Thomas.",
+        "lunch": "Trattorias in Sermoneta village (book for groups) or a packed lunch outside the walls.",
+        "rain": "In the rain skip the walk around Bassiano's walls and spend longer indoors: Caetani Castle, abbey churches and cloisters.",
+        "notes": [
+          "Working abbeys: silence, appropriate dress, no church visits during services (Mass times to be checked)",
+          "Caetani Castle: guided tours only on opening days, about €8 booked online",
+          "Fossanova: free entry, guided tours by phone booking for groups of at least 10; hours to be checked"
+        ]
+      },
+      "es": {
+        "title": "Lepinos de fe: Bassiano, Valvisciolo, Sermoneta y Fossanova",
+        "pitch": "Un día tras las huellas de los monjes cistercienses: el pueblo en espiral de Bassiano, la Abadía de Valvisciolo, el castillo y el pueblo de Sermoneta y, por la tarde, Fossanova, donde murió Santo Tomás de Aquino.",
+        "plan": [
+          {"t": "08:00", "d": "Salida de Roma"},
+          {"t": "09:55", "d": "Bassiano: paseo por el pueblo en espiral y sus murallas medievales"},
+          {"t": "11:00", "d": "Abadía de Valvisciolo, en la carretera a Sermoneta: iglesia cisterciense, claustro y cuadrado Sator"},
+          {"t": "12:00", "d": "Sermoneta: paseo por el pueblo y comida hacia las 13:00"},
+          {"t": "14:00", "d": "Castillo Caetani: visita guiada a torres, murallas y salas"},
+          {"t": "16:10", "d": "Abadía de Fossanova: iglesia gótica, claustro y habitación donde murió Santo Tomás de Aquino"},
+          {"t": "17:15", "d": "Salida de Fossanova; llegada a Roma hacia las 19:05"}
+        ],
+        "kids": "El castillo de Sermoneta es el momento más movido; en Valvisciolo y Fossanova funciona una búsqueda de detalles (capiteles, símbolos, el cuadrado Sator) y el relato de la vida de los monjes y de Santo Tomás.",
+        "lunch": "Trattorias en el pueblo de Sermoneta (reservar para grupos) o picnic fuera de las murallas.",
+        "rain": "Con lluvia, saltar el paseo por las murallas de Bassiano y alargar las visitas bajo techo: Castillo Caetani, iglesias abaciales y claustros.",
+        "notes": [
+          "Abadías activas: silencio, ropa adecuada y nada de visitar la iglesia durante las celebraciones (horario de misas a verificar)",
+          "Castillo Caetani: visitas guiadas solo en días de apertura, unos 8 € con reserva online",
+          "Fossanova: entrada gratuita, visitas guiadas con reserva telefónica para grupos de al menos 10 personas; horario a verificar"
+        ]
+      }
+    }
+  },
+  "nettuno-anzio": {
+    "stops": ["nettuno"],
+    "days": 1,
+    "themes": ["history", "faith", "sea"],
+    "kids": 2,
+    "effort": 1,
+    "cost": 0,
+    "months": [1, 3, 4, 5, 6, 9, 10, 11],
+    "text": {
+      "it": {
+        "title": "Nettuno e Anzio: lo sbarco del 1944, Santa Maria Goretti e il mare",
+        "pitch": "Una giornata di storia e di fede vicino a Roma: il Cimitero americano e i luoghi dello sbarco alleato, il santuario di Santa Maria Goretti e il borgo di Nettuno, poi il porto e il Museo dello Sbarco ad Anzio. Facile anche in treno e quasi tutta gratuita.",
+        "plan": [
+          {"t": "08:30", "d": "Partenza da Roma"},
+          {"t": "09:55", "d": "Nettuno: Sicily-Rome American Cemetery, centro visitatori e memoriale"},
+          {"t": "11:30", "d": "Santuario di Santa Maria Goretti (momento di preghiera alla tomba), poi borgo medievale e Forte Sangallo"},
+          {"t": "13:00", "d": "Pranzo sul lungomare o picnic in spiaggia"},
+          {"t": "14:30", "d": "Anzio: porto, lungomare e resti della Villa di Nerone"},
+          {"t": "16:00", "d": "Museo dello Sbarco a Villa Adele (se aperto: verificare l'orario)"},
+          {"t": "17:00", "d": "Partenza da Anzio"},
+          {"t": "18:25", "d": "Arrivo a Roma"}
+        ],
+        "kids": "Preparare prima le storie di qualche soldato sepolto nel cimitero (il centro visitatori ne racconta molte) rende la visita intensa. Marietta Goretti, morta a 11 anni, è una figura vicina ai ragazzi; nel pomeriggio un po' di libertà in spiaggia o sul molo.",
+        "lunch": "Pizzerie e trattorie di pesce sul lungomare di Nettuno o al porto di Anzio; fuori stagione picnic in spiaggia.",
+        "rain": "Con la pioggia: centro visitatori del cimitero, santuario, Forte Sangallo e Museo dello Sbarco sono al coperto; saltare la passeggiata sul porto.",
+        "notes": [
+          "In treno: regionale Roma Termini–Nettuno con fermate ad Anzio e Nettuno, comodo per gruppi senza pulmino",
+          "Cimitero americano gratuito, aperto 9–17 (chiuso 25 dicembre e 1° gennaio): rispetto e silenzio",
+          "Museo dello Sbarco e Forte Sangallo hanno orari variabili: telefonare prima e prenotare per i gruppi"
+        ]
+      },
+      "en": {
+        "title": "Nettuno and Anzio: the 1944 landing, Santa Maria Goretti and the sea",
+        "pitch": "A day of history and faith close to Rome: the American Cemetery and the Allied landing sites, the sanctuary of Santa Maria Goretti and Nettuno's old quarter, then the harbour and the Landing Museum in Anzio. Easy by train and almost entirely free.",
+        "plan": [
+          {"t": "08:30", "d": "Depart Rome"},
+          {"t": "09:55", "d": "Nettuno: Sicily-Rome American Cemetery, visitor centre and memorial"},
+          {"t": "11:30", "d": "Santa Maria Goretti sanctuary (a moment of prayer at her tomb), then the medieval quarter and Forte Sangallo"},
+          {"t": "13:00", "d": "Lunch on the seafront or a picnic on the beach"},
+          {"t": "14:30", "d": "Anzio: harbour, seafront and remains of Nero's villa"},
+          {"t": "16:00", "d": "Landing Museum in Villa Adele (if open: check the hours)"},
+          {"t": "17:00", "d": "Leave Anzio"},
+          {"t": "18:25", "d": "Back in Rome"}
+        ],
+        "kids": "Preparing the stories of a few soldiers buried in the cemetery beforehand (the visitor centre tells many) makes the visit powerful. Marietta Goretti, who died at 11, is a figure close to teenagers; in the afternoon, some free time on the beach or the pier.",
+        "lunch": "Pizzerias and seafood trattorias on Nettuno's seafront or at Anzio harbour; off-season, a picnic on the beach.",
+        "rain": "In the rain: the cemetery visitor centre, sanctuary, Forte Sangallo and Landing Museum are indoors; skip the harbour walk.",
+        "notes": [
+          "By train: regional Roma Termini–Nettuno line stopping at Anzio and Nettuno, handy for groups without a minibus",
+          "American Cemetery free, open 9–17 (closed 25 December and 1 January): respect and silence",
+          "Landing Museum and Forte Sangallo have variable hours: phone ahead and book for groups"
+        ]
+      },
+      "es": {
+        "title": "Nettuno y Anzio: el desembarco de 1944, Santa María Goretti y el mar",
+        "pitch": "Un día de historia y fe cerca de Roma: el Cementerio Americano y los lugares del desembarco aliado, el santuario de Santa María Goretti y el barrio antiguo de Nettuno, y luego el puerto y el Museo del Desembarco en Anzio. Fácil en tren y casi todo gratis.",
+        "plan": [
+          {"t": "08:30", "d": "Salida de Roma"},
+          {"t": "09:55", "d": "Nettuno: Sicily-Rome American Cemetery, centro de visitantes y memorial"},
+          {"t": "11:30", "d": "Santuario de Santa María Goretti (momento de oración ante su tumba), luego el barrio medieval y el Forte Sangallo"},
+          {"t": "13:00", "d": "Comida en el paseo marítimo o picnic en la playa"},
+          {"t": "14:30", "d": "Anzio: puerto, paseo marítimo y restos de la Villa de Nerón"},
+          {"t": "16:00", "d": "Museo del Desembarco en Villa Adele (si está abierto: comprobar horario)"},
+          {"t": "17:00", "d": "Salida de Anzio"},
+          {"t": "18:25", "d": "Llegada a Roma"}
+        ],
+        "kids": "Preparar antes las historias de algunos soldados enterrados en el cementerio (el centro de visitantes cuenta muchas) hace la visita intensa. Marietta Goretti, muerta a los 11 años, es una figura cercana a los chavales; por la tarde, algo de tiempo libre en la playa o en el muelle.",
+        "lunch": "Pizzerías y trattorias de pescado en el paseo de Nettuno o en el puerto de Anzio; fuera de temporada, picnic en la playa.",
+        "rain": "Con lluvia: el centro de visitantes del cementerio, el santuario, el Forte Sangallo y el Museo del Desembarco están a cubierto; saltar el paseo por el puerto.",
+        "notes": [
+          "En tren: regional Roma Termini–Nettuno con paradas en Anzio y Nettuno, práctico para grupos sin furgoneta",
+          "Cementerio americano gratis, abierto 9–17 (cerrado el 25 de diciembre y el 1 de enero): respeto y silencio",
+          "El Museo del Desembarco y el Forte Sangallo tienen horarios variables: llamar antes y reservar para grupos"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1281 @@
+{
+  "narni-amelia": {
+    "stops": [
+      "narni",
+      "amelia"
+    ],
+    "days": 1,
+    "themes": [
+      "underground",
+      "medieval",
+      "roman",
+      "village"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 15,
+    "months": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "text": {
+      "it": {
+        "title": "Umbria del sud: i sotterranei di Narni e le mura giganti di Amelia",
+        "pitch": "Una giornata corta e vicina a Roma: la mattina nei sotterranei dell'Inquisizione di Narni, il pomeriggio tra mura megalitiche e cisterne romane ad Amelia.",
+        "plan": [
+          {
+            "t": "08:30",
+            "d": "Partenza da Roma"
+          },
+          {
+            "t": "10:00",
+            "d": "Narni: parcheggio fuori dal centro, salita a piedi a Piazza dei Priori"
+          },
+          {
+            "t": "10:30",
+            "d": "Narni Sotterranea: visita guidata prenotata (75–90 min)"
+          },
+          {
+            "t": "12:15",
+            "d": "Rocca Albornoz e belvedere sulle gole del Nera e sul Ponte d'Augusto"
+          },
+          {
+            "t": "13:00",
+            "d": "Pranzo in trattoria o al sacco"
+          },
+          {
+            "t": "15:00",
+            "d": "Amelia: Porta Romana, mura poligonali, cisterne romane, Duomo"
+          },
+          {
+            "t": "16:45",
+            "d": "Partenza; arrivo a Roma verso le 18:30"
+          }
+        ],
+        "kids": "La cella con i graffiti dei prigionieri a Narni colpisce tutti; ad Amelia, la sfida è stimare il peso dei blocchi delle mura. All'andata, un quiz su Narnia in pullman.",
+        "lunch": "Trattoria nel centro di Narni o panini con vista sulle gole del Nera.",
+        "rain": "Regge bene anche con la pioggia: sotterranei a Narni, cisterne e museo ad Amelia.",
+        "notes": [
+          "Narni Sotterranea da ottobre a metà giugno apre solo nel weekend e nei festivi: i gruppi possono chiedere altri orari per telefono",
+          "Le cisterne di Amelia hanno orari stagionali (soprattutto nel weekend): verificare prima",
+          "In primavera a Narni c'è la Corsa all'Anello (fine aprile–maggio)"
+        ]
+      },
+      "en": {
+        "title": "Southern Umbria: Narni's underground and Amelia's giant walls",
+        "pitch": "A short day trip close to Rome: the Inquisition underground of Narni in the morning, megalithic walls and Roman cisterns in Amelia in the afternoon.",
+        "plan": [
+          {
+            "t": "08:30",
+            "d": "Leave Rome"
+          },
+          {
+            "t": "10:00",
+            "d": "Narni: park outside the centre, walk up to Piazza dei Priori"
+          },
+          {
+            "t": "10:30",
+            "d": "Narni Sotterranea: booked guided tour (75–90 min)"
+          },
+          {
+            "t": "12:15",
+            "d": "Rocca Albornoz and viewpoint over the Nera gorge and the Ponte d'Augusto"
+          },
+          {
+            "t": "13:00",
+            "d": "Lunch in a trattoria or packed lunch"
+          },
+          {
+            "t": "15:00",
+            "d": "Amelia: Porta Romana, polygonal walls, Roman cisterns, cathedral"
+          },
+          {
+            "t": "16:45",
+            "d": "Leave; back in Rome around 18:30"
+          }
+        ],
+        "kids": "The cell with prisoners' graffiti in Narni grips everyone; in Amelia, the challenge is guessing the weight of the wall blocks. On the way there, a Narnia quiz on the bus.",
+        "lunch": "A trattoria in central Narni or sandwiches overlooking the Nera gorge.",
+        "rain": "Works well in the rain too: underground in Narni, cisterns and museum in Amelia.",
+        "notes": [
+          "From October to mid-June Narni Sotterranea opens only at weekends and holidays: groups can phone for other times",
+          "Amelia's cisterns have seasonal hours (mostly weekends): check beforehand",
+          "In spring Narni holds the Corsa all'Anello (late April–May)"
+        ]
+      },
+      "es": {
+        "title": "Umbría del sur: subterráneos de Narni y murallas gigantes de Amelia",
+        "pitch": "Una excursión corta y cerca de Roma: por la mañana los subterráneos de la Inquisición de Narni, por la tarde murallas megalíticas y cisternas romanas en Amelia.",
+        "plan": [
+          {
+            "t": "08:30",
+            "d": "Salida de Roma"
+          },
+          {
+            "t": "10:00",
+            "d": "Narni: aparcamiento fuera del centro y subida a pie a la Piazza dei Priori"
+          },
+          {
+            "t": "10:30",
+            "d": "Narni Sotterranea: visita guiada reservada (75–90 min)"
+          },
+          {
+            "t": "12:15",
+            "d": "Rocca Albornoz y mirador sobre las gargantas del Nera y el Ponte d'Augusto"
+          },
+          {
+            "t": "13:00",
+            "d": "Comida en trattoria o de mochila"
+          },
+          {
+            "t": "15:00",
+            "d": "Amelia: Porta Romana, murallas poligonales, cisternas romanas, catedral"
+          },
+          {
+            "t": "16:45",
+            "d": "Salida; llegada a Roma hacia las 18:30"
+          }
+        ],
+        "kids": "La celda con los grafitis de los presos en Narni impresiona a todos; en Amelia, el reto es calcular el peso de los bloques de la muralla. A la ida, un concurso sobre Narnia en el autobús.",
+        "lunch": "Trattoria en el centro de Narni o bocadillos con vistas a las gargantas del Nera.",
+        "rain": "Aguanta bien la lluvia: subterráneos en Narni, cisternas y museo en Amelia.",
+        "notes": [
+          "De octubre a mediados de junio Narni Sotterranea abre solo fines de semana y festivos: los grupos pueden pedir otros horarios por teléfono",
+          "Las cisternas de Amelia tienen horarios de temporada (sobre todo fines de semana): verificar antes",
+          "En primavera Narni celebra la Corsa all'Anello (finales de abril–mayo)"
+        ]
+      }
+    }
+  },
+  "marmore-labro": {
+    "stops": [
+      "marmore",
+      "labro"
+    ],
+    "days": 1,
+    "themes": [
+      "waterfall",
+      "nature",
+      "hike",
+      "village",
+      "lake"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 12,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "text": {
+      "it": {
+        "title": "Cascata delle Marmore e Labro, il borgo sopra il lago di Piediluco",
+        "pitch": "La cascata più spettacolare vicino a Roma, vissuta da sotto durante il rilascio dell'acqua, e poi un borgo fortificato con vista sul lago.",
+        "plan": [
+          {
+            "t": "08:15",
+            "d": "Partenza da Roma"
+          },
+          {
+            "t": "10:10",
+            "d": "Cascata delle Marmore, Belvedere Inferiore: biglietti e sentieri 2 e 3 verso il secondo e il terzo salto"
+          },
+          {
+            "t": "11:15",
+            "d": "Visita guidata al Balcone degli Innamorati (prenotata) o sentiero 4 per la vista frontale"
+          },
+          {
+            "t": "12:00",
+            "d": "Rilascio dell'acqua (verificare l'orario del giorno): tutti vicino al salto"
+          },
+          {
+            "t": "13:00",
+            "d": "Picnic ai tavoli del parco"
+          },
+          {
+            "t": "14:15",
+            "d": "Trasferimento a Labro passando lungo il Lago di Piediluco"
+          },
+          {
+            "t": "14:45",
+            "d": "Labro: giro del borgo fortificato e belvedere sul lago"
+          },
+          {
+            "t": "16:00",
+            "d": "Partenza; arrivo a Roma verso le 18:00"
+          }
+        ],
+        "kids": "La sirena e l'acqua che arriva vanno vissute tutti insieme vicino al salto; la visita al Balcone degli Innamorati, dove ci si bagna, è il premio. A Labro, foto di gruppo con il lago sotto.",
+        "lunch": "Picnic ai tavoli del parco della cascata (ce ne sono a entrambi i belvedere).",
+        "rain": "Con pioggia leggera la cascata si visita lo stesso (mantelline); con maltempo vero, ripiegate su Narni Sotterranea (nel weekend, su prenotazione).",
+        "notes": [
+          "Da novembre a febbraio il rilascio dell'acqua c'è solo il sabato e la domenica: non andateci in un feriale",
+          "Gruppi parrocchiali o scolastici in attività didattica 6 €, altri gruppi oltre 15 persone 10 €: biglietti da acquistare almeno 7 giorni prima",
+          "Il Balcone degli Innamorati si visita solo con guida: prenotarlo insieme al biglietto"
+        ]
+      },
+      "en": {
+        "title": "Marmore Falls and Labro, the village above Lake Piediluco",
+        "pitch": "The most spectacular waterfall near Rome, experienced from below during the water release, then a fortified village overlooking the lake.",
+        "plan": [
+          {
+            "t": "08:15",
+            "d": "Leave Rome"
+          },
+          {
+            "t": "10:10",
+            "d": "Marmore Falls, Belvedere Inferiore: tickets and trails 2 and 3 to the second and third leaps"
+          },
+          {
+            "t": "11:15",
+            "d": "Guided visit to the Balcone degli Innamorati (booked) or trail 4 for the front view"
+          },
+          {
+            "t": "12:00",
+            "d": "Water release (check the day's times): everyone close to the falls"
+          },
+          {
+            "t": "13:00",
+            "d": "Picnic at the park's tables"
+          },
+          {
+            "t": "14:15",
+            "d": "Drive to Labro along Lake Piediluco"
+          },
+          {
+            "t": "14:45",
+            "d": "Labro: walk round the fortified village and lake viewpoint"
+          },
+          {
+            "t": "16:00",
+            "d": "Leave; back in Rome around 18:00"
+          }
+        ],
+        "kids": "The siren and the arriving water are best shared close to the falls; the visit to the Balcone degli Innamorati, where you get soaked, is the prize. In Labro, a group photo with the lake below.",
+        "lunch": "Picnic at the waterfall park's tables (there are some at both belvederes).",
+        "rain": "In light rain the falls are fine (ponchos); in real bad weather, switch to Narni Sotterranea (weekends, by booking).",
+        "notes": [
+          "From November to February the water is released only on Saturdays and Sundays: do not go on a weekday",
+          "Parish or school groups on educational visits €6, other groups over 15 people €10: buy tickets at least 7 days ahead",
+          "The Balcone degli Innamorati is guided only: book it with your tickets"
+        ]
+      },
+      "es": {
+        "title": "Cascada de las Marmore y Labro, el pueblo sobre el lago de Piediluco",
+        "pitch": "La cascada más espectacular cerca de Roma, vivida desde abajo durante la suelta del agua, y después un pueblo fortificado con vistas al lago.",
+        "plan": [
+          {
+            "t": "08:15",
+            "d": "Salida de Roma"
+          },
+          {
+            "t": "10:10",
+            "d": "Cascada de las Marmore, Belvedere Inferiore: entradas y senderos 2 y 3 hacia el segundo y tercer salto"
+          },
+          {
+            "t": "11:15",
+            "d": "Visita guiada al Balcone degli Innamorati (reservada) o sendero 4 para la vista frontal"
+          },
+          {
+            "t": "12:00",
+            "d": "Suelta del agua (verificar el horario del día): todos cerca del salto"
+          },
+          {
+            "t": "13:00",
+            "d": "Picnic en las mesas del parque"
+          },
+          {
+            "t": "14:15",
+            "d": "Traslado a Labro bordeando el lago de Piediluco"
+          },
+          {
+            "t": "14:45",
+            "d": "Labro: paseo por el pueblo fortificado y mirador sobre el lago"
+          },
+          {
+            "t": "16:00",
+            "d": "Salida; llegada a Roma hacia las 18:00"
+          }
+        ],
+        "kids": "La sirena y la llegada del agua hay que vivirlas juntos cerca del salto; la visita al Balcone degli Innamorati, donde uno se empapa, es el premio. En Labro, foto de grupo con el lago debajo.",
+        "lunch": "Picnic en las mesas del parque de la cascada (hay en los dos belvederes).",
+        "rain": "Con lluvia ligera la cascada se visita igual (chubasqueros); con mal tiempo de verdad, cambiad a Narni Sotterranea (fines de semana, con reserva).",
+        "notes": [
+          "De noviembre a febrero la suelta del agua es solo sábado y domingo: no vayáis un día laborable",
+          "Grupos parroquiales o escolares en actividad didáctica 6 €, otros grupos de más de 15 personas 10 €: comprar al menos 7 días antes",
+          "El Balcone degli Innamorati solo se visita con guía: reservarlo junto con la entrada"
+        ]
+      }
+    }
+  },
+  "todi-deruta": {
+    "stops": [
+      "todi",
+      "deruta"
+    ],
+    "days": 1,
+    "themes": [
+      "medieval",
+      "art",
+      "faith",
+      "panorama"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": null,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "text": {
+      "it": {
+        "title": "Todi e Deruta: piazza medievale e laboratorio di ceramica",
+        "pitch": "Mattina in una delle piazze medievali più belle d'Italia, pomeriggio a Deruta per dipingere una maiolica con le proprie mani.",
+        "plan": [
+          {
+            "t": "08:15",
+            "d": "Partenza da Roma"
+          },
+          {
+            "t": "10:20",
+            "d": "Todi: parcheggio di Porta Orvietana e ascensori verso il centro"
+          },
+          {
+            "t": "10:30",
+            "d": "San Fortunato (tomba di Jacopone), Piazza del Popolo e Duomo"
+          },
+          {
+            "t": "12:00",
+            "d": "Parco della Rocca: panorama e merenda"
+          },
+          {
+            "t": "12:45",
+            "d": "Tempio di Santa Maria della Consolazione, sotto le mura"
+          },
+          {
+            "t": "13:15",
+            "d": "Pranzo a Todi"
+          },
+          {
+            "t": "15:15",
+            "d": "Deruta: laboratorio di pittura su ceramica in bottega (prenotato), poi Museo della ceramica o Santuario della Madonna dei Bagni"
+          },
+          {
+            "t": "17:00",
+            "d": "Partenza; arrivo a Roma verso le 19:15"
+          }
+        ],
+        "kids": "Caccia ai dettagli dei palazzi di Todi (aquile, stemmi, bifore), poi il laboratorio: ognuno porta a casa una piastrella dipinta (va cotta: si ritira o si fa spedire).",
+        "lunch": "Trattoria a Todi o panini sulle panchine del Parco della Rocca.",
+        "rain": "Chiese e palazzi di Todi, poi museo e botteghe di Deruta: la giornata regge anche con la pioggia.",
+        "notes": [
+          "Il laboratorio di ceramica va prenotato con una bottega di Deruta (prezzo da verificare, non incluso nel costo)",
+          "D'inverno anticipate la partenza da Deruta: alle 17 è buio"
+        ]
+      },
+      "en": {
+        "title": "Todi and Deruta: a medieval square and a ceramics workshop",
+        "pitch": "Morning in one of Italy's finest medieval squares, afternoon in Deruta painting a piece of majolica with your own hands.",
+        "plan": [
+          {
+            "t": "08:15",
+            "d": "Leave Rome"
+          },
+          {
+            "t": "10:20",
+            "d": "Todi: Porta Orvietana car park and lifts up to the centre"
+          },
+          {
+            "t": "10:30",
+            "d": "San Fortunato (Jacopone's tomb), Piazza del Popolo and cathedral"
+          },
+          {
+            "t": "12:00",
+            "d": "Parco della Rocca: views and a snack"
+          },
+          {
+            "t": "12:45",
+            "d": "Santa Maria della Consolazione church, below the walls"
+          },
+          {
+            "t": "13:15",
+            "d": "Lunch in Todi"
+          },
+          {
+            "t": "15:15",
+            "d": "Deruta: ceramic painting workshop in a bottega (booked), then the ceramics museum or the Madonna dei Bagni sanctuary"
+          },
+          {
+            "t": "17:00",
+            "d": "Leave; back in Rome around 19:15"
+          }
+        ],
+        "kids": "A hunt for palace details in Todi (eagles, coats of arms, mullioned windows), then the workshop: everyone takes home a painted tile (it must be fired: collect it later or have it shipped).",
+        "lunch": "A trattoria in Todi or sandwiches on the benches of the Parco della Rocca.",
+        "rain": "Todi's churches and palaces, then Deruta's museum and workshops: the day holds up in the rain.",
+        "notes": [
+          "Book the ceramics workshop with a Deruta bottega (price to be checked, not included in the cost)",
+          "In winter leave Deruta earlier: it is dark by 17:00"
+        ]
+      },
+      "es": {
+        "title": "Todi y Deruta: plaza medieval y taller de cerámica",
+        "pitch": "Por la mañana una de las plazas medievales más bellas de Italia, por la tarde en Deruta pintando una mayólica con tus propias manos.",
+        "plan": [
+          {
+            "t": "08:15",
+            "d": "Salida de Roma"
+          },
+          {
+            "t": "10:20",
+            "d": "Todi: aparcamiento de Porta Orvietana y ascensores al centro"
+          },
+          {
+            "t": "10:30",
+            "d": "San Fortunato (tumba de Jacopone), Piazza del Popolo y catedral"
+          },
+          {
+            "t": "12:00",
+            "d": "Parco della Rocca: vistas y merienda"
+          },
+          {
+            "t": "12:45",
+            "d": "Templo de Santa Maria della Consolazione, bajo las murallas"
+          },
+          {
+            "t": "13:15",
+            "d": "Comida en Todi"
+          },
+          {
+            "t": "15:15",
+            "d": "Deruta: taller de pintura en cerámica (reservado) y después Museo de la cerámica o Santuario de la Madonna dei Bagni"
+          },
+          {
+            "t": "17:00",
+            "d": "Salida; llegada a Roma hacia las 19:15"
+          }
+        ],
+        "kids": "Caza de detalles en los palacios de Todi (águilas, escudos, ventanas), y luego el taller: cada uno se lleva un azulejo pintado (hay que cocerlo: se recoge o se envía).",
+        "lunch": "Trattoria en Todi o bocadillos en los bancos del Parco della Rocca.",
+        "rain": "Iglesias y palacios de Todi, después museo y talleres de Deruta: el día aguanta la lluvia.",
+        "notes": [
+          "El taller de cerámica se reserva con una bottega de Deruta (precio a verificar, no incluido en el coste)",
+          "En invierno salid antes de Deruta: a las 17 ya es de noche"
+        ]
+      }
+    }
+  },
+  "cascia-norcia": {
+    "stops": [
+      "cascia",
+      "norcia"
+    ],
+    "days": 2,
+    "themes": [
+      "faith",
+      "nature",
+      "food",
+      "panorama",
+      "village"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "months": [
+      5,
+      6,
+      7,
+      9,
+      10
+    ],
+    "text": {
+      "it": {
+        "title": "Santa Rita e San Benedetto: Cascia, Roccaporena, Norcia e Castelluccio",
+        "pitch": "Un weekend di pellegrinaggio e natura in Valnerina: i luoghi di Santa Rita il primo giorno, la Norcia rinata di San Benedetto e i piani di Castelluccio il secondo.",
+        "plan": [
+          {
+            "t": "G1 08:00",
+            "d": "Partenza da Roma"
+          },
+          {
+            "t": "G1 10:30",
+            "d": "Cascia: Basilica di Santa Rita e Monastero (cella e vite miracolosa)"
+          },
+          {
+            "t": "G1 13:00",
+            "d": "Pranzo a Cascia"
+          },
+          {
+            "t": "G1 14:30",
+            "d": "Roccaporena: casa di Rita, santuario e salita allo Scoglio della Preghiera lungo la via crucis"
+          },
+          {
+            "t": "G1 18:00",
+            "d": "Messa o momento di preghiera, cena e notte a Cascia"
+          },
+          {
+            "t": "G2 09:00",
+            "d": "Norcia: Piazza e Basilica di San Benedetto, mura e norcinerie"
+          },
+          {
+            "t": "G2 11:30",
+            "d": "Castelluccio e il Pian Grande: passeggiata, giochi e picnic"
+          },
+          {
+            "t": "G2 15:00",
+            "d": "Partenza da Castelluccio; arrivo a Roma verso le 18:30"
+          }
+        ],
+        "kids": "Il primo giorno, la salita allo Scoglio e la storia della rosa di Rita; il secondo, spazio infinito sul Pian Grande per giochi e foto, con i parapendii in volo.",
+        "lunch": "G1 a Cascia (molti ristoranti per pellegrini); G2 picnic sul Pian Grande o zuppa di lenticchie a Castelluccio.",
+        "rain": "Il primo giorno regge (basilica e monastero); il secondo, se piove restate a Norcia e rientrate prima: Castelluccio nelle nuvole non vale la salita.",
+        "notes": [
+          "Fioritura di Castelluccio tra fine maggio e metà luglio: nei weekend piano traffico con navette e possibile prenotazione dei parcheggi",
+          "Intorno al 22 maggio (festa di Santa Rita) Cascia è pienissima: prenotare l'alloggio con largo anticipo",
+          "Da novembre ad aprile la strada per Castelluccio può essere innevata"
+        ]
+      },
+      "en": {
+        "title": "St Rita and St Benedict: Cascia, Roccaporena, Norcia and Castelluccio",
+        "pitch": "A weekend of pilgrimage and nature in the Valnerina: St Rita's places on day one, St Benedict's reborn Norcia and the Castelluccio plains on day two.",
+        "plan": [
+          {
+            "t": "D1 08:00",
+            "d": "Leave Rome"
+          },
+          {
+            "t": "D1 10:30",
+            "d": "Cascia: Basilica of St Rita and Monastery (her cell and the miraculous vine)"
+          },
+          {
+            "t": "D1 13:00",
+            "d": "Lunch in Cascia"
+          },
+          {
+            "t": "D1 14:30",
+            "d": "Roccaporena: Rita's house, sanctuary and climb up the Rock of Prayer along the Way of the Cross"
+          },
+          {
+            "t": "D1 18:00",
+            "d": "Mass or prayer time, dinner and night in Cascia"
+          },
+          {
+            "t": "D2 09:00",
+            "d": "Norcia: Piazza and Basilica of St Benedict, walls and pork butchers"
+          },
+          {
+            "t": "D2 11:30",
+            "d": "Castelluccio and the Pian Grande: walk, games and picnic"
+          },
+          {
+            "t": "D2 15:00",
+            "d": "Leave Castelluccio; back in Rome around 18:30"
+          }
+        ],
+        "kids": "Day one: the climb up the Rock and the story of Rita's rose; day two: endless space on the Pian Grande for games and photos, with paragliders overhead.",
+        "lunch": "D1 in Cascia (many pilgrim restaurants); D2 picnic on the Pian Grande or lentil soup in Castelluccio.",
+        "rain": "Day one works in the rain (basilica and monastery); on day two, if it rains, stay in Norcia and head home earlier: Castelluccio in the clouds is not worth the drive up.",
+        "notes": [
+          "Castelluccio flowering from late May to mid-July: weekend traffic plan with shuttles and possible car-park booking",
+          "Around 22 May (feast of St Rita) Cascia is packed: book accommodation well ahead",
+          "From November to April the road to Castelluccio may be snowbound"
+        ]
+      },
+      "es": {
+        "title": "Santa Rita y San Benito: Cascia, Roccaporena, Norcia y Castelluccio",
+        "pitch": "Un fin de semana de peregrinación y naturaleza en la Valnerina: los lugares de Santa Rita el primer día, la Norcia renacida de San Benito y las llanuras de Castelluccio el segundo.",
+        "plan": [
+          {
+            "t": "D1 08:00",
+            "d": "Salida de Roma"
+          },
+          {
+            "t": "D1 10:30",
+            "d": "Cascia: Basílica de Santa Rita y Monasterio (celda y vid milagrosa)"
+          },
+          {
+            "t": "D1 13:00",
+            "d": "Comida en Cascia"
+          },
+          {
+            "t": "D1 14:30",
+            "d": "Roccaporena: casa de Rita, santuario y subida a la Roca de la Oración por el vía crucis"
+          },
+          {
+            "t": "D1 18:00",
+            "d": "Misa o momento de oración, cena y noche en Cascia"
+          },
+          {
+            "t": "D2 09:00",
+            "d": "Norcia: plaza y Basílica de San Benito, murallas y charcuterías"
+          },
+          {
+            "t": "D2 11:30",
+            "d": "Castelluccio y el Pian Grande: paseo, juegos y picnic"
+          },
+          {
+            "t": "D2 15:00",
+            "d": "Salida de Castelluccio; llegada a Roma hacia las 18:30"
+          }
+        ],
+        "kids": "El primer día, la subida a la Roca y la historia de la rosa de Rita; el segundo, espacio infinito en el Pian Grande para juegos y fotos, con parapentes en el aire.",
+        "lunch": "D1 en Cascia (muchos restaurantes para peregrinos); D2 picnic en el Pian Grande o sopa de lentejas en Castelluccio.",
+        "rain": "El primer día aguanta la lluvia (basílica y monasterio); el segundo, si llueve, quedaos en Norcia y volved antes: Castelluccio entre nubes no merece la subida.",
+        "notes": [
+          "Floración de Castelluccio de finales de mayo a mediados de julio: los fines de semana hay plan de tráfico con lanzaderas y posible reserva de aparcamiento",
+          "En torno al 22 de mayo (fiesta de Santa Rita) Cascia está llenísima: reservar alojamiento con mucha antelación",
+          "De noviembre a abril la carretera a Castelluccio puede estar nevada"
+        ]
+      }
+    }
+  },
+  "assisi-spello": {
+    "stops": [
+      "assisi",
+      "spello"
+    ],
+    "days": 1,
+    "themes": [
+      "faith",
+      "art",
+      "medieval",
+      "village"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "text": {
+      "it": {
+        "title": "Assisi e Spello: sulle orme di San Francesco e Santa Chiara",
+        "pitch": "La giornata di fede per eccellenza: Santa Chiara, San Carlo Acutis e la Basilica di San Francesco con un frate, poi i vicoli fioriti di Spello.",
+        "plan": [
+          {
+            "t": "07:30",
+            "d": "Partenza da Roma (giornata lunga)"
+          },
+          {
+            "t": "10:15",
+            "d": "Assisi: parcheggio a Porta Nuova, Basilica di Santa Chiara e Crocifisso di San Damiano"
+          },
+          {
+            "t": "11:00",
+            "d": "Piazza del Comune e Santuario della Spogliazione (San Carlo Acutis)"
+          },
+          {
+            "t": "12:00",
+            "d": "Basilica di San Francesco: visita prenotata con un frate e tomba del santo"
+          },
+          {
+            "t": "13:30",
+            "d": "Pranzo al sacco o in trattoria, poi ritorno al parcheggio"
+          },
+          {
+            "t": "15:00",
+            "d": "Spello: Porta Consolare, Cappella Baglioni e vicoli fioriti"
+          },
+          {
+            "t": "16:30",
+            "d": "Partenza; arrivo a Roma verso le 19:15"
+          }
+        ],
+        "kids": "Raccontate Carlo Acutis prima di arrivare (un video in pullman): ai ragazzi resta più di qualsiasi affresco. In Basilica chiedete al frate di spiegare le storie di Giotto come una serie a episodi.",
+        "lunch": "Pranzo al sacco nei prati sotto la Rocca Maggiore o trattoria economica nel centro di Assisi.",
+        "rain": "Quasi tutto è al coperto (basiliche e santuari); con pioggia forte saltate Spello e rientrate prima.",
+        "notes": [
+          "Basilica di San Francesco: i gruppi da 15 a 50 persone devono prenotare (gratis), anche la visita con un frate",
+          "Fino al 10 gennaio 2027 c'è l'Anno giubilare francescano: più pellegrini, prenotate presto",
+          "Abbigliamento: spalle e ginocchia coperte; tra Santa Chiara e San Francesco si cammina in discesa, il ritorno al parcheggio è in salita"
+        ]
+      },
+      "en": {
+        "title": "Assisi and Spello: in the footsteps of St Francis and St Clare",
+        "pitch": "The faith day trip par excellence: Santa Chiara, St Carlo Acutis and the Basilica of St Francis with a friar, then Spello's flower-filled lanes.",
+        "plan": [
+          {
+            "t": "07:30",
+            "d": "Leave Rome (long day)"
+          },
+          {
+            "t": "10:15",
+            "d": "Assisi: Porta Nuova car park, Basilica of Santa Chiara and the San Damiano Crucifix"
+          },
+          {
+            "t": "11:00",
+            "d": "Piazza del Comune and the Sanctuary of the Spoliation (St Carlo Acutis)"
+          },
+          {
+            "t": "12:00",
+            "d": "Basilica of St Francis: booked visit with a friar and the saint's tomb"
+          },
+          {
+            "t": "13:30",
+            "d": "Packed lunch or trattoria, then back to the car park"
+          },
+          {
+            "t": "15:00",
+            "d": "Spello: Porta Consolare, Baglioni Chapel and flower-filled lanes"
+          },
+          {
+            "t": "16:30",
+            "d": "Leave; back in Rome around 19:15"
+          }
+        ],
+        "kids": "Introduce Carlo Acutis before you arrive (a video on the bus): it stays with them more than any fresco. In the Basilica, ask the friar to tell Giotto's scenes like a TV series.",
+        "lunch": "Packed lunch on the meadows below the Rocca Maggiore or a budget trattoria in central Assisi.",
+        "rain": "Almost everything is indoors (basilicas and sanctuaries); in heavy rain skip Spello and head home earlier.",
+        "notes": [
+          "Basilica of St Francis: groups of 15 to 50 must book (free), including the visit with a friar",
+          "The Franciscan Jubilee Year runs until 10 January 2027: more pilgrims, book early",
+          "Dress: shoulders and knees covered; from Santa Chiara to San Francesco it is downhill, the way back to the car park is uphill"
+        ]
+      },
+      "es": {
+        "title": "Asís y Spello: tras las huellas de San Francisco y Santa Clara",
+        "pitch": "La jornada de fe por excelencia: Santa Clara, San Carlo Acutis y la Basílica de San Francisco con un fraile, y después las callejuelas floridas de Spello.",
+        "plan": [
+          {
+            "t": "07:30",
+            "d": "Salida de Roma (día largo)"
+          },
+          {
+            "t": "10:15",
+            "d": "Asís: aparcamiento de Porta Nuova, Basílica de Santa Clara y Crucifijo de San Damián"
+          },
+          {
+            "t": "11:00",
+            "d": "Piazza del Comune y Santuario del Despojo (San Carlo Acutis)"
+          },
+          {
+            "t": "12:00",
+            "d": "Basílica de San Francisco: visita reservada con un fraile y tumba del santo"
+          },
+          {
+            "t": "13:30",
+            "d": "Comida de mochila o en trattoria y vuelta al aparcamiento"
+          },
+          {
+            "t": "15:00",
+            "d": "Spello: Porta Consolare, Capilla Baglioni y callejuelas floridas"
+          },
+          {
+            "t": "16:30",
+            "d": "Salida; llegada a Roma hacia las 19:15"
+          }
+        ],
+        "kids": "Presentad a Carlo Acutis antes de llegar (un vídeo en el autobús): a los chicos les queda más que cualquier fresco. En la Basílica, pedid al fraile que cuente las escenas de Giotto como una serie por capítulos.",
+        "lunch": "Comida de mochila en los prados bajo la Rocca Maggiore o trattoria económica en el centro de Asís.",
+        "rain": "Casi todo es a cubierto (basílicas y santuarios); con lluvia fuerte saltaos Spello y volved antes.",
+        "notes": [
+          "Basílica de San Francisco: los grupos de 15 a 50 personas deben reservar (gratis), también la visita con un fraile",
+          "Hasta el 10 de enero de 2027 se celebra el Año jubilar franciscano: más peregrinos, reservad pronto",
+          "Ropa: hombros y rodillas cubiertos; de Santa Clara a San Francisco se baja, la vuelta al aparcamiento es cuesta arriba"
+        ]
+      }
+    }
+  },
+  "spoleto-montefalco": {
+    "stops": [
+      "spoleto",
+      "montefalco",
+      "bevagna"
+    ],
+    "days": 1,
+    "themes": [
+      "castle",
+      "medieval",
+      "art",
+      "faith",
+      "village"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 15,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "text": {
+      "it": {
+        "title": "Spoleto, Montefalco e Bevagna: rocca, panorami e mestieri medievali",
+        "pitch": "Una rocca papale e un ponte vertiginoso la mattina, poi il balcone dell'Umbria e un borgo dove si vede fare la carta come nel Trecento.",
+        "plan": [
+          {
+            "t": "08:00",
+            "d": "Partenza da Roma"
+          },
+          {
+            "t": "10:10",
+            "d": "Spoleto: scale mobili fino alla Rocca Albornoz"
+          },
+          {
+            "t": "11:00",
+            "d": "Ponte delle Torri e discesa al Duomo (affreschi di Filippo Lippi)"
+          },
+          {
+            "t": "12:45",
+            "d": "Pranzo a Spoleto"
+          },
+          {
+            "t": "14:45",
+            "d": "Montefalco: piazza, belvedere e affreschi di Gozzoli nel museo di San Francesco"
+          },
+          {
+            "t": "15:45",
+            "d": "Bevagna: Piazza Silvestri e botteghe dei mestieri medievali (prenotate)"
+          },
+          {
+            "t": "17:00",
+            "d": "Partenza; arrivo a Roma verso le 19:30"
+          }
+        ],
+        "kids": "Torri e camminamenti della Rocca, il ponte sospeso sul burrone e, a Bevagna, la carta fatta a mano e la seta filata davanti ai loro occhi.",
+        "lunch": "Trattoria a Spoleto (strangozzi) o pranzo al sacco.",
+        "rain": "Rocca-museo, Duomo, museo di Montefalco e botteghe di Bevagna sono al coperto: la giornata regge.",
+        "notes": [
+          "Botteghe di Bevagna: prenotare la visita di gruppo con l'associazione del Mercato delle Gaite",
+          "Rocca Albornoz gratis sotto i 18 anni (museo statale); i camminamenti delle torri hanno un supplemento",
+          "Giornata lunga: d'inverno saltate Montefalco"
+        ]
+      },
+      "en": {
+        "title": "Spoleto, Montefalco and Bevagna: fortress, views and medieval crafts",
+        "pitch": "A papal fortress and a dizzying bridge in the morning, then the balcony of Umbria and a village where paper is made as in the 1300s.",
+        "plan": [
+          {
+            "t": "08:00",
+            "d": "Leave Rome"
+          },
+          {
+            "t": "10:10",
+            "d": "Spoleto: escalators up to the Rocca Albornoz"
+          },
+          {
+            "t": "11:00",
+            "d": "Ponte delle Torri, then down to the cathedral (Filippo Lippi frescoes)"
+          },
+          {
+            "t": "12:45",
+            "d": "Lunch in Spoleto"
+          },
+          {
+            "t": "14:45",
+            "d": "Montefalco: square, viewpoint and Gozzoli's frescoes in the San Francesco museum"
+          },
+          {
+            "t": "15:45",
+            "d": "Bevagna: Piazza Silvestri and medieval craft workshops (booked)"
+          },
+          {
+            "t": "17:00",
+            "d": "Leave; back in Rome around 19:30"
+          }
+        ],
+        "kids": "The fortress towers and walkways, the bridge over the gorge and, in Bevagna, paper made by hand and silk spun before their eyes.",
+        "lunch": "A trattoria in Spoleto (strangozzi pasta) or a packed lunch.",
+        "rain": "Fortress museum, cathedral, Montefalco museum and Bevagna workshops are indoors: the day holds up.",
+        "notes": [
+          "Bevagna workshops: book the group visit with the Mercato delle Gaite association",
+          "Rocca Albornoz free under 18 (state museum); the tower walkways cost extra",
+          "Long day: in winter skip Montefalco"
+        ]
+      },
+      "es": {
+        "title": "Spoleto, Montefalco y Bevagna: fortaleza, vistas y oficios medievales",
+        "pitch": "Una fortaleza papal y un puente de vértigo por la mañana, y después el balcón de Umbría y un pueblo donde se hace papel como en el siglo XIV.",
+        "plan": [
+          {
+            "t": "08:00",
+            "d": "Salida de Roma"
+          },
+          {
+            "t": "10:10",
+            "d": "Spoleto: escaleras mecánicas hasta la Rocca Albornoz"
+          },
+          {
+            "t": "11:00",
+            "d": "Ponte delle Torri y bajada a la catedral (frescos de Filippo Lippi)"
+          },
+          {
+            "t": "12:45",
+            "d": "Comida en Spoleto"
+          },
+          {
+            "t": "14:45",
+            "d": "Montefalco: plaza, mirador y frescos de Gozzoli en el museo de San Francisco"
+          },
+          {
+            "t": "15:45",
+            "d": "Bevagna: Piazza Silvestri y talleres de oficios medievales (reservados)"
+          },
+          {
+            "t": "17:00",
+            "d": "Salida; llegada a Roma hacia las 19:30"
+          }
+        ],
+        "kids": "Torres y adarves de la Rocca, el puente suspendido sobre el barranco y, en Bevagna, el papel hecho a mano y la seda hilada delante de ellos.",
+        "lunch": "Trattoria en Spoleto (strangozzi) o comida de mochila.",
+        "rain": "Rocca-museo, catedral, museo de Montefalco y talleres de Bevagna están a cubierto: el día aguanta.",
+        "notes": [
+          "Talleres de Bevagna: reservar la visita de grupo con la asociación del Mercato delle Gaite",
+          "Rocca Albornoz gratis para menores de 18 (museo estatal); los adarves de las torres tienen suplemento",
+          "Día largo: en invierno saltaos Montefalco"
+        ]
+      }
+    }
+  },
+  "perugia-trasimeno": {
+    "stops": [
+      "perugia",
+      "trasimeno"
+    ],
+    "days": 1,
+    "themes": [
+      "food",
+      "medieval",
+      "etruscan",
+      "lake",
+      "underground"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 20,
+    "months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "text": {
+      "it": {
+        "title": "Perugia e il Trasimeno: cioccolato, Rocca Paolina e Isola Maggiore",
+        "pitch": "Visita alla fabbrica del cioccolato, la città etrusca e medievale attraversata in scala mobile, poi battello sul lago fino all'Isola Maggiore.",
+        "plan": [
+          {
+            "t": "07:30",
+            "d": "Partenza da Roma"
+          },
+          {
+            "t": "10:00",
+            "d": "Casa del Cioccolato Perugina (San Sisto): museo, degustazione e passerella sulla fabbrica (prenotata)"
+          },
+          {
+            "t": "11:45",
+            "d": "Centro di Perugia: scale mobili nella Rocca Paolina, Corso Vannucci, Fontana Maggiore"
+          },
+          {
+            "t": "13:15",
+            "d": "Pranzo ai giardini Carducci o in pizzeria"
+          },
+          {
+            "t": "14:00",
+            "d": "Trasferimento a Passignano sul Trasimeno"
+          },
+          {
+            "t": "14:45",
+            "d": "Battello per l'Isola Maggiore (20 min): giro dell'isola e luogo di San Francesco"
+          },
+          {
+            "t": "16:30",
+            "d": "Battello di ritorno a Passignano (verificare l'orario stagionale)"
+          },
+          {
+            "t": "16:45",
+            "d": "Partenza; arrivo a Roma verso le 19:30"
+          }
+        ],
+        "kids": "Degustazione e linee di produzione viste dall'alto alla Perugina, le scale mobili dentro una città sepolta e poi il battello: una giornata «a premi» per i ragazzi.",
+        "lunch": "Picnic ai giardini Carducci con vista sulla valle o pizza al taglio in centro.",
+        "rain": "Con la pioggia saltate il lago e aggiungete la Galleria Nazionale dell'Umbria (gratis sotto i 18 anni) o il Pozzo Etrusco.",
+        "notes": [
+          "Casa del Cioccolato solo su prenotazione, dal lunedì al sabato; online massimo 12 persone per prenotazione",
+          "Battelli: d'inverno corse ridotte, controllate l'orario stagionale di Busitalia",
+          "Giornata lunga: da novembre a febbraio meglio solo Perugia"
+        ]
+      },
+      "en": {
+        "title": "Perugia and Lake Trasimeno: chocolate, Rocca Paolina, Isola Maggiore",
+        "pitch": "A chocolate factory visit, the Etruscan and medieval city crossed by escalator, then a boat across the lake to Isola Maggiore.",
+        "plan": [
+          {
+            "t": "07:30",
+            "d": "Leave Rome"
+          },
+          {
+            "t": "10:00",
+            "d": "Perugina Casa del Cioccolato (San Sisto): museum, tasting and factory walkway (booked)"
+          },
+          {
+            "t": "11:45",
+            "d": "Central Perugia: escalators through the Rocca Paolina, Corso Vannucci, Fontana Maggiore"
+          },
+          {
+            "t": "13:15",
+            "d": "Lunch in the Giardini Carducci or a pizzeria"
+          },
+          {
+            "t": "14:00",
+            "d": "Drive to Passignano sul Trasimeno"
+          },
+          {
+            "t": "14:45",
+            "d": "Boat to Isola Maggiore (20 min): walk round the island and St Francis's landing place"
+          },
+          {
+            "t": "16:30",
+            "d": "Boat back to Passignano (check the seasonal timetable)"
+          },
+          {
+            "t": "16:45",
+            "d": "Leave; back in Rome around 19:30"
+          }
+        ],
+        "kids": "Tasting and production lines seen from above at Perugina, escalators inside a buried city, then the boat: a day full of rewards for teenagers.",
+        "lunch": "Picnic in the Giardini Carducci with valley views or pizza by the slice in the centre.",
+        "rain": "If it rains, skip the lake and add the Galleria Nazionale dell'Umbria (free under 18) or the Etruscan Well.",
+        "notes": [
+          "Casa del Cioccolato by booking only, Monday to Saturday; online max 12 people per booking",
+          "Boats: reduced service in winter, check Busitalia's seasonal timetable",
+          "Long day: from November to February better to do Perugia only"
+        ]
+      },
+      "es": {
+        "title": "Perugia y el Trasimeno: chocolate, Rocca Paolina e Isola Maggiore",
+        "pitch": "Visita a la fábrica de chocolate, la ciudad etrusca y medieval atravesada en escalera mecánica y después barco por el lago hasta la Isola Maggiore.",
+        "plan": [
+          {
+            "t": "07:30",
+            "d": "Salida de Roma"
+          },
+          {
+            "t": "10:00",
+            "d": "Casa del Cioccolato Perugina (San Sisto): museo, degustación y pasarela sobre la fábrica (reservada)"
+          },
+          {
+            "t": "11:45",
+            "d": "Centro de Perugia: escaleras mecánicas por la Rocca Paolina, Corso Vannucci, Fontana Maggiore"
+          },
+          {
+            "t": "13:15",
+            "d": "Comida en los jardines Carducci o en una pizzería"
+          },
+          {
+            "t": "14:00",
+            "d": "Traslado a Passignano sul Trasimeno"
+          },
+          {
+            "t": "14:45",
+            "d": "Barco a la Isola Maggiore (20 min): vuelta a la isla y lugar de San Francisco"
+          },
+          {
+            "t": "16:30",
+            "d": "Barco de vuelta a Passignano (verificar el horario de temporada)"
+          },
+          {
+            "t": "16:45",
+            "d": "Salida; llegada a Roma hacia las 19:30"
+          }
+        ],
+        "kids": "Degustación y líneas de producción vistas desde arriba en Perugina, escaleras mecánicas dentro de una ciudad enterrada y después el barco: un día lleno de premios para los chicos.",
+        "lunch": "Picnic en los jardines Carducci con vistas al valle o pizza al corte en el centro.",
+        "rain": "Con lluvia, saltaos el lago y añadid la Galleria Nazionale dell'Umbria (gratis para menores de 18) o el Pozo Etrusco.",
+        "notes": [
+          "Casa del Cioccolato solo con reserva, de lunes a sábado; online máximo 12 personas por reserva",
+          "Barcos: en invierno hay menos salidas, consultad el horario de temporada de Busitalia",
+          "Día largo: de noviembre a febrero mejor solo Perugia"
+        ]
+      }
+    }
+  },
+  "gubbio-frasassi": {
+    "stops": [
+      "gubbio",
+      "frasassi"
+    ],
+    "days": 2,
+    "themes": [
+      "medieval",
+      "underground",
+      "faith",
+      "nature",
+      "panorama"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 30,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "text": {
+      "it": {
+        "title": "Weekend Gubbio e Grotte di Frasassi: funivia, lupo e stalattiti",
+        "pitch": "Frasassi è troppo lontana da Roma per un giorno: per questo è un weekend. Primo giorno nella Gubbio medievale con la funivia a cestello, secondo giorno sottoterra nelle grotte e al tempio nella roccia.",
+        "plan": [
+          {
+            "t": "G1 08:00",
+            "d": "Partenza da Roma"
+          },
+          {
+            "t": "G1 11:10",
+            "d": "Gubbio: Piazza Grande e Palazzo dei Consoli (Tavole Eugubine)"
+          },
+          {
+            "t": "G1 13:00",
+            "d": "Pranzo con la crescia"
+          },
+          {
+            "t": "G1 14:30",
+            "d": "Funivia Colle Eletto fino a Sant'Ubaldo (Ceri); discesa a piedi o in funivia"
+          },
+          {
+            "t": "G1 16:30",
+            "d": "Chiesa di San Francesco e Fontana del Bargello; cena e notte a Gubbio"
+          },
+          {
+            "t": "G2 08:30",
+            "d": "Partenza per Frasassi"
+          },
+          {
+            "t": "G2 10:00",
+            "d": "Grotte di Frasassi: visita guidata (75 min), poi abbazia di San Vittore e salita al Tempio del Valadier"
+          },
+          {
+            "t": "G2 14:30",
+            "d": "Partenza dopo pranzo; arrivo a Roma verso le 18:00"
+          }
+        ],
+        "kids": "Il primo giorno cabine aperte sospese sul bosco, la «patente da matto» e la storia del lupo; il secondo, sale sotterranee gigantesche e, per chi ha almeno 12 anni, la speleo avventura nel fango (da prenotare).",
+        "lunch": "G1 crescia a Gubbio; G2 picnic nella gola o trattoria nella zona di San Vittore e Genga.",
+        "rain": "Il secondo giorno è perfetto anche con la pioggia; a Gubbio puntate su Palazzo dei Consoli e chiese, e rimandate la funivia se piove forte.",
+        "notes": [
+          "Grotte: i gruppi oltre 20 persone prenotano entro le 12 del giorno prima e ritirano i biglietti 30 minuti prima dell'ingresso",
+          "Funivia di Gubbio: da novembre a marzo chiusa il mercoledì e ferma tra 13:15 e 14:30; prezzo da verificare (non incluso nel costo)",
+          "Grotte chiuse dal 7 al 30 gennaio"
+        ]
+      },
+      "en": {
+        "title": "Gubbio and Frasassi Caves weekend: cable car, wolf and stalactites",
+        "pitch": "Frasassi is too far from Rome for a day trip, so this is a weekend. Day one in medieval Gubbio with the basket cable car, day two underground in the caves and at the temple in the rock.",
+        "plan": [
+          {
+            "t": "D1 08:00",
+            "d": "Leave Rome"
+          },
+          {
+            "t": "D1 11:10",
+            "d": "Gubbio: Piazza Grande and Palazzo dei Consoli (Iguvine Tablets)"
+          },
+          {
+            "t": "D1 13:00",
+            "d": "Lunch with crescia flatbread"
+          },
+          {
+            "t": "D1 14:30",
+            "d": "Colle Eletto cable car up to Sant'Ubaldo (the Ceri); down on foot or by cable car"
+          },
+          {
+            "t": "D1 16:30",
+            "d": "San Francesco church and Fontana del Bargello; dinner and night in Gubbio"
+          },
+          {
+            "t": "D2 08:30",
+            "d": "Leave for Frasassi"
+          },
+          {
+            "t": "D2 10:00",
+            "d": "Frasassi Caves: guided tour (75 min), then San Vittore abbey and the walk up to the Tempio del Valadier"
+          },
+          {
+            "t": "D2 14:30",
+            "d": "Leave after lunch; back in Rome around 18:00"
+          }
+        ],
+        "kids": "Day one: open cabins hanging over the woods, the “madman's licence” and the wolf story; day two: gigantic underground halls and, for those aged 12+, the muddy speleo adventure (book ahead).",
+        "lunch": "D1 crescia in Gubbio; D2 picnic in the gorge or a trattoria around San Vittore and Genga.",
+        "rain": "Day two is perfect even in the rain; in Gubbio focus on Palazzo dei Consoli and the churches, and postpone the cable car in heavy rain.",
+        "notes": [
+          "Caves: groups over 20 book by noon the day before and collect tickets 30 minutes before entry",
+          "Gubbio cable car: November to March closed on Wednesdays and stopped 13:15–14:30; price to be checked (not included in the cost)",
+          "Caves closed 7–30 January"
+        ]
+      },
+      "es": {
+        "title": "Fin de semana Gubbio y Frasassi: teleférico, lobo y estalactitas",
+        "pitch": "Frasassi está demasiado lejos de Roma para un solo día: por eso es un fin de semana. Primer día en la Gubbio medieval con el teleférico de cesta, segundo día bajo tierra en las grutas y en el templo de la roca.",
+        "plan": [
+          {
+            "t": "D1 08:00",
+            "d": "Salida de Roma"
+          },
+          {
+            "t": "D1 11:10",
+            "d": "Gubbio: Piazza Grande y Palazzo dei Consoli (Tablas Eugubinas)"
+          },
+          {
+            "t": "D1 13:00",
+            "d": "Comida con crescia"
+          },
+          {
+            "t": "D1 14:30",
+            "d": "Teleférico Colle Eletto hasta Sant'Ubaldo (los Ceri); bajada a pie o en teleférico"
+          },
+          {
+            "t": "D1 16:30",
+            "d": "Iglesia de San Francisco y Fontana del Bargello; cena y noche en Gubbio"
+          },
+          {
+            "t": "D2 08:30",
+            "d": "Salida hacia Frasassi"
+          },
+          {
+            "t": "D2 10:00",
+            "d": "Grutas de Frasassi: visita guiada (75 min), después abadía de San Vittore y subida al Tempio del Valadier"
+          },
+          {
+            "t": "D2 14:30",
+            "d": "Salida después de comer; llegada a Roma hacia las 18:00"
+          }
+        ],
+        "kids": "El primer día, cabinas abiertas colgadas sobre el bosque, el «carné de loco» y la historia del lobo; el segundo, salas subterráneas gigantescas y, para los que tienen al menos 12 años, la espeleoaventura en el barro (con reserva).",
+        "lunch": "D1 crescia en Gubbio; D2 picnic en el desfiladero o trattoria en la zona de San Vittore y Genga.",
+        "rain": "El segundo día es perfecto incluso con lluvia; en Gubbio centraos en el Palazzo dei Consoli y las iglesias, y aplazad el teleférico si llueve fuerte.",
+        "notes": [
+          "Grutas: los grupos de más de 20 reservan antes de las 12 del día anterior y recogen las entradas 30 minutos antes",
+          "Teleférico de Gubbio: de noviembre a marzo cerrado los miércoles y parado entre las 13:15 y las 14:30; precio a verificar (no incluido en el coste)",
+          "Grutas cerradas del 7 al 30 de enero"
+        ]
+      }
+    }
+  }
+}

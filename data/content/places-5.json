@@ -1,0 +1,2028 @@
+{
+  "otricoli": {
+    "priority": "C",
+    "visit_h": 1.5,
+    "themes": [
+      "roman",
+      "village",
+      "history"
+    ],
+    "kids": 1,
+    "effort": 1,
+    "cost": null,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [],
+    "text": {
+      "it": {
+        "tagline": "Borgo sulla Flaminia e i resti di Ocriculum, città romana sul Tevere",
+        "summary": "Piccolo borgo medievale su un colle, vicino all'uscita A1. Più in basso, verso il Tevere, il parco archeologico di Ocriculum: grandi sostruzioni ad arcate, terme e teatro nel verde. Da qui vengono il Giove di Otricoli e il mosaico della Sala Rotonda dei Musei Vaticani.",
+        "see": [
+          "Parco archeologico di Ocriculum: sostruzioni ad arcate, terme, teatro e anfiteatro lungo il Tevere",
+          "Antiquarium di Casale San Fulgenzio, lungo il percorso dell'area archeologica",
+          "Centro storico: mura, Collegiata di Santa Maria e vista sulla valle del Tevere"
+        ],
+        "kids": "Poco da fare per i ragazzi, a meno che la storia romana li appassioni. Idea: stampare una pianta e cercare tra le rovine gli edifici di una città romana (terme, teatro, foro), poi pausa sul prato.",
+        "tips": [
+          "Il parco archeologico apre soprattutto nei weekend da aprile a ottobre; negli altri periodi su prenotazione (da verificare)",
+          "Ingresso a pagamento, cifra modesta (da verificare)",
+          "Fondo sterrato ed erba: scarpe chiuse",
+          "Buona sosta di un'ora andando o tornando da Narni e Amelia"
+        ],
+        "food": "Panino in paese o picnic portato da casa; a fine luglio c'è la festa del vino Vinotricolando.",
+        "verdict": "Una sosta, non una meta: vale se passate di lì o se il gruppo ama l'archeologia."
+      },
+      "en": {
+        "tagline": "Hill village on the Via Flaminia and the ruins of Roman Ocriculum on the Tiber",
+        "summary": "A small medieval village on a hill near the A1 exit. Below it, towards the Tiber, the Ocriculum archaeological park: huge arched substructures, baths and a theatre in the countryside. The Zeus of Otricoli and the mosaic floor of the Vatican Museums' Sala Rotonda come from here.",
+        "see": [
+          "Ocriculum archaeological park: arched substructures, baths, theatre and amphitheatre along the Tiber",
+          "Casale San Fulgenzio Antiquarium, along the archaeological trail",
+          "Old village: walls, the Collegiata di Santa Maria and views over the Tiber valley"
+        ],
+        "kids": "Little for teenagers unless they like Roman history. Idea: print a site plan and let teams find the buildings of a Roman town (baths, theatre, forum), then a break on the grass.",
+        "tips": [
+          "The park opens mainly at weekends from April to October; at other times by booking (to be checked)",
+          "Paid entry, small fee (to be checked)",
+          "Dirt paths and grass: wear closed shoes",
+          "A good one-hour stop on the way to or from Narni and Amelia"
+        ],
+        "food": "A sandwich in the village or a packed lunch; the Vinotricolando wine festival is at the end of July.",
+        "verdict": "A stop, not a destination: worth it if you pass by or the group loves archaeology."
+      },
+      "es": {
+        "tagline": "Pueblo sobre la Via Flaminia y las ruinas de Ocriculum, ciudad romana junto al Tíber",
+        "summary": "Pequeño pueblo medieval en una colina, cerca de la salida de la A1. Más abajo, hacia el Tíber, el parque arqueológico de Ocriculum: grandes subestructuras con arcos, termas y teatro en pleno campo. De aquí proceden el Júpiter de Otricoli y el mosaico de la Sala Rotonda de los Museos Vaticanos.",
+        "see": [
+          "Parque arqueológico de Ocriculum: subestructuras con arcos, termas, teatro y anfiteatro junto al Tíber",
+          "Antiquarium de Casale San Fulgenzio, en el recorrido del área arqueológica",
+          "Casco antiguo: murallas, Colegiata de Santa Maria y vistas al valle del Tíber"
+        ],
+        "kids": "Poco para los chicos, salvo que les guste la historia romana. Idea: imprimir un plano y que los equipos encuentren los edificios de una ciudad romana (termas, teatro, foro); después, descanso en el prado.",
+        "tips": [
+          "El parque abre sobre todo los fines de semana de abril a octubre; el resto del año con reserva (a verificar)",
+          "Entrada de pago, precio modesto (a verificar)",
+          "Caminos de tierra y hierba: calzado cerrado",
+          "Buena parada de una hora a la ida o a la vuelta de Narni y Amelia"
+        ],
+        "food": "Un bocadillo en el pueblo o picnic traído de casa; a finales de julio hay fiesta del vino (Vinotricolando).",
+        "verdict": "Una parada, no un destino: merece si pasáis por allí o si al grupo le gusta la arqueología."
+      }
+    },
+    "verify": [
+      {
+        "it": "Giorni di apertura e prezzo del parco archeologico di Ocriculum",
+        "en": "Opening days and ticket price of the Ocriculum archaeological park",
+        "es": "Días de apertura y precio del parque arqueológico de Ocriculum"
+      }
+    ],
+    "sources": [
+      "https://www.museionline.info/umbria-musei-monumenti/parco-archeologico-di-ocriculum",
+      "https://www.umbriatourism.it/-/ocriculum-archaeological-park-and-casale-st-fulgenzio-antiquarium-otricoli"
+    ]
+  },
+  "narni": {
+    "priority": "A",
+    "visit_h": 3,
+    "themes": [
+      "underground",
+      "medieval",
+      "castle",
+      "village"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 8,
+    "free_u18": false,
+    "train": true,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": true,
+    "web": [
+      "https://www.narnisotterranea.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Prigioni dell'Inquisizione sottoterra e la città che diede il nome a Narnia",
+        "summary": "Borgo medievale arroccato sopra le gole del Nera. Il pezzo forte è Narni Sotterranea: una chiesa rupestre, una cisterna romana e la cella del Sant'Uffizio con i graffiti dei prigionieri. Si dice che C. S. Lewis abbia preso da qui, dal nome latino Narnia, il nome del suo mondo fantastico.",
+        "see": [
+          "Narni Sotterranea: visita guidata (75–90 min) a chiesa rupestre, cisterna e cella dell'Inquisizione con graffiti",
+          "Piazza dei Priori, Palazzo del Podestà e Cattedrale di San Giovenale",
+          "Rocca Albornoz in cima al paese, con vista sulla valle",
+          "Ponte d'Augusto: il grande arco romano sul Nera, visibile dal belvedere",
+          "Dintorni: Stifone, sul Nera dall'acqua verde smeraldo, e lo Speco di San Francesco, eremo nel bosco"
+        ],
+        "kids": "Narni Sotterranea è un'avventura vera: corridoi, una cella con i graffiti dei prigionieri e la storia di un processo dell'Inquisizione raccontata dalle guide. Poi gioco a squadre nei vicoli, con indovinelli sul Medioevo e su Narnia.",
+        "tips": [
+          "Narni Sotterranea solo con guida: da ottobre a metà giugno apre nel weekend e nei festivi, d'estate anche nei feriali; i gruppi possono chiedere altri orari per telefono. Prenotare almeno il giorno prima",
+          "Biglietto circa 7–8 €, gruppi oltre 20 persone con tariffa ridotta (da verificare)",
+          "Centro con ZTL: parcheggiare fuori e salire a piedi",
+          "Corsa all'Anello: feste medievali tra fine aprile e maggio, con corteo e giostra a cavallo"
+        ],
+        "food": "Trattorie in centro (ciriole, la pasta tipica del Ternano, e piatti al tartufo) oppure panini con vista sulle gole del Nera.",
+        "verdict": "Il miglior borgo dell'Umbria del sud per un gruppo di ragazzi: vicino, compatto e con un sotterraneo che lascia il segno."
+      },
+      "en": {
+        "tagline": "Inquisition prison cells underground and the town that gave Narnia its name",
+        "summary": "A medieval hill town above the Nera gorge. The highlight is Narni Sotterranea: a rock-cut church, a Roman cistern and a Holy Office (Inquisition) cell covered in prisoners' graffiti. C. S. Lewis is said to have taken the name of his fantasy world from Narnia, the town's Latin name.",
+        "see": [
+          "Narni Sotterranea: guided tour (75–90 min) of a rock church, cistern and Inquisition cell with graffiti",
+          "Piazza dei Priori, Palazzo del Podestà and San Giovenale Cathedral",
+          "Rocca Albornoz at the top of the town, with valley views",
+          "Ponte d'Augusto: the huge Roman arch over the Nera, seen from the viewpoint",
+          "Nearby: Stifone on the emerald-green Nera, and the Speco di San Francesco, a hermitage in the woods"
+        ],
+        "kids": "Narni Sotterranea is a real adventure: passages, a cell with prisoners' graffiti and the story of an Inquisition trial told by the guides. Then a team game in the alleys with riddles about the Middle Ages and Narnia.",
+        "tips": [
+          "Narni Sotterranea is guided only: October to mid-June at weekends and holidays, in summer also on weekdays; groups can phone for other times. Book at least the day before",
+          "Ticket about €7–8, reduced rate for groups over 20 (to be checked)",
+          "Limited traffic zone (ZTL): park outside and walk up",
+          "Corsa all'Anello: medieval festival from late April to May, with parade and horse joust"
+        ],
+        "food": "Trattorias in town (ciriole, the local hand-rolled pasta, and truffle dishes) or sandwiches with a view of the Nera gorge.",
+        "verdict": "The best town in southern Umbria for a youth group: close, compact and with an underground visit they will remember."
+      },
+      "es": {
+        "tagline": "Celdas de la Inquisición bajo tierra y la ciudad que dio nombre a Narnia",
+        "summary": "Pueblo medieval encaramado sobre las gargantas del Nera. Lo mejor es Narni Sotterranea: una iglesia excavada en la roca, una cisterna romana y la celda del Santo Oficio con los grafitis de los presos. Se dice que C. S. Lewis tomó de aquí, de su nombre latino Narnia, el nombre de su mundo fantástico.",
+        "see": [
+          "Narni Sotterranea: visita guiada (75–90 min) a iglesia rupestre, cisterna y celda de la Inquisición con grafitis",
+          "Piazza dei Priori, Palazzo del Podestà y catedral de San Giovenale",
+          "Rocca Albornoz en lo alto del pueblo, con vistas al valle",
+          "Ponte d'Augusto: el gran arco romano sobre el Nera, visible desde el mirador",
+          "Alrededores: Stifone, junto al Nera de agua verde esmeralda, y el Speco di San Francesco, eremitorio en el bosque"
+        ],
+        "kids": "Narni Sotterranea es una aventura de verdad: pasadizos, una celda con grafitis de los presos y la historia de un proceso de la Inquisición contada por los guías. Después, juego por equipos en las callejuelas con acertijos sobre la Edad Media y Narnia.",
+        "tips": [
+          "Narni Sotterranea solo con guía: de octubre a mediados de junio abre fines de semana y festivos, en verano también entre semana; los grupos pueden pedir otros horarios por teléfono. Reservar al menos el día antes",
+          "Entrada unos 7–8 €, tarifa reducida para grupos de más de 20 (a verificar)",
+          "Centro con ZTL: aparcar fuera y subir a pie",
+          "Corsa all'Anello: fiestas medievales de finales de abril a mayo, con desfile y justa a caballo"
+        ],
+        "food": "Trattorias en el centro (ciriole, la pasta típica de la zona, y platos con trufa) o bocadillos con vistas a las gargantas del Nera.",
+        "verdict": "El mejor pueblo de la Umbría del sur para un grupo de chicos: cerca, compacto y con un subterráneo que deja huella."
+      }
+    },
+    "verify": [
+      {
+        "it": "Giorni e orari di Narni Sotterranea nel periodo scelto e prenotazione di gruppo",
+        "en": "Narni Sotterranea opening days/times for your date and group booking",
+        "es": "Días y horarios de Narni Sotterranea en la fecha elegida y reserva de grupo"
+      },
+      {
+        "it": "Prezzo attuale di Narni Sotterranea (il sito mostra 7 € e 8 €)",
+        "en": "Current Narni Sotterranea price (the site shows both €7 and €8)",
+        "es": "Precio actual de Narni Sotterranea (la web muestra 7 € y 8 €)"
+      }
+    ],
+    "sources": [
+      "https://www.narnisotterranea.it/"
+    ]
+  },
+  "amelia": {
+    "priority": "B",
+    "visit_h": 2.5,
+    "themes": [
+      "roman",
+      "medieval",
+      "underground",
+      "village"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 7,
+    "free_u18": false,
+    "train": false,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [],
+    "text": {
+      "it": {
+        "tagline": "Mura megalitiche, cisterne romane sotto la piazza e un Germanico di bronzo",
+        "summary": "Una delle città più antiche dell'Umbria, chiusa da mura poligonali di blocchi enormi. Sotto la piazza si visitano grandi cisterne romane; nel museo c'è la statua in bronzo di Germanico. Pochi turisti e molto carattere.",
+        "see": [
+          "Mura poligonali e Porta Romana",
+          "Cisterne romane sotto Piazza Matteotti",
+          "Museo archeologico: la statua bronzea di Germanico",
+          "Duomo e torre dodecagonale in cima al paese",
+          "Palazzo Farrattini, attribuito ad Antonio da Sangallo il Giovane"
+        ],
+        "kids": "Le cisterne sotterranee e i blocchi giganti delle mura (chi li ha messi lì?) funzionano bene. Gioco: misurare a passi un blocco e stimarne il peso. Il resto è una salita tranquilla tra i vicoli, più passeggiata che attrazione.",
+        "tips": [
+          "Museo e cisterne aprono soprattutto nel weekend e nei festivi, con orari stagionali (da verificare)",
+          "Biglietto per le cisterne o cumulativo circa 5–7 € (da verificare)",
+          "Centro in salita: parcheggiare fuori da Porta Romana",
+          "Da portare a casa: i fichi girotti, fichi secchi farciti e ricoperti di cioccolato"
+        ],
+        "food": "Pranzo in una trattoria del centro; in zona si fa l'acciaccata, una specie di pizza con verdure.",
+        "verdict": "Ottima seconda tappa dopo Narni: bastano un paio d'ore, ma resta in mente."
+      },
+      "en": {
+        "tagline": "Megalithic walls, Roman cisterns under the square and a bronze Germanicus",
+        "summary": "One of Umbria's oldest towns, ringed by polygonal walls of enormous blocks. Large Roman cisterns can be visited under the square, and the museum holds a bronze statue of Germanicus. Few tourists and lots of character.",
+        "see": [
+          "Polygonal walls and Porta Romana",
+          "Roman cisterns under Piazza Matteotti",
+          "Archaeological museum: the bronze statue of Germanicus",
+          "Cathedral and twelve-sided tower at the top of the town",
+          "Palazzo Farrattini, attributed to Antonio da Sangallo the Younger"
+        ],
+        "kids": "The underground cisterns and the giant wall blocks (who put them there?) work well. Game: pace out a block and guess its weight. The rest is a gentle climb through the lanes, more a stroll than an attraction.",
+        "tips": [
+          "Museum and cisterns open mainly at weekends and holidays, with seasonal hours (to be checked)",
+          "Cistern or combined ticket about €5–7 (to be checked)",
+          "Uphill town: park outside Porta Romana",
+          "To take home: fichi girotti, dried figs stuffed and coated in chocolate"
+        ],
+        "food": "Lunch in a trattoria in town; the local speciality is acciaccata, a kind of vegetable flatbread.",
+        "verdict": "A great second stop after Narni: a couple of hours is enough, but it sticks."
+      },
+      "es": {
+        "tagline": "Murallas megalíticas, cisternas romanas bajo la plaza y un Germánico de bronce",
+        "summary": "Una de las ciudades más antiguas de Umbría, rodeada de murallas poligonales de bloques enormes. Bajo la plaza se visitan grandes cisternas romanas y en el museo está la estatua de bronce de Germánico. Pocos turistas y mucho carácter.",
+        "see": [
+          "Murallas poligonales y Porta Romana",
+          "Cisternas romanas bajo la Piazza Matteotti",
+          "Museo arqueológico: la estatua de bronce de Germánico",
+          "Catedral y torre dodecagonal en lo alto del pueblo",
+          "Palazzo Farrattini, atribuido a Antonio da Sangallo el Joven"
+        ],
+        "kids": "Las cisternas subterráneas y los bloques gigantes de la muralla (¿quién los puso ahí?) funcionan bien. Juego: medir a pasos un bloque y calcular su peso. El resto es una subida tranquila por las callejuelas, más paseo que atracción.",
+        "tips": [
+          "Museo y cisternas abren sobre todo fines de semana y festivos, con horarios de temporada (a verificar)",
+          "Entrada a las cisternas o combinada unos 5–7 € (a verificar)",
+          "Pueblo en cuesta: aparcar fuera de Porta Romana",
+          "Para llevar: los fichi girotti, higos secos rellenos y cubiertos de chocolate"
+        ],
+        "food": "Comida en una trattoria del centro; la especialidad local es la acciaccata, una especie de torta con verduras.",
+        "verdict": "Excelente segunda parada después de Narni: bastan un par de horas, pero se recuerda."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari e prezzi di museo e cisterne romane",
+        "en": "Opening hours and prices of the museum and Roman cisterns",
+        "es": "Horarios y precios del museo y de las cisternas romanas"
+      }
+    ],
+    "sources": [
+      "https://cultura.gov.it/luogo/museo-civico-archeologico-e-pinacoteca-edilberto-rosa",
+      "https://www.museionline.info/umbria-musei-monumenti/cisterne-romane-di-amelia"
+    ]
+  },
+  "marmore": {
+    "priority": "A",
+    "visit_h": 3,
+    "themes": [
+      "waterfall",
+      "nature",
+      "hike",
+      "panorama"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 12,
+    "free_u18": false,
+    "train": true,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "booking": true,
+    "web": [
+      "https://www.cascatadellemarmore.info"
+    ],
+    "text": {
+      "it": {
+        "tagline": "165 metri di cascata in tre salti, a piena portata solo negli orari di rilascio",
+        "summary": "Una delle cascate più alte d'Europa, creata dai Romani nel 271 a.C. facendo precipitare il Velino nel Nera. È a flusso controllato: a piena portata solo nelle fasce di «rilascio dell'acqua», annunciate da una sirena; fuori orario l'acqua va alla centrale idroelettrica e il salto quasi sparisce. Due ingressi, Belvedere Superiore e Inferiore, e sei sentieri.",
+        "see": [
+          "Il rilascio dell'acqua: la sirena, poi in pochi minuti la portata piena",
+          "Sentieri 2 e 3 dal Belvedere Inferiore: facili ma con gradini, fin sotto il secondo e terzo salto",
+          "Balcone degli Innamorati: terrazzino a ridosso del salto principale, solo con visita guidata (ci si bagna!)",
+          "Sentiero 1: oltre 600 gradoni irregolari tra la parte bassa e quella alta, per gruppi allenati",
+          "La Specola al Belvedere Superiore, sul primo salto",
+          "Dintorni: il Lago di Piediluco"
+        ],
+        "kids": "Spettacolare per tutte le età: la sirena e l'onda d'acqua che arriva sono un evento da vivere insieme. Fate i sentieri 2 e 3 e, se il gruppo regge, il sentiero 1; la visita guidata al Balcone degli Innamorati è il ricordo che resta (portate mantelline). Per i più curiosi c'è la Grotta della Condotta, piccola grotta con guida.",
+        "tips": [
+          "Controllate gli orari di rilascio sul sito ufficiale: da novembre a febbraio nei feriali NON c'è rilascio, solo sabato e domenica (a novembre 12–13 e 15–16)",
+          "Biglietto 12 € dai 10 anni; gruppi parrocchiali o scolastici in attività didattica 6 €; altri gruppi organizzati oltre 15 persone 10 € più prevendita, da acquistare almeno 7 giorni prima",
+          "Il biglietto vale per tutti i sentieri e permette fino a 6 ingressi dai varchi: si può uscire per il picnic e rientrare",
+          "Parcheggi a pagamento ai due belvedere (circa 10 € al giorno), anche per i bus. Scarpe da trekking e k-way",
+          "Tavoli da picnic sia al Belvedere Inferiore sia al Superiore"
+        ],
+        "food": "Picnic ai tavoli del parco; in alternativa trattorie a Marmore o sul Lago di Piediluco.",
+        "verdict": "Una delle gite più sicure per entusiasmare un gruppo, purché ci andiate in un orario di rilascio."
+      },
+      "en": {
+        "tagline": "A 165 m waterfall in three leaps, at full flow only during scheduled releases",
+        "summary": "One of Europe's highest waterfalls, created by the Romans in 271 BC by diverting the Velino river into the Nera. The flow is controlled: it runs at full power only during set “water release” slots announced by a siren; at other times the water feeds a hydroelectric plant and the falls almost vanish. Two entrances (Belvedere Superiore and Inferiore) and six trails.",
+        "see": [
+          "The water release: the siren, then full flow within minutes",
+          "Trails 2 and 3 from the Belvedere Inferiore: easy but with steps, up close to the second and third leaps",
+          "Balcone degli Innamorati: a small terrace right next to the main leap, guided tour only (you get soaked!)",
+          "Trail 1: over 600 uneven steps between the bottom and the top, for fit groups",
+          "The Specola at the Belvedere Superiore, over the first leap",
+          "Nearby: Lake Piediluco"
+        ],
+        "kids": "Spectacular at any age: the siren and the surge of water are an event to share. Do trails 2 and 3 and, if the group is fit, trail 1; the guided visit to the Balcone degli Innamorati is what they will remember (bring ponchos). For the curious there is a small guided cave, the Grotta della Condotta.",
+        "tips": [
+          "Check the release times on the official site: from November to February there is NO release on weekdays, only Saturday and Sunday (in November 12–1 pm and 3–4 pm)",
+          "Ticket €12 from age 10; parish or school groups on educational visits €6; other organised groups over 15 people €10 plus booking fee, to be bought at least 7 days ahead",
+          "The ticket covers all trails and allows up to 6 entries through the gates: you can go out for a picnic and come back",
+          "Paid car parks at both belvederes (about €10 a day), coaches too. Hiking shoes and a rain jacket",
+          "Picnic tables at both the Belvedere Inferiore and Superiore"
+        ],
+        "food": "Picnic at the park's tables, or trattorias in Marmore or on Lake Piediluco.",
+        "verdict": "One of the surest ways to wow a group, as long as you go during a release slot."
+      },
+      "es": {
+        "tagline": "165 metros de cascada en tres saltos, a pleno caudal solo en horarios fijos",
+        "summary": "Una de las cascadas más altas de Europa, creada por los romanos en el 271 a. C. desviando el río Velino hacia el Nera. El caudal está controlado: solo corre a pleno en las franjas de «suelta del agua», anunciadas por una sirena; fuera de ellas el agua va a la central hidroeléctrica y el salto casi desaparece. Dos entradas, Belvedere Superiore e Inferiore, y seis senderos.",
+        "see": [
+          "La suelta del agua: la sirena y, en pocos minutos, el caudal completo",
+          "Senderos 2 y 3 desde el Belvedere Inferiore: fáciles pero con escalones, hasta el segundo y tercer salto",
+          "Balcone degli Innamorati: balconcito junto al salto principal, solo con visita guiada (¡te mojas!)",
+          "Sendero 1: más de 600 escalones irregulares entre la parte baja y la alta, para grupos en forma",
+          "La Specola en el Belvedere Superiore, sobre el primer salto",
+          "Alrededores: el lago de Piediluco"
+        ],
+        "kids": "Espectacular a cualquier edad: la sirena y la ola de agua son un momento para vivir juntos. Haced los senderos 2 y 3 y, si el grupo aguanta, el sendero 1; la visita guiada al Balcone degli Innamorati es lo que más recuerdan (llevad chubasqueros). Para los curiosos hay una pequeña cueva con guía, la Grotta della Condotta.",
+        "tips": [
+          "Comprobad los horarios de suelta en la web oficial: de noviembre a febrero NO hay suelta entre semana, solo sábado y domingo (en noviembre 12–13 y 15–16)",
+          "Entrada 12 € desde los 10 años; grupos parroquiales o escolares en actividad didáctica 6 €; otros grupos organizados de más de 15 personas 10 € más gastos, comprando al menos 7 días antes",
+          "La entrada vale para todos los senderos y permite hasta 6 accesos: se puede salir a comer y volver a entrar",
+          "Aparcamientos de pago en los dos belvederes (unos 10 € al día), también para autocares. Calzado de montaña y chubasquero",
+          "Mesas de picnic tanto en el Belvedere Inferiore como en el Superiore"
+        ],
+        "food": "Picnic en las mesas del parque o trattorias en Marmore o junto al lago de Piediluco.",
+        "verdict": "Una de las excursiones que más entusiasma a un grupo, siempre que vayáis en horario de suelta."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari di apertura e di rilascio dell'acqua del giorno scelto",
+        "en": "Park opening and water release times for your date",
+        "es": "Horario del parque y de la suelta del agua en la fecha elegida"
+      },
+      {
+        "it": "Tariffa e prenotazione di gruppo (almeno 7 giorni prima)",
+        "en": "Group rate and booking (at least 7 days ahead)",
+        "es": "Tarifa y reserva de grupo (al menos 7 días antes)"
+      },
+      {
+        "it": "Stato dei sentieri: il sentiero 1 a volte è chiuso per manutenzione",
+        "en": "Trail status: trail 1 is sometimes closed for maintenance",
+        "es": "Estado de los senderos: el sendero 1 a veces está cerrado por mantenimiento"
+      }
+    ],
+    "sources": [
+      "https://cascatadellemarmore.info/orari-e-aperture/",
+      "https://cascatadellemarmore.info/biglietteria/",
+      "https://cascatadellemarmore.info/come-funziona/",
+      "https://cascatadellemarmore.info/visite-guidate/gruppi/",
+      "https://cascatadellemarmore.info/parcheggi-della-cascata/"
+    ]
+  },
+  "todi": {
+    "priority": "B",
+    "visit_h": 3,
+    "themes": [
+      "medieval",
+      "art",
+      "faith",
+      "panorama",
+      "village"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": false,
+    "train": false,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [],
+    "text": {
+      "it": {
+        "tagline": "Una delle piazze medievali più belle d'Italia, in cima a un colle",
+        "summary": "Città su un colle sopra la valle del Tevere, con Piazza del Popolo chiusa da palazzi medievali e dal Duomo. San Fortunato custodisce la tomba del poeta e frate Jacopone da Todi; sotto le mura c'è il tempio rinascimentale di Santa Maria della Consolazione. Elegante e tranquilla.",
+        "see": [
+          "Piazza del Popolo: Palazzo del Popolo, del Capitano e dei Priori, e il Duomo",
+          "Tempio di San Fortunato, con la cripta e la tomba di Jacopone da Todi",
+          "Parco della Rocca: giardino panoramico in cima alla città",
+          "Santa Maria della Consolazione: tempio rinascimentale a pianta centrale, sotto le mura",
+          "Cisterne romane sotto la piazza, visitabili con guida (da verificare)"
+        ],
+        "kids": "Bella ma tranquilla: con i ragazzi va animata. Idee: caccia fotografica ai dettagli dei palazzi (aquile, stemmi, bifore), salita al Parco della Rocca per una merenda e una visita sotterranea se aperta. Meglio abbinarla a Deruta e alla ceramica.",
+        "tips": [
+          "Parcheggio di Porta Orvietana con ascensori verso il centro (nuovo impianto dal 2025)",
+          "Città in salita, con scalinate: scarpe comode",
+          "Chiese gratuite; visite sotterranee e museo civico a pagamento (da verificare)",
+          "Chiese: abbigliamento sobrio e silenzio durante le funzioni"
+        ],
+        "food": "Trattorie in centro (pasta fatta in casa, tartufo); merenda sulle panchine del Parco della Rocca.",
+        "verdict": "Splendida per gli adulti, breve per i ragazzi: da sola non vale il viaggio, abbinata a Deruta sì."
+      },
+      "en": {
+        "tagline": "One of Italy's finest medieval squares, on top of a hill",
+        "summary": "A hill town above the Tiber valley, with Piazza del Popolo framed by medieval palaces and the cathedral. San Fortunato holds the tomb of the poet-friar Jacopone da Todi; below the walls stands the Renaissance church of Santa Maria della Consolazione. Elegant and quiet.",
+        "see": [
+          "Piazza del Popolo: Palazzo del Popolo, del Capitano and dei Priori, and the cathedral",
+          "San Fortunato church, with the crypt and tomb of Jacopone da Todi",
+          "Parco della Rocca: panoramic garden at the top of the town",
+          "Santa Maria della Consolazione: centrally planned Renaissance church below the walls",
+          "Roman cisterns under the square, guided visits (to be checked)"
+        ],
+        "kids": "Beautiful but quiet: with teenagers it needs a hook. Ideas: a photo hunt for palace details (eagles, coats of arms, mullioned windows), a snack in the Parco della Rocca and an underground visit if open. Best paired with Deruta and its ceramics.",
+        "tips": [
+          "Porta Orvietana car park with lifts up to the centre (new system since 2025)",
+          "Hilly town with stairways: comfortable shoes",
+          "Churches are free; underground visits and the civic museum are paid (to be checked)",
+          "Churches: modest dress and silence during services"
+        ],
+        "food": "Trattorias in town (homemade pasta, truffle); a snack on the benches of the Parco della Rocca.",
+        "verdict": "Gorgeous for adults, short for teenagers: not worth the trip alone, but great paired with Deruta."
+      },
+      "es": {
+        "tagline": "Una de las plazas medievales más bellas de Italia, en lo alto de una colina",
+        "summary": "Ciudad en una colina sobre el valle del Tíber, con la Piazza del Popolo rodeada de palacios medievales y la catedral. San Fortunato guarda la tumba del poeta y fraile Jacopone da Todi; bajo las murallas está el templo renacentista de Santa Maria della Consolazione. Elegante y tranquila.",
+        "see": [
+          "Piazza del Popolo: Palazzo del Popolo, del Capitano y dei Priori, y la catedral",
+          "Templo de San Fortunato, con la cripta y la tumba de Jacopone da Todi",
+          "Parco della Rocca: jardín panorámico en lo alto de la ciudad",
+          "Santa Maria della Consolazione: templo renacentista de planta central, bajo las murallas",
+          "Cisternas romanas bajo la plaza, con visita guiada (a verificar)"
+        ],
+        "kids": "Bonita pero tranquila: con los chicos hay que animarla. Ideas: caza fotográfica de detalles de los palacios (águilas, escudos, ventanas), merienda en el Parco della Rocca y una visita subterránea si está abierta. Mejor combinarla con Deruta y la cerámica.",
+        "tips": [
+          "Aparcamiento de Porta Orvietana con ascensores al centro (nueva instalación desde 2025)",
+          "Ciudad en cuesta, con escaleras: calzado cómodo",
+          "Iglesias gratuitas; visitas subterráneas y museo cívico de pago (a verificar)",
+          "Iglesias: ropa sobria y silencio durante las celebraciones"
+        ],
+        "food": "Trattorias en el centro (pasta casera, trufa); merienda en los bancos del Parco della Rocca.",
+        "verdict": "Preciosa para adultos, corta para los chicos: sola no merece el viaje, combinada con Deruta sí."
+      }
+    },
+    "verify": [
+      {
+        "it": "Funzionamento degli ascensori da Porta Orvietana",
+        "en": "Whether the Porta Orvietana lifts are running",
+        "es": "Funcionamiento de los ascensores de Porta Orvietana"
+      },
+      {
+        "it": "Orari e prezzi delle visite alle cisterne romane",
+        "en": "Times and prices of the Roman cistern visits",
+        "es": "Horarios y precios de las visitas a las cisternas romanas"
+      }
+    ],
+    "sources": [
+      "https://mit.gov.it/comunicazione/news/todi-il-ministro-salvini-allinaugurazione-del-nuovo-impianto-di-risalita"
+    ]
+  },
+  "spoleto": {
+    "priority": "A",
+    "visit_h": 5,
+    "themes": [
+      "castle",
+      "medieval",
+      "roman",
+      "art",
+      "faith"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": true,
+    "train": true,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [],
+    "text": {
+      "it": {
+        "tagline": "La Rocca papale, il Ponte delle Torri sul burrone e il Duomo di Filippo Lippi",
+        "summary": "Città d'arte ricca e varia: una grande rocca trecentesca, un ponte-acquedotto altissimo sul burrone del Tessino, un Duomo con gli affreschi di Filippo Lippi e resti romani e longobardi. Le scale mobili dai parcheggi aiutano molto. Tra giugno e luglio c'è il Festival dei Due Mondi.",
+        "see": [
+          "Rocca Albornoz: fortezza del Trecento, oggi Museo nazionale del Ducato di Spoleto",
+          "Ponte delle Torri: ponte-acquedotto medievale sul burrone, percorribile a piedi (riaperto a fine 2024)",
+          "Duomo: facciata a mosaico e abside affrescata da Filippo Lippi, che qui è sepolto",
+          "Teatro romano, Casa Romana e Arco di Druso",
+          "Basilica di San Salvatore, patrimonio UNESCO (Longobardi in Italia), poco fuori dal centro",
+          "Dintorni: Fonti del Clitunno e il Tempietto"
+        ],
+        "kids": "La Rocca con torri e cortili, il ponte sospeso nel vuoto e le scale mobili piacciono. Per un gruppo sportivo: un tratto dell'ex ferrovia Spoleto–Norcia, oggi percorso a piedi e in bici con gallerie e viadotti (portare torce). Al Duomo serve una buona guida.",
+        "tips": [
+          "Lasciare il mezzo nei parcheggi collegati dai percorsi meccanizzati (scale mobili) verso il centro e la Rocca",
+          "Rocca Albornoz: museo statale, gratis sotto i 18 anni; i camminamenti delle torri si visitano a piccoli gruppi, con prenotazione e supplemento (da verificare)",
+          "Ponte delle Torri: orari limitati e possibili chiusure per lavori (da verificare)",
+          "Festival dei Due Mondi tra fine giugno e metà luglio: città piena e vivace"
+        ],
+        "food": "Strangozzi al tartufo nelle trattorie del centro; d'estate gelato in Piazza del Mercato.",
+        "verdict": "Merita un giorno intero: più ricca di Todi e con abbastanza movimento per i ragazzi."
+      },
+      "en": {
+        "tagline": "The papal fortress, the Ponte delle Torri over the gorge and Filippo Lippi's cathedral",
+        "summary": "A rich and varied art town: a large 14th-century fortress, a towering bridge-aqueduct over the Tessino gorge, a cathedral with frescoes by Filippo Lippi, and Roman and Lombard remains. Escalators from the car parks help a lot. The Festival dei Due Mondi runs in June–July.",
+        "see": [
+          "Rocca Albornoz: 14th-century fortress, now the national museum of the Duchy of Spoleto",
+          "Ponte delle Torri: medieval bridge-aqueduct over the gorge, walkable (reopened late 2024)",
+          "Cathedral: mosaic façade and apse frescoed by Filippo Lippi, who is buried here",
+          "Roman theatre, Casa Romana and Arch of Drusus",
+          "Basilica of San Salvatore, UNESCO site (Lombards in Italy), just outside the centre",
+          "Nearby: Fonti del Clitunno springs and the Tempietto"
+        ],
+        "kids": "The fortress with towers and courtyards, the bridge over the void and the escalators go down well. For a sporty group: a stretch of the former Spoleto–Norcia railway, now a walking and cycling path with tunnels and viaducts (bring torches). The cathedral needs a good guide.",
+        "tips": [
+          "Park in the car parks linked by the escalator routes (percorsi meccanizzati) to the centre and the Rocca",
+          "Rocca Albornoz: state museum, free under 18; the tower walkways are visited in small groups, with booking and a supplement (to be checked)",
+          "Ponte delle Torri: limited hours and possible closures for works (to be checked)",
+          "Festival dei Due Mondi from late June to mid-July: busy and lively town"
+        ],
+        "food": "Strangozzi pasta with truffle in the trattorias; in summer, ice cream in Piazza del Mercato.",
+        "verdict": "Worth a full day: richer than Todi and with enough action for teenagers."
+      },
+      "es": {
+        "tagline": "La Rocca papal, el Ponte delle Torri sobre el barranco y la catedral de Filippo Lippi",
+        "summary": "Ciudad de arte rica y variada: una gran fortaleza del siglo XIV, un altísimo puente-acueducto sobre el barranco del Tessino, una catedral con frescos de Filippo Lippi y restos romanos y longobardos. Las escaleras mecánicas desde los aparcamientos ayudan mucho. En junio-julio, el Festival dei Due Mondi.",
+        "see": [
+          "Rocca Albornoz: fortaleza del siglo XIV, hoy Museo Nacional del Ducado de Spoleto",
+          "Ponte delle Torri: puente-acueducto medieval sobre el barranco, transitable a pie (reabierto a finales de 2024)",
+          "Catedral: fachada con mosaico y ábside con frescos de Filippo Lippi, enterrado aquí",
+          "Teatro romano, Casa Romana y Arco de Druso",
+          "Basílica de San Salvatore, patrimonio UNESCO (longobardos en Italia), a las afueras",
+          "Alrededores: Fonti del Clitunno y el Tempietto"
+        ],
+        "kids": "La Rocca con torres y patios, el puente suspendido en el vacío y las escaleras mecánicas gustan. Para un grupo deportista: un tramo de la antigua vía férrea Spoleto–Norcia, hoy ruta a pie y en bici con túneles y viaductos (llevad linternas). En la catedral hace falta un buen guía.",
+        "tips": [
+          "Dejar el vehículo en los aparcamientos conectados por escaleras mecánicas (percorsi meccanizzati) con el centro y la Rocca",
+          "Rocca Albornoz: museo estatal, gratis para menores de 18; los adarves de las torres se visitan en grupos pequeños, con reserva y suplemento (a verificar)",
+          "Ponte delle Torri: horario limitado y posibles cierres por obras (a verificar)",
+          "Festival dei Due Mondi de finales de junio a mediados de julio: ciudad llena y animada"
+        ],
+        "food": "Strangozzi con trufa en las trattorias del centro; en verano, helado en la Piazza del Mercato.",
+        "verdict": "Merece un día entero: más completa que Todi y con suficiente movimiento para los chicos."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari della Rocca Albornoz e prenotazione dei camminamenti delle torri",
+        "en": "Rocca Albornoz opening hours and tower walkway booking",
+        "es": "Horario de la Rocca Albornoz y reserva de los adarves de las torres"
+      },
+      {
+        "it": "Apertura del Ponte delle Torri (orari, eventuali lavori)",
+        "en": "Ponte delle Torri opening (hours, possible works)",
+        "es": "Apertura del Ponte delle Torri (horario, posibles obras)"
+      }
+    ],
+    "sources": [
+      "https://www.lanazione.it/umbria/cronaca/torna-finalmente-il-ponte-delle-b7cfd32c",
+      "https://cultura.gov.it/evento/apertura-dei-percorsi-panoramici-delle-torri-della-rocca-albornoz"
+    ]
+  },
+  "orvieto": {
+    "priority": "A",
+    "visit_h": 6,
+    "themes": [
+      "etruscan",
+      "underground",
+      "art",
+      "faith",
+      "medieval"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 8,
+    "free_u18": false,
+    "train": true,
+    "rain": true,
+    "months": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12
+    ],
+    "booking": true,
+    "web": [
+      "https://www.duomodiorvieto.it",
+      "https://www.orvietounderground.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Città sulla rupe di tufo: Duomo d'oro, pozzi profondi e una città sotterranea",
+        "summary": "Orvieto sta su una rupe di tufo tra Roma e Firenze. Il Duomo gotico ha una facciata di mosaici, la Cappella di San Brizio affrescata da Luca Signorelli e la Cappella del Corporale, legata al miracolo eucaristico di Bolsena. Sotto la città ci sono centinaia di grotte; il Pozzo di San Patrizio scende per circa 54 metri con 248 gradini.",
+        "see": [
+          "Duomo: facciata, Cappella di San Brizio (Signorelli) e Cappella del Corporale",
+          "Pozzo di San Patrizio: circa 54 m e 248 gradini, su due rampe elicoidali che non si incrociano mai",
+          "Orvieto Underground: visita guidata a grotte, cave e colombaie scavate nel tufo",
+          "Torre del Moro: salita per il panorama",
+          "Quartiere medievale e chiesa di San Giovenale sul bordo della rupe",
+          "Museo etrusco Claudio Faina, di fronte al Duomo"
+        ],
+        "kids": "Tra le gite più complete: il pozzo da scendere e risalire (contate i gradini!), le grotte con le antiche colombaie, la torre da salire. Gioco: trovare sulla facciata del Duomo le storie della Genesi e del Giudizio con un foglio-guida.",
+        "tips": [
+          "Duomo: 8 € (gruppi da 10 persone 6,50 €), gratis fino a 10 anni; include Museo Emilio Greco e sotterranei del Duomo",
+          "La funicolare dalla stazione era ferma per lavori nell'estate 2026 (da verificare); in auto, parcheggio di Campo della Fiera con scale mobili e ascensore verso il centro",
+          "Orvieto Underground: partenze guidate a orari fissi da Piazza Duomo, prenotazione consigliata per i gruppi",
+          "Facile anche in treno da Roma: stazione di Orvieto Scalo, poi funicolare o bus"
+        ],
+        "food": "Umbrichelli (pasta tipica) nelle trattorie; picnic ai giardini della Fortezza Albornoz, vicino all'arrivo della funicolare.",
+        "verdict": "Merita un giorno intero ed è comoda anche in treno: una delle mete più sicure della lista."
+      },
+      "en": {
+        "tagline": "A town on a tufa cliff: golden cathedral, deep wells and an underground city",
+        "summary": "Orvieto sits on a tufa cliff between Rome and Florence. Its Gothic cathedral has a mosaic façade, the San Brizio Chapel frescoed by Luca Signorelli and the Corporal Chapel, linked to the Eucharistic miracle of Bolsena. Hundreds of caves lie beneath the town; St Patrick's Well goes down about 54 metres with 248 steps.",
+        "see": [
+          "Cathedral: façade, San Brizio Chapel (Signorelli) and Corporal Chapel",
+          "Pozzo di San Patrizio: about 54 m and 248 steps, on two spiral ramps that never meet",
+          "Orvieto Underground: guided tour of caves, quarries and dovecotes carved into the tufa",
+          "Torre del Moro: climb it for the view",
+          "Medieval quarter and San Giovenale church on the cliff edge",
+          "Claudio Faina Etruscan museum, opposite the cathedral"
+        ],
+        "kids": "One of the most complete trips: the well to walk down and up (count the steps!), caves with ancient dovecotes, a tower to climb. Game: find the stories of Genesis and the Last Judgement on the cathedral façade with a worksheet.",
+        "tips": [
+          "Cathedral: €8 (groups of 10+ €6.50), free up to age 10; includes the Emilio Greco museum and the cathedral's underground",
+          "The funicular from the station was closed for works in summer 2026 (to be checked); by car, use the Campo della Fiera car park with escalators and lift to the centre",
+          "Orvieto Underground: guided departures at fixed times from Piazza Duomo, booking advised for groups",
+          "Easy by train from Rome: Orvieto Scalo station, then funicular or bus"
+        ],
+        "food": "Umbrichelli (local pasta) in the trattorias; picnic in the Fortezza Albornoz gardens near the top of the funicular.",
+        "verdict": "Worth a full day and easy by train: one of the safest bets on the list."
+      },
+      "es": {
+        "tagline": "Ciudad sobre una roca de toba: catedral dorada, pozos profundos y una ciudad subterránea",
+        "summary": "Orvieto se alza sobre una roca de toba entre Roma y Florencia. Su catedral gótica tiene fachada de mosaicos, la Capilla de San Brizio con frescos de Luca Signorelli y la Capilla del Corporal, ligada al milagro eucarístico de Bolsena. Bajo la ciudad hay cientos de cuevas; el Pozzo di San Patrizio baja unos 54 metros con 248 escalones.",
+        "see": [
+          "Catedral: fachada, Capilla de San Brizio (Signorelli) y Capilla del Corporal",
+          "Pozzo di San Patrizio: unos 54 m y 248 escalones, en dos rampas helicoidales que nunca se cruzan",
+          "Orvieto Underground: visita guiada a cuevas, canteras y palomares excavados en la toba",
+          "Torre del Moro: subida para las vistas",
+          "Barrio medieval e iglesia de San Giovenale al borde de la roca",
+          "Museo etrusco Claudio Faina, frente a la catedral"
+        ],
+        "kids": "De las excursiones más completas: el pozo para bajar y subir (¡contad los escalones!), cuevas con antiguos palomares y una torre para subir. Juego: encontrar en la fachada de la catedral las historias del Génesis y del Juicio con una ficha.",
+        "tips": [
+          "Catedral: 8 € (grupos desde 10 personas 6,50 €), gratis hasta los 10 años; incluye el Museo Emilio Greco y los subterráneos de la catedral",
+          "El funicular desde la estación estaba cerrado por obras en verano de 2026 (a verificar); en coche, aparcamiento de Campo della Fiera con escaleras mecánicas y ascensor al centro",
+          "Orvieto Underground: salidas guiadas a horas fijas desde la Piazza Duomo, reserva recomendada para grupos",
+          "Fácil también en tren desde Roma: estación de Orvieto Scalo y luego funicular o autobús"
+        ],
+        "food": "Umbrichelli (pasta típica) en las trattorias; picnic en los jardines de la Fortezza Albornoz, junto a la llegada del funicular.",
+        "verdict": "Merece un día entero y es cómoda en tren: de las apuestas más seguras de la lista."
+      }
+    },
+    "verify": [
+      {
+        "it": "Funicolare di Orvieto: riapertura dopo la chiusura del 2026",
+        "en": "Orvieto funicular: reopening after the 2026 closure",
+        "es": "Funicular de Orvieto: reapertura tras el cierre de 2026"
+      },
+      {
+        "it": "Orari e prezzi del Pozzo di San Patrizio e di Orvieto Underground",
+        "en": "Hours and prices of St Patrick's Well and Orvieto Underground",
+        "es": "Horarios y precios del Pozzo di San Patrizio y de Orvieto Underground"
+      }
+    ],
+    "sources": [
+      "https://www.duomodiorvieto.it/biglietti/biglietti-singoli",
+      "https://www.duomodiorvieto.it/biglietti/biglietti-gruppi",
+      "https://www.orvietounderground.it/",
+      "https://it.wikipedia.org/wiki/Pozzo_di_San_Patrizio",
+      "https://www.lanazione.it/umbria/cronaca/chisura-della-funicolare-serve-trasparenza-c2975afe"
+    ]
+  },
+  "cascia": {
+    "priority": "B",
+    "visit_h": 4,
+    "themes": [
+      "faith",
+      "village",
+      "panorama",
+      "hike"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": false,
+    "train": false,
+    "rain": true,
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [
+      "https://www.santaritadacascia.org"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Sulle orme di Santa Rita: il santuario di Cascia e lo Scoglio di Roccaporena",
+        "summary": "Cascia è la città di Santa Rita, la «santa degli impossibili»: nella basilica riposa il suo corpo, nel monastero agostiniano si vedono la sua cella e la vite del miracolo. A pochi chilometri, Roccaporena è il borgo dove nacque e visse da sposa e madre, ai piedi dello Scoglio della preghiera. Meta di pellegrinaggio molto sentita.",
+        "see": [
+          "Basilica di Santa Rita: l'urna con il corpo della santa",
+          "Monastero di Santa Rita: la cella, il chiostro e la «vite miracolosa»",
+          "Roccaporena: casa natale e casa maritale, Orto del miracolo e santuario",
+          "Scoglio della Preghiera: via crucis di circa 300 gradini fino in cima, con vista sulla valle",
+          "Centro storico di Cascia: Collegiata di Santa Maria e resti della Rocca"
+        ],
+        "kids": "Per un gruppo di fede è un pellegrinaggio intenso: la storia di Rita (la rosa e i fichi in pieno inverno, la vite secca che rifiorisce) si racconta bene ai ragazzi. La salita allo Scoglio è la parte più amata: breve ma ripida, con le stazioni della via crucis. Per chi non è credente la giornata può sembrare lunga.",
+        "tips": [
+          "Grande parcheggio all'ingresso di Cascia con ascensori e scale mobili fino al santuario",
+          "Abbigliamento rispettoso (spalle e ginocchia coperte) e silenzio in basilica; orari di Messe e visite al monastero da verificare",
+          "22 maggio, festa di Santa Rita: corteo da Roccaporena e benedizione delle rose, folla enorme",
+          "Scoglio: scarpe da ginnastica; attenzione a ghiaccio e neve in inverno"
+        ],
+        "food": "Molti ristoranti per pellegrini a Cascia e Roccaporena; zona di tartufo nero, farro e lenticchie.",
+        "verdict": "Imperdibile per un gruppo parrocchiale; per gli altri, meglio abbinarla a Norcia in un fine settimana."
+      },
+      "en": {
+        "tagline": "In the footsteps of St Rita: the Cascia sanctuary and the Rock of Roccaporena",
+        "summary": "Cascia is the town of St Rita, the “saint of the impossible”: her body rests in the basilica, and the Augustinian monastery keeps her cell and the miraculous vine. A few kilometres away, Roccaporena is the village where she was born and lived as a wife and mother, below the Rock of prayer. A deeply felt pilgrimage site.",
+        "see": [
+          "Basilica of St Rita: the shrine with the saint's body",
+          "Monastery of St Rita: her cell, the cloister and the “miraculous vine”",
+          "Roccaporena: birth house and marital house, the Garden of the miracle and the sanctuary",
+          "Scoglio della Preghiera (Rock of Prayer): Way of the Cross of about 300 steps to the top, with valley views",
+          "Cascia old town: Collegiata di Santa Maria and the ruins of the Rocca"
+        ],
+        "kids": "For a faith group it is an intense pilgrimage: Rita's story (the rose and figs in mid-winter, the dry vine that blossomed) works well with young people. The climb up the Rock is the favourite part: short but steep, with the Stations of the Cross. For non-believers the day may feel long.",
+        "tips": [
+          "Large car park at the entrance to Cascia with lifts and escalators up to the sanctuary",
+          "Respectful dress (shoulders and knees covered) and silence in the basilica; Mass times and monastery visits to be checked",
+          "22 May, feast of St Rita: procession from Roccaporena and blessing of roses, huge crowds",
+          "The Rock: trainers; watch out for ice and snow in winter"
+        ],
+        "food": "Many pilgrim restaurants in Cascia and Roccaporena; black truffle, spelt and lentil country.",
+        "verdict": "A must for a parish group; for others, better paired with Norcia over a weekend."
+      },
+      "es": {
+        "tagline": "Tras las huellas de Santa Rita: el santuario de Cascia y la Roca de Roccaporena",
+        "summary": "Cascia es la ciudad de Santa Rita, la «santa de los imposibles»: en la basílica reposa su cuerpo y en el monasterio agustino se ven su celda y la vid del milagro. A pocos kilómetros, Roccaporena es la aldea donde nació y vivió como esposa y madre, al pie de la Roca de la oración. Lugar de peregrinación muy sentido.",
+        "see": [
+          "Basílica de Santa Rita: la urna con el cuerpo de la santa",
+          "Monasterio de Santa Rita: la celda, el claustro y la «vid milagrosa»",
+          "Roccaporena: casa natal y casa conyugal, el Huerto del milagro y el santuario",
+          "Scoglio della Preghiera (Roca de la Oración): vía crucis de unos 300 escalones hasta la cima, con vistas al valle",
+          "Casco antiguo de Cascia: Colegiata de Santa Maria y restos de la Rocca"
+        ],
+        "kids": "Para un grupo de fe es una peregrinación intensa: la historia de Rita (la rosa y los higos en pleno invierno, la vid seca que reverdece) se cuenta bien a los chicos. La subida a la Roca es lo que más gusta: corta pero empinada, con las estaciones del vía crucis. Para quien no es creyente el día puede hacerse largo.",
+        "tips": [
+          "Gran aparcamiento a la entrada de Cascia con ascensores y escaleras mecánicas hasta el santuario",
+          "Ropa respetuosa (hombros y rodillas cubiertos) y silencio en la basílica; horarios de misas y visitas al monasterio a verificar",
+          "22 de mayo, fiesta de Santa Rita: cortejo desde Roccaporena y bendición de las rosas, muchísima gente",
+          "La Roca: zapatillas; cuidado con hielo y nieve en invierno"
+        ],
+        "food": "Muchos restaurantes para peregrinos en Cascia y Roccaporena; tierra de trufa negra, espelta y lentejas.",
+        "verdict": "Imprescindible para un grupo parroquial; para los demás, mejor combinarla con Norcia en un fin de semana."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari della basilica e delle visite al monastero",
+        "en": "Basilica opening hours and monastery visit times",
+        "es": "Horario de la basílica y de las visitas al monasterio"
+      },
+      {
+        "it": "Programma della festa del 22 maggio",
+        "en": "Programme of the 22 May feast",
+        "es": "Programa de la fiesta del 22 de mayo"
+      }
+    ],
+    "sources": [
+      "https://www.umbriatourism.it/en/w/sanctuary-of-santa-rita",
+      "https://www.touringclub.it/destinazioni/cascia/vedere/214216-basilica-di-s-rita",
+      "https://santaritadacascia.org/wp-content/uploads/2025/04/Programma-festa-2025.pdf"
+    ]
+  },
+  "norcia": {
+    "priority": "B",
+    "visit_h": 5,
+    "themes": [
+      "faith",
+      "food",
+      "nature",
+      "panorama",
+      "village"
+    ],
+    "kids": 2,
+    "effort": 1,
+    "cost": 0,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      5,
+      6,
+      7,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [],
+    "text": {
+      "it": {
+        "tagline": "La città di San Benedetto, rinata dopo il sisma, e i piani fioriti di Castelluccio",
+        "summary": "Norcia è la patria dei gemelli San Benedetto, patrono d'Europa, e Santa Scolastica. Il terremoto del 30 ottobre 2016 fece crollare la basilica: ricostruita, è stata riconsacrata il 31 ottobre 2025, e ad aprile 2026 ha riaperto il Palazzo comunale; altri cantieri sono ancora aperti. Più in alto, Castelluccio domina il Pian Grande, che tra giugno e luglio si colora di fioriture.",
+        "see": [
+          "Piazza San Benedetto con la statua del santo e la basilica ricostruita",
+          "Palazzo comunale, riaperto nel 2026; la Castellina è ancora in restauro (da verificare)",
+          "Mura e porte della città, e le norcinerie lungo il corso",
+          "Castelluccio (1.452 m) e il Pian Grande sotto il Monte Vettore: fioritura di lenticchie e fiori di campo da fine maggio a metà luglio",
+          "Parapendii e deltaplani che decollano dai pendii attorno ai piani"
+        ],
+        "kids": "Il Pian Grande è uno spazio enorme dove correre, giocare e guardare i parapendii: in fioritura è uno spettacolo. Norcia si gira in un'ora; raccontare il terremoto e la ricostruzione, con rispetto, è una lezione di storia presente.",
+        "tips": [
+          "Fioritura: nei weekend di giugno–luglio di solito c'è un piano traffico, con auto nei parcheggi esterni e navetta, a volte con prenotazione (da verificare sul sito del Comune di Norcia)",
+          "Castelluccio è ancora in gran parte da ricostruire: bar, negozi e ristoranti sono concentrati nella nuova struttura commerciale (il «Deltaplano»)",
+          "Da novembre ad aprile la strada per Castelluccio può avere neve e ghiaccio: gomme invernali o catene",
+          "In basilica abbigliamento rispettoso: è un luogo di preghiera prima che di visita"
+        ],
+        "food": "Norcia è la capitale dei salumi (da qui il nome «norcineria»), del tartufo nero e delle lenticchie di Castelluccio: zuppa di lenticchie a Castelluccio o picnic sul piano.",
+        "verdict": "In fioritura è uno dei paesaggi più belli d'Italia; fuori stagione vale soprattutto per San Benedetto e come seconda tappa dopo Cascia."
+      },
+      "en": {
+        "tagline": "St Benedict's town, reborn after the earthquake, and the flowering plains of Castelluccio",
+        "summary": "Norcia is the birthplace of the twins St Benedict, patron saint of Europe, and St Scholastica. The earthquake of 30 October 2016 brought down the basilica: rebuilt, it was reconsecrated on 31 October 2025, and the town hall reopened in April 2026; other works are still under way. Higher up, Castelluccio overlooks the Pian Grande, which bursts into colour in June and July.",
+        "see": [
+          "Piazza San Benedetto with the saint's statue and the rebuilt basilica",
+          "Town hall, reopened in 2026; the Castellina fortress-museum is still being restored (to be checked)",
+          "Town walls and gates, and the pork butchers' shops along the main street",
+          "Castelluccio (1,452 m) and the Pian Grande below Monte Vettore: lentils and wildflowers bloom from late May to mid-July",
+          "Paragliders and hang-gliders taking off from the slopes around the plain"
+        ],
+        "kids": "The Pian Grande is a huge open space for running, games and watching paragliders: in bloom it is stunning. Norcia takes an hour; talking respectfully about the earthquake and the rebuilding is a living history lesson.",
+        "tips": [
+          "Flowering season: on June–July weekends there is usually a traffic plan, with cars in outer car parks and shuttle buses, sometimes bookable in advance (check the Comune di Norcia website)",
+          "Castelluccio is still largely to be rebuilt: bars, shops and restaurants are grouped in the new commercial building (the “Deltaplano”)",
+          "From November to April the road to Castelluccio can have snow and ice: winter tyres or chains",
+          "Respectful dress in the basilica: it is a place of prayer first"
+        ],
+        "food": "Norcia is Italy's capital of cured pork (hence the word “norcineria”), black truffle and Castelluccio lentils: lentil soup in Castelluccio or a picnic on the plain.",
+        "verdict": "In bloom it is one of Italy's finest landscapes; off-season it is mainly for St Benedict and as a second stop after Cascia."
+      },
+      "es": {
+        "tagline": "La ciudad de San Benito, renacida tras el sismo, y las llanuras floridas de Castelluccio",
+        "summary": "Norcia es la patria de los gemelos San Benito, patrón de Europa, y Santa Escolástica. El terremoto del 30 de octubre de 2016 derrumbó la basílica: reconstruida, se volvió a consagrar el 31 de octubre de 2025, y en abril de 2026 reabrió el Palazzo comunale; otras obras siguen en marcha. Más arriba, Castelluccio domina el Pian Grande, que en junio y julio se llena de flores.",
+        "see": [
+          "Piazza San Benedetto con la estatua del santo y la basílica reconstruida",
+          "Palazzo comunale, reabierto en 2026; la Castellina sigue en restauración (a verificar)",
+          "Murallas y puertas de la ciudad, y las charcuterías (norcinerie) de la calle principal",
+          "Castelluccio (1.452 m) y el Pian Grande bajo el monte Vettore: floración de lentejas y flores silvestres de finales de mayo a mediados de julio",
+          "Parapentes y alas delta que despegan de las laderas alrededor de la llanura"
+        ],
+        "kids": "El Pian Grande es un espacio enorme para correr, jugar y ver los parapentes: en floración es un espectáculo. Norcia se recorre en una hora; hablar con respeto del terremoto y la reconstrucción es una lección de historia viva.",
+        "tips": [
+          "Floración: los fines de semana de junio-julio suele haber un plan de tráfico, con coches en aparcamientos exteriores y lanzaderas, a veces con reserva (a verificar en la web del Comune di Norcia)",
+          "Castelluccio está aún en gran parte por reconstruir: bares, tiendas y restaurantes están en el nuevo edificio comercial (el «Deltaplano»)",
+          "De noviembre a abril la carretera a Castelluccio puede tener nieve y hielo: neumáticos de invierno o cadenas",
+          "En la basílica, ropa respetuosa: es ante todo un lugar de oración"
+        ],
+        "food": "Norcia es la capital del embutido de cerdo (de ahí la palabra «norcineria»), de la trufa negra y de las lentejas de Castelluccio: sopa de lentejas en Castelluccio o picnic en la llanura.",
+        "verdict": "En floración es uno de los paisajes más bellos de Italia; fuera de temporada vale sobre todo por San Benito y como segunda etapa tras Cascia."
+      }
+    },
+    "verify": [
+      {
+        "it": "Date e regole del piano traffico per la fioritura di Castelluccio",
+        "en": "Dates and rules of the Castelluccio flowering traffic plan",
+        "es": "Fechas y normas del plan de tráfico de la floración de Castelluccio"
+      },
+      {
+        "it": "Orari della basilica e luoghi riaperti a Norcia",
+        "en": "Basilica opening hours and which sites have reopened in Norcia",
+        "es": "Horario de la basílica y lugares reabiertos en Norcia"
+      },
+      {
+        "it": "Percorribilità della strada per Castelluccio in inverno",
+        "en": "Winter road conditions to Castelluccio",
+        "es": "Estado invernal de la carretera a Castelluccio"
+      }
+    ],
+    "sources": [
+      "https://en.ilsole24ore.com/art/the-valnerina-revival-ten-years-after-the-earthquake-AJQ4qsxB",
+      "https://www.avvenire.it/attualita/a-norcia-e-tornata-a-vivere-la-basilica-di-san-benedetto_100302",
+      "https://www.quotidiano.net/itinerari/umbria/norcia-municipio-medievale-ft7zeuc2",
+      "https://siviaggia.it/notizie/castelluccio-di-norcia-fioritura-2026/587710/"
+    ]
+  },
+  "assisi": {
+    "priority": "A",
+    "visit_h": 6,
+    "themes": [
+      "faith",
+      "art",
+      "medieval",
+      "castle",
+      "panorama"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": false,
+    "train": true,
+    "rain": true,
+    "months": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12
+    ],
+    "booking": true,
+    "web": [
+      "https://basilica.sanfrancesco.org",
+      "https://prenotazioni.sanfrancesco.org"
+    ],
+    "text": {
+      "it": {
+        "tagline": "La città di San Francesco e Santa Chiara: basiliche, eremi e San Carlo Acutis",
+        "summary": "Assisi, sulle pendici del Subasio, è uno dei grandi luoghi della fede cristiana. La Basilica di San Francesco custodisce la tomba del santo e gli affreschi di Giotto; Santa Chiara il Crocifisso di San Damiano. Nel Santuario della Spogliazione riposa San Carlo Acutis, canonizzato nel 2025 e molto amato dai giovani. Fino al 10 gennaio 2027 è in corso l'Anno giubilare francescano per gli 800 anni dalla morte di Francesco.",
+        "see": [
+          "Basilica di San Francesco: Chiesa Inferiore, Cripta con la tomba del santo, Chiesa Superiore con le storie di Giotto",
+          "Basilica di Santa Chiara: il Crocifisso che parlò a Francesco e la tomba di Chiara",
+          "Santuario della Spogliazione: dove Francesco rinunciò ai beni del padre; qui riposa San Carlo Acutis",
+          "Piazza del Comune e Tempio di Minerva",
+          "Rocca Maggiore: fortezza sopra la città, con vista sulla valle (biglietto)",
+          "Eremo delle Carceri nel bosco del Subasio; in pianura, Santa Maria degli Angeli con la Porziuncola"
+        ],
+        "kids": "Per i ragazzi il gancio più forte è Carlo Acutis, un adolescente come loro. Chiedete una visita di gruppo con un frate: raccontano Francesco in modo vivo. Per muoversi: salita alla Rocca Maggiore (torri e camminamenti) o camminata di circa un'ora in salita fino all'Eremo delle Carceri, nel bosco.",
+        "tips": [
+          "Basilica: ingresso gratuito; i gruppi da 15 a 50 persone devono prenotare, anche con visita guidata da un frate o una suora (prenotazioni.sanfrancesco.org)",
+          "Orario invernale (nov–mar): Chiesa Inferiore 6–18:30 (mercoledì fino alle 17:30), Chiesa Superiore 8:30–18; visite guidate solo nei giorni feriali",
+          "Abbigliamento: spalle e ginocchia coperte; silenzio e rispetto per chi prega",
+          "Città in salita: parcheggi a pagamento ai margini (Porta Nuova, Piazza Matteotti, Mojano) e centro a piedi; in treno, stazione a Santa Maria degli Angeli e bus per la città alta"
+        ],
+        "food": "Pranzo al sacco o trattoria economica (strangozzi, torta al testo); picnic nei prati sotto la Rocca Maggiore.",
+        "verdict": "Una meta obbligata per questo club: un giorno intero, meglio prenotato e preparato prima con i ragazzi."
+      },
+      "en": {
+        "tagline": "The town of St Francis and St Clare: basilicas, hermitages and St Carlo Acutis",
+        "summary": "Assisi, on the slopes of Mount Subasio, is one of the great places of the Christian faith. The Basilica of St Francis holds the saint's tomb and Giotto's frescoes; Santa Chiara holds the San Damiano Crucifix. St Carlo Acutis, canonised in 2025 and much loved by young people, rests in the Sanctuary of the Spoliation. A Franciscan Jubilee Year for the 800th anniversary of Francis's death runs until 10 January 2027.",
+        "see": [
+          "Basilica of St Francis: Lower Church, Crypt with the saint's tomb, Upper Church with Giotto's scenes",
+          "Basilica of Santa Chiara: the Crucifix that spoke to Francis and the tomb of Clare",
+          "Sanctuary of the Spoliation: where Francis renounced his father's goods; St Carlo Acutis rests here",
+          "Piazza del Comune and the Temple of Minerva",
+          "Rocca Maggiore: fortress above the town with views over the valley (ticket)",
+          "Eremo delle Carceri hermitage in the Subasio woods; down in the plain, Santa Maria degli Angeli and the Porziuncola"
+        ],
+        "kids": "The strongest hook for teenagers is Carlo Acutis, a teenager like them. Ask for a group visit with a friar: they bring Francis to life. To stretch their legs: climb to the Rocca Maggiore (towers and walkways) or walk about an hour uphill through the woods to the Eremo delle Carceri.",
+        "tips": [
+          "Basilica: free entry; groups of 15 to 50 must book, including visits guided by a friar or nun (prenotazioni.sanfrancesco.org)",
+          "Winter hours (Nov–Mar): Lower Church 6 am–6:30 pm (Wednesday until 5:30 pm), Upper Church 8:30 am–6 pm; guided visits on weekdays only",
+          "Dress: shoulders and knees covered; silence and respect for people praying",
+          "Hilly town: paid car parks on the edge (Porta Nuova, Piazza Matteotti, Mojano), then on foot; by train, the station is in Santa Maria degli Angeli with buses up to the town"
+        ],
+        "food": "Packed lunch or a budget trattoria (strangozzi pasta, torta al testo flatbread); picnic on the meadows below the Rocca Maggiore.",
+        "verdict": "A must for this club: a full day, best booked ahead and prepared with the young people beforehand."
+      },
+      "es": {
+        "tagline": "La ciudad de San Francisco y Santa Clara: basílicas, eremitorios y San Carlo Acutis",
+        "summary": "Asís, en las laderas del monte Subasio, es uno de los grandes lugares de la fe cristiana. La Basílica de San Francisco guarda la tumba del santo y los frescos de Giotto; Santa Clara, el Crucifijo de San Damián. En el Santuario del Despojo reposa San Carlo Acutis, canonizado en 2025 y muy querido por los jóvenes. Hasta el 10 de enero de 2027 se celebra el Año jubilar franciscano por los 800 años de la muerte de Francisco.",
+        "see": [
+          "Basílica de San Francisco: iglesia inferior, cripta con la tumba del santo, iglesia superior con las escenas de Giotto",
+          "Basílica de Santa Clara: el Crucifijo que habló a Francisco y la tumba de Clara",
+          "Santuario del Despojo (Spogliazione): donde Francisco renunció a los bienes de su padre; aquí reposa San Carlo Acutis",
+          "Piazza del Comune y templo de Minerva",
+          "Rocca Maggiore: fortaleza sobre la ciudad con vistas al valle (entrada de pago)",
+          "Eremo delle Carceri en el bosque del Subasio; en el llano, Santa Maria degli Angeli con la Porciúncula"
+        ],
+        "kids": "El gancho más fuerte para los chicos es Carlo Acutis, un adolescente como ellos. Pedid una visita de grupo con un fraile: cuentan a Francisco de forma muy viva. Para moverse: subida a la Rocca Maggiore (torres y adarves) o caminata de una hora cuesta arriba por el bosque hasta el Eremo delle Carceri.",
+        "tips": [
+          "Basílica: entrada gratuita; los grupos de 15 a 50 personas deben reservar, también la visita guiada por un fraile o una monja (prenotazioni.sanfrancesco.org)",
+          "Horario de invierno (nov–mar): iglesia inferior 6–18:30 (miércoles hasta las 17:30), iglesia superior 8:30–18; visitas guiadas solo en días laborables",
+          "Ropa: hombros y rodillas cubiertos; silencio y respeto por quien reza",
+          "Ciudad en cuesta: aparcamientos de pago en los bordes (Porta Nuova, Piazza Matteotti, Mojano) y centro a pie; en tren, la estación está en Santa Maria degli Angeli y hay autobús a la ciudad alta"
+        ],
+        "food": "Comida de mochila o trattoria económica (strangozzi, torta al testo); picnic en los prados bajo la Rocca Maggiore.",
+        "verdict": "Visita obligada para este club: un día entero, mejor reservado y preparado antes con los chicos."
+      }
+    },
+    "verify": [
+      {
+        "it": "Prenotazione di gruppo in Basilica e orari delle Messe",
+        "en": "Group booking at the Basilica and Mass times",
+        "es": "Reserva de grupo en la Basílica y horarios de misas"
+      },
+      {
+        "it": "Orari e biglietto della Rocca Maggiore (circa 6 €)",
+        "en": "Rocca Maggiore hours and ticket (about €6)",
+        "es": "Horario y entrada de la Rocca Maggiore (unos 6 €)"
+      },
+      {
+        "it": "Orari e accesso dei gruppi al Santuario della Spogliazione e all'Eremo delle Carceri",
+        "en": "Hours and group access at the Sanctuary of the Spoliation and the Eremo delle Carceri",
+        "es": "Horarios y acceso de grupos al Santuario del Despojo y al Eremo delle Carceri"
+      }
+    ],
+    "sources": [
+      "https://basilica.sanfrancesco.org/orari",
+      "https://prenotazioni.sanfrancesco.org/",
+      "https://cultura.gov.it/luogo/rocca-maggiore",
+      "https://www.finestresullarte.info/en/museums/assisi-rocca-maggiore-reopens-after-two-years-of-restoration",
+      "https://www.vatican.va/content/romancuria/en/organismi-di-giustizia/penitenzieria-apostolica/documenti/20260110-indulgenze-sanfrancesco.html"
+    ]
+  },
+  "spello": {
+    "priority": "B",
+    "visit_h": 2,
+    "themes": [
+      "village",
+      "roman",
+      "art",
+      "faith"
+    ],
+    "kids": 1,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": false,
+    "train": true,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [],
+    "text": {
+      "it": {
+        "tagline": "Borgo di pietra rosa, porte romane e l'Infiorata del Corpus Domini",
+        "summary": "Borgo in pietra rosa del Subasio, vicinissimo ad Assisi, con porte romane, vicoli pieni di fiori e la Cappella Baglioni affrescata dal Pinturicchio. È famoso per l'Infiorata: nella notte del Corpus Domini le vie si coprono di tappeti e quadri fatti di petali.",
+        "see": [
+          "Porta Consolare e Porta Venere, con le torri di Properzio",
+          "Santa Maria Maggiore: Cappella Baglioni con gli affreschi del Pinturicchio",
+          "Vicoli fioriti e belvedere sulla valle umbra",
+          "Villa dei Mosaici: villa romana con pavimenti a mosaico, ai piedi del borgo (biglietto, da verificare)"
+        ],
+        "kids": "Bello ma piccolo: per i ragazzi è una passeggiata. Se coincide con l'Infiorata o con le notti di preparazione, vedere nascere i tappeti di fiori è un'esperienza unica. Un gruppo allenato può camminare tra gli ulivi del Subasio verso Assisi (percorso da verificare).",
+        "tips": [
+          "Parcheggio fuori da Porta Consolare; il borgo sale con vicoli e scalinate",
+          "Infiorata: domenica del Corpus Domini (tra fine maggio e giugno), con lavoro notturno degli infioratori; moltissima gente",
+          "Stazione ferroviaria a pochi minuti a piedi da Porta Consolare",
+          "Chiese: abbigliamento sobrio"
+        ],
+        "food": "Torta al testo e olio extravergine (in autunno quello nuovo); trattorie in centro o picnic tra gli ulivi.",
+        "verdict": "Una tappa di un'ora e mezza da abbinare ad Assisi, non una meta a sé."
+      },
+      "en": {
+        "tagline": "Pink-stone village, Roman gates and the Corpus Domini flower carpets",
+        "summary": "A pink-stone village on Mount Subasio, very close to Assisi, with Roman gates, flower-filled lanes and the Baglioni Chapel frescoed by Pinturicchio. It is famous for its Infiorata: on the night of Corpus Domini the streets are covered with carpets and pictures made of petals.",
+        "see": [
+          "Porta Consolare and Porta Venere, with the towers of Propertius",
+          "Santa Maria Maggiore: Baglioni Chapel with Pinturicchio's frescoes",
+          "Flower-filled lanes and viewpoints over the Umbrian valley",
+          "Villa dei Mosaici: Roman villa with mosaic floors at the foot of the village (ticket, to be checked)"
+        ],
+        "kids": "Pretty but small: for teenagers it is a stroll. If you hit the Infiorata or the nights of preparation, watching the flower carpets being made is unique. A fit group can walk through the Subasio olive groves towards Assisi (route to be checked).",
+        "tips": [
+          "Park outside Porta Consolare; the village climbs with lanes and steps",
+          "Infiorata: Corpus Domini Sunday (late May–June), with flower artists working all night; huge crowds",
+          "Train station a few minutes' walk from Porta Consolare",
+          "Churches: modest dress"
+        ],
+        "food": "Torta al testo flatbread and extra-virgin olive oil (new oil in autumn); trattorias in town or a picnic among the olive trees.",
+        "verdict": "A 90-minute stop to pair with Assisi, not a destination in itself."
+      },
+      "es": {
+        "tagline": "Pueblo de piedra rosa, puertas romanas y la Infiorata del Corpus Domini",
+        "summary": "Pueblo de piedra rosa del Subasio, muy cerca de Asís, con puertas romanas, callejuelas llenas de flores y la Capilla Baglioni con frescos del Pinturicchio. Es famoso por la Infiorata: en la noche del Corpus Domini las calles se cubren de alfombras y cuadros hechos con pétalos.",
+        "see": [
+          "Porta Consolare y Porta Venere, con las torres de Propercio",
+          "Santa Maria Maggiore: Capilla Baglioni con los frescos del Pinturicchio",
+          "Callejuelas floridas y miradores sobre el valle umbro",
+          "Villa dei Mosaici: villa romana con suelos de mosaico, al pie del pueblo (entrada, a verificar)"
+        ],
+        "kids": "Bonito pero pequeño: para los chicos es un paseo. Si coincide con la Infiorata o con las noches de preparación, ver nacer las alfombras de flores es único. Un grupo en forma puede caminar entre los olivos del Subasio hacia Asís (ruta a verificar).",
+        "tips": [
+          "Aparcamiento fuera de Porta Consolare; el pueblo sube con callejuelas y escaleras",
+          "Infiorata: domingo del Corpus Domini (entre finales de mayo y junio), con trabajo nocturno de los artistas; muchísima gente",
+          "Estación de tren a pocos minutos a pie de Porta Consolare",
+          "Iglesias: ropa sobria"
+        ],
+        "food": "Torta al testo y aceite de oliva virgen extra (en otoño, el nuevo); trattorias en el centro o picnic entre olivos.",
+        "verdict": "Una parada de hora y media para combinar con Asís, no un destino en sí."
+      }
+    },
+    "verify": [
+      {
+        "it": "Data dell'Infiorata dell'anno scelto",
+        "en": "Infiorata date for your year",
+        "es": "Fecha de la Infiorata del año elegido"
+      },
+      {
+        "it": "Orari e biglietto della Villa dei Mosaici",
+        "en": "Villa dei Mosaici hours and ticket",
+        "es": "Horario y entrada de la Villa dei Mosaici"
+      }
+    ],
+    "sources": []
+  },
+  "bevagna": {
+    "priority": "B",
+    "visit_h": 2,
+    "themes": [
+      "medieval",
+      "roman",
+      "village",
+      "art"
+    ],
+    "kids": 2,
+    "effort": 1,
+    "cost": null,
+    "free_u18": false,
+    "train": false,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "booking": true,
+    "web": [
+      "https://www.ilmercatodellegaite.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Borgo piano e intatto, con le botteghe dei mestieri medievali",
+        "summary": "Bevagna è un borgo medievale in pianura, chiuso dalle mura, con una delle piazze più armoniose dell'Umbria. Conserva un mosaico romano con mostri marini e botteghe che ricostruiscono i mestieri del Medioevo: cartiera, setificio, cereria e bottega del pittore. A giugno il Mercato delle Gaite riporta la città al Trecento.",
+        "see": [
+          "Piazza Silvestri con le chiese romaniche di San Silvestro e San Michele",
+          "Mosaico romano delle terme con mostri marini",
+          "Botteghe dei mestieri medievali: cartiera, setificio, cereria, dipintore (su prenotazione)",
+          "Mura e Teatro Torti",
+          "Dintorni: Pian d'Arca, dove secondo la tradizione San Francesco predicò agli uccelli"
+        ],
+        "kids": "Le botteghe medievali sono perfette per un gruppo: si vede fare la carta a mano, filare la seta, colare la cera. Il borgo è piano e sicuro, ideale per un gioco a squadre. Il mosaico con i mostri marini incuriosisce i più piccoli.",
+        "tips": [
+          "Le botteghe sono visitabili tutto l'anno, per i gruppi su prenotazione con l'associazione del Mercato delle Gaite (orari e prezzi da verificare)",
+          "Mercato delle Gaite: seconda metà di giugno (nel 2026 dal 17 al 28 giugno)",
+          "Parcheggio fuori dalle mura; centro pianeggiante, adatto a tutti"
+        ],
+        "food": "Trattorie in centro o pranzo al sacco; è terra di olio e di vino Sagrantino (quello per gli adulti).",
+        "verdict": "Piccola ma sorprendente: con le botteghe prenotate è una delle tappe più adatte ai ragazzi in Umbria."
+      },
+      "en": {
+        "tagline": "A flat, intact medieval village with working medieval craft workshops",
+        "summary": "Bevagna is a walled medieval village on the plain, with one of Umbria's most harmonious squares. It has a Roman mosaic with sea monsters and workshops that recreate medieval trades: paper mill, silk mill, candle-maker and painter's shop. In June the Mercato delle Gaite takes the whole town back to the 1300s.",
+        "see": [
+          "Piazza Silvestri with the Romanesque churches of San Silvestro and San Michele",
+          "Roman bath mosaic with sea monsters",
+          "Medieval craft workshops: paper, silk, wax and painter (by booking)",
+          "Town walls and Teatro Torti",
+          "Nearby: Pian d'Arca, where tradition says St Francis preached to the birds"
+        ],
+        "kids": "The medieval workshops are perfect for a group: they see paper made by hand, silk spun and wax poured. The village is flat and safe, ideal for a team game. The sea-monster mosaic intrigues younger kids.",
+        "tips": [
+          "Workshops can be visited all year; groups book with the Mercato delle Gaite association (hours and prices to be checked)",
+          "Mercato delle Gaite: second half of June (17–28 June in 2026)",
+          "Park outside the walls; flat centre, fine for everyone"
+        ],
+        "food": "Trattorias in town or a packed lunch; it is olive-oil and Sagrantino wine country (the wine is for adults).",
+        "verdict": "Small but surprising: with the workshops booked it is one of the best Umbrian stops for young people."
+      },
+      "es": {
+        "tagline": "Pueblo llano e intacto, con talleres de oficios medievales",
+        "summary": "Bevagna es un pueblo medieval en el llano, rodeado de murallas, con una de las plazas más armoniosas de Umbría. Conserva un mosaico romano con monstruos marinos y talleres que reconstruyen los oficios medievales: papelera, sedería, cerería y taller del pintor. En junio el Mercato delle Gaite devuelve la ciudad al siglo XIV.",
+        "see": [
+          "Piazza Silvestri con las iglesias románicas de San Silvestro y San Michele",
+          "Mosaico romano de las termas con monstruos marinos",
+          "Talleres de oficios medievales: papel, seda, cera y pintor (con reserva)",
+          "Murallas y Teatro Torti",
+          "Alrededores: Pian d'Arca, donde según la tradición San Francisco predicó a los pájaros"
+        ],
+        "kids": "Los talleres medievales son perfectos para un grupo: ven hacer papel a mano, hilar seda y fundir cera. El pueblo es llano y seguro, ideal para un juego por equipos. El mosaico con monstruos marinos atrae a los más pequeños.",
+        "tips": [
+          "Los talleres se visitan todo el año; los grupos reservan con la asociación del Mercato delle Gaite (horarios y precios a verificar)",
+          "Mercato delle Gaite: segunda quincena de junio (en 2026, del 17 al 28 de junio)",
+          "Aparcamiento fuera de las murallas; centro llano, apto para todos"
+        ],
+        "food": "Trattorias en el centro o comida de mochila; tierra de aceite y de vino Sagrantino (el vino, para los adultos).",
+        "verdict": "Pequeño pero sorprendente: con los talleres reservados es de las paradas más adecuadas para chicos en Umbría."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari, prezzi e prenotazione delle botteghe dei mestieri medievali",
+        "en": "Hours, prices and booking for the medieval craft workshops",
+        "es": "Horarios, precios y reserva de los talleres de oficios medievales"
+      }
+    ],
+    "sources": [
+      "https://www.ilmercatodellegaite.it/wp-content/uploads/2021/08/Brochure-MM21.pdf",
+      "https://www.quotidiano.net/itinerari/umbria/bevagna-mercato-delle-gaite-qafqutew"
+    ]
+  },
+  "montefalco": {
+    "priority": "C",
+    "visit_h": 1.5,
+    "themes": [
+      "village",
+      "art",
+      "panorama",
+      "faith",
+      "food"
+    ],
+    "kids": 1,
+    "effort": 1,
+    "cost": null,
+    "free_u18": false,
+    "train": false,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [],
+    "text": {
+      "it": {
+        "tagline": "La «ringhiera dell'Umbria»: panorami, Sagrantino e gli affreschi di Gozzoli",
+        "summary": "Borgo in cima a un colle con vista a 360° sulla valle umbra, da Perugia a Spoleto. Il museo nella chiesa di San Francesco conserva il ciclo di affreschi di Benozzo Gozzoli sulla vita del santo. È la terra del vino Sagrantino.",
+        "see": [
+          "Piazza del Comune, circolare, in cima al paese",
+          "Complesso museale di San Francesco: storie di San Francesco di Benozzo Gozzoli (1452) e una Natività del Perugino",
+          "Belvedere sulla valle: nelle giornate limpide si vedono Assisi, Perugia e Spoleto",
+          "Santuario di Santa Chiara da Montefalco, mistica agostiniana"
+        ],
+        "kids": "Poco per i ragazzi: il museo funziona con una guida che racconti la vita di Francesco come un fumetto, perché gli affreschi si leggono proprio così. Il resto è panorama e un giro della piazza.",
+        "tips": [
+          "Museo di San Francesco: biglietto circa 8–10 €, orari stagionali (da verificare)",
+          "Cantine e degustazioni non sono per minori: puntate su museo e belvedere",
+          "Parcheggio sotto le mura e breve salita a piedi"
+        ],
+        "food": "Trattorie ed enoteche in piazza; per i ragazzi pranzo semplice o picnic.",
+        "verdict": "Una sosta panoramica di un'ora tra Spoleto e Bevagna, non di più."
+      },
+      "en": {
+        "tagline": "The “balcony of Umbria”: views, Sagrantino wine and Gozzoli's frescoes",
+        "summary": "A hilltop village with 360° views over the Umbrian valley, from Perugia to Spoleto. The museum in the church of San Francesco holds Benozzo Gozzoli's fresco cycle on the saint's life. It is the home of Sagrantino wine.",
+        "see": [
+          "Piazza del Comune, a round square at the top of the village",
+          "San Francesco museum complex: Benozzo Gozzoli's Life of St Francis (1452) and a Nativity by Perugino",
+          "Valley viewpoint: on clear days you can see Assisi, Perugia and Spoleto",
+          "Sanctuary of St Clare of Montefalco, Augustinian mystic"
+        ],
+        "kids": "Not much for teenagers: the museum works with a guide who tells Francis's life like a comic strip, which is exactly how the frescoes read. The rest is views and a walk round the square.",
+        "tips": [
+          "San Francesco museum: ticket about €8–10, seasonal hours (to be checked)",
+          "Wineries and tastings are not for minors: focus on the museum and viewpoint",
+          "Park below the walls and walk up a short way"
+        ],
+        "food": "Trattorias and wine bars on the square; for the kids, a simple lunch or a picnic.",
+        "verdict": "A one-hour panoramic stop between Spoleto and Bevagna, no more."
+      },
+      "es": {
+        "tagline": "El «balcón de Umbría»: vistas, vino Sagrantino y los frescos de Gozzoli",
+        "summary": "Pueblo en lo alto de una colina con vistas de 360° sobre el valle umbro, de Perugia a Spoleto. El museo de la iglesia de San Francisco conserva el ciclo de frescos de Benozzo Gozzoli sobre la vida del santo. Es la tierra del vino Sagrantino.",
+        "see": [
+          "Piazza del Comune, circular, en lo alto del pueblo",
+          "Complejo museístico de San Francisco: historias de San Francisco de Benozzo Gozzoli (1452) y una Natividad del Perugino",
+          "Mirador sobre el valle: en días claros se ven Asís, Perugia y Spoleto",
+          "Santuario de Santa Clara de Montefalco, mística agustina"
+        ],
+        "kids": "Poco para los chicos: el museo funciona con un guía que cuente la vida de Francisco como un cómic, porque así se leen los frescos. El resto es paisaje y una vuelta por la plaza.",
+        "tips": [
+          "Museo de San Francisco: entrada unos 8–10 €, horarios de temporada (a verificar)",
+          "Bodegas y catas no son para menores: centraos en el museo y el mirador",
+          "Aparcamiento bajo las murallas y breve subida a pie"
+        ],
+        "food": "Trattorias y enotecas en la plaza; para los chicos, comida sencilla o picnic.",
+        "verdict": "Una parada panorámica de una hora entre Spoleto y Bevagna, nada más."
+      }
+    },
+    "verify": [
+      {
+        "it": "Prezzo e orari del museo di San Francesco",
+        "en": "San Francesco museum price and hours",
+        "es": "Precio y horario del museo de San Francisco"
+      }
+    ],
+    "sources": [
+      "https://www.museionline.info/musei/complesso-museale-di-san-francesco-montefalco"
+    ]
+  },
+  "deruta": {
+    "priority": "C",
+    "visit_h": 1.5,
+    "themes": [
+      "art",
+      "village",
+      "faith"
+    ],
+    "kids": 2,
+    "effort": 1,
+    "cost": null,
+    "free_u18": false,
+    "train": false,
+    "rain": true,
+    "months": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12
+    ],
+    "booking": true,
+    "web": [],
+    "text": {
+      "it": {
+        "tagline": "La città della maiolica: botteghe, museo e un santuario tappezzato di ex voto",
+        "summary": "Deruta è famosa dal Rinascimento per la ceramica dipinta. Nel borgo alto ci sono il Museo regionale della ceramica e molte botteghe; poco fuori, il Santuario della Madonna dei Bagni ha le pareti coperte di centinaia di ex voto in maiolica. Piccola, ma con l'attività giusta funziona.",
+        "see": [
+          "Botteghe e laboratori di maiolica lungo la strada e nel borgo",
+          "Museo regionale della ceramica, nell'ex convento di San Francesco",
+          "Piazza dei Consoli e chiesa di San Francesco",
+          "Santuario della Madonna dei Bagni (Casalina): ex voto dipinti su piastrelle dal Seicento"
+        ],
+        "kids": "Il meglio è un laboratorio in bottega: ogni ragazzo decora una piastrella o un piatto (molte botteghe lo propongono ai gruppi su prenotazione; i pezzi vanno cotti e poi ritirati o spediti). Gli ex voto della Madonna dei Bagni sono piccoli fumetti di disgrazie scampate: divertenti da «leggere».",
+        "tips": [
+          "Laboratorio di pittura su ceramica: prenotare con una bottega, prezzi da verificare",
+          "Molte botteghe sono sulla strada principale in basso: parcheggio facile",
+          "Museo della ceramica e santuario: orari da verificare"
+        ],
+        "food": "Pranzo semplice in paese o picnic portato da casa.",
+        "verdict": "Da sola non vale il viaggio; come pomeriggio con laboratorio dopo Todi è un'ottima idea."
+      },
+      "en": {
+        "tagline": "The majolica town: workshops, a museum and a shrine lined with ceramic ex-votos",
+        "summary": "Deruta has been famous for painted ceramics since the Renaissance. The upper town has the regional ceramics museum and many workshops; just outside, the Madonna dei Bagni sanctuary has walls covered with hundreds of majolica ex-votos. Small, but with the right activity it works.",
+        "see": [
+          "Majolica shops and workshops along the road and in the old town",
+          "Regional ceramics museum, in the former convent of San Francesco",
+          "Piazza dei Consoli and the church of San Francesco",
+          "Madonna dei Bagni sanctuary (Casalina): ex-votos painted on tiles since the 1600s"
+        ],
+        "kids": "Best of all is a workshop session: each young person decorates a tile or plate (many workshops offer this to groups by booking; pieces must be fired, then collected or shipped). The Madonna dei Bagni ex-votos are tiny comic strips of narrow escapes: fun to “read”.",
+        "tips": [
+          "Ceramic painting workshop: book with a bottega, prices to be checked",
+          "Many workshops are on the main road at the bottom: easy parking",
+          "Ceramics museum and sanctuary: hours to be checked"
+        ],
+        "food": "A simple lunch in town or a packed lunch.",
+        "verdict": "Not worth the trip alone; as an afternoon workshop after Todi it is a great idea."
+      },
+      "es": {
+        "tagline": "La ciudad de la mayólica: talleres, museo y un santuario forrado de exvotos",
+        "summary": "Deruta es famosa desde el Renacimiento por su cerámica pintada. En la parte alta están el Museo regional de la cerámica y muchos talleres; a las afueras, el Santuario de la Madonna dei Bagni tiene las paredes cubiertas de cientos de exvotos de mayólica. Pequeña, pero con la actividad adecuada funciona.",
+        "see": [
+          "Tiendas y talleres de mayólica a lo largo de la carretera y en el pueblo",
+          "Museo regional de la cerámica, en el antiguo convento de San Francisco",
+          "Piazza dei Consoli e iglesia de San Francisco",
+          "Santuario de la Madonna dei Bagni (Casalina): exvotos pintados en azulejos desde el siglo XVII"
+        ],
+        "kids": "Lo mejor es un taller: cada chico decora un azulejo o un plato (muchos talleres lo ofrecen a grupos con reserva; las piezas hay que cocerlas y luego recogerlas o enviarlas). Los exvotos de la Madonna dei Bagni son pequeños cómics de desgracias evitadas: divertidos de «leer».",
+        "tips": [
+          "Taller de pintura en cerámica: reservar con una bottega, precios a verificar",
+          "Muchos talleres están en la carretera principal, abajo: aparcamiento fácil",
+          "Museo de la cerámica y santuario: horarios a verificar"
+        ],
+        "food": "Comida sencilla en el pueblo o picnic traído de casa.",
+        "verdict": "Sola no merece el viaje; como tarde de taller después de Todi es una idea excelente."
+      }
+    },
+    "verify": [
+      {
+        "it": "Botteghe che offrono laboratori per gruppi e relativi prezzi",
+        "en": "Workshops offering group sessions and their prices",
+        "es": "Talleres que ofrecen sesiones para grupos y sus precios"
+      },
+      {
+        "it": "Orari e biglietto del Museo regionale della ceramica",
+        "en": "Regional ceramics museum hours and ticket",
+        "es": "Horario y entrada del Museo regional de la cerámica"
+      }
+    ],
+    "sources": []
+  },
+  "perugia": {
+    "priority": "A",
+    "visit_h": 5,
+    "themes": [
+      "etruscan",
+      "medieval",
+      "art",
+      "food",
+      "underground"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 10,
+    "free_u18": false,
+    "train": false,
+    "rain": true,
+    "months": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12
+    ],
+    "booking": true,
+    "web": [
+      "https://www.perugina.com/it/casa-del-cioccolato/prenota-una-visita",
+      "https://turismo.comune.perugia.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Città etrusca e medievale: Rocca Paolina, cioccolato Perugina e Minimetrò",
+        "summary": "Perugia è una città universitaria vivace su un colle. Dai parcheggi si sale con le scale mobili che attraversano la Rocca Paolina, un quartiere medievale sepolto sotto la fortezza papale. In cima: Corso Vannucci, Fontana Maggiore, Palazzo dei Priori e la Galleria Nazionale dell'Umbria. In periferia, la Casa del Cioccolato Perugina con museo, degustazione e passerella sulla fabbrica.",
+        "see": [
+          "Rocca Paolina: vie e case medievali sotto la fortezza, attraversate dalle scale mobili (gratuito)",
+          "Corso Vannucci, Fontana Maggiore e Palazzo dei Priori con la Sala dei Notari",
+          "Galleria Nazionale dell'Umbria (Perugino, Pinturicchio, Piero della Francesca): museo statale, gratis sotto i 18 anni",
+          "Arco Etrusco e Pozzo Etrusco",
+          "Casa del Cioccolato Perugina (San Sisto): museo, degustazione e passerella sopra le linee di produzione"
+        ],
+        "kids": "Tra le città più adatte ai ragazzi: la Casa del Cioccolato con degustazione è un successo sicuro, le scale mobili dentro la Rocca sembrano un passaggio segreto e il Minimetrò, il trenino automatico, è un gioco in sé. In centro, gioco a squadre tra Fontana Maggiore e Arco Etrusco.",
+        "tips": [
+          "Casa del Cioccolato: visita guidata di circa un'ora e mezza solo su prenotazione, dal lunedì al sabato; 12 € intero, 10 € per 13–17 anni e gruppi da 10 persone; online massimo 12 persone per prenotazione, per gruppi più numerosi contattare la Casa (da verificare)",
+          "Parcheggi di Piazza Partigiani o Pellini con scale mobili verso il centro, oppure parcheggio a Pian di Massiano e Minimetrò",
+          "Centro storico con ZTL",
+          "Eventi: Eurochocolate in autunno, Umbria Jazz a luglio"
+        ],
+        "food": "Torta al testo, pizza al taglio e locali per studenti a buon prezzo; picnic ai giardini Carducci, con vista sulla valle.",
+        "verdict": "Una città intera da vivere: con il cioccolato prenotato è una delle gite più amate dai ragazzi."
+      },
+      "en": {
+        "tagline": "Etruscan and medieval city: Rocca Paolina, Perugina chocolate and the Minimetrò",
+        "summary": "Perugia is a lively university city on a hill. From the car parks, escalators carry you up through the Rocca Paolina, a medieval quarter buried under the papal fortress. At the top: Corso Vannucci, the Fontana Maggiore, Palazzo dei Priori and the Galleria Nazionale dell'Umbria. On the outskirts, the Perugina Casa del Cioccolato with museum, tasting and a walkway over the factory.",
+        "see": [
+          "Rocca Paolina: medieval streets and houses under the fortress, crossed by the escalators (free)",
+          "Corso Vannucci, Fontana Maggiore and Palazzo dei Priori with the Sala dei Notari",
+          "Galleria Nazionale dell'Umbria (Perugino, Pinturicchio, Piero della Francesca): state museum, free under 18",
+          "Etruscan Arch and Etruscan Well",
+          "Perugina Casa del Cioccolato (San Sisto): museum, tasting and walkway above the production lines"
+        ],
+        "kids": "One of the best cities for teenagers: the chocolate house with tasting is a sure hit, the escalators inside the Rocca feel like a secret passage and the Minimetrò, a driverless mini-train, is fun in itself. In the centre, a team game between the Fontana Maggiore and the Etruscan Arch.",
+        "tips": [
+          "Casa del Cioccolato: guided visit of about 90 minutes, booking only, Monday to Saturday; €12 full, €10 for ages 13–17 and groups of 10+; online max 12 people per booking, larger groups contact the Casa (to be checked)",
+          "Piazza Partigiani or Pellini car parks with escalators to the centre, or park at Pian di Massiano and take the Minimetrò",
+          "Historic centre with ZTL (limited traffic zone)",
+          "Events: Eurochocolate in autumn, Umbria Jazz in July"
+        ],
+        "food": "Torta al testo flatbread, pizza by the slice and cheap student places; picnic in the Giardini Carducci with valley views.",
+        "verdict": "A whole city to enjoy: with the chocolate visit booked it is one of the trips teenagers love most."
+      },
+      "es": {
+        "tagline": "Ciudad etrusca y medieval: Rocca Paolina, chocolate Perugina y Minimetrò",
+        "summary": "Perugia es una animada ciudad universitaria sobre una colina. Desde los aparcamientos se sube con escaleras mecánicas que atraviesan la Rocca Paolina, un barrio medieval enterrado bajo la fortaleza papal. Arriba: Corso Vannucci, Fontana Maggiore, Palazzo dei Priori y la Galleria Nazionale dell'Umbria. En las afueras, la Casa del Cioccolato Perugina con museo, degustación y pasarela sobre la fábrica.",
+        "see": [
+          "Rocca Paolina: calles y casas medievales bajo la fortaleza, atravesadas por las escaleras mecánicas (gratis)",
+          "Corso Vannucci, Fontana Maggiore y Palazzo dei Priori con la Sala dei Notari",
+          "Galleria Nazionale dell'Umbria (Perugino, Pinturicchio, Piero della Francesca): museo estatal, gratis para menores de 18",
+          "Arco Etrusco y Pozo Etrusco",
+          "Casa del Cioccolato Perugina (San Sisto): museo, degustación y pasarela sobre las líneas de producción"
+        ],
+        "kids": "De las ciudades más adecuadas para chicos: la Casa del Cioccolato con degustación es un éxito seguro, las escaleras mecánicas dentro de la Rocca parecen un pasadizo secreto y el Minimetrò, un trenecito automático, ya es un juego. En el centro, juego por equipos entre la Fontana Maggiore y el Arco Etrusco.",
+        "tips": [
+          "Casa del Cioccolato: visita guiada de hora y media solo con reserva, de lunes a sábado; 12 € entrada general, 10 € para 13–17 años y grupos desde 10 personas; online máximo 12 personas por reserva, para grupos mayores contactar con la Casa (a verificar)",
+          "Aparcamientos de Piazza Partigiani o Pellini con escaleras mecánicas al centro, o aparcar en Pian di Massiano y tomar el Minimetrò",
+          "Centro histórico con ZTL",
+          "Eventos: Eurochocolate en otoño, Umbria Jazz en julio"
+        ],
+        "food": "Torta al testo, pizza al corte y locales de estudiantes baratos; picnic en los jardines Carducci, con vistas al valle.",
+        "verdict": "Una ciudad entera para disfrutar: con el chocolate reservado es de las excursiones que más gustan a los chicos."
+      }
+    },
+    "verify": [
+      {
+        "it": "Prezzi, giorni e prenotazione di gruppo della Casa del Cioccolato Perugina",
+        "en": "Perugina Casa del Cioccolato prices, days and group booking",
+        "es": "Precios, días y reserva de grupo de la Casa del Cioccolato Perugina"
+      },
+      {
+        "it": "Giorno di chiusura della Galleria Nazionale dell'Umbria",
+        "en": "Galleria Nazionale dell'Umbria closing day",
+        "es": "Día de cierre de la Galleria Nazionale dell'Umbria"
+      }
+    ],
+    "sources": [
+      "https://www.perugina.com/it/casa-del-cioccolato/prenota-una-visita",
+      "https://turismo.comune.perugia.it/poi/casa-del-cioccolato-perugina-perugina-house-of-cho"
+    ]
+  },
+  "trasimeno": {
+    "priority": "B",
+    "visit_h": 4,
+    "themes": [
+      "lake",
+      "nature",
+      "faith",
+      "history",
+      "village"
+    ],
+    "kids": 3,
+    "effort": 1,
+    "cost": 10,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [
+      "https://www.fsbusitalia.it/it/turismo/navigazione-lago-trasimeno.html"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Battello per l'Isola Maggiore, borghi sull'acqua e la battaglia di Annibale",
+        "summary": "Il lago più grande dell'Italia centrale, basso e tranquillo. Da Passignano, Tuoro o Castiglione del Lago i battelli portano all'Isola Maggiore: un villaggio di pescatori senza auto, un sentiero attorno all'isola e la chiesa di San Michele in cima. Secondo la tradizione San Francesco vi trascorse la Quaresima del 1211.",
+        "see": [
+          "Isola Maggiore: borgo dei pescatori, merletti, giro dell'isola a piedi e chiesa di San Michele Arcangelo",
+          "Il luogo dello sbarco di San Francesco, con una piccola cappella e la statua del santo",
+          "Passignano sul Trasimeno: lungolago e borgo con la rocca",
+          "Castiglione del Lago: Rocca del Leone e Palazzo della Corgna",
+          "Tuoro: percorso storico della battaglia del Trasimeno (217 a.C., Annibale contro i Romani)"
+        ],
+        "kids": "Il battello è già metà del divertimento. Sull'isola: giro completo a piedi (circa un'ora), sosta in riva, uccelli acquatici. Per chi ama la storia: Annibale e l'imboscata ai Romani nella nebbia del mattino, raccontata sul posto a Tuoro.",
+        "tips": [
+          "Battello Passignano–Isola Maggiore: 7,30 € andata e ritorno più contributo di sbarco (3 € da marzo a ottobre, 2 € d'inverno); da Tuoro la traversata è più corta",
+          "D'inverno le corse sono poche: controllate l'orario stagionale per avere abbastanza tempo sull'isola e non perdere l'ultimo rientro",
+          "Nei weekend d'estate c'è fila al molo: arrivate presto",
+          "Isola senza auto e sentiero facile; portare acqua e qualcosa per il vento"
+        ],
+        "food": "Pesce di lago (tegamaccio, brustico) nelle trattorie dell'isola o di Passignano, oppure picnic in riva.",
+        "verdict": "Una giornata serena e diversa dal solito borgo: con il battello, per i ragazzi è un piccolo viaggio."
+      },
+      "en": {
+        "tagline": "Boat to Isola Maggiore, lakeside villages and Hannibal's battle",
+        "summary": "Central Italy's largest lake, shallow and calm. From Passignano, Tuoro or Castiglione del Lago, boats go to Isola Maggiore: a car-free fishing village, a path around the island and the church of San Michele on top. Tradition says St Francis spent Lent 1211 here.",
+        "see": [
+          "Isola Maggiore: fishermen's village, lace-making, walk round the island and church of San Michele Arcangelo",
+          "The spot where St Francis landed, with a small chapel and his statue",
+          "Passignano sul Trasimeno: lakefront and old village with its castle",
+          "Castiglione del Lago: Rocca del Leone and Palazzo della Corgna",
+          "Tuoro: historical trail of the Battle of Lake Trasimene (217 BC, Hannibal against the Romans)"
+        ],
+        "kids": "The boat is half the fun. On the island: a full loop on foot (about an hour), a break by the water, waterbirds. For history fans: Hannibal's ambush of the Romans in the morning fog, told on the spot at Tuoro.",
+        "tips": [
+          "Boat Passignano–Isola Maggiore: €7.30 return plus landing fee (€3 March–October, €2 in winter); the crossing from Tuoro is shorter",
+          "In winter there are few boats: check the seasonal timetable so you get enough time on the island and don't miss the last boat back",
+          "On summer weekends there are queues at the pier: arrive early",
+          "Car-free island and easy path; bring water and a windproof layer"
+        ],
+        "food": "Lake fish (tegamaccio stew, brustico grilled fish) in trattorias on the island or in Passignano, or a picnic by the shore.",
+        "verdict": "A calm day, different from the usual hill town: with the boat it feels like a small voyage for teenagers."
+      },
+      "es": {
+        "tagline": "Barco a la Isola Maggiore, pueblos junto al agua y la batalla de Aníbal",
+        "summary": "El lago más grande de Italia central, poco profundo y tranquilo. Desde Passignano, Tuoro o Castiglione del Lago los barcos llevan a la Isola Maggiore: un pueblo de pescadores sin coches, un sendero alrededor de la isla y la iglesia de San Michele en lo alto. Según la tradición, San Francisco pasó aquí la Cuaresma de 1211.",
+        "see": [
+          "Isola Maggiore: pueblo de pescadores, encajes, vuelta a la isla a pie e iglesia de San Michele Arcangelo",
+          "El lugar donde desembarcó San Francisco, con una capillita y la estatua del santo",
+          "Passignano sul Trasimeno: paseo junto al lago y pueblo con su castillo",
+          "Castiglione del Lago: Rocca del Leone y Palazzo della Corgna",
+          "Tuoro: recorrido histórico de la batalla del Trasimeno (217 a. C., Aníbal contra los romanos)"
+        ],
+        "kids": "El barco ya es media diversión. En la isla: vuelta completa a pie (una hora), descanso en la orilla, aves acuáticas. Para los amantes de la historia: la emboscada de Aníbal a los romanos en la niebla de la mañana, contada en el mismo lugar, en Tuoro.",
+        "tips": [
+          "Barco Passignano–Isola Maggiore: 7,30 € ida y vuelta más tasa de desembarco (3 € de marzo a octubre, 2 € en invierno); desde Tuoro la travesía es más corta",
+          "En invierno hay pocas salidas: mirad el horario de temporada para tener tiempo en la isla y no perder el último barco",
+          "Los fines de semana de verano hay cola en el muelle: llegad pronto",
+          "Isla sin coches y sendero fácil; llevad agua y algo para el viento"
+        ],
+        "food": "Pescado de lago (tegamaccio, brustico) en las trattorias de la isla o de Passignano, o picnic en la orilla.",
+        "verdict": "Un día sereno y distinto del pueblo de siempre: con el barco, para los chicos es un pequeño viaje."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orario stagionale dei battelli Busitalia",
+        "en": "Seasonal Busitalia boat timetable",
+        "es": "Horario de temporada de los barcos de Busitalia"
+      }
+    ],
+    "sources": [
+      "https://www.fsbusitalia.it/it/umbria/titoli-di-viaggio-tariffe-umbria/biglietti-tariffe-servizi-navigazione-umbria.html",
+      "https://www.fsbusitalia.it/content/dam/fsbusitalia/documenti/umbria/orari/navigazione/Orario%20in%20vigore%20dal%2025%20ottobre%20al%2031%20dicembre%202026.pdf"
+    ]
+  },
+  "gubbio": {
+    "priority": "A",
+    "visit_h": 4,
+    "themes": [
+      "medieval",
+      "faith",
+      "panorama",
+      "roman",
+      "history"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 7,
+    "free_u18": false,
+    "train": false,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      12
+    ],
+    "booking": false,
+    "web": [
+      "https://www.funiviagubbio.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Città di pietra, la funivia «a cestello» e il lupo di San Francesco",
+        "summary": "Gubbio è una delle città medievali meglio conservate d'Italia, addossata al Monte Ingino. In Piazza Grande il Palazzo dei Consoli custodisce le Tavole Eugubine, testi in antica lingua umbra. Una funivia con cabine aperte sale alla Basilica di Sant'Ubaldo, dove si conservano i Ceri della festa del 15 maggio. Qui, secondo i Fioretti, San Francesco ammansì il lupo.",
+        "see": [
+          "Piazza Grande e Palazzo dei Consoli: Museo civico con le Tavole Eugubine",
+          "Funivia Colle Eletto: cabine aperte «a cestello» per due persone in piedi, circa 6 minuti fino a Sant'Ubaldo",
+          "Basilica di Sant'Ubaldo: il corpo del santo patrono e i tre Ceri",
+          "Chiesa di San Francesco e Chiesa della Vittorina, legata all'incontro con il lupo",
+          "Teatro romano ai piedi della città",
+          "Fontana del Bargello: tre giri attorno e si diventa «matti di Gubbio»"
+        ],
+        "kids": "La funivia a cestello è il momento clou: si sta in piedi, in due, sospesi sopra il bosco. Poi la storia del lupo, i Ceri giganti da vedere in basilica e la «patente da matto» alla Fontana del Bargello. Chi vuole camminare può scendere a piedi da Sant'Ubaldo per il sentiero.",
+        "tips": [
+          "Funivia: da novembre a marzo chiusa il mercoledì e ferma tra le 13:15 e le 14:30; prezzo da verificare",
+          "Palazzo dei Consoli: biglietto circa 5–7 € (da verificare)",
+          "Grande parcheggio in basso, in Piazza Quaranta Martiri; poi vie molto ripide",
+          "15 maggio, Corsa dei Ceri: spettacolo enorme ma città stracolma; a dicembre il grande albero di Natale luminoso sul Monte Ingino"
+        ],
+        "food": "Crescia (la torta al testo locale) farcita e piatti al tartufo; picnic nei prati vicino a Sant'Ubaldo.",
+        "verdict": "Tra le città più belle e divertenti da visitare con i ragazzi, ma lontana: meglio in un weekend con Frasassi."
+      },
+      "en": {
+        "tagline": "Stone city, the open “basket” cable car and St Francis's wolf",
+        "summary": "Gubbio is one of Italy's best-preserved medieval towns, built against Monte Ingino. On Piazza Grande, Palazzo dei Consoli holds the Iguvine Tablets, texts in the ancient Umbrian language. A cable car with open cabins climbs to the Basilica of Sant'Ubaldo, home of the Ceri carried in the 15 May festival. According to the Fioretti, this is where St Francis tamed the wolf.",
+        "see": [
+          "Piazza Grande and Palazzo dei Consoli: civic museum with the Iguvine Tablets",
+          "Funivia Colle Eletto: open “basket” cabins for two standing people, about 6 minutes up to Sant'Ubaldo",
+          "Basilica of Sant'Ubaldo: the patron saint's body and the three Ceri",
+          "Church of San Francesco and the Vittorina church, linked to the meeting with the wolf",
+          "Roman theatre at the foot of the town",
+          "Fontana del Bargello: run round it three times and you become one of the “madmen of Gubbio”"
+        ],
+        "kids": "The basket cable car is the highlight: you stand, two at a time, hanging above the woods. Then the wolf story, the giant Ceri in the basilica and the “madman's licence” at the Fontana del Bargello. Walkers can come down from Sant'Ubaldo on the footpath.",
+        "tips": [
+          "Cable car: November to March closed on Wednesdays and stopped 1:15–2:30 pm; price to be checked",
+          "Palazzo dei Consoli: ticket about €5–7 (to be checked)",
+          "Large car park at the bottom in Piazza Quaranta Martiri; then very steep streets",
+          "15 May, Corsa dei Ceri: a huge spectacle but the town is packed; in December the giant Christmas tree of lights on Monte Ingino"
+        ],
+        "food": "Crescia (local flatbread) with fillings and truffle dishes; picnic on the meadows near Sant'Ubaldo.",
+        "verdict": "One of the finest and most fun towns to visit with teenagers, but far: best as a weekend with Frasassi."
+      },
+      "es": {
+        "tagline": "Ciudad de piedra, el teleférico «de cesta» y el lobo de San Francisco",
+        "summary": "Gubbio es una de las ciudades medievales mejor conservadas de Italia, apoyada en el monte Ingino. En la Piazza Grande, el Palazzo dei Consoli guarda las Tablas Eugubinas, textos en antigua lengua umbra. Un teleférico de cabinas abiertas sube a la Basílica de Sant'Ubaldo, donde se guardan los Ceri de la fiesta del 15 de mayo. Aquí, según las Florecillas, San Francisco amansó al lobo.",
+        "see": [
+          "Piazza Grande y Palazzo dei Consoli: museo cívico con las Tablas Eugubinas",
+          "Funivia Colle Eletto: cabinas abiertas «de cesta» para dos personas de pie, unos 6 minutos hasta Sant'Ubaldo",
+          "Basílica de Sant'Ubaldo: el cuerpo del santo patrón y los tres Ceri",
+          "Iglesia de San Francisco e iglesia de la Vittorina, ligada al encuentro con el lobo",
+          "Teatro romano al pie de la ciudad",
+          "Fontana del Bargello: tres vueltas alrededor y te conviertes en «loco de Gubbio»"
+        ],
+        "kids": "El teleférico de cesta es el momento estrella: se va de pie, de dos en dos, colgados sobre el bosque. Después, la historia del lobo, los Ceri gigantes en la basílica y el «carné de loco» en la Fontana del Bargello. Quien quiera caminar puede bajar a pie desde Sant'Ubaldo por el sendero.",
+        "tips": [
+          "Teleférico: de noviembre a marzo cerrado los miércoles y parado entre las 13:15 y las 14:30; precio a verificar",
+          "Palazzo dei Consoli: entrada unos 5–7 € (a verificar)",
+          "Gran aparcamiento abajo, en Piazza Quaranta Martiri; luego calles muy empinadas",
+          "15 de mayo, Corsa dei Ceri: espectáculo enorme pero ciudad abarrotada; en diciembre, el gran árbol de Navidad de luces en el monte Ingino"
+        ],
+        "food": "Crescia (torta al testo local) rellena y platos con trufa; picnic en los prados junto a Sant'Ubaldo.",
+        "verdict": "De las ciudades más bonitas y divertidas para ir con chicos, pero lejos: mejor en un fin de semana con Frasassi."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari e prezzo della funivia Colle Eletto",
+        "en": "Colle Eletto cable car hours and price",
+        "es": "Horario y precio del teleférico Colle Eletto"
+      },
+      {
+        "it": "Orari e biglietto del Palazzo dei Consoli",
+        "en": "Palazzo dei Consoli hours and ticket",
+        "es": "Horario y entrada del Palazzo dei Consoli"
+      }
+    ],
+    "sources": [
+      "https://www.funiviagubbio.it/",
+      "https://www.funiviagubbio.it/orari.asp",
+      "https://museionline.info/musei/museo-civico-di-palazzo-dei-consoli"
+    ]
+  },
+  "frasassi": {
+    "priority": "A",
+    "visit_h": 3,
+    "themes": [
+      "underground",
+      "nature",
+      "faith",
+      "hike"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 18,
+    "free_u18": false,
+    "train": false,
+    "rain": true,
+    "months": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12
+    ],
+    "booking": true,
+    "web": [
+      "https://www.frasassi.com"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Grotte gigantesche di stalattiti e un tempio nascosto nella roccia",
+        "summary": "Le Grotte di Frasassi sono tra i complessi carsici più spettacolari d'Europa: la visita guidata attraversa sale enormi come l'Abisso Ancona, piene di stalattiti e stalagmiti, a 14 °C tutto l'anno. Nella stessa gola ci sono il Tempio del Valadier, tempietto neoclassico dentro una grotta, e l'abbazia romanica di San Vittore delle Chiuse.",
+        "see": [
+          "Percorso turistico delle grotte: circa 1,5 km e 75 minuti con guida, con alcune scalinate",
+          "Speleo avventura (percorso azzurro, circa 2 ore, dai 12 anni): tuta, casco e cunicoli fangosi",
+          "Tempio del Valadier e Santuario della Madonna di Frasassi, in una grotta sopra la gola (biglietto)",
+          "Abbazia romanica di San Vittore delle Chiuse, vicino alla biglietteria",
+          "Museo speleo-paleontologico di San Vittore, incluso nel biglietto delle grotte"
+        ],
+        "kids": "Uno dei posti che i ragazzi ricordano di più: sale grandi come cattedrali e forme strane da riconoscere (le guide le chiamano per nome). I più avventurosi, dai 12 anni, possono prenotare la speleo avventura: ci si sporca di fango strisciando nei cunicoli. Dopo, breve salita nella gola fino al tempio nella roccia.",
+        "tips": [
+          "Biglietto 20 € intero, 18 € dai 15 ai 25 anni, 14 € dai 6 ai 14; gruppi oltre 20 persone prenotano per telefono o email entro le 12 del giorno prima",
+          "Da novembre a febbraio: nei feriali solo due ingressi (11:30 e 15:30), nel weekend sei; chiuse il 4 e 25 dicembre e dal 7 al 30 gennaio",
+          "Ritirare i biglietti di gruppo alla biglietteria di San Vittore 30 minuti prima e prendere la navetta gratuita per l'ingresso",
+          "Dentro ci sono 14 °C: felpa e scarpe antiscivolo; sconsigliata ai cardiopatici",
+          "Speleo avventura: prenotazione solo per telefono, età minima 12 anni compiuti, da 40 € (azzurro) a 50 € (rosso)"
+        ],
+        "food": "Bar e ristoranti nella zona di San Vittore e Genga; picnic nella gola.",
+        "verdict": "Spettacolare e adatta a qualsiasi gruppo, ma troppo lontana per un giorno da Roma: perfetta come seconda giornata di un weekend con Gubbio."
+      },
+      "en": {
+        "tagline": "Gigantic stalactite caves and a temple hidden in the rock",
+        "summary": "The Frasassi Caves are among Europe's most spectacular karst systems: the guided tour crosses huge halls such as the Abisso Ancona, full of stalactites and stalagmites, at 14 °C all year. In the same gorge stand the Tempio del Valadier, a neoclassical temple inside a cave, and the Romanesque abbey of San Vittore delle Chiuse.",
+        "see": [
+          "Tourist route through the caves: about 1.5 km and 75 minutes with a guide, with some stairways",
+          "Speleo adventure (blue route, about 2 hours, age 12+): overalls, helmet and muddy crawlways",
+          "Tempio del Valadier and the Madonna di Frasassi sanctuary, in a cave above the gorge (ticket)",
+          "Romanesque abbey of San Vittore delle Chiuse, near the ticket office",
+          "San Vittore speleo-palaeontology museum, included in the cave ticket"
+        ],
+        "kids": "One of the places teenagers remember most: halls as big as cathedrals and strange shapes to spot (the guides name them). The bold ones aged 12+ can book the speleo adventure, crawling through mud. Afterwards, a short climb up the gorge to the temple in the rock.",
+        "tips": [
+          "Tickets €20 full, €18 ages 15–25, €14 ages 6–14; groups over 20 book by phone or email by noon the day before",
+          "November to February: only two weekday entries (11:30 and 15:30), six at weekends; closed 4 and 25 December and 7–30 January",
+          "Collect group tickets at the San Vittore ticket office 30 minutes before and take the free shuttle to the entrance",
+          "It is 14 °C inside: sweatshirt and non-slip shoes; not advised for people with heart conditions",
+          "Speleo adventure: phone booking only, minimum age 12, from €40 (blue) to €50 (red)"
+        ],
+        "food": "Cafés and restaurants around San Vittore and Genga; picnic in the gorge.",
+        "verdict": "Spectacular and suitable for any group, but too far for a day from Rome: perfect as day two of a weekend with Gubbio."
+      },
+      "es": {
+        "tagline": "Cuevas gigantescas de estalactitas y un templo escondido en la roca",
+        "summary": "Las Grutas de Frasassi están entre los complejos kársticos más espectaculares de Europa: la visita guiada atraviesa salas enormes como el Abisso Ancona, llenas de estalactitas y estalagmitas, a 14 °C todo el año. En el mismo desfiladero están el Tempio del Valadier, un templete neoclásico dentro de una cueva, y la abadía románica de San Vittore delle Chiuse.",
+        "see": [
+          "Recorrido turístico de las grutas: unos 1,5 km y 75 minutos con guía, con algunas escaleras",
+          "Espeleoaventura (recorrido azul, unas 2 horas, desde 12 años): mono, casco y gateras con barro",
+          "Tempio del Valadier y Santuario de la Madonna di Frasassi, en una cueva sobre el desfiladero (entrada)",
+          "Abadía románica de San Vittore delle Chiuse, junto a la taquilla",
+          "Museo espeleo-paleontológico de San Vittore, incluido en la entrada de las grutas"
+        ],
+        "kids": "De los sitios que más recuerdan los chicos: salas grandes como catedrales y formas raras que reconocer (los guías les ponen nombre). Los más atrevidos, desde 12 años, pueden reservar la espeleoaventura y arrastrarse por el barro. Después, breve subida por el desfiladero hasta el templo en la roca.",
+        "tips": [
+          "Entrada 20 € general, 18 € de 15 a 25 años, 14 € de 6 a 14; los grupos de más de 20 reservan por teléfono o email antes de las 12 del día anterior",
+          "De noviembre a febrero: entre semana solo dos entradas (11:30 y 15:30), seis los fines de semana; cerradas el 4 y 25 de diciembre y del 7 al 30 de enero",
+          "Recoger las entradas de grupo en la taquilla de San Vittore 30 minutos antes y tomar la lanzadera gratuita hasta la entrada",
+          "Dentro hay 14 °C: sudadera y calzado antideslizante; no recomendada a cardiópatas",
+          "Espeleoaventura: reserva solo por teléfono, edad mínima 12 años cumplidos, de 40 € (azul) a 50 € (rojo)"
+        ],
+        "food": "Bares y restaurantes en la zona de San Vittore y Genga; picnic en el desfiladero.",
+        "verdict": "Espectacular y apta para cualquier grupo, pero demasiado lejos para un día desde Roma: perfecta como segundo día de un fin de semana con Gubbio."
+      }
+    },
+    "verify": [
+      {
+        "it": "Apertura del Tempio del Valadier (sul sito compaiono avvisi di lavori)",
+        "en": "Tempio del Valadier opening (the site has shown maintenance notices)",
+        "es": "Apertura del Tempio del Valadier (la web ha mostrado avisos de obras)"
+      },
+      {
+        "it": "Prenotazione di gruppo e orario d'ingresso alle grotte",
+        "en": "Group booking and cave entry time",
+        "es": "Reserva de grupo y hora de entrada a las grutas"
+      }
+    ],
+    "sources": [
+      "https://www.frasassi.com/it/orari-costi/",
+      "https://www.frasassi.com/it/attivita/info-utili/",
+      "https://www.frasassi.com/it/attivita/percorso-turistico/",
+      "https://www.frasassi.com/it/attivita/speleo-avventura-azzurro/"
+    ]
+  },
+  "ascoli": {
+    "priority": "B",
+    "visit_h": 3.5,
+    "themes": [
+      "medieval",
+      "art",
+      "food",
+      "roman",
+      "history"
+    ],
+    "kids": 2,
+    "effort": 1,
+    "cost": 0,
+    "free_u18": false,
+    "train": false,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [],
+    "text": {
+      "it": {
+        "tagline": "La città di travertino: Piazza del Popolo e le olive all'ascolana",
+        "summary": "Ascoli Piceno è una città elegante tutta in travertino, con torri, chiese romaniche e un ponte romano ancora in uso. Piazza del Popolo, chiusa da portici e dal Palazzo dei Capitani, è tra le più belle d'Italia, con lo storico Caffè Meletti. A luglio e agosto c'è la Quintana, giostra cavalleresca in costume.",
+        "see": [
+          "Piazza del Popolo, Palazzo dei Capitani e lo storico Caffè Meletti in stile liberty",
+          "Chiesa di San Francesco e Loggia dei Mercanti",
+          "Piazza Arringo con il Duomo di Sant'Emidio e il Battistero",
+          "Ponte romano di Solestà sul Tronto",
+          "Pinacoteca civica e Museo archeologico statale"
+        ],
+        "kids": "Città più da adulti, ma piana e piacevole da girare. Idee: caccia alle torri (quante se ne contano?), assaggio di olive all'ascolana fritte al momento e, se capita, la Quintana con sbandieratori e cavalieri.",
+        "tips": [
+          "Centro piano e in buona parte pedonale: parcheggio ai margini",
+          "Pinacoteca civica chiusa il lunedì (da verificare)",
+          "Museo archeologico statale: gratis sotto i 18 anni",
+          "Quintana: un'edizione a luglio e una ad agosto, date da verificare sul sito del Comune"
+        ],
+        "food": "Olive all'ascolana (ripiene di carne e fritte) e fritto misto ascolano in qualsiasi friggitoria, da mangiare passeggiando.",
+        "verdict": "Una delle città più belle delle Marche, ma lontana e con poco per i ragazzi: ideale dentro un viaggio di più giorni."
+      },
+      "en": {
+        "tagline": "The travertine city: Piazza del Popolo and olive all'ascolana",
+        "summary": "Ascoli Piceno is an elegant city built entirely of travertine, with towers, Romanesque churches and a Roman bridge still in use. Piazza del Popolo, framed by arcades and the Palazzo dei Capitani, is one of Italy's finest squares, with the historic Caffè Meletti. In July and August it hosts the Quintana, a costumed jousting tournament.",
+        "see": [
+          "Piazza del Popolo, Palazzo dei Capitani and the historic Art Nouveau Caffè Meletti",
+          "Church of San Francesco and Loggia dei Mercanti",
+          "Piazza Arringo with the Cathedral of Sant'Emidio and the Baptistery",
+          "Roman Solestà bridge over the Tronto",
+          "Civic art gallery and state archaeological museum"
+        ],
+        "kids": "More of a city for adults, but flat and pleasant to walk. Ideas: a tower hunt (how many can they count?), tasting freshly fried olive all'ascolana and, if you are lucky, the Quintana with flag-wavers and knights.",
+        "tips": [
+          "Flat, largely pedestrian centre: park on the edge",
+          "Civic art gallery closed on Mondays (to be checked)",
+          "State archaeological museum: free under 18",
+          "Quintana: one edition in July and one in August, dates to be checked on the Comune website"
+        ],
+        "food": "Olive all'ascolana (stuffed with meat and fried) and Ascoli-style fritto misto from any fry shop, eaten while strolling.",
+        "verdict": "One of the most beautiful cities in the Marche, but far and with little for teenagers: ideal within a multi-day trip."
+      },
+      "es": {
+        "tagline": "La ciudad de travertino: Piazza del Popolo y las olive all'ascolana",
+        "summary": "Ascoli Piceno es una ciudad elegante construida toda en travertino, con torres, iglesias románicas y un puente romano todavía en uso. La Piazza del Popolo, rodeada de soportales y del Palazzo dei Capitani, es de las más bellas de Italia, con el histórico Caffè Meletti. En julio y agosto se celebra la Quintana, torneo caballeresco con trajes de época.",
+        "see": [
+          "Piazza del Popolo, Palazzo dei Capitani y el histórico Caffè Meletti, de estilo modernista",
+          "Iglesia de San Francisco y Loggia dei Mercanti",
+          "Piazza Arringo con la catedral de Sant'Emidio y el baptisterio",
+          "Puente romano de Solestà sobre el Tronto",
+          "Pinacoteca cívica y Museo arqueológico estatal"
+        ],
+        "kids": "Ciudad más para adultos, pero llana y agradable de recorrer. Ideas: caza de torres (¿cuántas cuentan?), probar olive all'ascolana recién fritas y, si coincide, la Quintana con abanderados y caballeros.",
+        "tips": [
+          "Centro llano y en buena parte peatonal: aparcar en los bordes",
+          "Pinacoteca cívica cerrada los lunes (a verificar)",
+          "Museo arqueológico estatal: gratis para menores de 18",
+          "Quintana: una edición en julio y otra en agosto, fechas a verificar en la web del Comune"
+        ],
+        "food": "Olive all'ascolana (rellenas de carne y fritas) y fritto misto ascolano en cualquier freiduría, para comer paseando.",
+        "verdict": "Una de las ciudades más bonitas de las Marcas, pero lejos y con poco para los chicos: ideal dentro de un viaje de varios días."
+      }
+    },
+    "verify": [
+      {
+        "it": "Date della Quintana dell'anno scelto",
+        "en": "Quintana dates for your year",
+        "es": "Fechas de la Quintana del año elegido"
+      },
+      {
+        "it": "Orari e biglietti di Pinacoteca e Museo archeologico",
+        "en": "Hours and tickets of the art gallery and archaeological museum",
+        "es": "Horarios y entradas de la Pinacoteca y del Museo arqueológico"
+      }
+    ],
+    "sources": [
+      "https://www.italia.it/it/marche/ascoli-piceno/musei/pinacoteca-civica-ascoli-piceno",
+      "https://cultura.gov.it/luogo/museo-archeologico-nazionale-di-ascoli-piceno"
+    ]
+  }
+}

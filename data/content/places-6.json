@@ -1,0 +1,2402 @@
+{
+  "tagliacozzo": {
+    "priority": "B",
+    "visit_h": 2,
+    "themes": [
+      "medieval",
+      "village",
+      "faith",
+      "history"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": false,
+    "train": true,
+    "rain": false,
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [
+      "https://www.comune.tagliacozzo.aq.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Borgo medievale della Marsica, con piazze scenografiche e il beato Tommaso da Celano",
+        "summary": "Tagliacozzo è un borgo di pietra ai piedi dei monti, con una piazza scenografica e vicoli in salita. Dante lo cita nell'Inferno per la battaglia del 1268. È una buona prima tappa per una giornata in Marsica, non una meta da giornata intera.",
+        "see": [
+          "Piazza dell'Obelisco: la piazza principale, con la fontana e i palazzi nobiliari",
+          "Chiesa e convento di San Francesco: custodisce le spoglie del beato Tommaso da Celano, primo biografo di San Francesco",
+          "Palazzo Ducale (Orsini-Colonna): si vede da fuori; visite interne solo in occasioni particolari (da verificare)",
+          "Vicoli e scalinate del centro storico, fino alle chiese della parte alta"
+        ],
+        "kids": "Il borgo si gira in un'ora: funziona una caccia al tesoro fotografica (stemmi, fontane, portali, la terzina di Dante). Da solo non entusiasma i più grandi: abbinalo ad Alba Fucens e Celano.",
+        "tips": [
+          "Parcheggia nella parte bassa del paese e sali a piedi",
+          "In chiesa abbigliamento adeguato e silenzio; orari delle Messe variabili",
+          "D'inverno fa freddo e può nevicare: il paese è a circa 740 m",
+          "Raggiungibile in treno sulla linea Roma–Pescara; la stazione è nella parte bassa del paese"
+        ],
+        "food": "Cucina di montagna abruzzese: arrosticini, pecorino, sagne e fagioli; per il pranzo al sacco meglio proseguire verso Alba Fucens.",
+        "verdict": "Bello e tranquillo, ma breve: una tappa piacevole, non una destinazione."
+      },
+      "en": {
+        "tagline": "Medieval Marsica town with handsome squares and the tomb of Blessed Thomas of Celano",
+        "summary": "Tagliacozzo is a stone town at the foot of the mountains, with a theatrical main square and steep lanes. Dante mentions it in the Inferno because of the battle of 1268. It is a good first stop on a Marsica day, not a full-day destination.",
+        "see": [
+          "Piazza dell'Obelisco: the main square, with its fountain and noble palaces",
+          "Church and friary of San Francesco: holds the remains of Blessed Thomas of Celano, St Francis's first biographer",
+          "Palazzo Ducale (Orsini-Colonna): seen from outside; inside only on special occasions (to be checked)",
+          "Lanes and stairways of the old town, up to the churches in the upper part"
+        ],
+        "kids": "You can walk the town in an hour: a photo treasure hunt works well (coats of arms, fountains, doorways, Dante's lines). On its own it won't thrill older teens: combine it with Alba Fucens and Celano.",
+        "tips": [
+          "Park in the lower part of town and walk up",
+          "In church: modest clothing and silence; Mass times vary",
+          "Cold in winter, snow possible: the town is at about 740 m",
+          "Reachable by train on the Rome–Pescara line; the station is in the lower part of town"
+        ],
+        "food": "Abruzzo mountain food: arrosticini (lamb skewers), pecorino, sagne e fagioli (pasta and beans); for a packed lunch, move on to Alba Fucens.",
+        "verdict": "Pretty and quiet but short: a pleasant stop, not a destination."
+      },
+      "es": {
+        "tagline": "Pueblo medieval de la Marsica, con plazas escenográficas y el beato Tomás de Celano",
+        "summary": "Tagliacozzo es un pueblo de piedra al pie de los montes, con una plaza escenográfica y callejuelas en cuesta. Dante lo cita en el Infierno por la batalla de 1268. Es una buena primera parada para un día en la Marsica, no un destino de día entero.",
+        "see": [
+          "Piazza dell'Obelisco: la plaza principal, con la fuente y los palacios nobles",
+          "Iglesia y convento de San Francesco: guarda los restos del beato Tomás de Celano, primer biógrafo de San Francisco",
+          "Palazzo Ducale (Orsini-Colonna): se ve por fuera; visitas interiores solo en ocasiones especiales (a verificar)",
+          "Callejuelas y escalinatas del casco antiguo, hasta las iglesias de la parte alta"
+        ],
+        "kids": "El pueblo se recorre en una hora: funciona una gincana fotográfica (escudos, fuentes, portales, los versos de Dante). Solo no entusiasma a los mayores: combínalo con Alba Fucens y Celano.",
+        "tips": [
+          "Aparca en la parte baja del pueblo y sube a pie",
+          "En la iglesia, ropa adecuada y silencio; horarios de misa variables",
+          "En invierno hace frío y puede nevar: el pueblo está a unos 740 m",
+          "Se llega en tren por la línea Roma–Pescara; la estación está en la parte baja del pueblo"
+        ],
+        "food": "Cocina de montaña de los Abruzos: arrosticini (brochetas de cordero), pecorino, sagne e fagioli; para el pícnic, mejor seguir hasta Alba Fucens.",
+        "verdict": "Bonito y tranquilo, pero breve: una parada agradable, no un destino."
+      }
+    },
+    "verify": [
+      {
+        "it": "Apertura della chiesa di San Francesco e visite al Palazzo Ducale",
+        "en": "Opening of San Francesco church and visits to Palazzo Ducale",
+        "es": "Apertura de la iglesia de San Francesco y visitas al Palazzo Ducale"
+      }
+    ],
+    "sources": []
+  },
+  "alba-fucens": {
+    "priority": "B",
+    "visit_h": 1.5,
+    "themes": [
+      "roman",
+      "history",
+      "panorama",
+      "faith"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [
+      "https://museiabruzzo.cultura.gov.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Città romana ai piedi del Velino, a ingresso libero e quasi deserta",
+        "summary": "Colonia romana fondata alla fine del IV secolo a.C., con foro, basilica, terme, anfiteatro e strade lastricate sotto la mole del monte Velino. L'area è visitabile liberamente e d'inverno è quasi vuota. Sopra gli scavi c'è la chiesa romanica di San Pietro, costruita su un tempio di Apollo.",
+        "see": [
+          "Anfiteatro: si entra nell'arena come i gladiatori",
+          "Foro, basilica e terme: la pianta di una città romana leggibile a colpo d'occhio",
+          "Strade lastricate con i solchi dei carri",
+          "Chiesa di San Pietro: romanica, con colonne antiche e un ambone cosmatesco (aperture limitate)",
+          "Panorama sul Velino e sulla piana del Fucino"
+        ],
+        "kids": "Spazio aperto per muoversi: sfida da archeologi (trovare terme, foro e anfiteatro sulla mappa), un combattimento simulato nell'arena, picnic sul prato. Senza una guida o un minimo di preparazione, per i più grandi resta “un campo di pietre”.",
+        "tips": [
+          "Ingresso libero e gratuito; visite guidate solo su prenotazione o in giornate speciali (da verificare)",
+          "Niente ombra né servizi: acqua e cappello d'estate, giacca d'inverno (si è a circa 1.000 m)",
+          "Terreno irregolare e prati: scarpe chiuse",
+          "La chiesa di San Pietro apre solo in alcuni orari (da verificare)"
+        ],
+        "food": "Perfetto per il pranzo al sacco sul prato; trattorie a Massa d'Albe e ad Avezzano.",
+        "verdict": "Uno dei siti romani più suggestivi vicino a Roma, se ci si prepara un minimo."
+      },
+      "en": {
+        "tagline": "Roman town below Monte Velino, free to enter and almost empty",
+        "summary": "A Roman colony founded at the end of the 4th century BC, with forum, basilica, baths, amphitheatre and paved streets below the bulk of Monte Velino. The site is open and free, and almost deserted in winter. Above the ruins stands the Romanesque church of San Pietro, built on a temple of Apollo.",
+        "see": [
+          "Amphitheatre: walk into the arena like a gladiator",
+          "Forum, basilica and baths: the plan of a Roman town at a glance",
+          "Paved streets with cart ruts",
+          "San Pietro church: Romanesque, with ancient columns and a Cosmatesque pulpit (limited opening)",
+          "Views of Monte Velino and the Fucino plain"
+        ],
+        "kids": "Open space to move around: an archaeologist challenge (find baths, forum and amphitheatre on the map), a mock fight in the arena, a picnic on the grass. Without a guide or a bit of preparation, older teens will see “a field of stones”.",
+        "tips": [
+          "Free, open access; guided tours only by booking or on special days (to be checked)",
+          "No shade or facilities: water and hats in summer, jackets in winter (about 1,000 m up)",
+          "Uneven ground and grass: closed shoes",
+          "San Pietro church opens only at certain times (to be checked)"
+        ],
+        "food": "Ideal for a packed lunch on the grass; trattorias in Massa d'Albe and Avezzano.",
+        "verdict": "One of the most atmospheric Roman sites near Rome, if you prepare a little."
+      },
+      "es": {
+        "tagline": "Ciudad romana al pie del Velino, de acceso libre y casi desierta",
+        "summary": "Colonia romana fundada a finales del siglo IV a.C., con foro, basílica, termas, anfiteatro y calles empedradas bajo la mole del monte Velino. El recinto es de acceso libre y en invierno está casi vacío. Sobre las ruinas está la iglesia románica de San Pietro, construida sobre un templo de Apolo.",
+        "see": [
+          "Anfiteatro: se entra en la arena como los gladiadores",
+          "Foro, basílica y termas: el plano de una ciudad romana de un vistazo",
+          "Calles empedradas con las huellas de los carros",
+          "Iglesia de San Pietro: románica, con columnas antiguas y un ambón cosmatesco (apertura limitada)",
+          "Vistas al Velino y a la llanura del Fucino"
+        ],
+        "kids": "Espacio abierto para moverse: reto de arqueólogos (encontrar termas, foro y anfiteatro en el mapa), un combate simulado en la arena, pícnic en el prado. Sin guía o algo de preparación, para los mayores será “un campo de piedras”.",
+        "tips": [
+          "Entrada libre y gratuita; visitas guiadas solo con reserva o en días especiales (a verificar)",
+          "Sin sombra ni servicios: agua y gorra en verano, chaqueta en invierno (unos 1.000 m de altitud)",
+          "Terreno irregular y prados: calzado cerrado",
+          "La iglesia de San Pietro abre solo en algunos horarios (a verificar)"
+        ],
+        "food": "Perfecto para comer de pícnic en el prado; trattorias en Massa d'Albe y Avezzano.",
+        "verdict": "Uno de los yacimientos romanos más sugerentes cerca de Roma, si se prepara un poco."
+      }
+    },
+    "verify": [
+      {
+        "it": "Visite guidate e apertura della chiesa di San Pietro",
+        "en": "Guided tours and opening of San Pietro church",
+        "es": "Visitas guiadas y apertura de la iglesia de San Pietro"
+      }
+    ],
+    "sources": [
+      "https://cultura.gov.it/luogo/area-archeologica-di-alba-fucens",
+      "https://museiabruzzo.cultura.gov.it/wp-content/uploads/2026/05/Carta-dei-servizi-Alba-Fucens-2026.pdf"
+    ]
+  },
+  "celano": {
+    "priority": "B",
+    "visit_h": 3,
+    "themes": [
+      "castle",
+      "hike",
+      "nature",
+      "medieval"
+    ],
+    "kids": 3,
+    "effort": 3,
+    "cost": 0,
+    "free_u18": true,
+    "train": false,
+    "rain": true,
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [
+      "https://www.comune.celano.aq.it",
+      "https://www.parcosirentevelino.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Un castello da fiaba sul Fucino e gole profonde da percorrere a piedi",
+        "summary": "Celano è dominata dal Castello Piccolomini, che ospita il Museo d'arte sacra della Marsica e i reperti del lago del Fucino, prosciugato nell'Ottocento. Appena fuori dal paese si aprono le Gole di Celano, un canyon stretto tra pareti altissime nel Parco Sirente-Velino. Il castello è una visita facile; le gole sono una vera escursione.",
+        "see": [
+          "Castello Piccolomini: torri, cortile con loggiato, museo d'arte sacra e collezione Torlonia",
+          "Gole di Celano: canyon calcareo lungo il letto del torrente, con la Fonte degli Innamorati a metà percorso",
+          "Centro storico sotto il castello, patria del beato Tommaso da Celano",
+          "Vista sulla piana del Fucino, un tempo il terzo lago d'Italia"
+        ],
+        "kids": "Il castello piace: torri, mura e la storia del lago “sparito”. Per ragazzi allenati la traversata delle gole è un'avventura vera (massi da scavalcare, pareti a strapiombo); con gruppi misti basta entrare per un tratto dall'imbocco e tornare indietro.",
+        "tips": [
+          "Castello statale: gratis sotto i 18 anni; orari ridotti e variabili, a volte solo in alcuni giorni (da verificare prima di partire)",
+          "Gole: 4–5 ore, in gran parte nel letto del torrente; solo con tempo asciutto, mai dopo piogge o con il disgelo",
+          "Per un gruppo di ragazzi conviene una guida escursionistica o il CAI",
+          "Scarpe da trekking e acqua; niente scarpe da ginnastica lisce"
+        ],
+        "food": "Pranzo al sacco all'imbocco delle gole o in paese; prodotti della Marsica: patate e carote del Fucino, arrosticini.",
+        "verdict": "Da combinare: castello per tutti, gole solo per gruppi in forma e con meteo sicuro."
+      },
+      "en": {
+        "tagline": "A fairy-tale castle above the Fucino plain and deep gorges to walk through",
+        "summary": "Celano is dominated by Castello Piccolomini, home to the Marsica sacred-art museum and finds from Lake Fucino, drained in the 19th century. Just outside town the Gole di Celano open up: a narrow canyon between towering walls in the Sirente-Velino park. The castle is an easy visit; the gorge is a real hike.",
+        "see": [
+          "Castello Piccolomini: towers, arcaded courtyard, sacred-art museum and Torlonia collection",
+          "Gole di Celano: limestone canyon along the stream bed, with the Fonte degli Innamorati spring halfway",
+          "Old town below the castle, birthplace of Blessed Thomas of Celano",
+          "View over the Fucino plain, once Italy's third-largest lake"
+        ],
+        "kids": "The castle works: towers, walls and the story of the lake that “disappeared”. For fit teens the gorge traverse is a real adventure (boulders to climb over, sheer walls); with mixed groups just walk a stretch in from the entrance and back.",
+        "tips": [
+          "State-run castle: free under 18; short and changing hours, sometimes only on certain days (check before going)",
+          "Gorge: 4–5 hours, mostly in the stream bed; only in dry weather, never after rain or during snowmelt",
+          "For a youth group, hire a hiking guide or go with CAI",
+          "Hiking shoes and water; no smooth trainers"
+        ],
+        "food": "Packed lunch at the gorge entrance or in town; local produce: Fucino potatoes and carrots, arrosticini.",
+        "verdict": "Best combined: castle for everyone, gorge only for fit groups with safe weather."
+      },
+      "es": {
+        "tagline": "Un castillo de cuento sobre el Fucino y gargantas profundas para recorrer a pie",
+        "summary": "Celano está dominada por el Castello Piccolomini, que alberga el Museo de arte sacro de la Marsica y hallazgos del lago Fucino, desecado en el siglo XIX. A las afueras se abren las Gole di Celano, un cañón estrecho entre paredes altísimas en el parque Sirente-Velino. El castillo es una visita fácil; las gargantas, una excursión de verdad.",
+        "see": [
+          "Castello Piccolomini: torres, patio con galería, museo de arte sacro y colección Torlonia",
+          "Gole di Celano: cañón calizo por el lecho del torrente, con la Fonte degli Innamorati a mitad de camino",
+          "Casco antiguo bajo el castillo, cuna del beato Tomás de Celano",
+          "Vista sobre la llanura del Fucino, antes el tercer lago de Italia"
+        ],
+        "kids": "El castillo gusta: torres, murallas y la historia del lago “desaparecido”. Para chavales en forma, la travesía de las gargantas es una aventura (bloques que trepar, paredes verticales); con grupos mixtos basta entrar un tramo desde la boca y volver.",
+        "tips": [
+          "Castillo estatal: gratis para menores de 18; horarios reducidos y variables, a veces solo algunos días (a verificar antes de ir)",
+          "Gargantas: 4–5 horas, casi todo por el lecho del torrente; solo con tiempo seco, nunca tras lluvias o con el deshielo",
+          "Para un grupo de chavales conviene un guía de montaña o el CAI",
+          "Botas de montaña y agua; nada de zapatillas lisas"
+        ],
+        "food": "Pícnic en la boca de las gargantas o en el pueblo; productos de la Marsica: patatas y zanahorias del Fucino, arrosticini.",
+        "verdict": "Para combinar: castillo para todos, gargantas solo para grupos en forma y con buen tiempo."
+      }
+    },
+    "verify": [
+      {
+        "it": "Giorni e orari di apertura del Castello Piccolomini",
+        "en": "Opening days and hours of Castello Piccolomini",
+        "es": "Días y horarios de apertura del Castello Piccolomini"
+      },
+      {
+        "it": "Condizioni del sentiero delle Gole ed eventuali limiti di accesso (anche di età)",
+        "en": "Gorge trail conditions and any access limits (including age)",
+        "es": "Estado del sendero de las Gole y posibles límites de acceso (también de edad)"
+      }
+    ],
+    "sources": [
+      "https://cultura.gov.it/luogo/castello-piccolomini-collezione-torlonia-e-museo-d-arte-sacra-della-marsica",
+      "https://www.komoot.com/highlight/490832"
+    ]
+  },
+  "laquila": {
+    "priority": "B",
+    "visit_h": 4,
+    "themes": [
+      "faith",
+      "history",
+      "medieval",
+      "castle",
+      "art"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": true,
+    "train": true,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "booking": false,
+    "web": [
+      "https://www.comune.laquila.it",
+      "https://museonazionaledabruzzo.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Celestino V, la Perdonanza e una città che rinasce dopo il terremoto",
+        "summary": "Il capoluogo d'Abruzzo, colpito dal terremoto del 2009, ha riaperto gran parte delle sue chiese e piazze, ma i cantieri fanno ancora parte del paesaggio. A Collemaggio è sepolto Celestino V, il papa che istituì la Perdonanza, considerata il primo giubileo. È una tappa forte per un gruppo con interesse religioso e civico.",
+        "see": [
+          "Basilica di Santa Maria di Collemaggio: facciata a disegni bianchi e rosa, tomba di Celestino V e Porta Santa",
+          "Basilica di San Bernardino: custodisce il corpo di San Bernardino da Siena",
+          "Fontana delle 99 Cannelle (1272): mascheroni di pietra legati alla leggenda dei 99 castelli fondatori",
+          "Castello cinquecentesco: fortezza spagnola con fossato e bastioni, oggi sede del Museo Nazionale d'Abruzzo",
+          "Centro storico e cantieri della ricostruzione: Piazza Duomo, palazzi restaurati, gru ancora al lavoro"
+        ],
+        "kids": "La fortezza con fossato e bastioni fa presa (chiedere se è esposto lo scheletro di mammut). L'idea più forte è raccontare il terremoto e la ricostruzione con una guida locale. Gioco: contare i mascheroni delle 99 Cannelle.",
+        "tips": [
+          "Castello/Museo Nazionale: martedì–domenica 9–19, lunedì chiuso; gratis sotto i 18 anni, tariffa gruppi per gli adulti",
+          "Perdonanza: la Porta Santa di Collemaggio si apre la sera del 28 agosto per 24 ore; città piena",
+          "Chiese: abbigliamento adeguato e silenzio durante le funzioni; orari variabili",
+          "In centro ZTL e cantieri: parcheggia fuori dalle mura e cammina",
+          "Da Roma ci sono autobus diretti per L'Aquila (orari da verificare)"
+        ],
+        "food": "Arrosticini, zuppe di legumi e il torrone tenero al cioccolato aquilano; molti bar e trattorie in centro.",
+        "verdict": "Più toccante che da cartolina: vale per Celestino V e per capire la ricostruzione."
+      },
+      "en": {
+        "tagline": "Pope Celestine V, the Perdonanza and a city rebuilding after the earthquake",
+        "summary": "Abruzzo's capital, hit by the 2009 earthquake, has reopened most of its churches and squares, but building sites are still part of the scenery. Collemaggio holds the tomb of Celestine V, the pope who created the Perdonanza, considered the first jubilee. A strong stop for a group interested in faith and civic history.",
+        "see": [
+          "Basilica di Santa Maria di Collemaggio: white-and-pink patterned facade, tomb of Celestine V and Holy Door",
+          "Basilica di San Bernardino: holds the body of St Bernardine of Siena",
+          "Fontana delle 99 Cannelle (1272): stone masks linked to the legend of the 99 founding castles",
+          "16th-century castle: Spanish fortress with moat and bastions, now home to the National Museum of Abruzzo",
+          "Old town and reconstruction sites: Piazza Duomo, restored palaces, cranes still at work"
+        ],
+        "kids": "The fortress with moat and bastions grabs attention (ask whether the mammoth skeleton is on display). The strongest idea is to tell the story of the earthquake and the rebuilding with a local guide. Game: count the masks of the 99 Cannelle.",
+        "tips": [
+          "Castle/National Museum: Tuesday–Sunday 9–19, closed Monday; free under 18, group rate for adults",
+          "Perdonanza: Collemaggio's Holy Door opens on the evening of 28 August for 24 hours; the city is packed",
+          "Churches: modest clothing and silence during services; hours vary",
+          "Limited-traffic zone and building sites downtown: park outside the walls and walk",
+          "Direct buses run from Rome to L'Aquila (timetables to be checked)"
+        ],
+        "food": "Arrosticini, bean and lentil soups and L'Aquila's soft chocolate nougat; plenty of bars and trattorias downtown.",
+        "verdict": "Moving rather than picture-perfect: worth it for Celestine V and to understand the rebuilding."
+      },
+      "es": {
+        "tagline": "Celestino V, la Perdonanza y una ciudad que renace tras el terremoto",
+        "summary": "La capital de los Abruzos, golpeada por el terremoto de 2009, ha reabierto gran parte de sus iglesias y plazas, pero las obras siguen formando parte del paisaje. En Collemaggio está enterrado Celestino V, el papa que instituyó la Perdonanza, considerada el primer jubileo. Una parada fuerte para un grupo con interés religioso y cívico.",
+        "see": [
+          "Basílica de Santa Maria di Collemaggio: fachada con dibujos blancos y rosas, tumba de Celestino V y Puerta Santa",
+          "Basílica de San Bernardino: guarda el cuerpo de San Bernardino de Siena",
+          "Fontana delle 99 Cannelle (1272): mascarones de piedra ligados a la leyenda de los 99 castillos fundadores",
+          "Castillo del siglo XVI: fortaleza española con foso y bastiones, hoy sede del Museo Nacional de los Abruzos",
+          "Casco antiguo y obras de reconstrucción: Piazza Duomo, palacios restaurados, grúas aún trabajando"
+        ],
+        "kids": "La fortaleza con foso y bastiones engancha (pregunta si está expuesto el esqueleto de mamut). La idea más potente es contar el terremoto y la reconstrucción con un guía local. Juego: contar los mascarones de las 99 Cannelle.",
+        "tips": [
+          "Castillo/Museo Nacional: martes a domingo 9–19, lunes cerrado; gratis para menores de 18, tarifa de grupo para adultos",
+          "Perdonanza: la Puerta Santa de Collemaggio se abre la tarde del 28 de agosto durante 24 horas; ciudad llena",
+          "Iglesias: ropa adecuada y silencio durante las celebraciones; horarios variables",
+          "Centro con ZTL y obras: aparca fuera de las murallas y camina",
+          "Hay autobuses directos de Roma a L'Aquila (horarios a verificar)"
+        ],
+        "food": "Arrosticini, sopas de legumbres y el turrón blando de chocolate aquilano; muchos bares y trattorias en el centro.",
+        "verdict": "Más conmovedora que de postal: vale por Celestino V y para entender la reconstrucción."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari di Collemaggio e San Bernardino",
+        "en": "Opening hours of Collemaggio and San Bernardino",
+        "es": "Horarios de Collemaggio y San Bernardino"
+      },
+      {
+        "it": "Esposizione del mammut nel Castello",
+        "en": "Whether the mammoth is on display in the castle",
+        "es": "Si el mamut está expuesto en el castillo"
+      }
+    ],
+    "sources": [
+      "https://museonazionaledabruzzo.it/orari/",
+      "https://museonazionaledabruzzo.it/visita/biglietti-munda/",
+      "https://cultura.gov.it/luogo/basilica-di-santa-maria-di-collemaggio"
+    ]
+  },
+  "stiffe": {
+    "priority": "B",
+    "visit_h": 1.5,
+    "themes": [
+      "underground",
+      "waterfall",
+      "nature"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 12,
+    "free_u18": false,
+    "train": false,
+    "rain": true,
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "booking": true,
+    "web": [
+      "https://www.grottestiffe.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Grotta con fiume sotterraneo, laghetti e cascate che rimbombano",
+        "summary": "Le Grotte di Stiffe sono una risorgenza: un fiume scorre dentro la montagna e torna alla luce sopra il borgo di Stiffe. Il percorso guidato, di circa 700 metri, segue il torrente tra concrezioni, laghetti e cascate sotterranee. Visita breve e sicura, ottima con la pioggia.",
+        "see": [
+          "Il fiume sotterraneo, che si sente prima di vederlo",
+          "Le sale delle cascate, più impressionanti dopo le piogge",
+          "Concrezioni e laghetti lungo passerelle in cemento e grate d'acciaio",
+          "Il borgo di Stiffe, all'uscita della forra"
+        ],
+        "kids": "Piace a tutte le età: buio, rumore dell'acqua, caschetto in testa. Prima della visita si può fare un piccolo quiz su stalattiti e stalagmiti; dentro si ascolta la guida (vietato fotografare).",
+        "tips": [
+          "Visita solo guidata, circa 1 ora; dentro 10 °C tutto l'anno: giacca anche d'estate",
+          "Aperta tutti i giorni tranne Natale e la mattina di Capodanno, con pausa 13–15; ultimo ingresso alle 17 in inverno e alle 18 in estate",
+          "Gruppi da 20 persone in su: prenotare per avere la tariffa ridotta",
+          "Da novembre ad aprile telefonare prima: con il fiume in piena la visita può saltare",
+          "Una scalinata di circa 80 gradini a metà percorso; sconsigliati i passeggini"
+        ],
+        "food": "Bar alla biglietteria; per il pranzo meglio L'Aquila o un picnic nei dintorni.",
+        "verdict": "La grotta “con l'acqua” più vicina a Roma: breve, spettacolare, quasi a prova di meteo."
+      },
+      "en": {
+        "tagline": "Show cave with an underground river, pools and roaring waterfalls",
+        "summary": "The Grotte di Stiffe are a resurgence: a river flows inside the mountain and comes back to daylight above the village of Stiffe. The guided route, about 700 m long, follows the stream past formations, pools and underground waterfalls. A short, safe visit, great on a rainy day.",
+        "see": [
+          "The underground river, which you hear before you see it",
+          "The waterfall halls, most impressive after rain",
+          "Formations and pools along concrete and steel-grate walkways",
+          "The village of Stiffe, at the mouth of the gorge"
+        ],
+        "kids": "Works for all ages: darkness, rushing water, helmets on. Before going in, run a quick quiz on stalactites and stalagmites; inside, listen to the guide (no photos allowed).",
+        "tips": [
+          "Guided visits only, about 1 hour; 10 °C inside all year: bring a jacket even in summer",
+          "Open daily except Christmas Day and the morning of 1 January, with a 13–15 break; last entry 17:00 in winter, 18:00 in summer",
+          "Groups of 20 or more: book ahead to get the reduced rate",
+          "From November to April phone first: when the river is in flood, visits can be cancelled",
+          "A flight of about 80 steps halfway; pushchairs not advised"
+        ],
+        "food": "Bar at the ticket office; for lunch, better L'Aquila or a picnic nearby.",
+        "verdict": "The nearest “water cave” to Rome: short, spectacular, almost weather-proof."
+      },
+      "es": {
+        "tagline": "Cueva con río subterráneo, lagunas y cascadas que retumban",
+        "summary": "Las Grotte di Stiffe son una surgencia: un río corre dentro de la montaña y vuelve a salir sobre el pueblo de Stiffe. El recorrido guiado, de unos 700 metros, sigue el torrente entre formaciones, lagunas y cascadas subterráneas. Visita corta y segura, ideal con lluvia.",
+        "see": [
+          "El río subterráneo, que se oye antes de verlo",
+          "Las salas de las cascadas, más impresionantes tras las lluvias",
+          "Formaciones y lagunas a lo largo de pasarelas de cemento y rejilla de acero",
+          "El pueblo de Stiffe, a la salida del barranco"
+        ],
+        "kids": "Gusta a todas las edades: oscuridad, ruido del agua, casco puesto. Antes de entrar se puede hacer un pequeño concurso sobre estalactitas y estalagmitas; dentro se escucha al guía (prohibido hacer fotos).",
+        "tips": [
+          "Visita solo guiada, aprox. 1 hora; dentro 10 °C todo el año: chaqueta incluso en verano",
+          "Abierta todos los días salvo Navidad y la mañana del 1 de enero, con pausa de 13 a 15; última entrada a las 17 en invierno y a las 18 en verano",
+          "Grupos de 20 personas o más: reservar para tener tarifa reducida",
+          "De noviembre a abril, llamar antes: con el río crecido la visita puede suspenderse",
+          "Una escalinata de unos 80 escalones a mitad de camino; no se aconsejan carritos"
+        ],
+        "food": "Bar en la taquilla; para comer, mejor L'Aquila o un pícnic por los alrededores.",
+        "verdict": "La cueva “con agua” más cercana a Roma: corta, espectacular, casi a prueba de mal tiempo."
+      }
+    },
+    "verify": [
+      {
+        "it": "Prezzo del biglietto e tariffa gruppi",
+        "en": "Ticket price and group rate",
+        "es": "Precio de la entrada y tarifa de grupo"
+      },
+      {
+        "it": "Visita regolare nei mesi di piena (novembre–aprile)",
+        "en": "Visits running normally in flood months (November–April)",
+        "es": "Visitas normales en los meses de crecida (noviembre–abril)"
+      }
+    ],
+    "sources": [
+      "https://www.grottestiffe.it/index.php/79-scopri-le-grotte/192-informazioni",
+      "https://www.grottestiffe.it/index.php/domande-frequenti-risposte"
+    ]
+  },
+  "campo-imperatore": {
+    "priority": "A",
+    "visit_h": 4,
+    "themes": [
+      "nature",
+      "panorama",
+      "hike",
+      "snow"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": null,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [
+      "https://www.gransassolagapark.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Il “piccolo Tibet” a 2.000 metri, sotto la vetta più alta degli Appennini",
+        "summary": "Campo Imperatore è un enorme altopiano d'alta quota nel Parco del Gran Sasso, con cavalli al pascolo, laghetti e il Corno Grande sullo sfondo. Ci si sale con la funivia da Fonte Cerreto (1.115 m) fino a 2.130 m, oppure in estate in auto per la strada panoramica. Per un gruppo è una giornata di montagna vera, senza bisogno di essere alpinisti.",
+        "see": [
+          "Funivia del Gran Sasso: da Fonte Cerreto all'albergo di Campo Imperatore",
+          "L'altopiano: praterie sconfinate, mandrie e il laghetto di Pietranzoni",
+          "Passeggiata al Rifugio Duca degli Abruzzi (2.388 m): salita breve ma ripida, panorama enorme",
+          "Giardino Botanico Alpino: fiori d'alta quota, aperto solo d'estate (indicativamente da metà giugno ad agosto/settembre)",
+          "L'albergo storico dove fu tenuto prigioniero Mussolini nel 1943 e l'osservatorio astronomico"
+        ],
+        "kids": "Spazi aperti, vento, cavalli, neve fino a primavera inoltrata: i ragazzi si sentono lontanissimi da Roma. Idee: salita al rifugio, gioco di orientamento con la cartina, pranzo con arrosticini cotti sulla brace.",
+        "tips": [
+          "La funivia è stata ferma nel 2025 per la sostituzione delle funi: controllare che sia in servizio, orari e prezzo prima di partire",
+          "La strada che attraversa l'altopiano è aperta indicativamente da fine primavera all'autunno; d'inverno si sale solo in funivia (da verificare)",
+          "Anche ad agosto può fare freddo: giacca a vento, crema solare, scarpe da trekking",
+          "Il meteo cambia in fretta (nebbia, temporali pomeridiani): non uscire dai sentieri"
+        ],
+        "food": "In stagione, sull'altopiano ci sono chioschi-macelleria dove si comprano gli arrosticini e si cuociono sui bracieri; in alternativa picnic.",
+        "verdict": "Il paesaggio più spettacolare di questo elenco: da fare con il bel tempo."
+      },
+      "en": {
+        "tagline": "The “Little Tibet” at 2,000 m, below the highest peak of the Apennines",
+        "summary": "Campo Imperatore is a huge high-altitude plateau in the Gran Sasso national park, with grazing horses, small lakes and Corno Grande in the background. You go up by cable car from Fonte Cerreto (1,115 m) to 2,130 m, or in summer by road along the scenic drive. For a group it is a real mountain day, no climbing skills needed.",
+        "see": [
+          "Funivia del Gran Sasso: the cable car from Fonte Cerreto to the Campo Imperatore hotel",
+          "The plateau: endless grassland, herds and the small Lago di Pietranzoni",
+          "Walk to Rifugio Duca degli Abruzzi (2,388 m): short but steep climb, huge views",
+          "Alpine botanical garden: high-mountain flowers, open only in summer (roughly mid-June to August/September)",
+          "The historic hotel where Mussolini was held prisoner in 1943, and the astronomical observatory"
+        ],
+        "kids": "Open space, wind, horses, snow until late spring: teens feel far away from Rome. Ideas: hike to the hut, an orienteering game with the map, lunch of arrosticini grilled over charcoal.",
+        "tips": [
+          "The cable car was closed in 2025 to replace its ropes: check it is running, its hours and price before going",
+          "The road across the plateau is open roughly from late spring to autumn; in winter the only way up is the cable car (to be checked)",
+          "It can be cold even in August: windproof jacket, sunscreen, hiking shoes",
+          "Weather changes fast (fog, afternoon storms): stay on marked paths"
+        ],
+        "food": "In season, butcher kiosks on the plateau sell arrosticini that you grill yourself on shared braziers; otherwise picnic.",
+        "verdict": "The most spectacular landscape in this list: go on a clear day."
+      },
+      "es": {
+        "tagline": "El “pequeño Tíbet” a 2.000 metros, bajo la cumbre más alta de los Apeninos",
+        "summary": "Campo Imperatore es una enorme meseta de alta montaña en el parque del Gran Sasso, con caballos pastando, lagunas y el Corno Grande al fondo. Se sube en teleférico desde Fonte Cerreto (1.115 m) hasta 2.130 m, o en verano en coche por la carretera panorámica. Para un grupo es un día de montaña de verdad, sin necesidad de ser alpinistas.",
+        "see": [
+          "Funivia del Gran Sasso: teleférico de Fonte Cerreto al hotel de Campo Imperatore",
+          "La meseta: praderas inmensas, manadas y la laguna de Pietranzoni",
+          "Paseo al Rifugio Duca degli Abruzzi (2.388 m): subida corta pero empinada, vistas enormes",
+          "Jardín Botánico Alpino: flores de alta montaña, abierto solo en verano (aprox. de mediados de junio a agosto/septiembre)",
+          "El hotel histórico donde estuvo preso Mussolini en 1943 y el observatorio astronómico"
+        ],
+        "kids": "Espacios abiertos, viento, caballos, nieve hasta bien entrada la primavera: los chavales se sienten muy lejos de Roma. Ideas: subida al refugio, juego de orientación con mapa, comida de arrosticini a la brasa.",
+        "tips": [
+          "El teleférico estuvo cerrado en 2025 para cambiar los cables: comprobar que funciona, horarios y precio antes de ir",
+          "La carretera que cruza la meseta abre aprox. de finales de primavera a otoño; en invierno solo se sube en teleférico (a verificar)",
+          "Incluso en agosto puede hacer frío: cortavientos, crema solar, botas de montaña",
+          "El tiempo cambia rápido (niebla, tormentas por la tarde): no salirse de los senderos"
+        ],
+        "food": "En temporada hay quioscos-carnicería en la meseta donde se compran arrosticini y se asan en braseros comunes; si no, pícnic.",
+        "verdict": "El paisaje más espectacular de esta lista: para un día despejado."
+      }
+    },
+    "verify": [
+      {
+        "it": "Funivia: servizio, orari e prezzo",
+        "en": "Cable car: operation, hours and price",
+        "es": "Teleférico: funcionamiento, horarios y precio"
+      },
+      {
+        "it": "Apertura della strada dell'altopiano e del Giardino Botanico",
+        "en": "Opening of the plateau road and the botanical garden",
+        "es": "Apertura de la carretera de la meseta y del Jardín Botánico"
+      }
+    ],
+    "sources": [
+      "https://www.meteoweb.eu/2025/04/campo-imperatore-funivia-chiusa-lavori/1001784608/",
+      "https://www.univaq.it/en/section.php?id=303",
+      "https://www.museionline.info/musei/giardino-botanico-alpino-di-campo-imperatore"
+    ]
+  },
+  "sessanio": {
+    "priority": "B",
+    "visit_h": 3.5,
+    "themes": [
+      "castle",
+      "village",
+      "medieval",
+      "panorama"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [
+      "https://comune.santostefanodisessanio.aq.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Borgo medievale di pietra e la rocca più cinematografica d'Abruzzo",
+        "summary": "Santo Stefano di Sessanio è un borgo di pietra chiara a circa 1.250 m, appartenuto ai Medici, con la torre ricostruita dopo il crollo del 2009. Pochi chilometri più in là, Rocca Calascio è un castello in rovina a circa 1.460 m, set di film come Ladyhawke e Il nome della rosa. Insieme fanno uno dei pomeriggi più belli dell'Appennino.",
+        "see": [
+          "Rocca Calascio: torri e mura su uno sperone di roccia, vista a 360° sul Gran Sasso",
+          "Chiesa di Santa Maria della Pietà: piccola chiesa ottagonale sotto la rocca",
+          "Santo Stefano di Sessanio: vicoli, archi e la Torre Medicea ricostruita",
+          "Case-torri e portali con gli stemmi medicei"
+        ],
+        "kids": "Rocca Calascio è un castello in cima al mondo: i ragazzi la adorano. Gioco: rifare le inquadrature dei film; a Santo Stefano caccia agli stemmi medicei.",
+        "tips": [
+          "Per Rocca Calascio si lascia l'auto a Calascio e si sale a piedi in 15–20 minuti su sterrato; in alta stagione c'è una navetta a pagamento (da verificare)",
+          "Vento forte e niente parapetti: tenere il gruppo lontano dai bordi",
+          "D'inverno neve, ghiaccio e nebbia su strade strette di montagna: controllare meteo e accesso",
+          "Visite interne della Torre Medicea: orari da verificare"
+        ],
+        "food": "Lenticchie di Santo Stefano di Sessanio (presidio Slow Food), pecorino e arrosticini; picnic sui prati sotto la rocca.",
+        "verdict": "Spettacolare e poco faticoso, ma lontano: da abbinare a Campo Imperatore."
+      },
+      "en": {
+        "tagline": "Medieval stone village and Abruzzo's most cinematic castle",
+        "summary": "Santo Stefano di Sessanio is a pale-stone village at about 1,250 m, once owned by the Medici, with its tower rebuilt after it collapsed in 2009. A few kilometres away, Rocca Calascio is a ruined castle at about 1,460 m, the set of films such as Ladyhawke and The Name of the Rose. Together they make one of the finest afternoons in the Apennines.",
+        "see": [
+          "Rocca Calascio: towers and walls on a rocky spur, 360° views of the Gran Sasso",
+          "Santa Maria della Pietà: small octagonal church below the castle",
+          "Santo Stefano di Sessanio: lanes, arches and the rebuilt Medici Tower",
+          "Tower-houses and doorways with Medici coats of arms"
+        ],
+        "kids": "Rocca Calascio is a castle on top of the world: teens love it. Game: recreate the film shots; in Santo Stefano, hunt for the Medici coats of arms.",
+        "tips": [
+          "For Rocca Calascio, leave vehicles in Calascio and walk up 15–20 minutes on a dirt track; in high season there is a paid shuttle (to be checked)",
+          "Strong wind and no railings: keep the group away from the edges",
+          "In winter snow, ice and fog on narrow mountain roads: check weather and access",
+          "Visits inside the Medici Tower: hours to be checked"
+        ],
+        "food": "Santo Stefano di Sessanio lentils (a Slow Food presidium), pecorino and arrosticini; picnic on the meadows below the castle.",
+        "verdict": "Spectacular and not tiring, but far: pair it with Campo Imperatore."
+      },
+      "es": {
+        "tagline": "Pueblo medieval de piedra y la fortaleza más cinematográfica de los Abruzos",
+        "summary": "Santo Stefano di Sessanio es un pueblo de piedra clara a unos 1.250 m, que perteneció a los Médici, con la torre reconstruida tras su derrumbe en 2009. A pocos kilómetros, Rocca Calascio es un castillo en ruinas a unos 1.460 m, escenario de películas como Lady Halcón y El nombre de la rosa. Juntos forman una de las mejores tardes de los Apeninos.",
+        "see": [
+          "Rocca Calascio: torres y murallas sobre un espolón rocoso, vista de 360° del Gran Sasso",
+          "Iglesia de Santa Maria della Pietà: pequeña iglesia octogonal bajo la fortaleza",
+          "Santo Stefano di Sessanio: callejuelas, arcos y la Torre Medicea reconstruida",
+          "Casas-torre y portales con escudos de los Médici"
+        ],
+        "kids": "Rocca Calascio es un castillo en la cima del mundo: a los chavales les encanta. Juego: rehacer los planos de las películas; en Santo Stefano, buscar los escudos de los Médici.",
+        "tips": [
+          "Para Rocca Calascio se deja el vehículo en Calascio y se sube a pie en 15–20 minutos por pista de tierra; en temporada alta hay lanzadera de pago (a verificar)",
+          "Viento fuerte y sin barandillas: mantener al grupo lejos de los bordes",
+          "En invierno nieve, hielo y niebla en carreteras estrechas de montaña: comprobar tiempo y acceso",
+          "Visitas al interior de la Torre Medicea: horarios a verificar"
+        ],
+        "food": "Lentejas de Santo Stefano di Sessanio (baluarte Slow Food), pecorino y arrosticini; pícnic en los prados bajo la fortaleza.",
+        "verdict": "Espectacular y poco cansado, pero lejos: combínalo con Campo Imperatore."
+      }
+    },
+    "verify": [
+      {
+        "it": "Navetta per Rocca Calascio e accesso invernale",
+        "en": "Shuttle to Rocca Calascio and winter access",
+        "es": "Lanzadera a Rocca Calascio y acceso en invierno"
+      }
+    ],
+    "sources": [
+      "https://www.italia.it/it/abruzzo/l-aquila/torre-medicea-santo-stefano-di-sessanio",
+      "https://travel.thewom.it/italia/abruzzo/castello-rocca-calascio.html"
+    ]
+  },
+  "sulmona": {
+    "priority": "B",
+    "visit_h": 3,
+    "themes": [
+      "history",
+      "food",
+      "faith",
+      "medieval",
+      "art"
+    ],
+    "kids": 2,
+    "effort": 1,
+    "cost": 0,
+    "free_u18": false,
+    "train": false,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11
+    ],
+    "booking": true,
+    "web": [
+      "https://comune.sulmona.aq.it",
+      "https://www.parcomajella.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "La città di Ovidio e dei confetti, ai piedi del Morrone di Celestino V",
+        "summary": "Sulmona è una città elegante con piazze grandi, un acquedotto medievale e palazzi gotici. È la patria del poeta Ovidio e la capitale dei confetti, le mandorle ricoperte di zucchero. Sul vicino monte Morrone visse da eremita Pietro, il futuro papa Celestino V.",
+        "see": [
+          "Piazza Garibaldi: acquedotto medievale del 1256 e Fontana del Vecchio",
+          "Complesso della SS. Annunziata: palazzo gotico-rinascimentale e chiesa barocca",
+          "Corso Ovidio e la statua del poeta in Piazza XX Settembre",
+          "Museo dell'Arte e della Tecnologia Confettiera (Pelino): macchinari antichi e confetti, ingresso gratuito",
+          "Abbazia di Santo Spirito al Morrone ed Eremo di Sant'Onofrio, dove Pietro da Morrone ricevette la notizia dell'elezione a papa"
+        ],
+        "kids": "Il museo dei confetti è un successo sicuro (con acquisto finale). Per i più grandi, la salita all'Eremo di Sant'Onofrio, aggrappato alla roccia, unisce camminata e storia di Celestino V. In centro: gioco sui versi di Ovidio e sul motto SMPE negli stemmi.",
+        "tips": [
+          "Museo dei confetti: visita gratuita negli orari del negozio; per i gruppi chiamare prima (da verificare)",
+          "La mattina di Pasqua, in Piazza Garibaldi, la “Madonna che scappa”: bellissima ma affollatissima",
+          "Eremo di Sant'Onofrio: sentiero ripido dalla zona della Badia, mezz'ora–tre quarti d'ora di salita; apertura dell'eremo variabile (da verificare)",
+          "Mercato in Piazza Garibaldi il mercoledì e il sabato mattina (da verificare)"
+        ],
+        "food": "Confetti di ogni tipo, aglio rosso di Sulmona e cucina abruzzese; trattorie in centro e panchine in Piazza Garibaldi per un panino.",
+        "verdict": "Città piacevole e poco turistica: ottima tappa sulla strada per Scanno."
+      },
+      "en": {
+        "tagline": "Ovid's town and the home of confetti, below Celestine V's mountain",
+        "summary": "Sulmona is an elegant town with large squares, a medieval aqueduct and Gothic palaces. It is the birthplace of the poet Ovid and the capital of confetti, sugar-coated almonds. On nearby Monte Morrone lived the hermit Peter, the future Pope Celestine V.",
+        "see": [
+          "Piazza Garibaldi: medieval aqueduct of 1256 and the Fontana del Vecchio",
+          "SS. Annunziata complex: Gothic-Renaissance palace and Baroque church",
+          "Corso Ovidio and the poet's statue in Piazza XX Settembre",
+          "Confectionery museum (Pelino): old machines and sugared almonds, free entry",
+          "Abbey of Santo Spirito al Morrone and the Hermitage of Sant'Onofrio, where Peter of Morrone learned he had been elected pope"
+        ],
+        "kids": "The confetti museum is a sure hit (with shopping at the end). For older teens, the climb to the Hermitage of Sant'Onofrio, clinging to the rock, mixes a hike with the story of Celestine V. In town: a game on Ovid's verses and the SMPE motto on the coats of arms.",
+        "tips": [
+          "Confetti museum: free visit during shop hours; groups should call ahead (to be checked)",
+          "On Easter morning, in Piazza Garibaldi, the “Madonna che scappa” (running Madonna): beautiful but very crowded",
+          "Hermitage of Sant'Onofrio: steep path from the Badia area, 30–45 minutes up; hermitage opening varies (to be checked)",
+          "Market in Piazza Garibaldi on Wednesday and Saturday mornings (to be checked)"
+        ],
+        "food": "Confetti of every kind, Sulmona red garlic and Abruzzo cooking; trattorias downtown and benches in Piazza Garibaldi for a sandwich.",
+        "verdict": "Pleasant, little-visited town: a great stop on the way to Scanno."
+      },
+      "es": {
+        "tagline": "La ciudad de Ovidio y de las peladillas, al pie del monte de Celestino V",
+        "summary": "Sulmona es una ciudad elegante con plazas grandes, un acueducto medieval y palacios góticos. Es la cuna del poeta Ovidio y la capital de los confetti, las almendras recubiertas de azúcar. En el cercano monte Morrone vivió como ermitaño Pedro, el futuro papa Celestino V.",
+        "see": [
+          "Piazza Garibaldi: acueducto medieval de 1256 y Fontana del Vecchio",
+          "Complejo de la SS. Annunziata: palacio gótico-renacentista e iglesia barroca",
+          "Corso Ovidio y la estatua del poeta en Piazza XX Settembre",
+          "Museo del Arte y la Tecnología Confitera (Pelino): máquinas antiguas y peladillas, entrada gratuita",
+          "Abadía de Santo Spirito al Morrone y Ermita de Sant'Onofrio, donde Pedro de Morrone recibió la noticia de su elección como papa"
+        ],
+        "kids": "El museo de las peladillas es un éxito seguro (con compra final). Para los mayores, la subida a la Ermita de Sant'Onofrio, colgada de la roca, une caminata e historia de Celestino V. En el centro: juego con los versos de Ovidio y el lema SMPE de los escudos.",
+        "tips": [
+          "Museo de las peladillas: visita gratuita en horario de tienda; los grupos deben llamar antes (a verificar)",
+          "La mañana de Pascua, en Piazza Garibaldi, la “Madonna che scappa” (la Virgen que corre): preciosa pero abarrotada",
+          "Ermita de Sant'Onofrio: sendero empinado desde la zona de la Badia, 30–45 minutos de subida; apertura de la ermita variable (a verificar)",
+          "Mercado en Piazza Garibaldi los miércoles y sábados por la mañana (a verificar)"
+        ],
+        "food": "Peladillas de todo tipo, ajo rojo de Sulmona y cocina de los Abruzos; trattorias en el centro y bancos en Piazza Garibaldi para un bocadillo.",
+        "verdict": "Ciudad agradable y poco turística: muy buena parada camino de Scanno."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari del museo dei confetti e prenotazione per gruppi",
+        "en": "Confetti museum hours and group booking",
+        "es": "Horario del museo de las peladillas y reserva para grupos"
+      },
+      {
+        "it": "Apertura dell'Eremo di Sant'Onofrio e dell'Abbazia di Santo Spirito",
+        "en": "Opening of the Sant'Onofrio hermitage and Santo Spirito abbey",
+        "es": "Apertura de la Ermita de Sant'Onofrio y de la Abadía de Santo Spirito"
+      }
+    ],
+    "sources": [
+      "https://cultura.gov.it/luogo/museo-dell-arte-e-della-tecnologia-confettiera",
+      "https://www.italia.it/it/abruzzo/eremo-sant-onofrio-morrone-sulmona",
+      "https://cultura.gov.it/luogo/abbazia-di-santo-spirito-al-morrone"
+    ]
+  },
+  "scanno": {
+    "priority": "A",
+    "visit_h": 5,
+    "themes": [
+      "village",
+      "lake",
+      "hike",
+      "panorama",
+      "nature"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [],
+    "text": {
+      "it": {
+        "tagline": "Borgo di pietra sopra un lago che, visto dall'alto, ha la forma di un cuore",
+        "summary": "Scanno è un borgo compatto di case in pietra e scalinate, a circa 1.050 m, famoso per i costumi tradizionali e la gioielleria in filigrana. Poco sotto c'è il Lago di Scanno: dal Sentiero del Cuore lo si vede a forma di cuore. Per arrivarci si attraversano le spettacolari Gole del Sagittario.",
+        "see": [
+          "Sentiero del Cuore: dal lago al belvedere in circa un'ora di salita",
+          "Il borgo: vicoli, scalinate, chiese e botteghe orafe con la “presentosa”",
+          "Lago di Scanno: passeggiata, chiesetta della Madonna del Lago, pedalò d'estate",
+          "Gole del Sagittario e il borgo di Villalago, lungo la strada",
+          "Gli scorci resi celebri da fotografi come Cartier-Bresson e Giacomelli"
+        ],
+        "kids": "Il Sentiero del Cuore è perfetto: corto, panoramico, con un premio finale da fotografare. Nel borgo: caccia fotografica agli scorci famosi; d'estate pedalò e giro del lago.",
+        "tips": [
+          "Sentiero del Cuore dal lago: circa 3,5–5 km andata e ritorno, 250–300 m di dislivello; tratti iniziali ripidi, scarpe da trekking",
+          "Strada di montagna con molte curve tra Sulmona e Scanno: chi soffre l'auto si prepari",
+          "D'inverno ghiaccio e neve: strada e sentiero vanno verificati",
+          "Borgo a gradini e senza auto: parcheggi all'ingresso del paese"
+        ],
+        "food": "Formaggi e salumi di montagna, il dolce “pan dell'orso”; picnic in riva al lago.",
+        "verdict": "Il premio grande dell'Abruzzo: meglio con una notte, non in giornata."
+      },
+      "en": {
+        "tagline": "Stone village above a lake that, seen from above, is heart-shaped",
+        "summary": "Scanno is a compact village of stone houses and stairways at about 1,050 m, known for its traditional costumes and filigree jewellery. Just below lies Lago di Scanno: from the Sentiero del Cuore (Heart Trail) it looks like a heart. The road in runs through the spectacular Gole del Sagittario gorge.",
+        "see": [
+          "Sentiero del Cuore: from the lake to the viewpoint in about an hour's climb",
+          "The village: lanes, stairways, churches and goldsmiths selling the “presentosa” pendant",
+          "Lago di Scanno: lakeside walk, the Madonna del Lago chapel, pedal boats in summer",
+          "Gole del Sagittario and the village of Villalago, on the way",
+          "Corners made famous by photographers such as Cartier-Bresson and Giacomelli"
+        ],
+        "kids": "The Heart Trail is perfect: short, scenic, with a final prize to photograph. In the village: a photo hunt for the famous views; in summer, pedal boats and a walk around the lake.",
+        "tips": [
+          "Heart Trail from the lake: about 3.5–5 km return, 250–300 m of climb; steep at first, hiking shoes",
+          "Twisty mountain road between Sulmona and Scanno: be ready for car sickness",
+          "In winter ice and snow: check road and trail",
+          "Stepped, car-free village: park at the entrance to town"
+        ],
+        "food": "Mountain cheeses and cured meats, the “pan dell'orso” almond-and-honey cake; picnic by the lake.",
+        "verdict": "Abruzzo's big prize: better with an overnight stay than as a day trip."
+      },
+      "es": {
+        "tagline": "Pueblo de piedra sobre un lago que, visto desde arriba, tiene forma de corazón",
+        "summary": "Scanno es un pueblo compacto de casas de piedra y escalinatas, a unos 1.050 m, famoso por sus trajes tradicionales y su joyería de filigrana. Justo debajo está el Lago di Scanno: desde el Sentiero del Cuore (sendero del corazón) se ve con forma de corazón. Para llegar se cruzan las espectaculares Gole del Sagittario.",
+        "see": [
+          "Sentiero del Cuore: del lago al mirador en una hora de subida aprox.",
+          "El pueblo: callejuelas, escalinatas, iglesias y orfebres con la “presentosa”",
+          "Lago di Scanno: paseo, ermita de la Madonna del Lago, hidropedales en verano",
+          "Gole del Sagittario y el pueblo de Villalago, de camino",
+          "Rincones hechos famosos por fotógrafos como Cartier-Bresson y Giacomelli"
+        ],
+        "kids": "El Sendero del Corazón es perfecto: corto, panorámico, con un premio final para fotografiar. En el pueblo: gincana fotográfica de los rincones famosos; en verano, hidropedales y vuelta al lago.",
+        "tips": [
+          "Sendero del Corazón desde el lago: unos 3,5–5 km ida y vuelta, 250–300 m de desnivel; primeros tramos empinados, botas de montaña",
+          "Carretera de montaña con muchas curvas entre Sulmona y Scanno: atención a quien se marea",
+          "En invierno hielo y nieve: verificar carretera y sendero",
+          "Pueblo de escalones y sin coches: aparcamientos a la entrada"
+        ],
+        "food": "Quesos y embutidos de montaña, el dulce “pan dell'orso”; pícnic a orillas del lago.",
+        "verdict": "El gran premio de los Abruzos: mejor con una noche que en el día."
+      }
+    },
+    "verify": [
+      {
+        "it": "Condizioni del Sentiero del Cuore fuori stagione",
+        "en": "Heart Trail conditions out of season",
+        "es": "Estado del Sendero del Corazón fuera de temporada"
+      }
+    ],
+    "sources": [
+      "https://www.viaggiando-italia.it/il-sentiero-del-cuore-sul-lago-di-scanno-tutte-le-info-per-percorrerlo-in-sicurezza/",
+      "https://fondoambiente.it/luoghi/lago-di-scanno"
+    ]
+  },
+  "pescasseroli": {
+    "priority": "A",
+    "visit_h": 6,
+    "themes": [
+      "nature",
+      "hike",
+      "lake",
+      "village"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 6,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [
+      "https://www.parcoabruzzo.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Orsi, lupi e camosci nel parco nazionale più antico dell'Appennino",
+        "summary": "Pescasseroli è il cuore del Parco Nazionale d'Abruzzo, Lazio e Molise, nato nel 1923. Intorno ci sono borghi come Opi e Civitella Alfedena, il Lago di Barrea e valli con sentieri facili. Gli animali si vedono con sicurezza nelle aree faunistiche; in natura servono pazienza, silenzio e una guida.",
+        "see": [
+          "Centro Visita di Pescasseroli: museo naturalistico, area faunistica con animali recuperati (orso, cervi, lontra) e giardino appenninico",
+          "Civitella Alfedena: Museo del Lupo e aree faunistiche del lupo e della lince",
+          "Opi e la Val Fondillo: borgo sulla roccia e una valle con sentiero facile e prati per il picnic",
+          "Lago di Barrea: passeggiata sulla riva e il borgo di Barrea",
+          "Camosciara e Val di Rose: sentieri più impegnativi per vedere i camosci (accesso limitato in estate, da verificare)"
+        ],
+        "kids": "Ottimo per un gruppo: aree faunistiche, sentieri facili, la sera racconti sull'orso marsicano. Idea: un “diario del ranger” con impronte, tracce e animali avvistati; in autunno, uscita all'alba o al tramonto con una guida autorizzata per sentire i cervi in amore.",
+        "tips": [
+          "Centro Visita: €6 adulti, gratis 8–14 anni, tariffa unica di €60 per gruppi da 15 a 50 persone; aperto tutto l'anno (da verificare)",
+          "Regole del parco: non dare cibo agli animali, restare sui sentieri, niente urla né droni, cani al guinzaglio",
+          "Se si incontra un orso: fermarsi, non avvicinarsi, allontanarsi con calma",
+          "Alcuni sentieri (es. Val di Rose) d'estate sono a numero chiuso o su prenotazione (da verificare)"
+        ],
+        "food": "Formaggi, salumi e zuppe di montagna nei ristoranti di Pescasseroli; aree picnic in Val Fondillo e lungo il lago.",
+        "verdict": "La migliore gita natura per ragazzi: da fare con una notte."
+      },
+      "en": {
+        "tagline": "Bears, wolves and chamois in the oldest national park of the Apennines",
+        "summary": "Pescasseroli is the heart of the Abruzzo, Lazio and Molise National Park, founded in 1923. Around it are villages such as Opi and Civitella Alfedena, Lago di Barrea and valleys with easy trails. You are sure to see animals in the wildlife enclosures; in the wild you need patience, silence and a guide.",
+        "see": [
+          "Pescasseroli visitor centre: nature museum, wildlife area with rescued animals (bear, deer, otter) and Apennine garden",
+          "Civitella Alfedena: Wolf Museum and wolf and lynx enclosures",
+          "Opi and Val Fondillo: village on a rock and a valley with an easy trail and picnic meadows",
+          "Lago di Barrea: lakeshore walk and the village of Barrea",
+          "Camosciara and Val di Rose: harder trails to see chamois (limited access in summer, to be checked)"
+        ],
+        "kids": "Great for a group: wildlife areas, easy trails, evening stories about the Marsican bear. Idea: a “ranger's diary” with tracks, signs and animals spotted; in autumn, a dawn or dusk outing with an authorised guide to hear the red deer rut.",
+        "tips": [
+          "Visitor centre: €6 adults, free ages 8–14, flat €60 for groups of 15 to 50; open all year (to be checked)",
+          "Park rules: never feed animals, stay on trails, no shouting or drones, dogs on a lead",
+          "If you meet a bear: stop, don't approach, move away calmly",
+          "Some trails (e.g. Val di Rose) have capped numbers or booking in summer (to be checked)"
+        ],
+        "food": "Mountain cheeses, cured meats and soups in Pescasseroli's restaurants; picnic areas in Val Fondillo and along the lake.",
+        "verdict": "The best nature trip for young people: do it with an overnight stay."
+      },
+      "es": {
+        "tagline": "Osos, lobos y rebecos en el parque nacional más antiguo de los Apeninos",
+        "summary": "Pescasseroli es el corazón del Parque Nacional de los Abruzos, Lacio y Molise, creado en 1923. Alrededor hay pueblos como Opi y Civitella Alfedena, el Lago di Barrea y valles con senderos fáciles. Los animales se ven seguro en las áreas de fauna; en libertad hacen falta paciencia, silencio y un guía.",
+        "see": [
+          "Centro de Visitantes de Pescasseroli: museo de naturaleza, área de fauna con animales recuperados (oso, ciervos, nutria) y jardín apenínico",
+          "Civitella Alfedena: Museo del Lobo y áreas de fauna del lobo y del lince",
+          "Opi y la Val Fondillo: pueblo sobre la roca y un valle con sendero fácil y prados para el pícnic",
+          "Lago di Barrea: paseo por la orilla y el pueblo de Barrea",
+          "Camosciara y Val di Rose: senderos más duros para ver rebecos (acceso limitado en verano, a verificar)"
+        ],
+        "kids": "Ideal para un grupo: áreas de fauna, senderos fáciles, por la noche historias sobre el oso marsicano. Idea: un “diario del guarda” con huellas, rastros y animales vistos; en otoño, salida al amanecer o al atardecer con un guía autorizado para oír la berrea de los ciervos.",
+        "tips": [
+          "Centro de Visitantes: 6 € adultos, gratis de 8 a 14 años, tarifa única de 60 € para grupos de 15 a 50 personas; abierto todo el año (a verificar)",
+          "Normas del parque: no dar comida a los animales, no salirse de los senderos, sin gritos ni drones, perros con correa",
+          "Si aparece un oso: pararse, no acercarse, alejarse con calma",
+          "Algunos senderos (p. ej. Val di Rose) tienen cupo o reserva en verano (a verificar)"
+        ],
+        "food": "Quesos, embutidos y sopas de montaña en los restaurantes de Pescasseroli; áreas de pícnic en la Val Fondillo y junto al lago.",
+        "verdict": "La mejor excursión de naturaleza para chavales: mejor con una noche."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari e tariffe del Centro Visita e del Museo del Lupo",
+        "en": "Hours and prices of the visitor centre and Wolf Museum",
+        "es": "Horarios y tarifas del Centro de Visitantes y del Museo del Lobo"
+      },
+      {
+        "it": "Numero chiuso e prenotazioni sui sentieri estivi",
+        "en": "Capped numbers and booking on summer trails",
+        "es": "Cupos y reservas en los senderos de verano"
+      }
+    ],
+    "sources": [
+      "https://www.parks.it/parco.nazionale.abruzzo/Ecen_dettaglio.php?id=10",
+      "https://www.parcoabruzzo.it",
+      "https://www.isprambiente.gov.it/it/attivita/museo/regioni/musei/museo-del-lupo-appenninico"
+    ]
+  },
+  "capalbio": {
+    "priority": "B",
+    "visit_h": 2.5,
+    "themes": [
+      "art",
+      "garden",
+      "village",
+      "sea"
+    ],
+    "kids": 3,
+    "effort": 1,
+    "cost": 10,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "booking": true,
+    "web": [
+      "https://ilgiardinodeitarocchi.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Il giardino di sculture-mosaico di Niki de Saint Phalle e un borgo murato",
+        "summary": "Il Giardino dei Tarocchi è un parco di sculture giganti ricoperte di specchi, ceramiche e vetri colorati, ispirate agli arcani maggiori dei tarocchi. Lo ha costruito l'artista Niki de Saint Phalle in quasi vent'anni, vivendo per un periodo dentro la scultura dell'Imperatrice. A pochi minuti c'è Capalbio, borgo piccolo e cinto di mura.",
+        "see": [
+          "Giardino dei Tarocchi: 22 sculture monumentali, alcune percorribili all'interno",
+          "L'Imperatrice: la casa-scultura dove viveva l'artista, rivestita di specchi",
+          "Borgo di Capalbio: passeggiata sulle mura e Rocca Aldobrandesca",
+          "Dintorni: spiagge di Capalbio e Lago di Burano (oasi WWF)"
+        ],
+        "kids": "Uno dei posti più amati dai ragazzi: colori, specchi, sculture in cui entrare, foto infinite. Gioco: ognuno sceglie la “sua” carta e la presenta agli altri.",
+        "tips": [
+          "Aperto solo da fine marzo a metà ottobre, ogni giorno dalle 14:30 alle 19:30 (biglietteria fino alle 18:45); stagione 2027 da verificare",
+          "Prenotazione online obbligatoria, anche per i gratuiti; ridotto €10 dai 7 ai 22 anni, intero €15",
+          "Parcheggio gratuito; niente visite guidate; si visita anche con la pioggia",
+          "La mattina si può fare Vulci o il mare, il pomeriggio il Giardino"
+        ],
+        "food": "Il Tarot Café è fuori dal Giardino; meglio un picnic o una trattoria nel borgo prima delle 14:30. Cucina maremmana: acquacotta, cinghiale.",
+        "verdict": "Unico in Italia: per i ragazzi vale il viaggio, ma solo nella stagione giusta."
+      },
+      "en": {
+        "tagline": "Niki de Saint Phalle's mosaic sculpture garden and a walled hill village",
+        "summary": "The Giardino dei Tarocchi (Tarot Garden) is a park of giant sculptures covered in mirrors, ceramics and coloured glass, based on the major arcana of the tarot. The artist Niki de Saint Phalle built it over almost twenty years, living for a while inside the Empress sculpture. A few minutes away is Capalbio, a small walled village.",
+        "see": [
+          "Tarot Garden: 22 monumental sculptures, some you can walk inside",
+          "The Empress: the house-sculpture where the artist lived, lined with mirrors",
+          "Capalbio village: walk along the walls and the Rocca Aldobrandesca",
+          "Nearby: Capalbio beaches and Lago di Burano (WWF reserve)"
+        ],
+        "kids": "One of the places teens like most: colours, mirrors, sculptures to step into, endless photos. Game: everyone picks “their” card and presents it to the others.",
+        "tips": [
+          "Open only from late March to mid-October, daily 14:30–19:30 (ticket office until 18:45); 2027 season to be checked",
+          "Online booking compulsory, even for free tickets; reduced €10 for ages 7–22, full €15",
+          "Free parking; no guided tours; open in the rain too",
+          "In the morning do Vulci or the beach, in the afternoon the garden"
+        ],
+        "food": "The Tarot Café is outside the garden; better a picnic or a trattoria in the village before 14:30. Maremma food: acquacotta (vegetable soup), wild boar.",
+        "verdict": "Unique in Italy: worth the trip for young people, but only in season."
+      },
+      "es": {
+        "tagline": "El jardín de esculturas-mosaico de Niki de Saint Phalle y un pueblo amurallado",
+        "summary": "El Giardino dei Tarocchi (Jardín del Tarot) es un parque de esculturas gigantes cubiertas de espejos, cerámica y vidrios de colores, inspiradas en los arcanos mayores del tarot. Lo construyó la artista Niki de Saint Phalle durante casi veinte años, viviendo un tiempo dentro de la escultura de la Emperatriz. A pocos minutos está Capalbio, un pueblo pequeño y amurallado.",
+        "see": [
+          "Jardín del Tarot: 22 esculturas monumentales, algunas se recorren por dentro",
+          "La Emperatriz: la casa-escultura donde vivía la artista, forrada de espejos",
+          "Pueblo de Capalbio: paseo por la muralla y Rocca Aldobrandesca",
+          "Alrededores: playas de Capalbio y Lago di Burano (reserva WWF)"
+        ],
+        "kids": "Uno de los sitios que más gustan a los chavales: colores, espejos, esculturas en las que entrar, fotos sin fin. Juego: cada uno elige “su” carta y se la presenta a los demás.",
+        "tips": [
+          "Abierto solo de finales de marzo a mediados de octubre, todos los días de 14:30 a 19:30 (taquilla hasta las 18:45); temporada 2027 a verificar",
+          "Reserva online obligatoria, también para las entradas gratuitas; reducida 10 € de 7 a 22 años, completa 15 €",
+          "Aparcamiento gratuito; no hay visitas guiadas; se visita también con lluvia",
+          "Por la mañana se puede hacer Vulci o la playa, por la tarde el jardín"
+        ],
+        "food": "El Tarot Café está fuera del jardín; mejor pícnic o trattoria en el pueblo antes de las 14:30. Cocina de la Maremma: acquacotta (sopa de verduras), jabalí.",
+        "verdict": "Único en Italia: para los chavales vale el viaje, pero solo en temporada."
+      }
+    },
+    "verify": [
+      {
+        "it": "Date di apertura e prezzi della stagione 2027",
+        "en": "2027 season dates and prices",
+        "es": "Fechas y precios de la temporada 2027"
+      }
+    ],
+    "sources": [
+      "https://ilgiardinodeitarocchi.it/practical-informations/",
+      "https://ilgiardinodeitarocchi.it"
+    ]
+  },
+  "pitigliano": {
+    "priority": "A",
+    "visit_h": 6,
+    "themes": [
+      "etruscan",
+      "medieval",
+      "village",
+      "history"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": null,
+    "free_u18": false,
+    "train": false,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": true,
+    "web": [
+      "https://lapiccolagerusalemme.it",
+      "https://www.comune.pitigliano.gr.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Borghi scavati nel tufo, la “Piccola Gerusalemme” e le vie cave etrusche",
+        "summary": "Pitigliano sembra nascere dalla rupe di tufo su cui è costruita; per secoli ha ospitato una comunità ebraica, da cui il nome di “Piccola Gerusalemme”. Vicino ci sono Sovana, borgo minuscolo con necropoli etrusca, e Sorano, aggrappato alla roccia. Tra i tre corrono le vie cave, strade etrusche scavate nel tufo.",
+        "see": [
+          "Vista di Pitigliano dal belvedere sotto il paese, verso la Madonna delle Grazie",
+          "Piccola Gerusalemme: sinagoga del 1598, bagno rituale, forno delle azzime, cantine",
+          "Sovana: Duomo romanico e necropoli della Città del Tufo con la Tomba Ildebranda; qui nacque papa Gregorio VII",
+          "Vie cave: corridoi profondi scavati nel tufo, da percorrere a piedi",
+          "Sorano: Fortezza Orsini e il Masso Leopoldino"
+        ],
+        "kids": "Le vie cave sono un'avventura: corridoi stretti e altissimi nel tufo, muschio, nicchie etrusche. Abbinale alla necropoli di Sovana e a una caccia alle cantine scavate nella roccia.",
+        "tips": [
+          "Piccola Gerusalemme: chiusa il sabato; in inverno 10–12:30 e 14:30–16:30, in estate 10–13 e 14:30–18; gruppi su prenotazione",
+          "Città del Tufo e Fortezza di Sorano hanno orari stagionali e biglietto (da verificare)",
+          "Vie cave: fondo umido e sassoso, scarpe da trekking",
+          "Torciata di San Giuseppe la sera del 19 marzo: suggestiva ma affollata"
+        ],
+        "food": "Acquacotta, cinghiale e lo “sfratto”, dolce di noci e miele di tradizione ebraica; picnic a Sovana.",
+        "verdict": "Uno dei posti più belli della lista, ma troppo lontano per un giorno: meglio con una notte."
+      },
+      "en": {
+        "tagline": "Villages carved in tufa, “Little Jerusalem” and Etruscan sunken roads",
+        "summary": "Pitigliano seems to grow out of the tufa cliff it stands on; for centuries it was home to a Jewish community, hence its nickname “Little Jerusalem”. Nearby are Sovana, a tiny village with an Etruscan necropolis, and Sorano, clinging to the rock. Between them run the vie cave, Etruscan roads cut deep into the tufa.",
+        "see": [
+          "View of Pitigliano from the lookout below town, towards the Madonna delle Grazie",
+          "Little Jerusalem: synagogue of 1598, ritual bath, matzah oven, cellars",
+          "Sovana: Romanesque cathedral and the Città del Tufo necropolis with the Tomba Ildebranda; birthplace of Pope Gregory VII",
+          "Vie cave: deep corridors carved in the tufa, to explore on foot",
+          "Sorano: Orsini fortress and the Masso Leopoldino lookout"
+        ],
+        "kids": "The vie cave are an adventure: narrow, towering corridors in the tufa, moss, Etruscan niches. Combine them with the Sovana necropolis and a hunt for rock-cut cellars.",
+        "tips": [
+          "Little Jerusalem: closed on Saturdays; winter 10–12:30 and 14:30–16:30, summer 10–13 and 14:30–18; groups by booking",
+          "Città del Tufo and Sorano fortress have seasonal hours and tickets (to be checked)",
+          "Vie cave: damp, stony ground, hiking shoes",
+          "Torciata di San Giuseppe on the evening of 19 March: atmospheric but crowded"
+        ],
+        "food": "Acquacotta, wild boar and “sfratto”, a walnut-and-honey pastry of Jewish tradition; picnic in Sovana.",
+        "verdict": "One of the most beautiful places on the list, but too far for a day: better with an overnight stay."
+      },
+      "es": {
+        "tagline": "Pueblos excavados en la toba, la “Pequeña Jerusalén” y las vías cavas etruscas",
+        "summary": "Pitigliano parece brotar del peñasco de toba sobre el que se alza; durante siglos acogió una comunidad judía, de ahí el nombre de “Pequeña Jerusalén”. Cerca están Sovana, pueblecito con necrópolis etrusca, y Sorano, aferrado a la roca. Entre los tres corren las vie cave, caminos etruscos excavados en la toba.",
+        "see": [
+          "Vista de Pitigliano desde el mirador bajo el pueblo, hacia la Madonna delle Grazie",
+          "Pequeña Jerusalén: sinagoga de 1598, baño ritual, horno del pan ácimo, bodegas",
+          "Sovana: catedral románica y necrópolis de la Città del Tufo con la Tumba Ildebranda; aquí nació el papa Gregorio VII",
+          "Vie cave: pasillos profundos excavados en la toba, para recorrer a pie",
+          "Sorano: fortaleza Orsini y el Masso Leopoldino"
+        ],
+        "kids": "Las vie cave son una aventura: pasillos estrechos y altísimos en la toba, musgo, nichos etruscos. Combínalas con la necrópolis de Sovana y una búsqueda de bodegas excavadas en la roca.",
+        "tips": [
+          "Pequeña Jerusalén: cerrada los sábados; en invierno 10–12:30 y 14:30–16:30, en verano 10–13 y 14:30–18; grupos con reserva",
+          "Città del Tufo y fortaleza de Sorano tienen horarios de temporada y entrada (a verificar)",
+          "Vie cave: suelo húmedo y pedregoso, botas de montaña",
+          "Torciata di San Giuseppe la noche del 19 de marzo: preciosa pero llena de gente"
+        ],
+        "food": "Acquacotta, jabalí y el “sfratto”, dulce de nueces y miel de tradición judía; pícnic en Sovana.",
+        "verdict": "Uno de los sitios más bonitos de la lista, pero demasiado lejos para un día: mejor con una noche."
+      }
+    },
+    "verify": [
+      {
+        "it": "Prezzi della Piccola Gerusalemme e della Città del Tufo",
+        "en": "Prices for Little Jerusalem and the Città del Tufo",
+        "es": "Precios de la Pequeña Jerusalén y de la Città del Tufo"
+      },
+      {
+        "it": "Chiusure per festività ebraiche",
+        "en": "Closures for Jewish holidays",
+        "es": "Cierres por festividades judías"
+      }
+    ],
+    "sources": [
+      "https://lapiccolagerusalemme.it/la-visita/",
+      "https://www.italia.it/it/toscana/sorano/luoghi-della-cultura/parco-archeologico-citta-del-tufo"
+    ]
+  },
+  "saturnia": {
+    "priority": "B",
+    "visit_h": 3,
+    "themes": [
+      "waterfall",
+      "nature"
+    ],
+    "kids": 3,
+    "effort": 1,
+    "cost": 0,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [],
+    "text": {
+      "it": {
+        "tagline": "Cascate di acqua termale calda e gratuita, aperte tutto l'anno",
+        "summary": "Le Cascate del Mulino sono vasche naturali di travertino dove scorre acqua sulfurea a circa 37 °C, sotto un vecchio mulino. L'accesso è libero e gratuito, giorno e notte, tutto l'anno. Bello anche d'inverno, ma nei weekend può essere affollatissimo.",
+        "see": [
+          "Cascate del Mulino: la cascata principale e le vasche a gradini",
+          "Il borgo di Saturnia: resti delle mura antiche e la Porta Romana",
+          "Panorama sulle colline della Maremma",
+          "Le Terme di Saturnia (stabilimento privato, a pagamento) poco più a monte"
+        ],
+        "kids": "Fare il bagno in una cascata calda è un'esperienza che i ragazzi ricordano. Va organizzata bene: costumi, scarpette, asciugamani e un adulto che controlla sempre il gruppo in acqua.",
+        "tips": [
+          "Nessun bagnino, spogliatoio o custodia: ci si cambia all'aperto o nel mezzo; non lasciare oggetti di valore",
+          "Travertino scivoloso: scarpette da scoglio; togliere anelli e collane d'argento (lo zolfo li annerisce)",
+          "Parcheggio comunale a pagamento vicino alle cascate (tariffa oraria da verificare)",
+          "Andare presto la mattina o in settimana; d'estate e nei ponti c'è folla"
+        ],
+        "food": "Picnic o panino; trattorie a Saturnia paese e a Manciano.",
+        "verdict": "Divertimento garantito e gratuito: perfetto come pausa di una gita in Maremma."
+      },
+      "en": {
+        "tagline": "Warm, free thermal waterfalls, open all year round",
+        "summary": "The Cascate del Mulino are natural travertine pools fed by sulphurous water at about 37 °C, below an old mill. Access is free and open day and night, all year. Lovely in winter too, but it can be extremely crowded at weekends.",
+        "see": [
+          "Cascate del Mulino: the main fall and the stepped pools",
+          "Saturnia village: remains of the ancient walls and the Porta Romana",
+          "Views over the Maremma hills",
+          "Terme di Saturnia (private, paid spa) a little further up"
+        ],
+        "kids": "Bathing in a warm waterfall is something teens remember. Organise it well: swimsuits, water shoes, towels and one adult always watching the group in the water.",
+        "tips": [
+          "No lifeguards, changing rooms or lockers: change outdoors or in the vehicle; don't leave valuables",
+          "Slippery travertine: water shoes; remove silver rings and necklaces (sulphur blackens them)",
+          "Paid municipal car park near the falls (hourly rate to be checked)",
+          "Go early in the morning or on weekdays; summer and long weekends are crowded"
+        ],
+        "food": "Picnic or sandwich; trattorias in Saturnia village and Manciano.",
+        "verdict": "Guaranteed, free fun: a perfect break on a Maremma trip."
+      },
+      "es": {
+        "tagline": "Cascadas de agua termal caliente y gratuita, abiertas todo el año",
+        "summary": "Las Cascate del Mulino son pozas naturales de travertino por las que corre agua sulfurosa a unos 37 °C, bajo un viejo molino. El acceso es libre y gratuito, de día y de noche, todo el año. Bonito también en invierno, pero los fines de semana puede estar abarrotado.",
+        "see": [
+          "Cascate del Mulino: la cascada principal y las pozas escalonadas",
+          "El pueblo de Saturnia: restos de la muralla antigua y la Porta Romana",
+          "Vistas sobre las colinas de la Maremma",
+          "Las Terme di Saturnia (balneario privado, de pago) un poco más arriba"
+        ],
+        "kids": "Bañarse en una cascada caliente es algo que los chavales recuerdan. Hay que organizarlo bien: bañadores, escarpines, toallas y un adulto vigilando siempre al grupo en el agua.",
+        "tips": [
+          "Sin socorrista, vestuarios ni consigna: cambiarse al aire libre o en el vehículo; no dejar objetos de valor",
+          "Travertino resbaladizo: escarpines; quitarse anillos y collares de plata (el azufre los ennegrece)",
+          "Aparcamiento municipal de pago cerca de las cascadas (tarifa por horas a verificar)",
+          "Ir temprano o entre semana; en verano y puentes hay mucha gente"
+        ],
+        "food": "Pícnic o bocadillo; trattorias en Saturnia pueblo y en Manciano.",
+        "verdict": "Diversión asegurada y gratuita: perfecta como pausa en una excursión por la Maremma."
+      }
+    },
+    "verify": [
+      {
+        "it": "Tariffe e calendario del parcheggio",
+        "en": "Car park rates and calendar",
+        "es": "Tarifas y calendario del aparcamiento"
+      }
+    ],
+    "sources": [
+      "https://www.visittuscany.com/it/attrazioni/le-terme-di-saturnia/",
+      "https://travel.thewom.it/italia/toscana/grosseto/cascate-del-mulino.html"
+    ]
+  },
+  "bagno-vignoni": {
+    "priority": "B",
+    "visit_h": 2,
+    "themes": [
+      "village",
+      "garden",
+      "panorama",
+      "nature"
+    ],
+    "kids": 2,
+    "effort": 1,
+    "cost": 0,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [
+      "https://www.parcodellavaldorcia.com"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Una piazza che è una vasca termale e il giardino rinascimentale di San Quirico",
+        "summary": "Bagno Vignoni è un borgo minuscolo dove al posto della piazza c'è una grande vasca di acqua termale fumante. Sotto il paese, il Parco dei Mulini scende tra canali caldi e vecchi mulini scavati nel travertino. A pochi minuti, San Quirico d'Orcia, sulla Via Francigena, ha la Collegiata e gli Horti Leonini.",
+        "see": [
+          "Piazza delle Sorgenti: la vasca piena di vapore al centro del borgo (non ci si bagna)",
+          "Parco dei Mulini: canaletti caldi, cascatelle e mulini medievali",
+          "San Quirico d'Orcia: Collegiata romanica e Horti Leonini, giardino all'italiana",
+          "Cappella della Madonna di Vitaleta: la cartolina della Val d'Orcia, raggiungibile a piedi su strada bianca"
+        ],
+        "kids": "Mettere le mani nell'acqua calda dei canali e vedere il vapore d'inverno incuriosisce, ma la visita è breve. Funziona come tappa con merenda e qualche foto.",
+        "tips": [
+          "Nella vasca della piazza è vietato fare il bagno; nei canaletti del Parco dei Mulini di solito si immergono i piedi (regole da verificare)",
+          "Per un vero bagno termale ci sono piscine private a pagamento",
+          "Il borgo è pedonale: parcheggi all'esterno",
+          "Bagno Vignoni si gira in 30–45 minuti: abbinalo a San Quirico o a Pienza"
+        ],
+        "food": "Pecorino, pici e panini nei bar del borgo; picnic sui prati intorno a San Quirico.",
+        "verdict": "Scenografico ma breve: tappa, non destinazione."
+      },
+      "en": {
+        "tagline": "A square that is a thermal pool, and San Quirico's Renaissance garden",
+        "summary": "Bagno Vignoni is a tiny village where, instead of a square, there is a large pool of steaming thermal water. Below the village, the Parco dei Mulini runs down past warm channels and old mills cut into the travertine. A few minutes away, San Quirico d'Orcia, on the Via Francigena pilgrim route, has its Collegiata church and the Horti Leonini garden.",
+        "see": [
+          "Piazza delle Sorgenti: the steaming pool in the middle of the village (no bathing)",
+          "Parco dei Mulini: warm channels, small falls and medieval mills",
+          "San Quirico d'Orcia: Romanesque Collegiata and the Horti Leonini, an Italian formal garden",
+          "Cappella della Madonna di Vitaleta: the Val d'Orcia postcard, reached on foot along a gravel road"
+        ],
+        "kids": "Dipping hands in the warm channels and seeing the steam in winter is intriguing, but the visit is short. It works as a stop with a snack and a few photos.",
+        "tips": [
+          "Bathing in the square's pool is forbidden; in the Parco dei Mulini channels people usually dip their feet (rules to be checked)",
+          "For a real thermal swim there are private, paid pools",
+          "The village is pedestrian: park outside",
+          "Bagno Vignoni takes 30–45 minutes: pair it with San Quirico or Pienza"
+        ],
+        "food": "Pecorino, pici pasta and sandwiches in the village bars; picnic on the meadows around San Quirico.",
+        "verdict": "Photogenic but short: a stop, not a destination."
+      },
+      "es": {
+        "tagline": "Una plaza que es una piscina termal y el jardín renacentista de San Quirico",
+        "summary": "Bagno Vignoni es un pueblecito donde, en lugar de plaza, hay una gran piscina de agua termal humeante. Bajo el pueblo, el Parco dei Mulini baja entre canales calientes y viejos molinos excavados en el travertino. A pocos minutos, San Quirico d'Orcia, en la Vía Francígena, tiene la Colegiata y los Horti Leonini.",
+        "see": [
+          "Piazza delle Sorgenti: la piscina humeante en el centro del pueblo (no se puede bañar)",
+          "Parco dei Mulini: canalillos calientes, pequeñas cascadas y molinos medievales",
+          "San Quirico d'Orcia: Colegiata románica y Horti Leonini, jardín a la italiana",
+          "Capilla de la Madonna di Vitaleta: la postal de la Val d'Orcia, a pie por un camino de tierra"
+        ],
+        "kids": "Meter las manos en el agua caliente de los canales y ver el vapor en invierno despierta curiosidad, pero la visita es breve. Funciona como parada con merienda y unas fotos.",
+        "tips": [
+          "En la piscina de la plaza está prohibido bañarse; en los canalillos del Parco dei Mulini se suelen meter los pies (normas a verificar)",
+          "Para un baño termal de verdad hay piscinas privadas de pago",
+          "El pueblo es peatonal: aparcamientos fuera",
+          "Bagno Vignoni se ve en 30–45 minutos: combínalo con San Quirico o Pienza"
+        ],
+        "food": "Pecorino, pici y bocadillos en los bares del pueblo; pícnic en los prados alrededor de San Quirico.",
+        "verdict": "Escenográfico pero breve: una parada, no un destino."
+      }
+    },
+    "verify": [
+      {
+        "it": "Regole sull'uso dei canali del Parco dei Mulini",
+        "en": "Rules on using the Parco dei Mulini channels",
+        "es": "Normas sobre el uso de los canales del Parco dei Mulini"
+      }
+    ],
+    "sources": [
+      "https://www.italia.it/it/toscana/siena/cosa-fare/terme-bagno-vignoni",
+      "https://fondoambiente.it/luoghi/la-piscina-di-bagno-vignoni"
+    ]
+  },
+  "pienza": {
+    "priority": "B",
+    "visit_h": 2,
+    "themes": [
+      "art",
+      "village",
+      "panorama",
+      "food"
+    ],
+    "kids": 2,
+    "effort": 1,
+    "cost": 0,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [
+      "https://www.comune.pienza.si.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "La “città ideale” del Rinascimento affacciata sulla Val d'Orcia",
+        "summary": "Pienza fu ricostruita da papa Pio II (Enea Silvio Piccolomini) nel Quattrocento come città ideale del Rinascimento, ed è patrimonio UNESCO. Si gira in un paio d'ore: una piazza perfetta, vicoli dai nomi romantici e mura con una vista immensa sulla Val d'Orcia. È anche la patria del pecorino.",
+        "see": [
+          "Piazza Pio II: Duomo, Palazzo Piccolomini e Palazzo Comunale progettati insieme",
+          "Passeggiata sulle mura con vista sulla Val d'Orcia e sul Monte Amiata",
+          "Duomo: chiesa luminosa voluta dal papa",
+          "Palazzo Piccolomini: appartamenti e giardino pensile (a pagamento, da verificare)",
+          "Pieve di Corsignano, romanica, appena fuori dal paese"
+        ],
+        "kids": "Per i ragazzi è soprattutto una bella passeggiata con vista e assaggio di pecorino. Gioco di geometria: trovare simmetrie e prospettive nella piazza “ideale”, e i vicoli dai nomi buffi (Via del Bacio, Via dell'Amore).",
+        "tips": [
+          "Centro pedonale: parcheggi a pagamento ai margini",
+          "Il Duomo è una chiesa aperta al culto: abbigliamento adeguato",
+          "Molto turistica nei weekend di primavera e autunno",
+          "Si visita in 1,5–2 ore: abbinala a Montepulciano e Bagno Vignoni"
+        ],
+        "food": "Pecorino di Pienza in tutte le stagionature, pici; panino al pecorino da mangiare sulle mura.",
+        "verdict": "Bellissima e breve; per i ragazzi conta più il panorama che l'arte."
+      },
+      "en": {
+        "tagline": "The Renaissance “ideal town” overlooking the Val d'Orcia",
+        "summary": "Pienza was rebuilt in the 15th century by Pope Pius II (Enea Silvio Piccolomini) as an ideal Renaissance town, and is a UNESCO World Heritage site. You can see it in a couple of hours: a perfect square, lanes with romantic names and walls with a vast view over the Val d'Orcia. It is also the home of pecorino cheese.",
+        "see": [
+          "Piazza Pio II: cathedral, Palazzo Piccolomini and town hall designed together",
+          "Walk along the walls with views of the Val d'Orcia and Monte Amiata",
+          "Cathedral: a bright church commissioned by the pope",
+          "Palazzo Piccolomini: apartments and hanging garden (paid, to be checked)",
+          "Pieve di Corsignano, a Romanesque church just outside town"
+        ],
+        "kids": "For teens it is mostly a nice walk with views and a pecorino tasting. Geometry game: find symmetries and perspectives in the “ideal” square, and the lanes with funny names (Via del Bacio, Via dell'Amore: Kiss Street, Love Street).",
+        "tips": [
+          "Pedestrian centre: paid parking on the edge",
+          "The cathedral is a working church: modest clothing",
+          "Very touristy on spring and autumn weekends",
+          "A 1.5–2 hour visit: combine with Montepulciano and Bagno Vignoni"
+        ],
+        "food": "Pecorino di Pienza at every stage of ageing, pici pasta; a pecorino sandwich eaten on the walls.",
+        "verdict": "Beautiful and short; for teens the view matters more than the art."
+      },
+      "es": {
+        "tagline": "La “ciudad ideal” del Renacimiento asomada a la Val d'Orcia",
+        "summary": "Pienza fue reconstruida en el siglo XV por el papa Pío II (Enea Silvio Piccolomini) como ciudad ideal del Renacimiento, y es Patrimonio de la UNESCO. Se recorre en un par de horas: una plaza perfecta, callejuelas con nombres románticos y murallas con una vista inmensa sobre la Val d'Orcia. También es la patria del pecorino.",
+        "see": [
+          "Piazza Pio II: catedral, Palazzo Piccolomini y ayuntamiento proyectados a la vez",
+          "Paseo por la muralla con vistas a la Val d'Orcia y al Monte Amiata",
+          "Catedral: iglesia luminosa querida por el papa",
+          "Palazzo Piccolomini: estancias y jardín colgante (de pago, a verificar)",
+          "Pieve di Corsignano, románica, justo a las afueras"
+        ],
+        "kids": "Para los chavales es sobre todo un paseo bonito con vistas y cata de pecorino. Juego de geometría: buscar simetrías y perspectivas en la plaza “ideal”, y las callejuelas con nombres curiosos (Via del Bacio, Via dell'Amore: calle del Beso, calle del Amor).",
+        "tips": [
+          "Centro peatonal: aparcamientos de pago en los bordes",
+          "La catedral es una iglesia con culto: ropa adecuada",
+          "Muy turística los fines de semana de primavera y otoño",
+          "Se visita en 1,5–2 horas: combínala con Montepulciano y Bagno Vignoni"
+        ],
+        "food": "Pecorino di Pienza en todas sus curaciones, pici; bocadillo de pecorino para comer en la muralla.",
+        "verdict": "Preciosa y breve; para los chavales cuenta más el paisaje que el arte."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari e prezzo di Palazzo Piccolomini",
+        "en": "Palazzo Piccolomini hours and price",
+        "es": "Horario y precio del Palazzo Piccolomini"
+      }
+    ],
+    "sources": [
+      "https://museionline.info/toscana-musei-monumenti/palazzo-piccolomini-pienza"
+    ]
+  },
+  "montepulciano": {
+    "priority": "B",
+    "visit_h": 3,
+    "themes": [
+      "medieval",
+      "art",
+      "panorama",
+      "village"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [
+      "https://www.comune.montepulciano.si.it",
+      "https://www.braviodellebotti.com"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Borgo rinascimentale in salita, la piazza di “New Moon” e la corsa delle botti",
+        "summary": "Montepulciano si sviluppa lungo una via che sale ripida fino a Piazza Grande, tra palazzi rinascimentali e cantine scavate sotto le case. In piazza sono state girate scene di “New Moon”, il secondo film della saga Twilight. Sotto il paese, il Tempio di San Biagio è uno dei capolavori del Rinascimento.",
+        "see": [
+          "Piazza Grande: Duomo, Palazzo Comunale e il Pozzo dei Grifi e dei Leoni",
+          "Il Corso: la salita tra palazzi nobiliari, botteghe e cantine storiche",
+          "Tempio di San Biagio, chiesa rinascimentale isolata nella campagna",
+          "Vista dalle mura sulla Val di Chiana e sulla Val d'Orcia"
+        ],
+        "kids": "La salita è faticosa ma piena di cose da vedere; i fan di Twilight riconoscono la piazza. L'ultima domenica di agosto c'è il Bravio delle Botti: squadre delle contrade spingono pesanti botti in salita.",
+        "tips": [
+          "ZTL: parcheggiare ai piedi del paese e salire a piedi (la salita è lunga e ripida)",
+          "Le cantine storiche si visitano anche senza degustazione, ma sono aziende vinicole: chiedere prima per i minori",
+          "Il Bravio delle Botti si corre l'ultima domenica di agosto (nel 2026 il 30 agosto)",
+          "Paese alto e ventoso: una felpa anche in primavera"
+        ],
+        "food": "Pici all'aglione, salumi di cinta senese; panini da gustare sulle mura.",
+        "verdict": "Il più vivace dei borghi della zona: bello, ma tutto in salita."
+      },
+      "en": {
+        "tagline": "Uphill Renaissance town, the “New Moon” square and the barrel race",
+        "summary": "Montepulciano stretches along a street that climbs steeply to Piazza Grande, past Renaissance palaces and cellars dug beneath the houses. Scenes from “New Moon”, the second Twilight film, were shot in the square. Below town, the Tempio di San Biagio is a Renaissance masterpiece.",
+        "see": [
+          "Piazza Grande: cathedral, town hall and the Griffins and Lions well",
+          "The Corso: the climb past noble palaces, shops and historic cellars",
+          "Tempio di San Biagio, a Renaissance church standing alone in the countryside",
+          "View from the walls over the Val di Chiana and Val d'Orcia"
+        ],
+        "kids": "The climb is tiring but full of things to see; Twilight fans will recognise the square. On the last Sunday of August there is the Bravio delle Botti: district teams push heavy barrels uphill.",
+        "tips": [
+          "Limited-traffic zone: park at the bottom and walk up (long, steep climb)",
+          "Historic cellars can be visited without tasting, but they are wineries: ask first about minors",
+          "The Bravio delle Botti is held on the last Sunday of August (30 August in 2026)",
+          "High, windy town: bring a sweatshirt even in spring"
+        ],
+        "food": "Pici all'aglione (thick pasta with garlic sauce), Cinta Senese cured meats; sandwiches on the walls.",
+        "verdict": "The liveliest town in the area: lovely, but all uphill."
+      },
+      "es": {
+        "tagline": "Pueblo renacentista en cuesta, la plaza de “Luna Nueva” y la carrera de barriles",
+        "summary": "Montepulciano se extiende a lo largo de una calle que sube empinada hasta Piazza Grande, entre palacios renacentistas y bodegas excavadas bajo las casas. En la plaza se rodaron escenas de “Luna Nueva”, la segunda película de la saga Crepúsculo. Bajo el pueblo, el Tempio di San Biagio es una obra maestra del Renacimiento.",
+        "see": [
+          "Piazza Grande: catedral, ayuntamiento y el Pozo de los Grifos y los Leones",
+          "El Corso: la subida entre palacios nobles, tiendas y bodegas históricas",
+          "Tempio di San Biagio, iglesia renacentista aislada en el campo",
+          "Vista desde la muralla sobre la Val di Chiana y la Val d'Orcia"
+        ],
+        "kids": "La subida cansa pero está llena de cosas; los fans de Crepúsculo reconocerán la plaza. El último domingo de agosto se celebra el Bravio delle Botti: equipos de los barrios empujan pesados barriles cuesta arriba.",
+        "tips": [
+          "ZTL: aparcar abajo y subir a pie (la subida es larga y empinada)",
+          "Las bodegas históricas se visitan también sin cata, pero son bodegas comerciales: preguntar antes por los menores",
+          "El Bravio delle Botti se corre el último domingo de agosto (en 2026, el 30 de agosto)",
+          "Pueblo alto y ventoso: una sudadera incluso en primavera"
+        ],
+        "food": "Pici all'aglione (pasta gruesa con salsa de ajo), embutidos de cinta senese; bocadillos en la muralla.",
+        "verdict": "El más animado de los pueblos de la zona: bonito, pero todo cuesta arriba."
+      }
+    },
+    "verify": [
+      {
+        "it": "Visite alla torre del Palazzo Comunale",
+        "en": "Visits to the town hall tower",
+        "es": "Visitas a la torre del ayuntamiento"
+      }
+    ],
+    "sources": [
+      "https://www.braviodellebotti.com/en/events/"
+    ]
+  },
+  "montalcino": {
+    "priority": "B",
+    "visit_h": 3.5,
+    "themes": [
+      "faith",
+      "medieval",
+      "castle",
+      "panorama"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 4,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [
+      "https://www.antimo.it",
+      "https://www.comune.montalcino.si.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Fortezza sui vigneti e un'abbazia romanica di luce e pietra",
+        "summary": "Montalcino è un borgo su un colle coperto di vigneti, famoso per il Brunello e per la Fortezza trecentesca, ultimo rifugio della Repubblica di Siena. A pochi chilometri, l'Abbazia di Sant'Antimo è una delle chiese romaniche più belle d'Italia, isolata tra ulivi e cipressi. L'abbazia è la parte più preziosa della visita.",
+        "see": [
+          "Abbazia di Sant'Antimo: chiesa del XII secolo, capitelli scolpiti e giochi di luce tra le colonne",
+          "Fortezza di Montalcino: camminamenti sulle mura con vista sulla Val d'Orcia",
+          "Il borgo: vicoli, Palazzo dei Priori e belvedere",
+          "Percorso “La Via della Luce” a Sant'Antimo: cripta, cappella carolingia e loggiato superiore (a pagamento, su prenotazione)"
+        ],
+        "kids": "Sulle mura della Fortezza si gioca alle sentinelle. A Sant'Antimo si chiede silenzio: proponi di osservare capitelli e luce, o di unirsi a una breve preghiera della comunità. Per il resto Montalcino è un paese del vino: poco per i minori.",
+        "tips": [
+          "Sant'Antimo: chiesa a ingresso libero; la comunità prega alle 8 (Lodi), alle 12 (Angelus) e alle 17:30 (Vespri), Messa festiva alle 10; non girare durante le celebrazioni",
+          "Abbigliamento adeguato in abbazia; videoguida a pagamento",
+          "Fortezza: biglietto di pochi euro per i camminamenti, orari da verificare",
+          "A fine ottobre la Sagra del Tordo, con torneo di tiro con l'arco tra i quartieri (da verificare)"
+        ],
+        "food": "Pici, zuppe toscane, salumi; per il picnic i prati intorno a Sant'Antimo, senza disturbare.",
+        "verdict": "Sant'Antimo da sola vale la deviazione; Montalcino è bella ma molto “enologica”."
+      },
+      "en": {
+        "tagline": "A fortress above the vineyards and a Romanesque abbey of light and stone",
+        "summary": "Montalcino is a hill town covered in vineyards, famous for Brunello wine and for its 14th-century fortress, the last refuge of the Republic of Siena. A few kilometres away, the Abbey of Sant'Antimo is one of the finest Romanesque churches in Italy, alone among olive trees and cypresses. The abbey is the most precious part of the visit.",
+        "see": [
+          "Abbey of Sant'Antimo: 12th-century church, carved capitals and light playing among the columns",
+          "Montalcino fortress: walkways on the walls with views of the Val d'Orcia",
+          "The town: lanes, Palazzo dei Priori and lookouts",
+          "“La Via della Luce” route at Sant'Antimo: crypt, Carolingian chapel and upper gallery (paid, by booking)"
+        ],
+        "kids": "On the fortress walls, play sentries. At Sant'Antimo silence is expected: suggest observing the capitals and the light, or joining a short prayer with the community. Otherwise Montalcino is a wine town: not much for minors.",
+        "tips": [
+          "Sant'Antimo: free entry; the community prays at 8:00 (Lauds), 12:00 (Angelus) and 17:30 (Vespers), Sunday and holiday Mass at 10:00; don't wander during services",
+          "Modest clothing in the abbey; paid video guide",
+          "Fortress: a few euros for the walkways, hours to be checked",
+          "In late October the Sagra del Tordo, with an archery contest between districts (to be checked)"
+        ],
+        "food": "Pici, Tuscan soups, cured meats; for a picnic, the meadows around Sant'Antimo, without disturbing.",
+        "verdict": "Sant'Antimo alone is worth the detour; Montalcino is pretty but very wine-focused."
+      },
+      "es": {
+        "tagline": "Fortaleza sobre los viñedos y una abadía románica de luz y piedra",
+        "summary": "Montalcino es un pueblo en una colina cubierta de viñedos, famoso por el Brunello y por su fortaleza del siglo XIV, último refugio de la República de Siena. A pocos kilómetros, la Abadía de Sant'Antimo es una de las iglesias románicas más bellas de Italia, aislada entre olivos y cipreses. La abadía es lo más valioso de la visita.",
+        "see": [
+          "Abadía de Sant'Antimo: iglesia del siglo XII, capiteles esculpidos y juegos de luz entre las columnas",
+          "Fortaleza de Montalcino: adarves sobre la muralla con vistas a la Val d'Orcia",
+          "El pueblo: callejuelas, Palazzo dei Priori y miradores",
+          "Recorrido “La Via della Luce” en Sant'Antimo: cripta, capilla carolingia y galería superior (de pago, con reserva)"
+        ],
+        "kids": "En la muralla de la fortaleza se juega a centinelas. En Sant'Antimo se pide silencio: propón observar capiteles y luz, o unirse a una breve oración con la comunidad. Por lo demás, Montalcino es un pueblo del vino: poco para menores.",
+        "tips": [
+          "Sant'Antimo: entrada libre; la comunidad reza a las 8 (Laudes), a las 12 (Ángelus) y a las 17:30 (Vísperas), misa festiva a las 10; no pasear durante las celebraciones",
+          "Ropa adecuada en la abadía; videoguía de pago",
+          "Fortaleza: pocos euros por los adarves, horarios a verificar",
+          "A finales de octubre, la Sagra del Tordo, con torneo de tiro con arco entre barrios (a verificar)"
+        ],
+        "food": "Pici, sopas toscanas, embutidos; para el pícnic, los prados alrededor de Sant'Antimo, sin molestar.",
+        "verdict": "Sant'Antimo sola vale el desvío; Montalcino es bonita pero muy “vinícola”."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari e biglietto della Fortezza",
+        "en": "Fortress hours and ticket",
+        "es": "Horario y entrada de la fortaleza"
+      },
+      {
+        "it": "Date della Sagra del Tordo",
+        "en": "Dates of the Sagra del Tordo",
+        "es": "Fechas de la Sagra del Tordo"
+      }
+    ],
+    "sources": [
+      "https://www.antimo.it/visita/",
+      "https://www.antimo.it/vita-spirituale/",
+      "https://www.museionline.info/toscana-musei-monumenti/fortezza-di-montalcino"
+    ]
+  },
+  "cortona": {
+    "priority": "B",
+    "visit_h": 4,
+    "themes": [
+      "etruscan",
+      "faith",
+      "medieval",
+      "panorama",
+      "art"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 3,
+    "free_u18": false,
+    "train": false,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [
+      "https://cortonamaec.org",
+      "https://www.comune.cortona.ar.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Città etrusca in salita, Santa Margherita e l'eremo di San Francesco",
+        "summary": "Cortona è una città di mura etrusche e vicoli ripidissimi, affacciata sulla Val di Chiana e sul Lago Trasimeno. Il MAEC conserva i tesori etruschi della città, il Museo Diocesano l'Annunciazione del Beato Angelico. In cima c'è il santuario di Santa Margherita, e poco fuori l'Eremo Le Celle, fondato da San Francesco.",
+        "see": [
+          "MAEC: museo etrusco con il grande lampadario di bronzo; biglietto combinato con le tombe del Sodo",
+          "Basilica di Santa Margherita, con il corpo della santa, e la Via Crucis a mosaico di Severini lungo la salita",
+          "Eremo Le Celle: convento francescano tra rocce e torrente, a pochi chilometri dal centro",
+          "Museo Diocesano: l'Annunciazione del Beato Angelico",
+          "Piazza della Repubblica e Piazza Signorelli, cuore della città"
+        ],
+        "kids": "Il MAEC è adatto ai ragazzi (oggetti etruschi, plastici, tombe vicine) e costa poco. La salita a Santa Margherita è una piccola scalata con premio panoramico; Le Celle è un luogo di silenzio, adatto a un momento di riflessione.",
+        "tips": [
+          "MAEC: ragazzi 7–18 anni €3, gruppi di studenti €3, intero €12 (tariffe da dicembre 2025)",
+          "Strade molto ripide: scarpe comode e tempi lunghi per i gruppi lenti",
+          "Le Celle: comunità di frati, silenzio e abbigliamento adeguato; orari da verificare",
+          "Centro con ZTL: parcheggi a pagamento sotto le mura"
+        ],
+        "food": "Chianina e pici per gli adulti; picnic ai giardini del Parterre.",
+        "verdict": "Ricca di storia e di fede, ma in salita: per gruppi che camminano volentieri."
+      },
+      "en": {
+        "tagline": "Uphill Etruscan town, St Margaret and St Francis's hermitage",
+        "summary": "Cortona is a town of Etruscan walls and very steep lanes, looking out over the Val di Chiana and Lake Trasimeno. The MAEC museum holds the town's Etruscan treasures, the Diocesan Museum Fra Angelico's Annunciation. At the top is the sanctuary of St Margaret, and just outside town the Le Celle hermitage, founded by St Francis.",
+        "see": [
+          "MAEC: Etruscan museum with the great bronze lamp; combined ticket with the Sodo tombs",
+          "Basilica of Santa Margherita, with the saint's body, and Severini's mosaic Stations of the Cross along the climb",
+          "Le Celle hermitage: Franciscan friary among rocks and a stream, a few kilometres from the centre",
+          "Diocesan Museum: Fra Angelico's Annunciation",
+          "Piazza della Repubblica and Piazza Signorelli, the heart of town"
+        ],
+        "kids": "The MAEC suits young people (Etruscan objects, models, tombs nearby) and is cheap. The climb to Santa Margherita is a mini ascent with a view as the prize; Le Celle is a place of silence, good for a moment of reflection.",
+        "tips": [
+          "MAEC: ages 7–18 €3, student groups €3, full €12 (prices from December 2025)",
+          "Very steep streets: comfortable shoes and extra time for slow groups",
+          "Le Celle: a community of friars, silence and modest clothing; hours to be checked",
+          "Limited-traffic centre: paid parking below the walls"
+        ],
+        "food": "Chianina beef and pici for the adults; picnic in the Parterre gardens.",
+        "verdict": "Rich in history and faith, but uphill: for groups who enjoy walking."
+      },
+      "es": {
+        "tagline": "Ciudad etrusca en cuesta, Santa Margarita y la ermita de San Francisco",
+        "summary": "Cortona es una ciudad de murallas etruscas y callejuelas empinadísimas, asomada a la Val di Chiana y al lago Trasimeno. El MAEC guarda los tesoros etruscos de la ciudad, el Museo Diocesano la Anunciación de Fra Angelico. Arriba del todo está el santuario de Santa Margarita, y a las afueras la ermita de Le Celle, fundada por San Francisco.",
+        "see": [
+          "MAEC: museo etrusco con la gran lámpara de bronce; entrada combinada con las tumbas del Sodo",
+          "Basílica de Santa Margherita, con el cuerpo de la santa, y el vía crucis en mosaico de Severini a lo largo de la subida",
+          "Ermita de Le Celle: convento franciscano entre rocas y un torrente, a pocos kilómetros del centro",
+          "Museo Diocesano: la Anunciación de Fra Angelico",
+          "Piazza della Repubblica y Piazza Signorelli, corazón de la ciudad"
+        ],
+        "kids": "El MAEC es adecuado para chavales (objetos etruscos, maquetas, tumbas cercanas) y cuesta poco. La subida a Santa Margherita es una pequeña escalada con premio de vistas; Le Celle es un lugar de silencio, bueno para un momento de reflexión.",
+        "tips": [
+          "MAEC: de 7 a 18 años 3 €, grupos de estudiantes 3 €, entrada completa 12 € (tarifas desde diciembre de 2025)",
+          "Calles muy empinadas: calzado cómodo y tiempo extra para grupos lentos",
+          "Le Celle: comunidad de frailes, silencio y ropa adecuada; horarios a verificar",
+          "Centro con ZTL: aparcamientos de pago bajo la muralla"
+        ],
+        "food": "Chianina y pici para los adultos; pícnic en los jardines del Parterre.",
+        "verdict": "Rica en historia y fe, pero en cuesta: para grupos a los que les guste caminar."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari invernali del MAEC",
+        "en": "MAEC winter opening hours",
+        "es": "Horario de invierno del MAEC"
+      },
+      {
+        "it": "Orari dell'Eremo Le Celle",
+        "en": "Le Celle hermitage hours",
+        "es": "Horario de la ermita de Le Celle"
+      }
+    ],
+    "sources": [
+      "https://cortonamaec.org/wp-content/uploads/2026/01/MAEC_Cortona_tariffe_2025_it.pdf",
+      "https://www.italia.it/it/toscana/arezzo/eremo-francescano-le-celle-cortona"
+    ]
+  },
+  "siena": {
+    "priority": "A",
+    "visit_h": 6,
+    "themes": [
+      "medieval",
+      "art",
+      "faith",
+      "history"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 8,
+    "free_u18": false,
+    "train": false,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "booking": true,
+    "web": [
+      "https://operaduomo.siena.it",
+      "https://www.comune.siena.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Piazza del Campo, il Duomo a strisce, Santa Caterina e le contrade del Palio",
+        "summary": "Siena è la grande città medievale della Toscana, divisa in 17 contrade che si sfidano nel Palio. Piazza del Campo, la Torre del Mangia e il Duomo bastano a riempire una giornata. È anche la città di Santa Caterina, patrona d'Italia e d'Europa.",
+        "see": [
+          "Piazza del Campo e Fonte Gaia: la piazza a conchiglia dove si corre il Palio",
+          "Palazzo Pubblico: Museo Civico con gli affreschi del Buon Governo e la Torre del Mangia (circa 400 gradini)",
+          "Duomo: pavimento a intarsi (scoperto solo in alcuni periodi), Libreria Piccolomini e panorama dal Facciatone",
+          "Santuario di Santa Caterina (la sua casa) e Basilica di San Domenico con la reliquia della santa",
+          "Basilica di San Francesco, legata al miracolo eucaristico del 1730"
+        ],
+        "kids": "Torre del Mangia e Facciatone danno adrenalina; nelle contrade si gioca a riconoscere bandiere e simboli (oca, drago, giraffa...). Sedersi in Piazza del Campo con un panino è già un ricordo.",
+        "tips": [
+          "Palio il 2 luglio e il 16 agosto: città pienissima per giorni, da evitare con un gruppo se non si è organizzati",
+          "Torre del Mangia a ingressi limitati: conviene prenotare (da verificare)",
+          "Duomo: biglietto da circa €5–8 secondo il periodo, di più con il pass completo (da verificare); nei festivi la cattedrale apre solo il pomeriggio",
+          "ZTL: parcheggi collegati al centro da scale mobili (es. Santa Caterina/Fontebranda); i pullman turistici hanno regole di accesso a pagamento (da verificare)",
+          "Nelle chiese abbigliamento adeguato"
+        ],
+        "food": "Panforte, ricciarelli, pici; panino da mangiare in Piazza del Campo.",
+        "verdict": "Una delle città più belle d'Italia: lontana per un giorno, ottima con una notte."
+      },
+      "en": {
+        "tagline": "Piazza del Campo, the striped cathedral, St Catherine and the Palio districts",
+        "summary": "Siena is Tuscany's great medieval city, divided into 17 contrade (districts) that compete in the Palio horse race. Piazza del Campo, the Torre del Mangia and the cathedral are enough to fill a day. It is also the city of St Catherine, patron saint of Italy and Europe.",
+        "see": [
+          "Piazza del Campo and Fonte Gaia: the shell-shaped square where the Palio is run",
+          "Palazzo Pubblico: Civic Museum with the Good Government frescoes and the Torre del Mangia (about 400 steps)",
+          "Cathedral: inlaid marble floor (uncovered only at certain times), Piccolomini Library and the Facciatone viewpoint",
+          "Sanctuary of St Catherine (her family home) and the Basilica of San Domenico with her relic",
+          "Basilica of San Francesco, linked to the Eucharistic miracle of 1730"
+        ],
+        "kids": "The Torre del Mangia and the Facciatone give an adrenaline rush; in the contrade, play at spotting flags and symbols (goose, dragon, giraffe...). Sitting in Piazza del Campo with a sandwich is a memory in itself.",
+        "tips": [
+          "Palio on 2 July and 16 August: the city is packed for days; avoid with a group unless well organised",
+          "Torre del Mangia has limited entries: better to book (to be checked)",
+          "Cathedral: ticket about €5–8 depending on season, more with the full pass (to be checked); on Sundays and holidays the cathedral opens only in the afternoon",
+          "Limited-traffic zone: car parks linked to the centre by escalators (e.g. Santa Caterina/Fontebranda); tourist coaches pay for access (to be checked)",
+          "Modest clothing in churches"
+        ],
+        "food": "Panforte, ricciarelli (almond biscuits), pici; a sandwich in Piazza del Campo.",
+        "verdict": "One of Italy's most beautiful cities: far for a day trip, excellent with an overnight stay."
+      },
+      "es": {
+        "tagline": "Piazza del Campo, la catedral a rayas, Santa Catalina y los barrios del Palio",
+        "summary": "Siena es la gran ciudad medieval de la Toscana, dividida en 17 contrade (barrios) que compiten en el Palio. Piazza del Campo, la Torre del Mangia y la catedral bastan para llenar un día. Es también la ciudad de Santa Catalina, patrona de Italia y de Europa.",
+        "see": [
+          "Piazza del Campo y Fonte Gaia: la plaza en forma de concha donde se corre el Palio",
+          "Palazzo Pubblico: Museo Cívico con los frescos del Buen Gobierno y la Torre del Mangia (unos 400 escalones)",
+          "Catedral: suelo de mármol taraceado (descubierto solo en algunos periodos), Librería Piccolomini y mirador del Facciatone",
+          "Santuario de Santa Catalina (su casa) y Basílica de San Domenico con la reliquia de la santa",
+          "Basílica de San Francesco, ligada al milagro eucarístico de 1730"
+        ],
+        "kids": "La Torre del Mangia y el Facciatone dan adrenalina; en las contrade se juega a reconocer banderas y símbolos (oca, dragón, jirafa...). Sentarse en Piazza del Campo con un bocadillo ya es un recuerdo.",
+        "tips": [
+          "Palio el 2 de julio y el 16 de agosto: ciudad abarrotada durante días; evitar con un grupo si no se va organizado",
+          "Torre del Mangia con entradas limitadas: conviene reservar (a verificar)",
+          "Catedral: entrada de unos 5–8 € según la época, más con el pase completo (a verificar); en festivos la catedral solo abre por la tarde",
+          "ZTL: aparcamientos unidos al centro por escaleras mecánicas (p. ej. Santa Caterina/Fontebranda); los autocares turísticos pagan por acceder (a verificar)",
+          "En las iglesias, ropa adecuada"
+        ],
+        "food": "Panforte, ricciarelli (pastas de almendra), pici; bocadillo en Piazza del Campo.",
+        "verdict": "Una de las ciudades más bonitas de Italia: lejos para un día, perfecta con una noche."
+      }
+    },
+    "verify": [
+      {
+        "it": "Prezzi del Duomo e dell'OPA SI Pass",
+        "en": "Cathedral and OPA SI Pass prices",
+        "es": "Precios de la catedral y del OPA SI Pass"
+      },
+      {
+        "it": "Prenotazione e prezzo della Torre del Mangia",
+        "en": "Torre del Mangia booking and price",
+        "es": "Reserva y precio de la Torre del Mangia"
+      }
+    ],
+    "sources": [
+      "https://operaduomo.siena.it",
+      "https://www.ticketlens.com/it/p293729366/siena/duomo-di-siena"
+    ]
+  },
+  "caserta": {
+    "priority": "A",
+    "visit_h": 5,
+    "themes": [
+      "art",
+      "garden",
+      "history"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": true,
+    "train": true,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": true,
+    "web": [
+      "https://reggiadicaserta.cultura.gov.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "La reggia dei Borbone: saloni da film e un parco di fontane lungo 3 km",
+        "summary": "La Reggia di Caserta, progettata da Luigi Vanvitelli per i Borbone, è uno dei palazzi reali più grandi d'Europa e patrimonio UNESCO. Gli Appartamenti Reali sono stati set di film come Star Wars e Mission: Impossible. Il Parco Reale è una “via d'acqua” di vasche e fontane lunga circa 3 km fino alla Grande Cascata.",
+        "see": [
+          "Scalone d'onore e Appartamenti Reali: saloni, sala del trono, presepe reale",
+          "Parco Reale: vasche e fontane fino alla Grande Cascata",
+          "Giardino Inglese con il Bagno di Venere",
+          "Cappella Palatina (Messa la domenica alle 11) e Teatro di Corte (sabato e domenica mattina)"
+        ],
+        "kids": "Lo scalone “di Star Wars” e il trono funzionano subito. Nel parco: noleggio bici, navetta o sfida a piedi fino alla cascata (circa 6 km andata e ritorno). Caccia al tesoro tra statue e fontane.",
+        "tips": [
+          "Chiusa il martedì; gratis sotto i 18 anni (con documento), adulti €18 appartamenti + parco, giovani UE 18–24 anni €2",
+          "D'inverno il parco chiude presto (a novembre ultimo ingresso alle 14:30): controllare gli orari del mese",
+          "Con lo stesso biglietto non si esce e rientra; bici, navetta e golf car sono servizi a pagamento",
+          "Prima domenica del mese gratis per tutti, ma Giardino Inglese chiuso",
+          "Davanti alla stazione di Caserta: comoda anche in treno da Roma"
+        ],
+        "food": "Mozzarella di bufala e pizza in città; per il pranzo al sacco nel parco controllare il regolamento di visita.",
+        "verdict": "Una delle gite più complete per un gruppo: arte, storia, parco e film."
+      },
+      "en": {
+        "tagline": "The Bourbon royal palace: film-set halls and a 3 km park of fountains",
+        "summary": "The Reggia di Caserta, designed by Luigi Vanvitelli for the Bourbon kings, is one of the largest royal palaces in Europe and a UNESCO site. The Royal Apartments were a set for films such as Star Wars and Mission: Impossible. The Royal Park is a “water way” of pools and fountains about 3 km long, up to the Great Waterfall.",
+        "see": [
+          "Grand staircase and Royal Apartments: halls, throne room, royal nativity scene",
+          "Royal Park: pools and fountains up to the Great Waterfall",
+          "English Garden with the Bath of Venus",
+          "Palatine Chapel (Mass on Sundays at 11:00) and Court Theatre (Saturday and Sunday mornings)"
+        ],
+        "kids": "The “Star Wars” staircase and the throne work instantly. In the park: bike hire, shuttle, or a walking challenge to the waterfall (about 6 km return). Treasure hunt among statues and fountains.",
+        "tips": [
+          "Closed on Tuesdays; free under 18 (with ID), adults €18 for apartments + park, EU citizens 18–24 €2",
+          "In winter the park closes early (in November last entry 14:30): check that month's hours",
+          "No re-entry on the same ticket; bikes, shuttle and golf carts cost extra",
+          "First Sunday of the month free for all, but the English Garden is closed",
+          "Right opposite Caserta station: easy by train from Rome too"
+        ],
+        "food": "Buffalo mozzarella and pizza in town; for a packed lunch in the park, check the visitor regulations.",
+        "verdict": "One of the most complete trips for a group: art, history, park and films."
+      },
+      "es": {
+        "tagline": "El palacio de los Borbones: salones de película y un parque de fuentes de 3 km",
+        "summary": "La Reggia di Caserta, proyectada por Luigi Vanvitelli para los Borbones, es uno de los palacios reales más grandes de Europa y Patrimonio de la UNESCO. Los Apartamentos Reales fueron escenario de películas como Star Wars y Misión: Imposible. El Parque Real es una “vía de agua” de estanques y fuentes de unos 3 km hasta la Gran Cascada.",
+        "see": [
+          "Escalera de honor y Apartamentos Reales: salones, sala del trono, belén real",
+          "Parque Real: estanques y fuentes hasta la Gran Cascada",
+          "Jardín Inglés con el Baño de Venus",
+          "Capilla Palatina (misa los domingos a las 11) y Teatro de la Corte (sábados y domingos por la mañana)"
+        ],
+        "kids": "La escalera “de Star Wars” y el trono funcionan al instante. En el parque: alquiler de bicis, lanzadera o reto a pie hasta la cascada (unos 6 km ida y vuelta). Gincana entre estatuas y fuentes.",
+        "tips": [
+          "Cerrada los martes; gratis para menores de 18 (con documento), adultos 18 € apartamentos + parque, ciudadanos UE de 18 a 24 años 2 €",
+          "En invierno el parque cierra pronto (en noviembre última entrada a las 14:30): mirar el horario del mes",
+          "Con la misma entrada no se puede salir y volver a entrar; bicis, lanzadera y golf car son de pago",
+          "El primer domingo de mes es gratis para todos, pero el Jardín Inglés está cerrado",
+          "Frente a la estación de Caserta: cómoda también en tren desde Roma"
+        ],
+        "food": "Mozzarella de búfala y pizza en la ciudad; para el pícnic en el parque, mirar el reglamento de visita.",
+        "verdict": "Una de las excursiones más completas para un grupo: arte, historia, parque y cine."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari del parco nel mese della visita",
+        "en": "Park hours in the month of your visit",
+        "es": "Horario del parque en el mes de la visita"
+      },
+      {
+        "it": "Prezzi di bici e navetta nel parco",
+        "en": "Bike and shuttle prices in the park",
+        "es": "Precios de bicis y lanzadera en el parque"
+      }
+    ],
+    "sources": [
+      "https://reggiadicaserta.cultura.gov.it/orari/",
+      "https://reggiadicaserta.cultura.gov.it/biglietti/",
+      "https://reggiadicaserta.cultura.gov.it/servizi/"
+    ]
+  },
+  "caserta-vecchia": {
+    "priority": "B",
+    "visit_h": 2.5,
+    "themes": [
+      "medieval",
+      "village",
+      "faith",
+      "history",
+      "panorama"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 6,
+    "free_u18": false,
+    "train": false,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [],
+    "text": {
+      "it": {
+        "tagline": "Borgo medievale sulle colline e la colonia della seta dei Borbone",
+        "summary": "Casertavecchia è il borgo medievale da cui nacque Caserta: vicoli di pietra, la torre del castello e un Duomo consacrato nel 1153, in stile arabo-normanno. San Leucio, ai piedi delle colline, fu la colonia modello voluta da re Ferdinando IV attorno a una fabbrica di seta. Insieme completano bene la visita alla Reggia.",
+        "see": [
+          "Duomo di San Michele Arcangelo (1153): campanile e tiburio arabo-normanni",
+          "Borgo medievale e torre del castello",
+          "Belvedere sulla pianura fino al Vesuvio",
+          "San Leucio: Real Casino del Belvedere e Museo della Seta con telai funzionanti"
+        ],
+        "kids": "Casertavecchia piace per l'atmosfera da borgo dei cavalieri e il tramonto sulla pianura. San Leucio diventa interessante se si racconta la colonia: case uguali per tutti, regole proprie, scuola per i figli degli operai.",
+        "tips": [
+          "Belvedere di San Leucio: biglietto intorno a €6, chiuso il martedì (dati 2024, da verificare)",
+          "Strada di collina stretta: parcheggio limitato all'ingresso del borgo",
+          "Il Duomo è chiesa aperta al culto: silenzio e abbigliamento adeguato",
+          "Al tramonto il borgo è bellissimo, ma d'inverno fa buio presto"
+        ],
+        "food": "Trattorie di collina a Casertavecchia (funghi, carni alla brace) e mozzarella di bufala in pianura.",
+        "verdict": "Piacevole complemento alla Reggia; da solo non giustifica il viaggio."
+      },
+      "en": {
+        "tagline": "Medieval hill village and the Bourbons' silk colony",
+        "summary": "Casertavecchia is the medieval village from which Caserta grew: stone lanes, a castle tower and a cathedral consecrated in 1153 in Arab-Norman style. San Leucio, at the foot of the hills, was the model colony created by King Ferdinand IV around a silk factory. Together they round off a visit to the Reggia.",
+        "see": [
+          "Cathedral of San Michele Arcangelo (1153): Arab-Norman bell tower and lantern",
+          "Medieval village and castle tower",
+          "Lookout over the plain as far as Vesuvius",
+          "San Leucio: Real Casino del Belvedere and Silk Museum with working looms"
+        ],
+        "kids": "Casertavecchia appeals with its knights'-village feel and the sunset over the plain. San Leucio gets interesting if you tell the colony's story: identical houses for all, its own rules, school for the workers' children.",
+        "tips": [
+          "Belvedere di San Leucio: ticket around €6, closed on Tuesdays (2024 data, to be checked)",
+          "Narrow hill road: limited parking at the village entrance",
+          "The cathedral is a working church: silence and modest clothing",
+          "The village is lovely at sunset, but in winter it gets dark early"
+        ],
+        "food": "Hill trattorias in Casertavecchia (mushrooms, grilled meat) and buffalo mozzarella down on the plain.",
+        "verdict": "A pleasant add-on to the Reggia; not worth the trip on its own."
+      },
+      "es": {
+        "tagline": "Pueblo medieval en las colinas y la colonia de la seda de los Borbones",
+        "summary": "Casertavecchia es el pueblo medieval del que nació Caserta: callejuelas de piedra, la torre del castillo y una catedral consagrada en 1153, de estilo árabe-normando. San Leucio, al pie de las colinas, fue la colonia modelo creada por el rey Fernando IV en torno a una fábrica de seda. Juntos completan bien la visita a la Reggia.",
+        "see": [
+          "Catedral de San Michele Arcangelo (1153): campanario y cimborrio árabe-normandos",
+          "Pueblo medieval y torre del castillo",
+          "Mirador sobre la llanura hasta el Vesubio",
+          "San Leucio: Real Casino del Belvedere y Museo de la Seda con telares en funcionamiento"
+        ],
+        "kids": "Casertavecchia gusta por su ambiente de pueblo de caballeros y el atardecer sobre la llanura. San Leucio resulta interesante si se cuenta la colonia: casas iguales para todos, normas propias, escuela para los hijos de los obreros.",
+        "tips": [
+          "Belvedere di San Leucio: entrada de unos 6 €, cerrado los martes (datos de 2024, a verificar)",
+          "Carretera de colina estrecha: aparcamiento limitado a la entrada del pueblo",
+          "La catedral es una iglesia con culto: silencio y ropa adecuada",
+          "Al atardecer el pueblo es precioso, pero en invierno oscurece pronto"
+        ],
+        "food": "Trattorias de colina en Casertavecchia (setas, carne a la brasa) y mozzarella de búfala en la llanura.",
+        "verdict": "Buen complemento de la Reggia; por sí solo no justifica el viaje."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari e prezzi del Belvedere di San Leucio",
+        "en": "San Leucio Belvedere hours and prices",
+        "es": "Horario y precios del Belvedere de San Leucio"
+      }
+    ],
+    "sources": [
+      "https://www.museionline.info/campania-musei-monumenti/belvedere-di-san-leucio"
+    ]
+  },
+  "pompei": {
+    "priority": "A",
+    "visit_h": 5,
+    "themes": [
+      "roman",
+      "history",
+      "faith"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": true,
+    "train": true,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "booking": true,
+    "web": [
+      "https://pompeiisites.org",
+      "https://santuario.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "La città romana sepolta dal Vesuvio nel 79 d.C. e il Santuario di Bartolo Longo",
+        "summary": "Pompei è la città romana più famosa del mondo: strade con i solchi dei carri, case affrescate, terme, teatri, anfiteatro e i calchi delle vittime dell'eruzione del 79 d.C. Il sito è enorme e serve quasi una giornata intera. Nella città moderna c'è il Santuario della Madonna di Pompei, fondato da San Bartolo Longo.",
+        "see": [
+          "Foro, Basilica e Via dell'Abbondanza: il cuore della città",
+          "Terme Stabiane, Lupanare, panifici e thermopolia (le “tavole calde” romane)",
+          "Casa del Fauno e altre domus affrescate (aperture a rotazione)",
+          "Anfiteatro, Palestra Grande e i calchi delle vittime",
+          "Villa dei Misteri (con il biglietto Pompei+)",
+          "Santuario della Madonna di Pompei, nella città moderna"
+        ],
+        "kids": "Per i ragazzi è una delle gite più forti in assoluto. Dare un percorso con missioni (trovare un forno, una scritta elettorale, le pietre per attraversare la strada) evita che si perdano e si annoino.",
+        "tips": [
+          "Biglietti nominativi, acquisto online consigliato sul canale ufficiale; gratis sotto i 18 anni (con documento), adulti €20 (solo città antica) o €25 con le ville",
+          "Dal 15 ottobre al 15 marzo 9–17 (ultimo ingresso 15:30); in estate 9–19 con fasce orarie e tetto giornaliero di ingressi",
+          "Sito enorme, pietre irregolari, poca ombra: scarpe comode, acqua e cappello; d'estate evitare le ore calde",
+          "Non si può uscire e rientrare con lo stesso biglietto",
+          "Santuario: abbigliamento adeguato; orari delle Messe sul sito del santuario"
+        ],
+        "food": "Pizza nella città moderna; dentro gli scavi c'è un punto ristoro, ma conviene il pranzo al sacco.",
+        "verdict": "Imperdibile: vale il viaggio anche da sola, meglio con una notte e il Vesuvio."
+      },
+      "en": {
+        "tagline": "The Roman city buried by Vesuvius in AD 79, and Bartolo Longo's sanctuary",
+        "summary": "Pompeii is the most famous Roman city in the world: streets with cart ruts, frescoed houses, baths, theatres, an amphitheatre and the casts of victims of the AD 79 eruption. The site is huge and takes most of a day. In the modern town stands the Sanctuary of Our Lady of Pompeii, founded by St Bartolo Longo.",
+        "see": [
+          "Forum, Basilica and Via dell'Abbondanza: the heart of the city",
+          "Stabian Baths, brothel, bakeries and thermopolia (Roman fast-food counters)",
+          "House of the Faun and other frescoed houses (opening in rotation)",
+          "Amphitheatre, Great Palaestra and the casts of the victims",
+          "Villa of the Mysteries (with the Pompei+ ticket)",
+          "Sanctuary of Our Lady of Pompeii, in the modern town"
+        ],
+        "kids": "For teens it is one of the strongest trips of all. Giving them a route with missions (find a bakery, an election slogan, the stepping stones across the street) keeps them from getting lost or bored.",
+        "tips": [
+          "Named tickets, best bought online from the official channel; free under 18 (with ID), adults €20 (ancient city only) or €25 with the villas",
+          "15 October–15 March 9:00–17:00 (last entry 15:30); in summer 9:00–19:00 with time slots and a daily cap",
+          "Huge site, uneven stones, little shade: comfortable shoes, water and hats; avoid the hottest hours in summer",
+          "No re-entry on the same ticket",
+          "Sanctuary: modest clothing; Mass times on the sanctuary website"
+        ],
+        "food": "Pizza in the modern town; there is a café inside the site, but a packed lunch is better.",
+        "verdict": "Unmissable: worth the trip on its own, better with a night and Vesuvius."
+      },
+      "es": {
+        "tagline": "La ciudad romana sepultada por el Vesubio en el 79 d.C. y el Santuario de Bartolo Longo",
+        "summary": "Pompeya es la ciudad romana más famosa del mundo: calles con las huellas de los carros, casas con frescos, termas, teatros, anfiteatro y los moldes de las víctimas de la erupción del 79 d.C. El recinto es enorme y requiere casi un día entero. En la ciudad moderna está el Santuario de la Virgen de Pompeya, fundado por San Bartolo Longo.",
+        "see": [
+          "Foro, Basílica y Via dell'Abbondanza: el corazón de la ciudad",
+          "Termas Estabianas, lupanar, panaderías y thermopolia (los “bares” romanos)",
+          "Casa del Fauno y otras domus con frescos (apertura por turnos)",
+          "Anfiteatro, Gran Palestra y los moldes de las víctimas",
+          "Villa de los Misterios (con la entrada Pompei+)",
+          "Santuario de la Virgen de Pompeya, en la ciudad moderna"
+        ],
+        "kids": "Para los chavales es una de las excursiones más potentes. Darles un recorrido con misiones (encontrar un horno, una pintada electoral, las piedras para cruzar la calle) evita que se pierdan y se aburran.",
+        "tips": [
+          "Entradas nominativas, mejor compradas online en el canal oficial; gratis para menores de 18 (con documento), adultos 20 € (solo ciudad antigua) o 25 € con las villas",
+          "Del 15 de octubre al 15 de marzo de 9 a 17 (última entrada 15:30); en verano de 9 a 19 con franjas horarias y cupo diario",
+          "Recinto enorme, piedras irregulares, poca sombra: calzado cómodo, agua y gorra; en verano evitar las horas de calor",
+          "Con la misma entrada no se puede salir y volver a entrar",
+          "Santuario: ropa adecuada; horarios de misa en la web del santuario"
+        ],
+        "food": "Pizza en la ciudad moderna; dentro hay una cafetería, pero conviene llevar pícnic.",
+        "verdict": "Imprescindible: vale el viaje por sí sola, mejor con una noche y el Vesubio."
+      }
+    },
+    "verify": [
+      {
+        "it": "Modalità di prenotazione per gruppi con minori gratuiti",
+        "en": "Booking procedure for groups with free under-18s",
+        "es": "Forma de reserva para grupos con menores gratuitos"
+      },
+      {
+        "it": "Domus aperte il giorno della visita",
+        "en": "Houses open on the day of your visit",
+        "es": "Domus abiertas el día de la visita"
+      }
+    ],
+    "sources": [
+      "https://pompeiisites.org/info-per-la-visita/orari-e-tariffe/",
+      "https://santuario.it"
+    ]
+  },
+  "ercolano": {
+    "priority": "A",
+    "visit_h": 5,
+    "themes": [
+      "roman",
+      "history",
+      "hike",
+      "panorama"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 10,
+    "free_u18": true,
+    "train": true,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": true,
+    "web": [
+      "https://ercolano.cultura.gov.it",
+      "https://www.parconazionaledelvesuvio.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "La città romana meglio conservata e il cratere del Vesuvio a piedi",
+        "summary": "Ercolano fu sepolta dall'eruzione del 79 d.C. sotto metri di materiale vulcanico, che ha conservato piani alti, travi di legno e mosaici. È più piccola e più leggibile di Pompei. Sopra la città si sale al cratere del Vesuvio con un sentiero breve ma ripido.",
+        "see": [
+          "Scavi di Ercolano: case a più piani, botteghe, terme e mosaici come quello di Nettuno e Anfitrite",
+          "L'antica spiaggia con i fornici dove furono trovati centinaia di scheletri",
+          "Sentiero “Il Gran Cono” fino al bordo del cratere del Vesuvio",
+          "Panorama sul Golfo di Napoli dal vulcano"
+        ],
+        "kids": "Città romana più vulcano è una combinazione vincente. Al cratere: gioco da vulcanologi (fumarole, rocce, l'ultima eruzione del 1944); a Ercolano gli scheletri dei fornici colpiscono molto, meglio preparare i più piccoli.",
+        "tips": [
+          "Scavi: aperti tutti i giorni (chiusi il 25 dicembre); dal 15 ottobre al 15 marzo 8:30–17 con ultimo ingresso 15:30; gratis sotto i 18 anni, adulti €16",
+          "Vesuvio: biglietti solo online sul canale ufficiale del parco, a fasce di 10 minuti; €10 intero, €8 sotto i 25 anni (più commissioni); scuole via email",
+          "Vesuvio: ultimo accesso alle 15 da novembre a febbraio; niente parcheggio né bagni al piazzale (parcheggi lungo la strada provinciale)",
+          "In cima vento e freddo: giacca e scarpe chiuse; il sentiero chiude con il maltempo",
+          "A Ercolano il Teatro antico e la Villa dei Papiri sono chiusi per lavori"
+        ],
+        "food": "Pizza e friggitorie a Ercolano; ai ragazzi piace anche il mercato dell'usato di Pugliano/Resina.",
+        "verdict": "Mezza giornata a Ercolano e mezza sul Vesuvio: una delle combinazioni più belle d'Italia."
+      },
+      "en": {
+        "tagline": "The best-preserved Roman town and the Vesuvius crater on foot",
+        "summary": "Herculaneum was buried by the AD 79 eruption under metres of volcanic material, which preserved upper floors, wooden beams and mosaics. It is smaller and easier to read than Pompeii. Above the town, a short but steep path climbs to the crater of Vesuvius.",
+        "see": [
+          "Herculaneum excavations: multi-storey houses, shops, baths and mosaics such as Neptune and Amphitrite",
+          "The ancient beach with the boat sheds where hundreds of skeletons were found",
+          "“Il Gran Cono” path up to the rim of the Vesuvius crater",
+          "View over the Bay of Naples from the volcano"
+        ],
+        "kids": "Roman town plus volcano is a winning combination. At the crater: a volcanologist game (fumaroles, rocks, the last eruption in 1944); at Herculaneum the skeletons in the boat sheds are striking, so prepare younger kids.",
+        "tips": [
+          "Excavations: open daily (closed 25 December); 15 October–15 March 8:30–17:00, last entry 15:30; free under 18, adults €16",
+          "Vesuvius: tickets only online from the park's official channel, in 10-minute slots; €10 full, €8 under 25 (plus fees); schools by email",
+          "Vesuvius: last entry 15:00 from November to February; no parking or toilets at the trailhead (parking along the provincial road)",
+          "Windy and cold at the top: jacket and closed shoes; the path closes in bad weather",
+          "At Herculaneum the ancient theatre and the Villa of the Papyri are closed for works"
+        ],
+        "food": "Pizza and fried-food shops in Ercolano; teens also like the Pugliano/Resina second-hand clothes market.",
+        "verdict": "Half a day at Herculaneum and half on Vesuvius: one of the finest combinations in Italy."
+      },
+      "es": {
+        "tagline": "La ciudad romana mejor conservada y el cráter del Vesubio a pie",
+        "summary": "Herculano quedó sepultada por la erupción del 79 d.C. bajo metros de material volcánico, que conservó pisos altos, vigas de madera y mosaicos. Es más pequeña y más fácil de entender que Pompeya. Sobre la ciudad se sube al cráter del Vesubio por un sendero corto pero empinado.",
+        "see": [
+          "Excavaciones de Herculano: casas de varios pisos, tiendas, termas y mosaicos como el de Neptuno y Anfitrite",
+          "La antigua playa con los fornici (cobertizos de barcas) donde se hallaron cientos de esqueletos",
+          "Sendero “Il Gran Cono” hasta el borde del cráter del Vesubio",
+          "Vistas del golfo de Nápoles desde el volcán"
+        ],
+        "kids": "Ciudad romana más volcán es una combinación ganadora. En el cráter: juego de vulcanólogos (fumarolas, rocas, la última erupción de 1944); en Herculano los esqueletos de los fornici impresionan, conviene preparar a los pequeños.",
+        "tips": [
+          "Excavaciones: abiertas todos los días (cerradas el 25 de diciembre); del 15 de octubre al 15 de marzo de 8:30 a 17, última entrada 15:30; gratis para menores de 18, adultos 16 €",
+          "Vesubio: entradas solo online en el canal oficial del parque, en franjas de 10 minutos; 10 € completa, 8 € menores de 25 (más comisiones); colegios por correo electrónico",
+          "Vesubio: último acceso a las 15 de noviembre a febrero; sin aparcamiento ni aseos en la explanada (aparcamientos a lo largo de la carretera)",
+          "Arriba hace viento y frío: chaqueta y calzado cerrado; el sendero cierra con mal tiempo",
+          "En Herculano el Teatro antiguo y la Villa de los Papiros están cerrados por obras"
+        ],
+        "food": "Pizza y freidurías en Ercolano; a los chavales también les gusta el mercado de ropa de segunda mano de Pugliano/Resina.",
+        "verdict": "Media jornada en Herculano y media en el Vesubio: una de las mejores combinaciones de Italia."
+      }
+    },
+    "verify": [
+      {
+        "it": "Disponibilità dei biglietti del Vesuvio per gruppi",
+        "en": "Vesuvius ticket availability for groups",
+        "es": "Disponibilidad de entradas del Vesubio para grupos"
+      },
+      {
+        "it": "Riapertura di Teatro antico e Villa dei Papiri",
+        "en": "Reopening of the ancient theatre and Villa of the Papyri",
+        "es": "Reapertura del Teatro antiguo y de la Villa de los Papiros"
+      }
+    ],
+    "sources": [
+      "https://ercolano.cultura.gov.it/index.php/biglietti/",
+      "https://www.parconazionaledelvesuvio.it/visita-il-parco/i-sentieri-del-vesuvio/il-gran-cono/"
+    ]
+  }
+}

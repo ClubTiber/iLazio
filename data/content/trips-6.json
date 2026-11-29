@@ -1,0 +1,1766 @@
+{
+  "marsica": {
+    "stops": [
+      "tagliacozzo",
+      "alba-fucens",
+      "celano"
+    ],
+    "days": 1,
+    "themes": [
+      "medieval",
+      "roman",
+      "castle",
+      "village"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "text": {
+      "it": {
+        "title": "Marsica: borgo, città romana e castello sul Fucino",
+        "pitch": "Una giornata facile in Abruzzo: il borgo di Tagliacozzo, gli scavi romani di Alba Fucens sotto il Velino e il Castello Piccolomini di Celano. Tutto gratuito per i ragazzi.",
+        "plan": [
+          {
+            "t": "08:15",
+            "d": "Partenza da Roma (A24)"
+          },
+          {
+            "t": "09:45",
+            "d": "Tagliacozzo: Piazza dell'Obelisco, vicoli e chiesa di San Francesco (beato Tommaso da Celano)"
+          },
+          {
+            "t": "11:15",
+            "d": "Trasferimento ad Alba Fucens"
+          },
+          {
+            "t": "12:00",
+            "d": "Alba Fucens: anfiteatro, foro e terme; pranzo al sacco sul prato"
+          },
+          {
+            "t": "14:00",
+            "d": "Trasferimento a Celano"
+          },
+          {
+            "t": "14:35",
+            "d": "Celano: Castello Piccolomini (se aperto) e breve passeggiata all'imbocco delle Gole"
+          },
+          {
+            "t": "16:15",
+            "d": "Partenza per Roma"
+          },
+          {
+            "t": "17:55",
+            "d": "Arrivo a Roma"
+          }
+        ],
+        "kids": "Arena dell'anfiteatro per una sfida tra gladiatori, torri del castello e un assaggio di canyon; caccia al tesoro fotografica a Tagliacozzo.",
+        "lunch": "Picnic tra le rovine di Alba Fucens (niente servizi: portare acqua).",
+        "rain": "Restringere a Tagliacozzo e al museo del castello di Celano (se aperto), oppure fare L'Aquila e le Grotte di Stiffe.",
+        "notes": [
+          "Il Castello di Celano ha aperture ridotte e variabili: verificare prima",
+          "Le Gole solo con terreno asciutto; la traversata completa (4–5 ore) è un'altra gita"
+        ]
+      },
+      "en": {
+        "title": "Marsica: medieval town, Roman city and a castle above Fucino",
+        "pitch": "An easy day in Abruzzo: the town of Tagliacozzo, the Roman ruins of Alba Fucens below Monte Velino and Celano's Castello Piccolomini. All free for young people.",
+        "plan": [
+          {
+            "t": "08:15",
+            "d": "Leave Rome (A24 motorway)"
+          },
+          {
+            "t": "09:45",
+            "d": "Tagliacozzo: Piazza dell'Obelisco, lanes and San Francesco church (Blessed Thomas of Celano)"
+          },
+          {
+            "t": "11:15",
+            "d": "Drive to Alba Fucens"
+          },
+          {
+            "t": "12:00",
+            "d": "Alba Fucens: amphitheatre, forum and baths; packed lunch on the grass"
+          },
+          {
+            "t": "14:00",
+            "d": "Drive to Celano"
+          },
+          {
+            "t": "14:35",
+            "d": "Celano: Castello Piccolomini (if open) and a short walk into the mouth of the gorge"
+          },
+          {
+            "t": "16:15",
+            "d": "Leave for Rome"
+          },
+          {
+            "t": "17:55",
+            "d": "Back in Rome"
+          }
+        ],
+        "kids": "A gladiator challenge in the amphitheatre arena, castle towers and a taste of canyon; a photo treasure hunt in Tagliacozzo.",
+        "lunch": "Picnic among the ruins of Alba Fucens (no facilities: bring water).",
+        "rain": "Keep to Tagliacozzo and the Celano castle museum (if open), or swap for L'Aquila and the Stiffe caves.",
+        "notes": [
+          "Celano castle has short, changing opening times: check beforehand",
+          "The gorge only on dry ground; the full traverse (4–5 hours) is a separate trip"
+        ]
+      },
+      "es": {
+        "title": "Marsica: pueblo, ciudad romana y castillo sobre el Fucino",
+        "pitch": "Un día fácil en los Abruzos: el pueblo de Tagliacozzo, las ruinas romanas de Alba Fucens bajo el Velino y el Castello Piccolomini de Celano. Todo gratis para los chavales.",
+        "plan": [
+          {
+            "t": "08:15",
+            "d": "Salida de Roma (A24)"
+          },
+          {
+            "t": "09:45",
+            "d": "Tagliacozzo: Piazza dell'Obelisco, callejuelas e iglesia de San Francesco (beato Tomás de Celano)"
+          },
+          {
+            "t": "11:15",
+            "d": "Traslado a Alba Fucens"
+          },
+          {
+            "t": "12:00",
+            "d": "Alba Fucens: anfiteatro, foro y termas; pícnic en el prado"
+          },
+          {
+            "t": "14:00",
+            "d": "Traslado a Celano"
+          },
+          {
+            "t": "14:35",
+            "d": "Celano: Castello Piccolomini (si está abierto) y paseo corto por la boca de las gargantas"
+          },
+          {
+            "t": "16:15",
+            "d": "Salida hacia Roma"
+          },
+          {
+            "t": "17:55",
+            "d": "Llegada a Roma"
+          }
+        ],
+        "kids": "Reto de gladiadores en la arena del anfiteatro, torres del castillo y un aperitivo de cañón; gincana fotográfica en Tagliacozzo.",
+        "lunch": "Pícnic entre las ruinas de Alba Fucens (sin servicios: llevar agua).",
+        "rain": "Quedarse en Tagliacozzo y en el museo del castillo de Celano (si abre), o cambiar por L'Aquila y las Grotte di Stiffe.",
+        "notes": [
+          "El castillo de Celano tiene aperturas reducidas y variables: comprobar antes",
+          "Las gargantas solo con terreno seco; la travesía completa (4–5 horas) es otra excursión"
+        ]
+      }
+    }
+  },
+  "gran-sasso": {
+    "stops": [
+      "campo-imperatore",
+      "sessanio"
+    ],
+    "days": 1,
+    "themes": [
+      "nature",
+      "panorama",
+      "castle",
+      "village",
+      "hike"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": null,
+    "months": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "text": {
+      "it": {
+        "title": "Gran Sasso: Campo Imperatore, Santo Stefano e Rocca Calascio",
+        "pitch": "Funivia o strada panoramica fino ai 2.000 metri del “piccolo Tibet”, poi un borgo medievale e il castello più fotografato d'Abruzzo. Giornata lunga ma indimenticabile, solo con la bella stagione.",
+        "plan": [
+          {
+            "t": "08:00",
+            "d": "Partenza da Roma (A24, uscita Assergi)"
+          },
+          {
+            "t": "09:50",
+            "d": "Fonte Cerreto: funivia per Campo Imperatore (se in servizio; altrimenti strada panoramica, aperta d'estate)"
+          },
+          {
+            "t": "10:30",
+            "d": "Campo Imperatore: passeggiata sull'altopiano o salita al Rifugio Duca degli Abruzzi; Giardino Botanico d'estate"
+          },
+          {
+            "t": "13:00",
+            "d": "Pranzo: picnic o arrosticini ai chioschi dell'altopiano"
+          },
+          {
+            "t": "13:45",
+            "d": "Discesa e trasferimento a Santo Stefano di Sessanio"
+          },
+          {
+            "t": "14:35",
+            "d": "Santo Stefano di Sessanio: borgo e Torre Medicea"
+          },
+          {
+            "t": "15:45",
+            "d": "Rocca Calascio: salita a piedi al castello e alla chiesa di Santa Maria della Pietà"
+          },
+          {
+            "t": "16:50",
+            "d": "Partenza; arrivo a Roma verso le 19:15"
+          }
+        ],
+        "kids": "Vento, cavalli, neve tardiva e un castello in cima a una roccia: una delle gite più avventurose. Gara di foto “da film” a Rocca Calascio.",
+        "lunch": "Arrosticini cotti sulla brace ai chioschi di Campo Imperatore (stagionali) o picnic sui prati.",
+        "rain": "In quota con pioggia o nebbia non ha senso: sostituire con L'Aquila e le Grotte di Stiffe.",
+        "notes": [
+          "Funivia: verificare servizio, orari e prezzo (lavori sulle funi nel 2025)",
+          "Strada dell'altopiano chiusa d'inverno: da giugno a ottobre è il periodo giusto",
+          "Anche d'estate in quota fa freddo: giacca a vento per tutti"
+        ]
+      },
+      "en": {
+        "title": "Gran Sasso: Campo Imperatore, Santo Stefano and Rocca Calascio",
+        "pitch": "Cable car or scenic road up to the 2,000 m “Little Tibet”, then a medieval village and Abruzzo's most photographed castle. A long but unforgettable day, only in the good season.",
+        "plan": [
+          {
+            "t": "08:00",
+            "d": "Leave Rome (A24, Assergi exit)"
+          },
+          {
+            "t": "09:50",
+            "d": "Fonte Cerreto: cable car to Campo Imperatore (if running; otherwise the scenic road, open in summer)"
+          },
+          {
+            "t": "10:30",
+            "d": "Campo Imperatore: walk on the plateau or climb to Rifugio Duca degli Abruzzi; botanical garden in summer"
+          },
+          {
+            "t": "13:00",
+            "d": "Lunch: picnic or arrosticini at the plateau kiosks"
+          },
+          {
+            "t": "13:45",
+            "d": "Go back down and drive to Santo Stefano di Sessanio"
+          },
+          {
+            "t": "14:35",
+            "d": "Santo Stefano di Sessanio: village and Medici Tower"
+          },
+          {
+            "t": "15:45",
+            "d": "Rocca Calascio: walk up to the castle and the church of Santa Maria della Pietà"
+          },
+          {
+            "t": "16:50",
+            "d": "Leave; back in Rome around 19:15"
+          }
+        ],
+        "kids": "Wind, horses, late snow and a castle on top of a rock: one of the most adventurous trips. A “movie shot” photo contest at Rocca Calascio.",
+        "lunch": "Arrosticini grilled on charcoal at the Campo Imperatore kiosks (seasonal) or a picnic on the meadows.",
+        "rain": "Up high, rain or fog makes it pointless: swap for L'Aquila and the Stiffe caves.",
+        "notes": [
+          "Cable car: check operation, hours and price (rope works in 2025)",
+          "The plateau road is closed in winter: June to October is the right time",
+          "Even in summer it is cold up high: windproof jackets for everyone"
+        ]
+      },
+      "es": {
+        "title": "Gran Sasso: Campo Imperatore, Santo Stefano y Rocca Calascio",
+        "pitch": "Teleférico o carretera panorámica hasta los 2.000 metros del “pequeño Tíbet”, luego un pueblo medieval y el castillo más fotografiado de los Abruzos. Día largo pero inolvidable, solo con buen tiempo.",
+        "plan": [
+          {
+            "t": "08:00",
+            "d": "Salida de Roma (A24, salida Assergi)"
+          },
+          {
+            "t": "09:50",
+            "d": "Fonte Cerreto: teleférico a Campo Imperatore (si funciona; si no, carretera panorámica, abierta en verano)"
+          },
+          {
+            "t": "10:30",
+            "d": "Campo Imperatore: paseo por la meseta o subida al Rifugio Duca degli Abruzzi; Jardín Botánico en verano"
+          },
+          {
+            "t": "13:00",
+            "d": "Comida: pícnic o arrosticini en los quioscos de la meseta"
+          },
+          {
+            "t": "13:45",
+            "d": "Bajada y traslado a Santo Stefano di Sessanio"
+          },
+          {
+            "t": "14:35",
+            "d": "Santo Stefano di Sessanio: pueblo y Torre Medicea"
+          },
+          {
+            "t": "15:45",
+            "d": "Rocca Calascio: subida a pie al castillo y a la iglesia de Santa Maria della Pietà"
+          },
+          {
+            "t": "16:50",
+            "d": "Salida; llegada a Roma hacia las 19:15"
+          }
+        ],
+        "kids": "Viento, caballos, nieve tardía y un castillo en lo alto de una roca: una de las excursiones más aventureras. Concurso de fotos “de película” en Rocca Calascio.",
+        "lunch": "Arrosticini a la brasa en los quioscos de Campo Imperatore (de temporada) o pícnic en los prados.",
+        "rain": "En altura, con lluvia o niebla no tiene sentido: cambiar por L'Aquila y las Grotte di Stiffe.",
+        "notes": [
+          "Teleférico: comprobar funcionamiento, horarios y precio (obras en los cables en 2025)",
+          "La carretera de la meseta cierra en invierno: de junio a octubre es la época buena",
+          "Incluso en verano hace frío arriba: cortavientos para todos"
+        ]
+      }
+    }
+  },
+  "laquila-stiffe": {
+    "stops": [
+      "laquila",
+      "stiffe"
+    ],
+    "days": 1,
+    "themes": [
+      "faith",
+      "history",
+      "castle",
+      "underground",
+      "waterfall"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 12,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11
+    ],
+    "text": {
+      "it": {
+        "title": "L'Aquila e Grotte di Stiffe: Celestino V e un fiume sotterraneo",
+        "pitch": "Mattina all'Aquila tra Collemaggio, San Bernardino e la fortezza spagnola; pomeriggio dentro una grotta con fiume e cascate. Funziona quasi tutto l'anno, anche con la pioggia.",
+        "plan": [
+          {
+            "t": "08:15",
+            "d": "Partenza da Roma (A24)"
+          },
+          {
+            "t": "09:55",
+            "d": "L'Aquila: Fontana delle 99 Cannelle e Basilica di Collemaggio (tomba di Celestino V, Porta Santa)"
+          },
+          {
+            "t": "11:15",
+            "d": "Centro storico e Basilica di San Bernardino"
+          },
+          {
+            "t": "12:15",
+            "d": "Castello cinquecentesco e Museo Nazionale d'Abruzzo (chiuso il lunedì)"
+          },
+          {
+            "t": "13:15",
+            "d": "Pranzo in centro"
+          },
+          {
+            "t": "14:30",
+            "d": "Trasferimento a Stiffe"
+          },
+          {
+            "t": "15:10",
+            "d": "Grotte di Stiffe: visita guidata (circa 1 ora)"
+          },
+          {
+            "t": "16:45",
+            "d": "Partenza; arrivo a Roma verso le 18:45"
+          }
+        ],
+        "kids": "La fortezza con fossato e bastioni, poi caschetto in testa nella grotta con il fiume: mattina di storia, pomeriggio d'avventura.",
+        "lunch": "Panini o trattoria nel centro dell'Aquila; arrosticini e torrone tenero per merenda.",
+        "rain": "È già il piano B ideale: grotta, chiese e museo sono al coperto.",
+        "notes": [
+          "Grotte: i gruppi da 20 in su prenotano; da novembre ad aprile telefonare per il livello del fiume",
+          "Il 28–29 agosto (Perdonanza) la città è piena: organizzarsi con anticipo"
+        ]
+      },
+      "en": {
+        "title": "L'Aquila and the Stiffe caves: Celestine V and an underground river",
+        "pitch": "Morning in L'Aquila at Collemaggio, San Bernardino and the Spanish fortress; afternoon inside a cave with a river and waterfalls. Works almost all year, rain included.",
+        "plan": [
+          {
+            "t": "08:15",
+            "d": "Leave Rome (A24)"
+          },
+          {
+            "t": "09:55",
+            "d": "L'Aquila: Fontana delle 99 Cannelle and Basilica di Collemaggio (tomb of Celestine V, Holy Door)"
+          },
+          {
+            "t": "11:15",
+            "d": "Old town and Basilica di San Bernardino"
+          },
+          {
+            "t": "12:15",
+            "d": "16th-century castle and National Museum of Abruzzo (closed Monday)"
+          },
+          {
+            "t": "13:15",
+            "d": "Lunch downtown"
+          },
+          {
+            "t": "14:30",
+            "d": "Drive to Stiffe"
+          },
+          {
+            "t": "15:10",
+            "d": "Grotte di Stiffe: guided visit (about 1 hour)"
+          },
+          {
+            "t": "16:45",
+            "d": "Leave; back in Rome around 18:45"
+          }
+        ],
+        "kids": "The fortress with moat and bastions, then helmets on in the river cave: history in the morning, adventure in the afternoon.",
+        "lunch": "Sandwiches or a trattoria in central L'Aquila; arrosticini and soft nougat as a snack.",
+        "rain": "It already is the ideal plan B: cave, churches and museum are all indoors.",
+        "notes": [
+          "Caves: groups of 20 or more must book; from November to April phone about the river level",
+          "On 28–29 August (Perdonanza) the city is packed: plan well ahead"
+        ]
+      },
+      "es": {
+        "title": "L'Aquila y Grotte di Stiffe: Celestino V y un río subterráneo",
+        "pitch": "Mañana en L'Aquila entre Collemaggio, San Bernardino y la fortaleza española; tarde dentro de una cueva con río y cascadas. Funciona casi todo el año, también con lluvia.",
+        "plan": [
+          {
+            "t": "08:15",
+            "d": "Salida de Roma (A24)"
+          },
+          {
+            "t": "09:55",
+            "d": "L'Aquila: Fontana delle 99 Cannelle y Basílica de Collemaggio (tumba de Celestino V, Puerta Santa)"
+          },
+          {
+            "t": "11:15",
+            "d": "Casco antiguo y Basílica de San Bernardino"
+          },
+          {
+            "t": "12:15",
+            "d": "Castillo del siglo XVI y Museo Nacional de los Abruzos (cerrado los lunes)"
+          },
+          {
+            "t": "13:15",
+            "d": "Comida en el centro"
+          },
+          {
+            "t": "14:30",
+            "d": "Traslado a Stiffe"
+          },
+          {
+            "t": "15:10",
+            "d": "Grotte di Stiffe: visita guiada (aprox. 1 hora)"
+          },
+          {
+            "t": "16:45",
+            "d": "Salida; llegada a Roma hacia las 18:45"
+          }
+        ],
+        "kids": "La fortaleza con foso y bastiones, y luego casco puesto en la cueva del río: historia por la mañana, aventura por la tarde.",
+        "lunch": "Bocadillos o trattoria en el centro de L'Aquila; arrosticini y turrón blando de merienda.",
+        "rain": "Ya es el plan B ideal: cueva, iglesias y museo están a cubierto.",
+        "notes": [
+          "Cuevas: los grupos de 20 o más reservan; de noviembre a abril llamar por el nivel del río",
+          "El 28–29 de agosto (Perdonanza) la ciudad está llena: organizarse con antelación"
+        ]
+      }
+    }
+  },
+  "scanno-sulmona": {
+    "stops": [
+      "sulmona",
+      "scanno"
+    ],
+    "days": 2,
+    "themes": [
+      "village",
+      "lake",
+      "hike",
+      "faith",
+      "food"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 0,
+    "months": [
+      5,
+      6,
+      7,
+      9,
+      10
+    ],
+    "text": {
+      "it": {
+        "title": "Sulmona e Scanno: confetti, l'eremo di Celestino V e il lago a cuore",
+        "pitch": "Weekend tra la valle Peligna e i monti di Scanno: la città di Ovidio con il museo dei confetti e l'eremo di Celestino V, poi un borgo di pietra e il sentiero del lago a forma di cuore. Si dorme a Scanno.",
+        "plan": [
+          {
+            "t": "G1 08:00",
+            "d": "Partenza da Roma (A24–A25)"
+          },
+          {
+            "t": "G1 10:10",
+            "d": "Sulmona: Piazza Garibaldi, acquedotto medievale, SS. Annunziata, Corso Ovidio"
+          },
+          {
+            "t": "G1 12:00",
+            "d": "Museo dei confetti Pelino (gruppi: chiamare prima), poi pranzo"
+          },
+          {
+            "t": "G1 14:30",
+            "d": "Badia: Abbazia di Santo Spirito al Morrone e salita all'Eremo di Sant'Onofrio"
+          },
+          {
+            "t": "G1 17:15",
+            "d": "Trasferimento a Scanno attraverso le Gole del Sagittario; cena e pernottamento a Scanno"
+          },
+          {
+            "t": "G2 09:00",
+            "d": "Sentiero del Cuore dal lago fino al belvedere"
+          },
+          {
+            "t": "G2 11:30",
+            "d": "Borgo di Scanno: vicoli, scalinate, botteghe orafe; pranzo al lago"
+          },
+          {
+            "t": "G2 15:30",
+            "d": "Partenza; arrivo a Roma verso le 18:00"
+          }
+        ],
+        "kids": "Assaggi di confetti, un eremo nella roccia, il lago a cuore da fotografare e, d'estate, i pedalò: un po' di tutto.",
+        "lunch": "G1 trattoria o panini a Sulmona; G2 picnic in riva al lago di Scanno.",
+        "rain": "Spostare il peso su Sulmona (museo dei confetti, chiese, Annunziata) e accorciare il sentiero; con neve o ghiaccio rinviare.",
+        "notes": [
+          "Dormire a Scanno o nei borghi vicini (Villalago, Anversa degli Abruzzi)",
+          "D'inverno saltare l'eremo e verificare sentiero e strade",
+          "Offerta libera all'eremo; il museo dei confetti è gratuito"
+        ]
+      },
+      "en": {
+        "title": "Sulmona and Scanno: confetti, Celestine V's hermitage, heart lake",
+        "pitch": "A weekend between the Peligna valley and the Scanno mountains: Ovid's town with its confetti museum and Celestine V's hermitage, then a stone village and the trail above the heart-shaped lake. Sleep in Scanno.",
+        "plan": [
+          {
+            "t": "D1 08:00",
+            "d": "Leave Rome (A24–A25 motorways)"
+          },
+          {
+            "t": "D1 10:10",
+            "d": "Sulmona: Piazza Garibaldi, medieval aqueduct, SS. Annunziata, Corso Ovidio"
+          },
+          {
+            "t": "D1 12:00",
+            "d": "Pelino confetti museum (groups: call ahead), then lunch"
+          },
+          {
+            "t": "D1 14:30",
+            "d": "Badia: Abbey of Santo Spirito al Morrone and climb to the Hermitage of Sant'Onofrio"
+          },
+          {
+            "t": "D1 17:15",
+            "d": "Drive to Scanno through the Gole del Sagittario; dinner and overnight in Scanno"
+          },
+          {
+            "t": "D2 09:00",
+            "d": "Heart Trail from the lake up to the viewpoint"
+          },
+          {
+            "t": "D2 11:30",
+            "d": "Scanno village: lanes, stairways, goldsmiths; lunch by the lake"
+          },
+          {
+            "t": "D2 15:30",
+            "d": "Leave; back in Rome around 18:00"
+          }
+        ],
+        "kids": "Sugared-almond tasting, a hermitage in the rock, a heart-shaped lake to photograph and, in summer, pedal boats: a bit of everything.",
+        "lunch": "D1 trattoria or sandwiches in Sulmona; D2 picnic on the shore of Lago di Scanno.",
+        "rain": "Spend more time in Sulmona (confetti museum, churches, Annunziata) and shorten the trail; with snow or ice, postpone.",
+        "notes": [
+          "Sleep in Scanno or nearby villages (Villalago, Anversa degli Abruzzi)",
+          "In winter skip the hermitage and check trail and roads",
+          "Donation at the hermitage; the confetti museum is free"
+        ]
+      },
+      "es": {
+        "title": "Sulmona y Scanno: peladillas, ermita de Celestino V y lago corazón",
+        "pitch": "Fin de semana entre el valle Peligno y los montes de Scanno: la ciudad de Ovidio con su museo de las peladillas y la ermita de Celestino V, luego un pueblo de piedra y el sendero del lago con forma de corazón. Se duerme en Scanno.",
+        "plan": [
+          {
+            "t": "D1 08:00",
+            "d": "Salida de Roma (A24–A25)"
+          },
+          {
+            "t": "D1 10:10",
+            "d": "Sulmona: Piazza Garibaldi, acueducto medieval, SS. Annunziata, Corso Ovidio"
+          },
+          {
+            "t": "D1 12:00",
+            "d": "Museo de las peladillas Pelino (grupos: llamar antes) y comida"
+          },
+          {
+            "t": "D1 14:30",
+            "d": "Badia: Abadía de Santo Spirito al Morrone y subida a la Ermita de Sant'Onofrio"
+          },
+          {
+            "t": "D1 17:15",
+            "d": "Traslado a Scanno por las Gole del Sagittario; cena y noche en Scanno"
+          },
+          {
+            "t": "D2 09:00",
+            "d": "Sendero del Corazón desde el lago hasta el mirador"
+          },
+          {
+            "t": "D2 11:30",
+            "d": "Pueblo de Scanno: callejuelas, escalinatas, orfebres; comida junto al lago"
+          },
+          {
+            "t": "D2 15:30",
+            "d": "Salida; llegada a Roma hacia las 18:00"
+          }
+        ],
+        "kids": "Cata de peladillas, una ermita en la roca, el lago corazón para fotografiar y, en verano, hidropedales: un poco de todo.",
+        "lunch": "D1 trattoria o bocadillos en Sulmona; D2 pícnic a orillas del lago de Scanno.",
+        "rain": "Dar más peso a Sulmona (museo de las peladillas, iglesias, Annunziata) y acortar el sendero; con nieve o hielo, aplazar.",
+        "notes": [
+          "Dormir en Scanno o en pueblos cercanos (Villalago, Anversa degli Abruzzi)",
+          "En invierno saltarse la ermita y verificar sendero y carreteras",
+          "Donativo en la ermita; el museo de las peladillas es gratuito"
+        ]
+      }
+    }
+  },
+  "parco-abruzzo": {
+    "stops": [
+      "pescasseroli"
+    ],
+    "days": 2,
+    "themes": [
+      "nature",
+      "hike",
+      "lake",
+      "village"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 9,
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "text": {
+      "it": {
+        "title": "Parco Nazionale d'Abruzzo: orsi, lupi e sentieri facili",
+        "pitch": "Due giorni nel cuore del parco: centro visita e aree faunistiche, la Val Fondillo, Opi, Civitella Alfedena e il Lago di Barrea. Si dorme a Pescasseroli.",
+        "plan": [
+          {
+            "t": "G1 08:00",
+            "d": "Partenza da Roma"
+          },
+          {
+            "t": "G1 10:20",
+            "d": "Pescasseroli: Centro Visita, museo naturalistico e area faunistica"
+          },
+          {
+            "t": "G1 12:15",
+            "d": "Pranzo al sacco"
+          },
+          {
+            "t": "G1 13:30",
+            "d": "Opi e sentiero facile in Val Fondillo (2–3 ore)"
+          },
+          {
+            "t": "G1 17:30",
+            "d": "Rientro a Pescasseroli; cena e pernottamento"
+          },
+          {
+            "t": "G2 09:00",
+            "d": "Civitella Alfedena: Museo del Lupo e aree faunistiche di lupo e lince"
+          },
+          {
+            "t": "G2 11:15",
+            "d": "Lago di Barrea: passeggiata sulla riva e borgo di Barrea; pranzo"
+          },
+          {
+            "t": "G2 14:30",
+            "d": "Partenza; arrivo a Roma verso le 17:15"
+          }
+        ],
+        "kids": "“Diario del ranger” con impronte, piume e animali avvistati; la sera racconti sull'orso marsicano. In autunno, con una guida autorizzata, uscita all'alba per sentire il bramito dei cervi.",
+        "lunch": "Picnic nelle aree attrezzate della Val Fondillo e lungo il lago.",
+        "rain": "Più tempo nei centri visita e nei musei di Pescasseroli e Civitella; sentieri brevi nel bosco solo con pioggia leggera.",
+        "notes": [
+          "Dormire a Pescasseroli (o a Villetta Barrea / Civitella Alfedena)",
+          "Centro Visita: tariffa unica per gruppi da 15 a 50 persone; prezzi del Museo del Lupo da verificare",
+          "Regole del parco: niente cibo agli animali, restare sui sentieri, silenzio"
+        ]
+      },
+      "en": {
+        "title": "Abruzzo National Park: bears, wolves and easy trails",
+        "pitch": "Two days in the heart of the park: visitor centre and wildlife areas, Val Fondillo, Opi, Civitella Alfedena and Lago di Barrea. Sleep in Pescasseroli.",
+        "plan": [
+          {
+            "t": "D1 08:00",
+            "d": "Leave Rome"
+          },
+          {
+            "t": "D1 10:20",
+            "d": "Pescasseroli: visitor centre, nature museum and wildlife area"
+          },
+          {
+            "t": "D1 12:15",
+            "d": "Packed lunch"
+          },
+          {
+            "t": "D1 13:30",
+            "d": "Opi and an easy trail in Val Fondillo (2–3 hours)"
+          },
+          {
+            "t": "D1 17:30",
+            "d": "Back to Pescasseroli; dinner and overnight"
+          },
+          {
+            "t": "D2 09:00",
+            "d": "Civitella Alfedena: Wolf Museum and wolf and lynx enclosures"
+          },
+          {
+            "t": "D2 11:15",
+            "d": "Lago di Barrea: lakeshore walk and Barrea village; lunch"
+          },
+          {
+            "t": "D2 14:30",
+            "d": "Leave; back in Rome around 17:15"
+          }
+        ],
+        "kids": "A “ranger's diary” with tracks, feathers and animals spotted; evening stories about the Marsican bear. In autumn, with an authorised guide, a dawn outing to hear the red deer roar.",
+        "lunch": "Picnic in the equipped areas of Val Fondillo and along the lake.",
+        "rain": "More time in the visitor centres and museums of Pescasseroli and Civitella; short forest walks only in light rain.",
+        "notes": [
+          "Sleep in Pescasseroli (or Villetta Barrea / Civitella Alfedena)",
+          "Visitor centre: flat rate for groups of 15 to 50; Wolf Museum prices to be checked",
+          "Park rules: no feeding animals, stay on trails, keep quiet"
+        ]
+      },
+      "es": {
+        "title": "Parque Nacional de los Abruzos: osos, lobos y senderos fáciles",
+        "pitch": "Dos días en el corazón del parque: centro de visitantes y áreas de fauna, la Val Fondillo, Opi, Civitella Alfedena y el Lago di Barrea. Se duerme en Pescasseroli.",
+        "plan": [
+          {
+            "t": "D1 08:00",
+            "d": "Salida de Roma"
+          },
+          {
+            "t": "D1 10:20",
+            "d": "Pescasseroli: Centro de Visitantes, museo de naturaleza y área de fauna"
+          },
+          {
+            "t": "D1 12:15",
+            "d": "Pícnic"
+          },
+          {
+            "t": "D1 13:30",
+            "d": "Opi y sendero fácil por la Val Fondillo (2–3 horas)"
+          },
+          {
+            "t": "D1 17:30",
+            "d": "Vuelta a Pescasseroli; cena y noche"
+          },
+          {
+            "t": "D2 09:00",
+            "d": "Civitella Alfedena: Museo del Lobo y áreas de fauna del lobo y del lince"
+          },
+          {
+            "t": "D2 11:15",
+            "d": "Lago di Barrea: paseo por la orilla y pueblo de Barrea; comida"
+          },
+          {
+            "t": "D2 14:30",
+            "d": "Salida; llegada a Roma hacia las 17:15"
+          }
+        ],
+        "kids": "“Diario del guarda” con huellas, plumas y animales vistos; por la noche, historias del oso marsicano. En otoño, con un guía autorizado, salida al amanecer para oír la berrea de los ciervos.",
+        "lunch": "Pícnic en las áreas acondicionadas de la Val Fondillo y junto al lago.",
+        "rain": "Más tiempo en los centros de visitantes y museos de Pescasseroli y Civitella; paseos cortos por el bosque solo con lluvia ligera.",
+        "notes": [
+          "Dormir en Pescasseroli (o en Villetta Barrea / Civitella Alfedena)",
+          "Centro de Visitantes: tarifa única para grupos de 15 a 50 personas; precios del Museo del Lobo a verificar",
+          "Normas del parque: no dar comida a los animales, no salirse de los senderos, silencio"
+        ]
+      }
+    }
+  },
+  "maremma-tufo": {
+    "stops": [
+      "pitigliano",
+      "saturnia"
+    ],
+    "days": 2,
+    "themes": [
+      "etruscan",
+      "medieval",
+      "village",
+      "waterfall",
+      "history"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": null,
+    "months": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "text": {
+      "it": {
+        "title": "Maremma del tufo: Pitigliano, Sovana, Sorano e le cascate calde",
+        "pitch": "Un weekend tra borghi scavati nella roccia, vie cave etrusche e la Piccola Gerusalemme, con bagno finale nelle cascate termali di Saturnia. Si dorme a Pitigliano.",
+        "plan": [
+          {
+            "t": "G1 08:00",
+            "d": "Partenza da Roma (Aurelia)"
+          },
+          {
+            "t": "G1 10:30",
+            "d": "Pitigliano: belvedere e passeggiata nel borgo"
+          },
+          {
+            "t": "G1 12:00",
+            "d": "Sovana: Duomo, Città del Tufo e una via cava; pranzo al sacco"
+          },
+          {
+            "t": "G1 15:00",
+            "d": "Sorano: Fortezza Orsini, Masso Leopoldino e una via cava"
+          },
+          {
+            "t": "G1 17:30",
+            "d": "Rientro a Pitigliano; cena e pernottamento"
+          },
+          {
+            "t": "G2 10:00",
+            "d": "Piccola Gerusalemme: sinagoga, bagno rituale e forno delle azzime (chiusa il sabato)"
+          },
+          {
+            "t": "G2 12:10",
+            "d": "Saturnia: bagno alle Cascate del Mulino e picnic"
+          },
+          {
+            "t": "G2 15:15",
+            "d": "Partenza; arrivo a Roma verso le 17:45"
+          }
+        ],
+        "kids": "Vie cave come canyon, tombe etrusche e un bagno in una cascata calda: weekend perfetto per ragazzi.",
+        "lunch": "Picnic a Sovana il primo giorno e alle cascate il secondo.",
+        "rain": "Più tempo nella Piccola Gerusalemme e nei musei di Pitigliano e Sorano; alle cascate ci si bagna anche con la pioggia, ma attenzione al freddo all'uscita.",
+        "notes": [
+          "Dormire a Pitigliano o a Sorano",
+          "La sinagoga è chiusa il sabato: se si parte di sabato, visitarla la domenica come nel programma",
+          "Per Saturnia: costumi, scarpette da scoglio, asciugamani e un cambio completo"
+        ]
+      },
+      "en": {
+        "title": "Tufa Maremma: Pitigliano, Sovana, Sorano and the warm waterfalls",
+        "pitch": "A weekend of villages carved in the rock, Etruscan sunken roads and Little Jerusalem, ending with a dip in the thermal falls of Saturnia. Sleep in Pitigliano.",
+        "plan": [
+          {
+            "t": "D1 08:00",
+            "d": "Leave Rome (Via Aurelia)"
+          },
+          {
+            "t": "D1 10:30",
+            "d": "Pitigliano: lookout and walk through the village"
+          },
+          {
+            "t": "D1 12:00",
+            "d": "Sovana: cathedral, Città del Tufo and a via cava; packed lunch"
+          },
+          {
+            "t": "D1 15:00",
+            "d": "Sorano: Orsini fortress, Masso Leopoldino and a via cava"
+          },
+          {
+            "t": "D1 17:30",
+            "d": "Back to Pitigliano; dinner and overnight"
+          },
+          {
+            "t": "D2 10:00",
+            "d": "Little Jerusalem: synagogue, ritual bath and matzah oven (closed Saturdays)"
+          },
+          {
+            "t": "D2 12:10",
+            "d": "Saturnia: bathe at the Cascate del Mulino and picnic"
+          },
+          {
+            "t": "D2 15:15",
+            "d": "Leave; back in Rome around 17:45"
+          }
+        ],
+        "kids": "Canyon-like vie cave, Etruscan tombs and a swim in a warm waterfall: a perfect weekend for teens.",
+        "lunch": "Picnic in Sovana on day one and at the falls on day two.",
+        "rain": "More time in Little Jerusalem and the Pitigliano and Sorano museums; you can bathe at the falls in the rain, but it's cold getting out.",
+        "notes": [
+          "Sleep in Pitigliano or Sorano",
+          "The synagogue is closed on Saturdays: if you leave on a Saturday, visit it on Sunday as planned",
+          "For Saturnia: swimsuits, water shoes, towels and a full change of clothes"
+        ]
+      },
+      "es": {
+        "title": "Maremma de la toba: Pitigliano, Sovana, Sorano y cascadas calientes",
+        "pitch": "Un fin de semana entre pueblos excavados en la roca, vías cavas etruscas y la Pequeña Jerusalén, con baño final en las cascadas termales de Saturnia. Se duerme en Pitigliano.",
+        "plan": [
+          {
+            "t": "D1 08:00",
+            "d": "Salida de Roma (Aurelia)"
+          },
+          {
+            "t": "D1 10:30",
+            "d": "Pitigliano: mirador y paseo por el pueblo"
+          },
+          {
+            "t": "D1 12:00",
+            "d": "Sovana: catedral, Città del Tufo y una via cava; pícnic"
+          },
+          {
+            "t": "D1 15:00",
+            "d": "Sorano: fortaleza Orsini, Masso Leopoldino y una via cava"
+          },
+          {
+            "t": "D1 17:30",
+            "d": "Vuelta a Pitigliano; cena y noche"
+          },
+          {
+            "t": "D2 10:00",
+            "d": "Pequeña Jerusalén: sinagoga, baño ritual y horno del pan ácimo (cerrada los sábados)"
+          },
+          {
+            "t": "D2 12:10",
+            "d": "Saturnia: baño en las Cascate del Mulino y pícnic"
+          },
+          {
+            "t": "D2 15:15",
+            "d": "Salida; llegada a Roma hacia las 17:45"
+          }
+        ],
+        "kids": "Vie cave como cañones, tumbas etruscas y un baño en una cascada caliente: fin de semana perfecto para chavales.",
+        "lunch": "Pícnic en Sovana el primer día y en las cascadas el segundo.",
+        "rain": "Más tiempo en la Pequeña Jerusalén y en los museos de Pitigliano y Sorano; en las cascadas uno se baña también con lluvia, pero ojo al frío al salir.",
+        "notes": [
+          "Dormir en Pitigliano o en Sorano",
+          "La sinagoga cierra los sábados: si se sale en sábado, visitarla el domingo como en el programa",
+          "Para Saturnia: bañador, escarpines, toallas y una muda completa"
+        ]
+      }
+    }
+  },
+  "tarocchi-vulci": {
+    "stops": [
+      "vulci",
+      "capalbio"
+    ],
+    "days": 1,
+    "themes": [
+      "art",
+      "etruscan",
+      "garden",
+      "nature",
+      "village"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 20,
+    "months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "text": {
+      "it": {
+        "title": "Vulci e Giardino dei Tarocchi: Etruschi al mattino, arte al pomeriggio",
+        "pitch": "Mattina nel parco di Vulci tra ponte antico, fiume e città etrusca; pomeriggio tra le sculture-mosaico di Niki de Saint Phalle e il borgo di Capalbio. Solo da aprile a metà ottobre.",
+        "plan": [
+          {
+            "t": "08:30",
+            "d": "Partenza da Roma (Aurelia)"
+          },
+          {
+            "t": "10:25",
+            "d": "Vulci: Ponte dell'Abbadia, castello-museo e sentieri lungo il fiume Fiora"
+          },
+          {
+            "t": "13:00",
+            "d": "Pranzo al sacco nel parco"
+          },
+          {
+            "t": "13:45",
+            "d": "Trasferimento al Giardino dei Tarocchi"
+          },
+          {
+            "t": "14:30",
+            "d": "Giardino dei Tarocchi (ingresso prenotato)"
+          },
+          {
+            "t": "16:30",
+            "d": "Borgo di Capalbio: passeggiata sulle mura"
+          },
+          {
+            "t": "17:30",
+            "d": "Partenza; arrivo a Roma verso le 19:15"
+          }
+        ],
+        "kids": "Due mondi opposti nello stesso giorno: natura e tombe etrusche, poi “mostri” di specchi in cui entrare. Gioco: ognuno sceglie la sua carta dei tarocchi e la racconta.",
+        "lunch": "Picnic a Vulci: il Giardino apre solo alle 14:30 e il caffè è fuori dal recinto.",
+        "rain": "Il Giardino è aperto anche con la pioggia; a Vulci restare nel museo del Castello dell'Abbadia.",
+        "notes": [
+          "Giardino dei Tarocchi: prenotazione online obbligatoria, aperto da fine marzo a metà ottobre solo al pomeriggio",
+          "Biglietti e orari del parco di Vulci da verificare (costo stimato: Vulci circa €10 + Giardino €10)"
+        ]
+      },
+      "en": {
+        "title": "Vulci and the Tarot Garden: Etruscans in the morning, art after lunch",
+        "pitch": "Morning in the Vulci park with its ancient bridge, river and Etruscan city; afternoon among Niki de Saint Phalle's mosaic sculptures and the village of Capalbio. Only from April to mid-October.",
+        "plan": [
+          {
+            "t": "08:30",
+            "d": "Leave Rome (Via Aurelia)"
+          },
+          {
+            "t": "10:25",
+            "d": "Vulci: Ponte dell'Abbadia, castle museum and paths along the Fiora river"
+          },
+          {
+            "t": "13:00",
+            "d": "Packed lunch in the park"
+          },
+          {
+            "t": "13:45",
+            "d": "Drive to the Tarot Garden"
+          },
+          {
+            "t": "14:30",
+            "d": "Tarot Garden (booked entry)"
+          },
+          {
+            "t": "16:30",
+            "d": "Capalbio village: walk along the walls"
+          },
+          {
+            "t": "17:30",
+            "d": "Leave; back in Rome around 19:15"
+          }
+        ],
+        "kids": "Two opposite worlds in one day: nature and Etruscan tombs, then mirror-covered “monsters” to walk into. Game: everyone picks a tarot card and tells its story.",
+        "lunch": "Picnic at Vulci: the garden only opens at 14:30 and the café is outside the gates.",
+        "rain": "The garden is open in the rain; at Vulci, stay in the Castello dell'Abbadia museum.",
+        "notes": [
+          "Tarot Garden: online booking compulsory, open late March to mid-October, afternoons only",
+          "Vulci park tickets and hours to be checked (estimated cost: Vulci about €10 + garden €10)"
+        ]
+      },
+      "es": {
+        "title": "Vulci y el Jardín del Tarot: etruscos por la mañana, arte por la tarde",
+        "pitch": "Mañana en el parque de Vulci entre puente antiguo, río y ciudad etrusca; tarde entre las esculturas-mosaico de Niki de Saint Phalle y el pueblo de Capalbio. Solo de abril a mediados de octubre.",
+        "plan": [
+          {
+            "t": "08:30",
+            "d": "Salida de Roma (Aurelia)"
+          },
+          {
+            "t": "10:25",
+            "d": "Vulci: Ponte dell'Abbadia, castillo-museo y senderos junto al río Fiora"
+          },
+          {
+            "t": "13:00",
+            "d": "Pícnic en el parque"
+          },
+          {
+            "t": "13:45",
+            "d": "Traslado al Jardín del Tarot"
+          },
+          {
+            "t": "14:30",
+            "d": "Jardín del Tarot (entrada reservada)"
+          },
+          {
+            "t": "16:30",
+            "d": "Pueblo de Capalbio: paseo por la muralla"
+          },
+          {
+            "t": "17:30",
+            "d": "Salida; llegada a Roma hacia las 19:15"
+          }
+        ],
+        "kids": "Dos mundos opuestos el mismo día: naturaleza y tumbas etruscas, luego “monstruos” de espejos en los que entrar. Juego: cada uno elige su carta del tarot y la cuenta.",
+        "lunch": "Pícnic en Vulci: el jardín abre a las 14:30 y la cafetería está fuera del recinto.",
+        "rain": "El jardín abre también con lluvia; en Vulci, quedarse en el museo del Castello dell'Abbadia.",
+        "notes": [
+          "Jardín del Tarot: reserva online obligatoria, abierto de finales de marzo a mediados de octubre solo por la tarde",
+          "Entradas y horarios del parque de Vulci a verificar (coste estimado: Vulci unos 10 € + jardín 10 €)"
+        ]
+      }
+    }
+  },
+  "val-d-orcia": {
+    "stops": [
+      "montepulciano",
+      "pienza",
+      "bagno-vignoni"
+    ],
+    "days": 1,
+    "themes": [
+      "village",
+      "art",
+      "panorama",
+      "food"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "text": {
+      "it": {
+        "title": "Val d'Orcia: Montepulciano, Pienza e la piazza termale Bagno Vignoni",
+        "pitch": "La Toscana delle cartoline in una giornata lunga: il borgo in salita di Montepulciano, la città ideale di Pienza e la vasca fumante di Bagno Vignoni. Molta strada, ma paesaggi unici.",
+        "plan": [
+          {
+            "t": "08:00",
+            "d": "Partenza da Roma (A1, uscita Chiusi o Valdichiana)"
+          },
+          {
+            "t": "10:35",
+            "d": "Montepulciano: salita lungo il Corso fino a Piazza Grande"
+          },
+          {
+            "t": "12:15",
+            "d": "Trasferimento a Pienza"
+          },
+          {
+            "t": "12:50",
+            "d": "Pienza: pranzo con pecorino e passeggiata sulle mura"
+          },
+          {
+            "t": "14:30",
+            "d": "Trasferimento a Bagno Vignoni"
+          },
+          {
+            "t": "15:00",
+            "d": "Bagno Vignoni: piazza delle sorgenti e Parco dei Mulini"
+          },
+          {
+            "t": "16:15",
+            "d": "Partenza; arrivo a Roma verso le 19:00"
+          }
+        ],
+        "kids": "Salita “sfida” a Montepulciano, panino al pecorino sulle mura di Pienza, mani nei canali caldi di Bagno Vignoni. Lungo la strada, gara a chi fotografa il filare di cipressi più bello.",
+        "lunch": "A Pienza: panini al pecorino o trattoria; picnic sulle mura o sui prati.",
+        "rain": "Accorciare le passeggiate e aggiungere le chiese (Duomo di Montepulciano, Duomo di Pienza); Bagno Vignoni con pioggia e vapore resta suggestivo.",
+        "notes": [
+          "Oltre 5 ore di guida in giornata: valutare una notte in zona",
+          "Ingressi tutti facoltativi (torre, Palazzo Piccolomini); l'ultima domenica di agosto c'è il Bravio delle Botti"
+        ]
+      },
+      "en": {
+        "title": "Val d'Orcia: Montepulciano, Pienza and Bagno Vignoni's thermal square",
+        "pitch": "Postcard Tuscany in one long day: Montepulciano's uphill streets, Pienza's ideal town and the steaming pool of Bagno Vignoni. A lot of driving, but unique landscapes.",
+        "plan": [
+          {
+            "t": "08:00",
+            "d": "Leave Rome (A1, Chiusi or Valdichiana exit)"
+          },
+          {
+            "t": "10:35",
+            "d": "Montepulciano: walk up the Corso to Piazza Grande"
+          },
+          {
+            "t": "12:15",
+            "d": "Drive to Pienza"
+          },
+          {
+            "t": "12:50",
+            "d": "Pienza: pecorino lunch and walk along the walls"
+          },
+          {
+            "t": "14:30",
+            "d": "Drive to Bagno Vignoni"
+          },
+          {
+            "t": "15:00",
+            "d": "Bagno Vignoni: the spring square and Parco dei Mulini"
+          },
+          {
+            "t": "16:15",
+            "d": "Leave; back in Rome around 19:00"
+          }
+        ],
+        "kids": "An uphill “challenge” in Montepulciano, a pecorino sandwich on Pienza's walls, hands in Bagno Vignoni's warm channels. On the road, a contest for the best photo of a cypress avenue.",
+        "lunch": "In Pienza: pecorino sandwiches or a trattoria; picnic on the walls or the meadows.",
+        "rain": "Shorten the walks and add the churches (Montepulciano and Pienza cathedrals); Bagno Vignoni in rain and steam is still atmospheric.",
+        "notes": [
+          "More than 5 hours of driving in a day: consider staying a night in the area",
+          "All entries optional (tower, Palazzo Piccolomini); the Bravio delle Botti is on the last Sunday of August"
+        ]
+      },
+      "es": {
+        "title": "Val d'Orcia: Montepulciano, Pienza y la plaza termal de Bagno Vignoni",
+        "pitch": "La Toscana de postal en un día largo: el pueblo en cuesta de Montepulciano, la ciudad ideal de Pienza y la piscina humeante de Bagno Vignoni. Mucha carretera, pero paisajes únicos.",
+        "plan": [
+          {
+            "t": "08:00",
+            "d": "Salida de Roma (A1, salida Chiusi o Valdichiana)"
+          },
+          {
+            "t": "10:35",
+            "d": "Montepulciano: subida por el Corso hasta Piazza Grande"
+          },
+          {
+            "t": "12:15",
+            "d": "Traslado a Pienza"
+          },
+          {
+            "t": "12:50",
+            "d": "Pienza: comida con pecorino y paseo por la muralla"
+          },
+          {
+            "t": "14:30",
+            "d": "Traslado a Bagno Vignoni"
+          },
+          {
+            "t": "15:00",
+            "d": "Bagno Vignoni: plaza de las fuentes y Parco dei Mulini"
+          },
+          {
+            "t": "16:15",
+            "d": "Salida; llegada a Roma hacia las 19:00"
+          }
+        ],
+        "kids": "Subida “reto” en Montepulciano, bocadillo de pecorino en la muralla de Pienza, manos en los canales calientes de Bagno Vignoni. En la carretera, concurso de la mejor foto de una hilera de cipreses.",
+        "lunch": "En Pienza: bocadillos de pecorino o trattoria; pícnic en la muralla o en los prados.",
+        "rain": "Acortar los paseos y añadir las iglesias (catedrales de Montepulciano y Pienza); Bagno Vignoni con lluvia y vapor sigue siendo sugerente.",
+        "notes": [
+          "Más de 5 horas de conducción en el día: valorar dormir una noche en la zona",
+          "Entradas todas opcionales (torre, Palazzo Piccolomini); el último domingo de agosto se corre el Bravio delle Botti"
+        ]
+      }
+    }
+  },
+  "siena-montalcino": {
+    "stops": [
+      "siena",
+      "montalcino"
+    ],
+    "days": 2,
+    "themes": [
+      "medieval",
+      "art",
+      "faith",
+      "panorama"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 12,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "text": {
+      "it": {
+        "title": "Siena e Montalcino: il Campo, il Duomo e l'Abbazia di Sant'Antimo",
+        "pitch": "Un giorno pieno a Siena tra Piazza del Campo, Torre del Mangia, Duomo e Santa Caterina; il secondo giorno la Fortezza di Montalcino e l'abbazia romanica di Sant'Antimo. Si dorme a Siena.",
+        "plan": [
+          {
+            "t": "G1 08:00",
+            "d": "Partenza da Roma (A1, uscita Valdichiana)"
+          },
+          {
+            "t": "G1 11:05",
+            "d": "Siena: Piazza del Campo, Palazzo Pubblico e Torre del Mangia; pranzo con panino in piazza"
+          },
+          {
+            "t": "G1 14:30",
+            "d": "Complesso del Duomo: cattedrale, Libreria Piccolomini, Facciatone"
+          },
+          {
+            "t": "G1 16:30",
+            "d": "Santuario di Santa Caterina e Basilica di San Domenico; pernottamento a Siena"
+          },
+          {
+            "t": "G2 09:00",
+            "d": "Partenza per Montalcino"
+          },
+          {
+            "t": "G2 10:15",
+            "d": "Montalcino: camminamenti della Fortezza e borgo; pranzo"
+          },
+          {
+            "t": "G2 13:45",
+            "d": "Abbazia di Sant'Antimo"
+          },
+          {
+            "t": "G2 15:15",
+            "d": "Partenza; arrivo a Roma verso le 18:30"
+          }
+        ],
+        "kids": "Salire la Torre del Mangia, cercare i simboli delle contrade e pranzare seduti sul Campo; il giorno dopo, sentinelle sulle mura della fortezza.",
+        "lunch": "G1 panini in Piazza del Campo; G2 trattoria o picnic a Montalcino.",
+        "rain": "Siena regge bene la pioggia (Duomo, Museo Civico, Santa Maria della Scala); a Montalcino puntare su Sant'Antimo.",
+        "notes": [
+          "Dormire a Siena (ostelli o case per ferie religiose) o nei dintorni",
+          "Evitare i giorni del Palio (2 luglio, 16 agosto) se non organizzati",
+          "Torre del Mangia a ingressi limitati: prenotare; costo stimato senza torre (Duomo + Fortezza)"
+        ]
+      },
+      "en": {
+        "title": "Siena and Montalcino: the Campo, the cathedral and Sant'Antimo Abbey",
+        "pitch": "A full day in Siena with Piazza del Campo, the Torre del Mangia, the cathedral and St Catherine; on day two, Montalcino's fortress and the Romanesque abbey of Sant'Antimo. Sleep in Siena.",
+        "plan": [
+          {
+            "t": "D1 08:00",
+            "d": "Leave Rome (A1, Valdichiana exit)"
+          },
+          {
+            "t": "D1 11:05",
+            "d": "Siena: Piazza del Campo, Palazzo Pubblico and Torre del Mangia; sandwich lunch in the square"
+          },
+          {
+            "t": "D1 14:30",
+            "d": "Cathedral complex: cathedral, Piccolomini Library, Facciatone"
+          },
+          {
+            "t": "D1 16:30",
+            "d": "Sanctuary of St Catherine and Basilica of San Domenico; overnight in Siena"
+          },
+          {
+            "t": "D2 09:00",
+            "d": "Leave for Montalcino"
+          },
+          {
+            "t": "D2 10:15",
+            "d": "Montalcino: fortress walkways and town; lunch"
+          },
+          {
+            "t": "D2 13:45",
+            "d": "Abbey of Sant'Antimo"
+          },
+          {
+            "t": "D2 15:15",
+            "d": "Leave; back in Rome around 18:30"
+          }
+        ],
+        "kids": "Climb the Torre del Mangia, hunt for the contrade symbols and have lunch sitting on the Campo; next day, play sentries on the fortress walls.",
+        "lunch": "D1 sandwiches in Piazza del Campo; D2 trattoria or picnic in Montalcino.",
+        "rain": "Siena copes well with rain (cathedral, Civic Museum, Santa Maria della Scala); in Montalcino, focus on Sant'Antimo.",
+        "notes": [
+          "Sleep in Siena (hostels or religious guesthouses) or nearby",
+          "Avoid Palio days (2 July, 16 August) unless well organised",
+          "Torre del Mangia has limited entries: book; estimated cost excludes the tower (cathedral + fortress)"
+        ]
+      },
+      "es": {
+        "title": "Siena y Montalcino: el Campo, la catedral y la Abadía de Sant'Antimo",
+        "pitch": "Un día completo en Siena entre Piazza del Campo, Torre del Mangia, catedral y Santa Catalina; el segundo día, la fortaleza de Montalcino y la abadía románica de Sant'Antimo. Se duerme en Siena.",
+        "plan": [
+          {
+            "t": "D1 08:00",
+            "d": "Salida de Roma (A1, salida Valdichiana)"
+          },
+          {
+            "t": "D1 11:05",
+            "d": "Siena: Piazza del Campo, Palazzo Pubblico y Torre del Mangia; bocadillo en la plaza"
+          },
+          {
+            "t": "D1 14:30",
+            "d": "Complejo de la catedral: catedral, Librería Piccolomini, Facciatone"
+          },
+          {
+            "t": "D1 16:30",
+            "d": "Santuario de Santa Catalina y Basílica de San Domenico; noche en Siena"
+          },
+          {
+            "t": "D2 09:00",
+            "d": "Salida hacia Montalcino"
+          },
+          {
+            "t": "D2 10:15",
+            "d": "Montalcino: adarves de la fortaleza y pueblo; comida"
+          },
+          {
+            "t": "D2 13:45",
+            "d": "Abadía de Sant'Antimo"
+          },
+          {
+            "t": "D2 15:15",
+            "d": "Salida; llegada a Roma hacia las 18:30"
+          }
+        ],
+        "kids": "Subir la Torre del Mangia, buscar los símbolos de las contrade y comer sentados en el Campo; al día siguiente, centinelas en la muralla de la fortaleza.",
+        "lunch": "D1 bocadillos en Piazza del Campo; D2 trattoria o pícnic en Montalcino.",
+        "rain": "Siena aguanta bien la lluvia (catedral, Museo Cívico, Santa Maria della Scala); en Montalcino, centrarse en Sant'Antimo.",
+        "notes": [
+          "Dormir en Siena (albergues o casas religiosas) o en los alrededores",
+          "Evitar los días del Palio (2 de julio, 16 de agosto) si no se va organizado",
+          "Torre del Mangia con entradas limitadas: reservar; coste estimado sin la torre (catedral + fortaleza)"
+        ]
+      }
+    }
+  },
+  "caserta": {
+    "stops": [
+      "caserta",
+      "caserta-vecchia"
+    ],
+    "days": 1,
+    "themes": [
+      "art",
+      "garden",
+      "history",
+      "medieval"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 0,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "text": {
+      "it": {
+        "title": "Reggia di Caserta e Casertavecchia: palazzo reale e borgo medievale",
+        "pitch": "Saloni reali, scalone “di Star Wars” e un parco di fontane lungo 3 km, poi il tramonto nel borgo medievale di Casertavecchia. Alla Reggia i minorenni entrano gratis.",
+        "plan": [
+          {
+            "t": "08:00",
+            "d": "Partenza da Roma (A1, uscita Caserta Sud)"
+          },
+          {
+            "t": "10:25",
+            "d": "Reggia: scalone d'onore e Appartamenti Reali"
+          },
+          {
+            "t": "12:15",
+            "d": "Parco Reale fino alla Grande Cascata (a piedi, in bici o in navetta)"
+          },
+          {
+            "t": "13:15",
+            "d": "Pranzo al sacco o ai punti ristoro della Reggia"
+          },
+          {
+            "t": "15:15",
+            "d": "Trasferimento a Casertavecchia"
+          },
+          {
+            "t": "15:45",
+            "d": "Casertavecchia: Duomo, borgo e belvedere"
+          },
+          {
+            "t": "16:45",
+            "d": "Partenza; arrivo a Roma verso le 19:30"
+          }
+        ],
+        "kids": "Scalone e trono da film, poi gara a piedi o in bici fino alla Grande Cascata; caccia al tesoro tra le statue del parco.",
+        "lunch": "Pranzo al sacco (verificare dove è consentito nel parco) o punti ristoro della Reggia.",
+        "rain": "Più tempo negli Appartamenti Reali e, nel weekend, nel Teatro di Corte; al posto del borgo, San Leucio al coperto (chiuso il martedì).",
+        "notes": [
+          "Reggia chiusa il martedì",
+          "D'inverno il parco chiude presto (a novembre ultimo ingresso 14:30): fare il parco entro l'ora di pranzo",
+          "Gratis sotto i 18 anni ma serve comunque il biglietto, con documento"
+        ]
+      },
+      "en": {
+        "title": "Reggia di Caserta and Casertavecchia: royal palace, medieval village",
+        "pitch": "Royal halls, the “Star Wars” staircase and a 3 km park of fountains, then sunset in the medieval village of Casertavecchia. Under-18s enter the Reggia free.",
+        "plan": [
+          {
+            "t": "08:00",
+            "d": "Leave Rome (A1, Caserta Sud exit)"
+          },
+          {
+            "t": "10:25",
+            "d": "Reggia: grand staircase and Royal Apartments"
+          },
+          {
+            "t": "12:15",
+            "d": "Royal Park up to the Great Waterfall (on foot, by bike or shuttle)"
+          },
+          {
+            "t": "13:15",
+            "d": "Packed lunch or the Reggia's cafés"
+          },
+          {
+            "t": "15:15",
+            "d": "Drive to Casertavecchia"
+          },
+          {
+            "t": "15:45",
+            "d": "Casertavecchia: cathedral, village and lookout"
+          },
+          {
+            "t": "16:45",
+            "d": "Leave; back in Rome around 19:30"
+          }
+        ],
+        "kids": "A film-set staircase and throne, then a race on foot or by bike to the Great Waterfall; treasure hunt among the park statues.",
+        "lunch": "Packed lunch (check where it is allowed in the park) or the Reggia's cafés.",
+        "rain": "More time in the Royal Apartments and, at weekends, the Court Theatre; instead of the village, indoor San Leucio (closed Tuesdays).",
+        "notes": [
+          "Reggia closed on Tuesdays",
+          "In winter the park closes early (in November last entry 14:30): do the park by lunchtime",
+          "Free under 18 but a ticket is still needed, with ID"
+        ]
+      },
+      "es": {
+        "title": "Reggia di Caserta y Casertavecchia: palacio real y pueblo medieval",
+        "pitch": "Salones reales, la escalera “de Star Wars” y un parque de fuentes de 3 km, y luego el atardecer en el pueblo medieval de Casertavecchia. En la Reggia los menores entran gratis.",
+        "plan": [
+          {
+            "t": "08:00",
+            "d": "Salida de Roma (A1, salida Caserta Sud)"
+          },
+          {
+            "t": "10:25",
+            "d": "Reggia: escalera de honor y Apartamentos Reales"
+          },
+          {
+            "t": "12:15",
+            "d": "Parque Real hasta la Gran Cascada (a pie, en bici o en lanzadera)"
+          },
+          {
+            "t": "13:15",
+            "d": "Pícnic o cafeterías de la Reggia"
+          },
+          {
+            "t": "15:15",
+            "d": "Traslado a Casertavecchia"
+          },
+          {
+            "t": "15:45",
+            "d": "Casertavecchia: catedral, pueblo y mirador"
+          },
+          {
+            "t": "16:45",
+            "d": "Salida; llegada a Roma hacia las 19:30"
+          }
+        ],
+        "kids": "Escalera y trono de película, y luego carrera a pie o en bici hasta la Gran Cascada; gincana entre las estatuas del parque.",
+        "lunch": "Pícnic (comprobar dónde se permite en el parque) o cafeterías de la Reggia.",
+        "rain": "Más tiempo en los Apartamentos Reales y, el fin de semana, en el Teatro de la Corte; en lugar del pueblo, San Leucio a cubierto (cerrado los martes).",
+        "notes": [
+          "Reggia cerrada los martes",
+          "En invierno el parque cierra pronto (en noviembre última entrada a las 14:30): hacer el parque antes de comer",
+          "Gratis para menores de 18, pero hace falta entrada igualmente, con documento"
+        ]
+      }
+    }
+  },
+  "pompei-vesuvio": {
+    "stops": [
+      "pompei",
+      "ercolano"
+    ],
+    "days": 2,
+    "themes": [
+      "roman",
+      "history",
+      "hike",
+      "panorama",
+      "faith"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 10,
+    "months": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "text": {
+      "it": {
+        "title": "Pompei, Vesuvio ed Ercolano: due città sepolte e il vulcano",
+        "pitch": "Un giorno intero a Pompei, il secondo al cratere del Vesuvio e agli scavi di Ercolano. Scavi gratis per i minorenni; il Vesuvio si prenota online. Si dorme a Pompei.",
+        "plan": [
+          {
+            "t": "G1 08:00",
+            "d": "Partenza da Roma (A1)"
+          },
+          {
+            "t": "G1 11:00",
+            "d": "Scavi di Pompei (biglietti nominativi): Foro, terme, domus, anfiteatro; pranzo al sacco"
+          },
+          {
+            "t": "G1 16:15",
+            "d": "Santuario della Madonna di Pompei; pernottamento a Pompei"
+          },
+          {
+            "t": "G2 08:15",
+            "d": "Trasferimento al Vesuvio (parcheggio lungo la strada provinciale)"
+          },
+          {
+            "t": "G2 09:15",
+            "d": "Sentiero del Gran Cono fino al cratere (fascia oraria prenotata)"
+          },
+          {
+            "t": "G2 12:00",
+            "d": "Pranzo a Ercolano"
+          },
+          {
+            "t": "G2 13:00",
+            "d": "Scavi di Ercolano"
+          },
+          {
+            "t": "G2 15:45",
+            "d": "Partenza; arrivo a Roma verso le 18:45"
+          }
+        ],
+        "kids": "Missioni a Pompei (trovare un forno, una scritta, un thermopolium), il vulcano con le fumarole e gli scheletri dei fornici di Ercolano: forte e memorabile.",
+        "lunch": "G1 pranzo al sacco negli scavi; G2 pizza o friggitoria a Ercolano.",
+        "rain": "Con pioggia forte il sentiero del Vesuvio chiude: sostituire con il Museo Archeologico Nazionale di Napoli (da verificare orari) e accorciare gli scavi.",
+        "notes": [
+          "Dormire a Pompei (città moderna), vicino al santuario",
+          "Vesuvio: biglietti online fino a 30 giorni prima, 50 posti ogni 10 minuti; gruppi scolastici via email",
+          "D'inverno ultimo ingresso alle 15:30 a Pompei ed Ercolano, alle 15 al Vesuvio"
+        ]
+      },
+      "en": {
+        "title": "Pompeii, Vesuvius and Herculaneum: two buried towns and the volcano",
+        "pitch": "A full day in Pompeii, the second at the Vesuvius crater and the Herculaneum excavations. Excavations free for under-18s; Vesuvius must be booked online. Sleep in Pompei.",
+        "plan": [
+          {
+            "t": "D1 08:00",
+            "d": "Leave Rome (A1)"
+          },
+          {
+            "t": "D1 11:00",
+            "d": "Pompeii excavations (named tickets): Forum, baths, houses, amphitheatre; packed lunch"
+          },
+          {
+            "t": "D1 16:15",
+            "d": "Sanctuary of Our Lady of Pompeii; overnight in Pompei"
+          },
+          {
+            "t": "D2 08:15",
+            "d": "Drive to Vesuvius (parking along the provincial road)"
+          },
+          {
+            "t": "D2 09:15",
+            "d": "Gran Cono path to the crater (booked time slot)"
+          },
+          {
+            "t": "D2 12:00",
+            "d": "Lunch in Ercolano"
+          },
+          {
+            "t": "D2 13:00",
+            "d": "Herculaneum excavations"
+          },
+          {
+            "t": "D2 15:45",
+            "d": "Leave; back in Rome around 18:45"
+          }
+        ],
+        "kids": "Missions in Pompeii (find a bakery, an inscription, a thermopolium), the volcano with its fumaroles and the boat-shed skeletons of Herculaneum: powerful and memorable.",
+        "lunch": "D1 packed lunch in the excavations; D2 pizza or fried snacks in Ercolano.",
+        "rain": "In heavy rain the Vesuvius path closes: swap for the National Archaeological Museum in Naples (hours to be checked) and shorten the excavations.",
+        "notes": [
+          "Sleep in modern Pompei, near the sanctuary",
+          "Vesuvius: tickets online up to 30 days ahead, 50 places every 10 minutes; school groups by email",
+          "In winter last entry 15:30 at Pompeii and Herculaneum, 15:00 at Vesuvius"
+        ]
+      },
+      "es": {
+        "title": "Pompeya, Vesubio y Herculano: dos ciudades sepultadas y el volcán",
+        "pitch": "Un día entero en Pompeya y el segundo en el cráter del Vesubio y las excavaciones de Herculano. Excavaciones gratis para menores; el Vesubio se reserva online. Se duerme en Pompeya.",
+        "plan": [
+          {
+            "t": "D1 08:00",
+            "d": "Salida de Roma (A1)"
+          },
+          {
+            "t": "D1 11:00",
+            "d": "Excavaciones de Pompeya (entradas nominativas): Foro, termas, domus, anfiteatro; pícnic"
+          },
+          {
+            "t": "D1 16:15",
+            "d": "Santuario de la Virgen de Pompeya; noche en Pompeya"
+          },
+          {
+            "t": "D2 08:15",
+            "d": "Traslado al Vesubio (aparcamiento a lo largo de la carretera provincial)"
+          },
+          {
+            "t": "D2 09:15",
+            "d": "Sendero del Gran Cono hasta el cráter (franja horaria reservada)"
+          },
+          {
+            "t": "D2 12:00",
+            "d": "Comida en Ercolano"
+          },
+          {
+            "t": "D2 13:00",
+            "d": "Excavaciones de Herculano"
+          },
+          {
+            "t": "D2 15:45",
+            "d": "Salida; llegada a Roma hacia las 18:45"
+          }
+        ],
+        "kids": "Misiones en Pompeya (encontrar un horno, una inscripción, un thermopolium), el volcán con sus fumarolas y los esqueletos de los fornici de Herculano: potente e inolvidable.",
+        "lunch": "D1 pícnic en las excavaciones; D2 pizza o freiduría en Ercolano.",
+        "rain": "Con lluvia fuerte el sendero del Vesubio cierra: cambiar por el Museo Arqueológico Nacional de Nápoles (horarios a verificar) y acortar las excavaciones.",
+        "notes": [
+          "Dormir en Pompeya (ciudad moderna), cerca del santuario",
+          "Vesubio: entradas online hasta 30 días antes, 50 plazas cada 10 minutos; grupos escolares por correo electrónico",
+          "En invierno última entrada a las 15:30 en Pompeya y Herculano, a las 15 en el Vesubio"
+        ]
+      }
+    }
+  }
+}

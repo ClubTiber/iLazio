@@ -1,0 +1,1320 @@
+{
+  "bracciano-monterano": {
+    "stops": [
+      "monterano",
+      "bracciano",
+      "trevignano"
+    ],
+    "days": 1,
+    "themes": [
+      "lake",
+      "castle",
+      "nature",
+      "hike"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": null,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "text": {
+      "it": {
+        "title": "Lago di Bracciano: città fantasma, castello e lungolago",
+        "pitch": "Mattina tra le rovine di Monterano nel bosco, pranzo e castello a Bracciano, fine giornata sul lungolago di Trevignano.",
+        "plan": [
+          {
+            "t": "08:15",
+            "d": "Partenza da Roma"
+          },
+          {
+            "t": "09:40",
+            "d": "Monterano: rovine (Palazzo Altieri, San Bonaventura) e sentiero alla Caldara"
+          },
+          {
+            "t": "12:00",
+            "d": "Partenza per Bracciano"
+          },
+          {
+            "t": "12:30",
+            "d": "Bracciano: pranzo al sacco sul lungolago o in trattoria"
+          },
+          {
+            "t": "14:00",
+            "d": "Castello Orsini-Odescalchi: visita (circa 1h30)"
+          },
+          {
+            "t": "15:50",
+            "d": "Trevignano: passeggiata sul lungolago e gelato"
+          },
+          {
+            "t": "16:45",
+            "d": "Rientro verso Roma"
+          },
+          {
+            "t": "18:00",
+            "d": "Arrivo a Roma"
+          }
+        ],
+        "kids": "La città fantasma è il momento clou: caccia al tesoro tra le rovine e la pozza sulfurea che ribolle; al castello cammino di ronda e armature.",
+        "lunch": "Picnic sui prati di Monterano o sul lungolago di Bracciano; in alternativa trattorie di pesce di lago.",
+        "rain": "Saltare Monterano (fango) e aggiungere al castello il Museo dell'Aeronautica di Vigna di Valle (chiuso il lunedì).",
+        "notes": [
+          "Castello privato: biglietto da verificare (circa 10–12 €); per i gruppi contattare prima",
+          "Scarpe da trekking per Monterano",
+          "Da maggio a settembre a Trevignano si può fare il bagno"
+        ]
+      },
+      "en": {
+        "title": "Lake Bracciano: a ghost town, a castle and a lakeside walk",
+        "pitch": "Morning among the ruins of Monterano in the woods, lunch and the castle in Bracciano, end of the day on Trevignano's lakefront.",
+        "plan": [
+          {
+            "t": "08:15",
+            "d": "Leave Rome"
+          },
+          {
+            "t": "09:40",
+            "d": "Monterano: ruins (Palazzo Altieri, San Bonaventura) and trail to the Caldara"
+          },
+          {
+            "t": "12:00",
+            "d": "Drive to Bracciano"
+          },
+          {
+            "t": "12:30",
+            "d": "Bracciano: packed lunch on the lakeshore or in a trattoria"
+          },
+          {
+            "t": "14:00",
+            "d": "Orsini-Odescalchi Castle: visit (about 1h30)"
+          },
+          {
+            "t": "15:50",
+            "d": "Trevignano: walk on the lakefront and ice cream"
+          },
+          {
+            "t": "16:45",
+            "d": "Head back to Rome"
+          },
+          {
+            "t": "18:00",
+            "d": "Arrive in Rome"
+          }
+        ],
+        "kids": "The ghost town is the highlight: treasure hunt among the ruins and the bubbling sulphur pool; at the castle, the rampart walk and armour.",
+        "lunch": "Picnic on the Monterano meadows or Bracciano's lakeshore; otherwise lake-fish trattorias.",
+        "rain": "Skip Monterano (mud) and add the Vigna di Valle Air Force Museum to the castle (closed Mondays).",
+        "notes": [
+          "Private castle: ticket to be checked (about €10–12); groups should contact it first",
+          "Hiking shoes for Monterano",
+          "From May to September you can swim at Trevignano"
+        ]
+      },
+      "es": {
+        "title": "Lago de Bracciano: ciudad fantasma, castillo y paseo junto al lago",
+        "pitch": "Mañana entre las ruinas de Monterano en el bosque, comida y castillo en Bracciano, final del día en el paseo del lago de Trevignano.",
+        "plan": [
+          {
+            "t": "08:15",
+            "d": "Salida de Roma"
+          },
+          {
+            "t": "09:40",
+            "d": "Monterano: ruinas (Palazzo Altieri, San Bonaventura) y sendero a la Caldara"
+          },
+          {
+            "t": "12:00",
+            "d": "Traslado a Bracciano"
+          },
+          {
+            "t": "12:30",
+            "d": "Bracciano: comida de picnic junto al lago o en una trattoria"
+          },
+          {
+            "t": "14:00",
+            "d": "Castillo Orsini-Odescalchi: visita (aprox. 1h30)"
+          },
+          {
+            "t": "15:50",
+            "d": "Trevignano: paseo junto al lago y helado"
+          },
+          {
+            "t": "16:45",
+            "d": "Regreso a Roma"
+          },
+          {
+            "t": "18:00",
+            "d": "Llegada a Roma"
+          }
+        ],
+        "kids": "La ciudad fantasma es lo mejor: gincana entre las ruinas y la charca sulfurosa que burbujea; en el castillo, camino de ronda y armaduras.",
+        "lunch": "Picnic en los prados de Monterano o junto al lago en Bracciano; si no, trattorias de pescado de lago.",
+        "rain": "Saltarse Monterano (barro) y sumar al castillo el Museo de la Aeronáutica de Vigna di Valle (cierra los lunes).",
+        "notes": [
+          "Castillo privado: entrada a verificar (aprox. 10–12 €); los grupos deben contactar antes",
+          "Calzado de montaña para Monterano",
+          "De mayo a septiembre se puede uno bañar en Trevignano"
+        ]
+      }
+    }
+  },
+  "treja": {
+    "stops": [
+      "calcata",
+      "mazzano",
+      "nepi"
+    ],
+    "days": 1,
+    "themes": [
+      "village",
+      "waterfall",
+      "nature",
+      "castle"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 0,
+    "months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "text": {
+      "it": {
+        "title": "Valle del Treja: Calcata, le cascate di Monte Gelato e Nepi",
+        "pitch": "Un borgo di artisti sulla rupe, picnic alle cascate e il forte dei Borgia: tufo, acqua e boschi a un'ora da Roma.",
+        "plan": [
+          {
+            "t": "08:30",
+            "d": "Partenza da Roma"
+          },
+          {
+            "t": "09:50",
+            "d": "Calcata: giro del borgo e affacci sulla valle (nel weekend, in alternativa, Opera Bosco)"
+          },
+          {
+            "t": "11:10",
+            "d": "Spostamento alle Cascate di Monte Gelato (Mazzano Romano)"
+          },
+          {
+            "t": "11:30",
+            "d": "Monte Gelato: passeggiata lungo il Treja, giochi e picnic alle cascate"
+          },
+          {
+            "t": "14:15",
+            "d": "Partenza per Nepi"
+          },
+          {
+            "t": "14:50",
+            "d": "Nepi: Forte dei Borgia, Cascata dei Cavaterra e piazza del Duomo"
+          },
+          {
+            "t": "16:45",
+            "d": "Rientro verso Roma"
+          },
+          {
+            "t": "18:00",
+            "d": "Arrivo a Roma"
+          }
+        ],
+        "kids": "Cascate, sassi e prati sono il cuore della giornata; i più grandi possono fare a piedi il tratto da Calcata a Monte Gelato lungo il fiume, con il pulmino che li aspetta all'arrivo.",
+        "lunch": "Picnic sui prati di Monte Gelato.",
+        "rain": "Accorciare Monte Gelato (sentieri fangosi) e chiedere in anticipo la visita alla catacomba di Santa Savinilla e al museo civico di Nepi.",
+        "notes": [
+          "Weekend estivi affollati a Monte Gelato: arrivare presto",
+          "Passerella galleggiante di Monte Gelato rimossa a fine ottobre 2026: controllare i percorsi",
+          "Forte dei Borgia: visite soprattutto nel weekend, gruppi su prenotazione (da verificare)"
+        ]
+      },
+      "en": {
+        "title": "Treja valley: Calcata, the Monte Gelato waterfalls and Nepi",
+        "pitch": "An artists' village on a crag, a picnic at the waterfalls and the Borgia fortress: tuff, water and woods an hour from Rome.",
+        "plan": [
+          {
+            "t": "08:30",
+            "d": "Leave Rome"
+          },
+          {
+            "t": "09:50",
+            "d": "Calcata: walk round the village and valley views (at weekends, Opera Bosco as an option)"
+          },
+          {
+            "t": "11:10",
+            "d": "Drive to the Monte Gelato waterfalls (Mazzano Romano)"
+          },
+          {
+            "t": "11:30",
+            "d": "Monte Gelato: walk along the Treja, games and picnic at the falls"
+          },
+          {
+            "t": "14:15",
+            "d": "Drive to Nepi"
+          },
+          {
+            "t": "14:50",
+            "d": "Nepi: Borgia Fortress, Cavaterra waterfall and cathedral square"
+          },
+          {
+            "t": "16:45",
+            "d": "Head back to Rome"
+          },
+          {
+            "t": "18:00",
+            "d": "Arrive in Rome"
+          }
+        ],
+        "kids": "Waterfalls, rocks and meadows are the heart of the day; older teens can hike from Calcata to Monte Gelato along the river, with the minibus waiting at the end.",
+        "lunch": "Picnic on the Monte Gelato meadows.",
+        "rain": "Shorten Monte Gelato (muddy trails) and arrange in advance a visit to the Santa Savinilla catacomb and Nepi's civic museum.",
+        "notes": [
+          "Summer weekends are crowded at Monte Gelato: arrive early",
+          "Monte Gelato's floating footbridge was removed in late October 2026: check the routes",
+          "Borgia Fortress: visits mainly at weekends, groups by booking (to be checked)"
+        ]
+      },
+      "es": {
+        "title": "Valle del Treja: Calcata, las cascadas de Monte Gelato y Nepi",
+        "pitch": "Un pueblo de artistas sobre la peña, picnic en las cascadas y el fuerte de los Borgia: toba, agua y bosque a una hora de Roma.",
+        "plan": [
+          {
+            "t": "08:30",
+            "d": "Salida de Roma"
+          },
+          {
+            "t": "09:50",
+            "d": "Calcata: vuelta al pueblo y miradores (el fin de semana, como alternativa, Opera Bosco)"
+          },
+          {
+            "t": "11:10",
+            "d": "Traslado a las Cascadas de Monte Gelato (Mazzano Romano)"
+          },
+          {
+            "t": "11:30",
+            "d": "Monte Gelato: paseo por el Treja, juegos y picnic en las cascadas"
+          },
+          {
+            "t": "14:15",
+            "d": "Traslado a Nepi"
+          },
+          {
+            "t": "14:50",
+            "d": "Nepi: Forte dei Borgia, Cascata dei Cavaterra y plaza de la catedral"
+          },
+          {
+            "t": "16:45",
+            "d": "Regreso a Roma"
+          },
+          {
+            "t": "18:00",
+            "d": "Llegada a Roma"
+          }
+        ],
+        "kids": "Cascadas, piedras y prados son el centro del día; los mayores pueden ir a pie de Calcata a Monte Gelato por el río, con la furgoneta esperándoles al final.",
+        "lunch": "Picnic en los prados de Monte Gelato.",
+        "rain": "Acortar Monte Gelato (senderos con barro) y pedir con antelación la visita a la catacumba de Santa Savinilla y al museo cívico de Nepi.",
+        "notes": [
+          "Fines de semana de verano con mucha gente en Monte Gelato: llegar pronto",
+          "Pasarela flotante de Monte Gelato retirada a finales de octubre de 2026: comprobar los recorridos",
+          "Forte dei Borgia: visitas sobre todo el fin de semana, grupos con reserva (a verificar)"
+        ]
+      }
+    }
+  },
+  "tuscia-farnese": {
+    "stops": [
+      "sutri",
+      "caprarola",
+      "ronciglione"
+    ],
+    "days": 1,
+    "themes": [
+      "roman",
+      "etruscan",
+      "art",
+      "garden",
+      "lake"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 5,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "text": {
+      "it": {
+        "title": "Tuscia farnesiana: anfiteatro di Sutri, Caprarola e Lago di Vico",
+        "pitch": "Un anfiteatro scavato nella roccia, il palazzo rinascimentale più spettacolare del Lazio e un lago vulcanico tra i boschi.",
+        "plan": [
+          {
+            "t": "08:15",
+            "d": "Partenza da Roma"
+          },
+          {
+            "t": "09:30",
+            "d": "Sutri: anfiteatro, necropoli etrusca e Mitreo (visita guidata prenotata)"
+          },
+          {
+            "t": "11:15",
+            "d": "Centro di Sutri: Duomo e piazza"
+          },
+          {
+            "t": "12:30",
+            "d": "Caprarola: pranzo"
+          },
+          {
+            "t": "14:00",
+            "d": "Palazzo Farnese: prima i giardini (d'inverno chiudono alle 16), poi Scala Regia e sale affrescate"
+          },
+          {
+            "t": "16:15",
+            "d": "Ronciglione / Lago di Vico: belvedere e breve passeggiata"
+          },
+          {
+            "t": "17:15",
+            "d": "Rientro verso Roma"
+          },
+          {
+            "t": "18:35",
+            "d": "Arrivo a Roma"
+          }
+        ],
+        "kids": "Gioco dei gladiatori nell'anfiteatro, caccia agli errori nelle mappe della Sala del Mappamondo, foto di gruppo nei giardini.",
+        "lunch": "Trattorie sulla via principale di Caprarola o picnic con vista sul Lago di Vico.",
+        "rain": "Mitreo e Palazzo Farnese sono al coperto; saltare il lago e visitare Palazzo Doebbing a Sutri.",
+        "notes": [
+          "Sutri e Palazzo Farnese chiusi il lunedì",
+          "Sutri, da novembre a marzo nel weekend: solo visite guidate a turni di max 20 persone, prenotare",
+          "Palazzo Farnese: per i gruppi nel weekend prenotazione telefonica obbligatoria; gratis sotto i 18"
+        ]
+      },
+      "en": {
+        "title": "Farnese Tuscia: Sutri's amphitheatre, Caprarola and Lake Vico",
+        "pitch": "An amphitheatre carved out of the rock, Lazio's most spectacular Renaissance palace and a volcanic lake in the woods.",
+        "plan": [
+          {
+            "t": "08:15",
+            "d": "Leave Rome"
+          },
+          {
+            "t": "09:30",
+            "d": "Sutri: amphitheatre, Etruscan necropolis and Mithraeum (booked guided tour)"
+          },
+          {
+            "t": "11:15",
+            "d": "Sutri centre: cathedral and square"
+          },
+          {
+            "t": "12:30",
+            "d": "Caprarola: lunch"
+          },
+          {
+            "t": "14:00",
+            "d": "Palazzo Farnese: gardens first (they close at 16:00 in winter), then the Scala Regia and frescoed halls"
+          },
+          {
+            "t": "16:15",
+            "d": "Ronciglione / Lake Vico: viewpoint and short walk"
+          },
+          {
+            "t": "17:15",
+            "d": "Head back to Rome"
+          },
+          {
+            "t": "18:35",
+            "d": "Arrive in Rome"
+          }
+        ],
+        "kids": "Gladiator game in the amphitheatre, spot-the-mistake on the maps of the Sala del Mappamondo, group photo in the gardens.",
+        "lunch": "Trattorias on Caprarola's main street or a picnic overlooking Lake Vico.",
+        "rain": "The Mithraeum and Palazzo Farnese are indoors; skip the lake and visit Palazzo Doebbing in Sutri.",
+        "notes": [
+          "Sutri and Palazzo Farnese closed on Mondays",
+          "Sutri, November to March at weekends: guided tours only, slots of max 20 people, book ahead",
+          "Palazzo Farnese: phone booking required for groups at weekends; free under 18"
+        ]
+      },
+      "es": {
+        "title": "Tuscia farnesiana: anfiteatro de Sutri, Caprarola y lago de Vico",
+        "pitch": "Un anfiteatro excavado en la roca, el palacio renacentista más espectacular del Lacio y un lago volcánico entre bosques.",
+        "plan": [
+          {
+            "t": "08:15",
+            "d": "Salida de Roma"
+          },
+          {
+            "t": "09:30",
+            "d": "Sutri: anfiteatro, necrópolis etrusca y Mitreo (visita guiada reservada)"
+          },
+          {
+            "t": "11:15",
+            "d": "Centro de Sutri: catedral y plaza"
+          },
+          {
+            "t": "12:30",
+            "d": "Caprarola: comida"
+          },
+          {
+            "t": "14:00",
+            "d": "Palazzo Farnese: primero los jardines (en invierno cierran a las 16:00), luego la Scala Regia y las salas"
+          },
+          {
+            "t": "16:15",
+            "d": "Ronciglione / lago de Vico: mirador y paseo corto"
+          },
+          {
+            "t": "17:15",
+            "d": "Regreso a Roma"
+          },
+          {
+            "t": "18:35",
+            "d": "Llegada a Roma"
+          }
+        ],
+        "kids": "Juego de gladiadores en el anfiteatro, buscar errores en los mapas de la Sala del Mappamondo, foto de grupo en los jardines.",
+        "lunch": "Trattorias en la calle principal de Caprarola o picnic con vista al lago de Vico.",
+        "rain": "El Mitreo y el Palazzo Farnese están a cubierto; saltarse el lago y visitar el Palazzo Doebbing en Sutri.",
+        "notes": [
+          "Sutri y Palazzo Farnese cierran los lunes",
+          "Sutri, de noviembre a marzo en fin de semana: solo visitas guiadas en turnos de máx. 20 personas, reservar",
+          "Palazzo Farnese: reserva telefónica obligatoria para grupos el fin de semana; gratis menores de 18"
+        ]
+      }
+    }
+  },
+  "ostia-antica": {
+    "stops": [
+      "ostia-antica"
+    ],
+    "days": 1,
+    "themes": [
+      "roman",
+      "history",
+      "faith"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 0,
+    "months": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "text": {
+      "it": {
+        "title": "Ostia antica: una giornata in una città romana",
+        "pitch": "Strade, case, terme e teatro di una vera città romana alle porte di Roma, più il borgo con il castello e il ricordo di Santa Monica.",
+        "plan": [
+          {
+            "t": "08:30",
+            "d": "Partenza da Roma (o treno Roma–Lido da Porta San Paolo)"
+          },
+          {
+            "t": "09:25",
+            "d": "Ingresso al parco: Decumano, Teatro e Piazzale delle Corporazioni"
+          },
+          {
+            "t": "11:00",
+            "d": "Caccia al tesoro a squadre: Thermopolium, latrine, Terme di Nettuno, Foro e Capitolium"
+          },
+          {
+            "t": "13:00",
+            "d": "Pranzo"
+          },
+          {
+            "t": "14:00",
+            "d": "Museo Ostiense e case a più piani"
+          },
+          {
+            "t": "15:15",
+            "d": "Borgo di Ostia Antica: Castello di Giulio II (se aperto) e chiesa di Sant'Aurea"
+          },
+          {
+            "t": "16:15",
+            "d": "Rientro verso Roma"
+          },
+          {
+            "t": "17:10",
+            "d": "Arrivo a Roma"
+          }
+        ],
+        "kids": "Caccia al tesoro con mappa (squadre e punti di ritrovo fissi), recita improvvisata sul teatro, ricerca degli animali nei mosaici.",
+        "lunch": "Picnic dove consentito (chiedere all'ingresso) o trattorie e pizzerie nel borgo di Ostia Antica.",
+        "rain": "Il parco è quasi tutto all'aperto: con pioggia leggera si va con k-way; con pioggia forte restare tra Museo Ostiense e castello, o rinviare.",
+        "notes": [
+          "Chiuso il lunedì; in inverno chiude alle 16:30 (ultimo ingresso 15:30)",
+          "Gratis sotto i 18 anni; adulti 18 € (cumulativo valido 8 giorni)",
+          "Prima domenica del mese gratis per tutti, ma molto affollata"
+        ]
+      },
+      "en": {
+        "title": "Ostia Antica: a day in a Roman town",
+        "pitch": "Streets, houses, baths and theatre of a real Roman town on Rome's doorstep, plus the village with the castle and the memory of Saint Monica.",
+        "plan": [
+          {
+            "t": "08:30",
+            "d": "Leave Rome (or Roma–Lido train from Porta San Paolo)"
+          },
+          {
+            "t": "09:25",
+            "d": "Enter the park: Decumanus, Theatre and Piazzale delle Corporazioni"
+          },
+          {
+            "t": "11:00",
+            "d": "Team treasure hunt: Thermopolium, latrines, Baths of Neptune, Forum and Capitolium"
+          },
+          {
+            "t": "13:00",
+            "d": "Lunch"
+          },
+          {
+            "t": "14:00",
+            "d": "Museo Ostiense and multi-storey houses"
+          },
+          {
+            "t": "15:15",
+            "d": "Ostia Antica village: Castle of Julius II (if open) and the church of Sant'Aurea"
+          },
+          {
+            "t": "16:15",
+            "d": "Head back to Rome"
+          },
+          {
+            "t": "17:10",
+            "d": "Arrive in Rome"
+          }
+        ],
+        "kids": "Map treasure hunt (teams and fixed meeting points), an improvised play in the theatre, hunting for animals in the mosaics.",
+        "lunch": "Picnic where allowed (ask at the entrance) or trattorias and pizzerias in Ostia Antica village.",
+        "rain": "The park is almost all outdoors: in light rain go with rain jackets; in heavy rain stick to the Museo Ostiense and the castle, or postpone.",
+        "notes": [
+          "Closed Mondays; in winter it closes at 16:30 (last entry 15:30)",
+          "Free under 18; adults €18 (combined ticket valid 8 days)",
+          "First Sunday of the month free for all, but very crowded"
+        ]
+      },
+      "es": {
+        "title": "Ostia antica: un día en una ciudad romana",
+        "pitch": "Calles, casas, termas y teatro de una ciudad romana auténtica a las puertas de Roma, más el pueblo con el castillo y el recuerdo de Santa Mónica.",
+        "plan": [
+          {
+            "t": "08:30",
+            "d": "Salida de Roma (o tren Roma–Lido desde Porta San Paolo)"
+          },
+          {
+            "t": "09:25",
+            "d": "Entrada al parque: Decumano, Teatro y Piazzale delle Corporazioni"
+          },
+          {
+            "t": "11:00",
+            "d": "Gincana por equipos: Thermopolium, letrinas, Termas de Neptuno, Foro y Capitolium"
+          },
+          {
+            "t": "13:00",
+            "d": "Comida"
+          },
+          {
+            "t": "14:00",
+            "d": "Museo Ostiense y casas de varios pisos"
+          },
+          {
+            "t": "15:15",
+            "d": "Pueblo de Ostia Antica: Castillo de Julio II (si está abierto) e iglesia de Sant'Aurea"
+          },
+          {
+            "t": "16:15",
+            "d": "Regreso a Roma"
+          },
+          {
+            "t": "17:10",
+            "d": "Llegada a Roma"
+          }
+        ],
+        "kids": "Gincana con mapa (equipos y puntos de encuentro fijos), teatro improvisado en el teatro romano, buscar animales en los mosaicos.",
+        "lunch": "Picnic donde se permita (preguntar en la entrada) o trattorias y pizzerías en el pueblo de Ostia Antica.",
+        "rain": "El parque está casi todo al aire libre: con lluvia ligera, chubasquero; con lluvia fuerte, quedarse entre el Museo Ostiense y el castillo, o aplazar.",
+        "notes": [
+          "Cierra los lunes; en invierno cierra a las 16:30 (última entrada 15:30)",
+          "Gratis menores de 18; adultos 18 € (combinada válida 8 días)",
+          "El primer domingo de mes es gratis para todos, pero hay mucha gente"
+        ]
+      }
+    }
+  },
+  "etruschi-mare": {
+    "stops": [
+      "cerveteri",
+      "santa-severa"
+    ],
+    "days": 1,
+    "themes": [
+      "etruscan",
+      "underground",
+      "castle",
+      "sea"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 8,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "text": {
+      "it": {
+        "title": "Etruschi e mare: necropoli di Cerveteri e castello di Santa Severa",
+        "pitch": "Mattina dentro i tumuli della 'città dei morti' etrusca, pomeriggio in un castello affacciato sulla spiaggia.",
+        "plan": [
+          {
+            "t": "08:30",
+            "d": "Partenza da Roma"
+          },
+          {
+            "t": "09:30",
+            "d": "Necropoli della Banditaccia: tumuli e vie sepolcrali (circa 2 ore)"
+          },
+          {
+            "t": "11:45",
+            "d": "Centro di Cerveteri: Museo Nazionale Cerite (o breve sosta a Ceri)"
+          },
+          {
+            "t": "13:00",
+            "d": "Pranzo a Cerveteri o picnic"
+          },
+          {
+            "t": "14:15",
+            "d": "Partenza per Santa Severa"
+          },
+          {
+            "t": "14:40",
+            "d": "Castello di Santa Severa: Torre Saracena, musei e spiaggia"
+          },
+          {
+            "t": "16:45",
+            "d": "Rientro verso Roma"
+          },
+          {
+            "t": "17:50",
+            "d": "Arrivo a Roma"
+          }
+        ],
+        "kids": "Esplorare i tumuli con la torcia, poi salire sulla torre del castello e chiudere con giochi sulla spiaggia.",
+        "lunch": "Trattorie nel borgo di Cerveteri o picnic; pesce sul lungomare di Santa Severa.",
+        "rain": "Più tempo al museo di Cerveteri e nei musei del castello; la necropoli può chiudere per maltempo (telefonare).",
+        "notes": [
+          "Lunedì chiuso sia a Cerveteri sia (in inverno) a Santa Severa",
+          "In inverno, da martedì a venerdì, il castello chiude alle 16 (weekend alle 17)",
+          "Necropoli gratis sotto i 18 anni; castello 6–8 €"
+        ]
+      },
+      "en": {
+        "title": "Etruscans and the sea: Cerveteri necropolis and Santa Severa castle",
+        "pitch": "Morning inside the mounds of the Etruscan 'city of the dead', afternoon in a castle right on the beach.",
+        "plan": [
+          {
+            "t": "08:30",
+            "d": "Leave Rome"
+          },
+          {
+            "t": "09:30",
+            "d": "Banditaccia Necropolis: mounds and burial streets (about 2 hours)"
+          },
+          {
+            "t": "11:45",
+            "d": "Cerveteri centre: Museo Nazionale Cerite (or a short stop in Ceri)"
+          },
+          {
+            "t": "13:00",
+            "d": "Lunch in Cerveteri or picnic"
+          },
+          {
+            "t": "14:15",
+            "d": "Drive to Santa Severa"
+          },
+          {
+            "t": "14:40",
+            "d": "Santa Severa Castle: Saracen Tower, museums and beach"
+          },
+          {
+            "t": "16:45",
+            "d": "Head back to Rome"
+          },
+          {
+            "t": "17:50",
+            "d": "Arrive in Rome"
+          }
+        ],
+        "kids": "Explore the mounds by torchlight, then climb the castle tower and finish with games on the beach.",
+        "lunch": "Trattorias in Cerveteri's old town or a picnic; fish on Santa Severa's seafront.",
+        "rain": "More time in Cerveteri's museum and in the castle museums; the necropolis may close in bad weather (call ahead).",
+        "notes": [
+          "Closed Mondays at Cerveteri and (in winter) at Santa Severa",
+          "In winter the castle closes at 16:00 Tue–Fri (17:00 at weekends)",
+          "Necropolis free under 18; castle €6–8"
+        ]
+      },
+      "es": {
+        "title": "Etruscos y mar: necrópolis de Cerveteri y castillo de Santa Severa",
+        "pitch": "Mañana dentro de los túmulos de la 'ciudad de los muertos' etrusca, tarde en un castillo junto a la playa.",
+        "plan": [
+          {
+            "t": "08:30",
+            "d": "Salida de Roma"
+          },
+          {
+            "t": "09:30",
+            "d": "Necrópolis de la Banditaccia: túmulos y vías sepulcrales (unas 2 horas)"
+          },
+          {
+            "t": "11:45",
+            "d": "Centro de Cerveteri: Museo Nazionale Cerite (o parada corta en Ceri)"
+          },
+          {
+            "t": "13:00",
+            "d": "Comida en Cerveteri o picnic"
+          },
+          {
+            "t": "14:15",
+            "d": "Traslado a Santa Severa"
+          },
+          {
+            "t": "14:40",
+            "d": "Castillo de Santa Severa: Torre Sarracena, museos y playa"
+          },
+          {
+            "t": "16:45",
+            "d": "Regreso a Roma"
+          },
+          {
+            "t": "17:50",
+            "d": "Llegada a Roma"
+          }
+        ],
+        "kids": "Explorar los túmulos con linterna, subir luego a la torre del castillo y terminar con juegos en la playa.",
+        "lunch": "Trattorias en el casco antiguo de Cerveteri o picnic; pescado en el paseo marítimo de Santa Severa.",
+        "rain": "Más tiempo en el museo de Cerveteri y en los museos del castillo; la necrópolis puede cerrar por mal tiempo (llamar).",
+        "notes": [
+          "Lunes cerrado en Cerveteri y (en invierno) en Santa Severa",
+          "En invierno el castillo cierra a las 16:00 de martes a viernes (17:00 el fin de semana)",
+          "Necrópolis gratis menores de 18; castillo 6–8 €"
+        ]
+      }
+    }
+  },
+  "tarquinia-tuscania": {
+    "stops": [
+      "tarquinia",
+      "tuscania"
+    ],
+    "days": 1,
+    "themes": [
+      "etruscan",
+      "underground",
+      "medieval",
+      "art"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 0,
+    "months": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "text": {
+      "it": {
+        "title": "Tarquinia e Tuscania: tombe dipinte e chiese romaniche",
+        "pitch": "Le tombe etrusche affrescate e i Cavalli Alati di Tarquinia, poi le basiliche romaniche di Tuscania sulla collina.",
+        "plan": [
+          {
+            "t": "08:00",
+            "d": "Partenza da Roma"
+          },
+          {
+            "t": "09:25",
+            "d": "Necropoli dei Monterozzi: tombe dipinte (circa 1h30)"
+          },
+          {
+            "t": "11:15",
+            "d": "Museo Nazionale Tarquiniense (Palazzo Vitelleschi): Cavalli Alati"
+          },
+          {
+            "t": "12:30",
+            "d": "Passeggiata nel centro medievale e pranzo"
+          },
+          {
+            "t": "14:15",
+            "d": "Partenza per Tuscania"
+          },
+          {
+            "t": "15:00",
+            "d": "Tuscania: basiliche di San Pietro e Santa Maria Maggiore, mura e centro"
+          },
+          {
+            "t": "16:45",
+            "d": "Rientro verso Roma"
+          },
+          {
+            "t": "18:40",
+            "d": "Arrivo a Roma"
+          }
+        ],
+        "kids": "Lista di scene da trovare nelle tombe (atleti, giocolieri, delfini, banchetti) e i Cavalli Alati come gran finale.",
+        "lunch": "Trattorie nel centro di Tarquinia; d'estate pranzo al Lido.",
+        "rain": "Tombe e museo funzionano anche con la pioggia (ma la necropoli può chiudere per maltempo); a Tuscania restare nelle chiese.",
+        "notes": [
+          "Chiuso il lunedì; necropoli in inverno fino alle 17 (ultimo ingresso 16)",
+          "Gratis sotto i 18 anni; adulti 13 € museo + necropoli",
+          "Orari delle basiliche di Tuscania da verificare"
+        ]
+      },
+      "en": {
+        "title": "Tarquinia and Tuscania: painted tombs and Romanesque churches",
+        "pitch": "Tarquinia's frescoed Etruscan tombs and Winged Horses, then Tuscania's Romanesque basilicas on their hill.",
+        "plan": [
+          {
+            "t": "08:00",
+            "d": "Leave Rome"
+          },
+          {
+            "t": "09:25",
+            "d": "Monterozzi Necropolis: painted tombs (about 1h30)"
+          },
+          {
+            "t": "11:15",
+            "d": "National Museum (Palazzo Vitelleschi): the Winged Horses"
+          },
+          {
+            "t": "12:30",
+            "d": "Walk in the medieval centre and lunch"
+          },
+          {
+            "t": "14:15",
+            "d": "Drive to Tuscania"
+          },
+          {
+            "t": "15:00",
+            "d": "Tuscania: basilicas of San Pietro and Santa Maria Maggiore, walls and old town"
+          },
+          {
+            "t": "16:45",
+            "d": "Head back to Rome"
+          },
+          {
+            "t": "18:40",
+            "d": "Arrive in Rome"
+          }
+        ],
+        "kids": "A list of scenes to spot in the tombs (athletes, jugglers, dolphins, banquets) and the Winged Horses as the grand finale.",
+        "lunch": "Trattorias in Tarquinia's old town; in summer, lunch at the Lido.",
+        "rain": "Tombs and museum work in the rain too (though the necropolis may close in bad weather); in Tuscania stay in the churches.",
+        "notes": [
+          "Closed Mondays; necropolis in winter until 17:00 (last entry 16:00)",
+          "Free under 18; adults €13 museum + necropolis",
+          "Opening hours of Tuscania's basilicas to be checked"
+        ]
+      },
+      "es": {
+        "title": "Tarquinia y Tuscania: tumbas pintadas e iglesias románicas",
+        "pitch": "Las tumbas etruscas con frescos y los Caballos Alados de Tarquinia, y luego las basílicas románicas de Tuscania en su colina.",
+        "plan": [
+          {
+            "t": "08:00",
+            "d": "Salida de Roma"
+          },
+          {
+            "t": "09:25",
+            "d": "Necrópolis de Monterozzi: tumbas pintadas (aprox. 1h30)"
+          },
+          {
+            "t": "11:15",
+            "d": "Museo Nacional (Palazzo Vitelleschi): los Caballos Alados"
+          },
+          {
+            "t": "12:30",
+            "d": "Paseo por el centro medieval y comida"
+          },
+          {
+            "t": "14:15",
+            "d": "Traslado a Tuscania"
+          },
+          {
+            "t": "15:00",
+            "d": "Tuscania: basílicas de San Pietro y Santa Maria Maggiore, murallas y centro"
+          },
+          {
+            "t": "16:45",
+            "d": "Regreso a Roma"
+          },
+          {
+            "t": "18:40",
+            "d": "Llegada a Roma"
+          }
+        ],
+        "kids": "Lista de escenas que encontrar en las tumbas (atletas, malabaristas, delfines, banquetes) y los Caballos Alados como gran final.",
+        "lunch": "Trattorias en el centro de Tarquinia; en verano, comida en el Lido.",
+        "rain": "Tumbas y museo funcionan también con lluvia (aunque la necrópolis puede cerrar por mal tiempo); en Tuscania, quedarse en las iglesias.",
+        "notes": [
+          "Cierra los lunes; necrópolis en invierno hasta las 17:00 (última entrada 16:00)",
+          "Gratis menores de 18; adultos 13 € museo + necrópolis",
+          "Horario de las basílicas de Tuscania a verificar"
+        ]
+      }
+    }
+  },
+  "sabina-farfa": {
+    "stops": [
+      "farfa",
+      "torri-in-sabina",
+      "casperia"
+    ],
+    "days": 1,
+    "themes": [
+      "faith",
+      "medieval",
+      "village",
+      "art"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 6,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "text": {
+      "it": {
+        "title": "Sabina: l'abbazia di Farfa, Vescovio e il borgo di Casperia",
+        "pitch": "L'abbazia benedettina di Farfa, un'antica cattedrale affrescata tra gli ulivi e un borgo senza auto: Sabina tranquilla e autentica.",
+        "plan": [
+          {
+            "t": "08:30",
+            "d": "Partenza da Roma"
+          },
+          {
+            "t": "09:40",
+            "d": "Farfa: visita guidata dell'abbazia (turno delle 10, prenotato)"
+          },
+          {
+            "t": "11:15",
+            "d": "Borgo di Farfa: botteghe ed erboristeria dei monaci"
+          },
+          {
+            "t": "12:15",
+            "d": "Partenza per Vescovio (Torri in Sabina)"
+          },
+          {
+            "t": "13:00",
+            "d": "Santa Maria in Vescovio: affreschi e picnic tra gli ulivi"
+          },
+          {
+            "t": "15:00",
+            "d": "Casperia: vicoli, scalinate e belvedere (caccia al tesoro fotografica)"
+          },
+          {
+            "t": "16:30",
+            "d": "Rientro verso Roma"
+          },
+          {
+            "t": "17:55",
+            "d": "Arrivo a Roma"
+          }
+        ],
+        "kids": "Laboratorio di scrittura medievale a Farfa (da chiedere), 'fumetto della Bibbia' negli affreschi di Vescovio e caccia al tesoro nei vicoli di Casperia.",
+        "lunch": "Picnic tra gli ulivi a Vescovio o trattoria a Farfa o Casperia.",
+        "rain": "Abbazia e Vescovio sono al coperto; a Casperia accorciare il giro e chiudere con una merenda in paese.",
+        "notes": [
+          "Farfa: gruppi dalle 10 persone in su devono prenotare con il modulo online; lunedì chiuso",
+          "La domenica mattina a Farfa ci sono le Messe: scegliere un altro giorno o adattare l'orario",
+          "Abbigliamento adeguato nei luoghi di culto; orari di Vescovio da confermare"
+        ]
+      },
+      "en": {
+        "title": "Sabina: Farfa Abbey, Vescovio and the village of Casperia",
+        "pitch": "The Benedictine abbey of Farfa, an old frescoed cathedral among olive groves and a car-free village: quiet, authentic Sabina.",
+        "plan": [
+          {
+            "t": "08:30",
+            "d": "Leave Rome"
+          },
+          {
+            "t": "09:40",
+            "d": "Farfa: guided tour of the abbey (10:00 slot, booked)"
+          },
+          {
+            "t": "11:15",
+            "d": "Farfa village: little shops and the monks' herbal shop"
+          },
+          {
+            "t": "12:15",
+            "d": "Drive to Vescovio (Torri in Sabina)"
+          },
+          {
+            "t": "13:00",
+            "d": "Santa Maria in Vescovio: frescoes and picnic among the olive trees"
+          },
+          {
+            "t": "15:00",
+            "d": "Casperia: lanes, stairways and viewpoint (photo treasure hunt)"
+          },
+          {
+            "t": "16:30",
+            "d": "Head back to Rome"
+          },
+          {
+            "t": "17:55",
+            "d": "Arrive in Rome"
+          }
+        ],
+        "kids": "Medieval writing workshop at Farfa (on request), a 'Bible comic strip' in Vescovio's frescoes and a treasure hunt in Casperia's lanes.",
+        "lunch": "Picnic among the olive trees at Vescovio or a trattoria in Farfa or Casperia.",
+        "rain": "The abbey and Vescovio are indoors; in Casperia shorten the walk and finish with a snack in the village.",
+        "notes": [
+          "Farfa: groups of 10 or more must book through the online form; closed Mondays",
+          "Sunday mornings at Farfa have Masses: choose another day or adjust the timing",
+          "Modest dress in places of worship; Vescovio's hours to be confirmed"
+        ]
+      },
+      "es": {
+        "title": "Sabina: la abadía de Farfa, Vescovio y el pueblo de Casperia",
+        "pitch": "La abadía benedictina de Farfa, una antigua catedral con frescos entre olivos y un pueblo sin coches: la Sabina tranquila y auténtica.",
+        "plan": [
+          {
+            "t": "08:30",
+            "d": "Salida de Roma"
+          },
+          {
+            "t": "09:40",
+            "d": "Farfa: visita guiada de la abadía (turno de las 10, reservado)"
+          },
+          {
+            "t": "11:15",
+            "d": "Pueblo de Farfa: tiendas y herboristería de los monjes"
+          },
+          {
+            "t": "12:15",
+            "d": "Traslado a Vescovio (Torri in Sabina)"
+          },
+          {
+            "t": "13:00",
+            "d": "Santa Maria in Vescovio: frescos y picnic entre olivos"
+          },
+          {
+            "t": "15:00",
+            "d": "Casperia: callejas, escalinatas y mirador (gincana fotográfica)"
+          },
+          {
+            "t": "16:30",
+            "d": "Regreso a Roma"
+          },
+          {
+            "t": "17:55",
+            "d": "Llegada a Roma"
+          }
+        ],
+        "kids": "Taller de escritura medieval en Farfa (a pedir), 'cómic de la Biblia' en los frescos de Vescovio y gincana por las callejas de Casperia.",
+        "lunch": "Picnic entre olivos en Vescovio o trattoria en Farfa o Casperia.",
+        "rain": "La abadía y Vescovio están a cubierto; en Casperia acortar el paseo y terminar con una merienda en el pueblo.",
+        "notes": [
+          "Farfa: los grupos de 10 o más deben reservar con el formulario online; lunes cerrado",
+          "Los domingos por la mañana hay misas en Farfa: elegir otro día o ajustar el horario",
+          "Ropa adecuada en los lugares de culto; horario de Vescovio a confirmar"
+        ]
+      }
+    }
+  },
+  "soratte": {
+    "stops": [
+      "sant-oreste",
+      "civita-castellana"
+    ],
+    "days": 1,
+    "themes": [
+      "hike",
+      "underground",
+      "panorama",
+      "history",
+      "faith"
+    ],
+    "kids": 3,
+    "effort": 3,
+    "cost": 8,
+    "months": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "text": {
+      "it": {
+        "title": "Monte Soratte e Civita Castellana: eremi, bunker e un forte papale",
+        "pitch": "Escursione agli eremi del Soratte, visita alle gallerie del bunker e, sulla via del ritorno, il Forte Sangallo e il Duomo cosmatesco.",
+        "plan": [
+          {
+            "t": "08:15",
+            "d": "Partenza da Roma"
+          },
+          {
+            "t": "09:25",
+            "d": "Sant'Oreste: salita agli eremi e a San Silvestro in vetta"
+          },
+          {
+            "t": "12:30",
+            "d": "Pranzo al sacco in paese o vicino agli eremi"
+          },
+          {
+            "t": "14:00",
+            "d": "Bunker del Soratte: visita guidata nelle gallerie (prenotata)"
+          },
+          {
+            "t": "15:45",
+            "d": "Partenza per Civita Castellana"
+          },
+          {
+            "t": "16:25",
+            "d": "Civita Castellana: Forte Sangallo con le prigioni e Duomo cosmatesco"
+          },
+          {
+            "t": "17:45",
+            "d": "Rientro verso Roma"
+          },
+          {
+            "t": "19:10",
+            "d": "Arrivo a Roma"
+          }
+        ],
+        "kids": "Gallerie e storia della guerra nel bunker, panorama dalla vetta, prigioni del forte: giornata piena e varia.",
+        "lunch": "Pranzo al sacco (sul sentiero non c'è nulla) o trattoria a Sant'Oreste.",
+        "rain": "Saltare l'escursione: bunker al mattino, poi Forte Sangallo e Museo dell'Agro Falisco.",
+        "notes": [
+          "Bunker: solo nelle date del calendario o con apertura straordinaria per gruppi, sempre su prenotazione",
+          "Escursione di circa 3 ore con quasi 500 m di dislivello: scarpe da trekking",
+          "Forte Sangallo chiuso il lunedì (ultimo ingresso 18:00)"
+        ]
+      },
+      "en": {
+        "title": "Monte Soratte and Civita Castellana: hermitages, bunker, papal fort",
+        "pitch": "A hike to the Soratte hermitages, a tour of the bunker tunnels and, on the way back, Forte Sangallo and the Cosmatesque cathedral.",
+        "plan": [
+          {
+            "t": "08:15",
+            "d": "Leave Rome"
+          },
+          {
+            "t": "09:25",
+            "d": "Sant'Oreste: hike to the hermitages and San Silvestro on the summit"
+          },
+          {
+            "t": "12:30",
+            "d": "Packed lunch in the village or near the hermitages"
+          },
+          {
+            "t": "14:00",
+            "d": "Soratte Bunker: guided tour of the tunnels (booked)"
+          },
+          {
+            "t": "15:45",
+            "d": "Drive to Civita Castellana"
+          },
+          {
+            "t": "16:25",
+            "d": "Civita Castellana: Forte Sangallo and its prisons, and the Cosmatesque cathedral"
+          },
+          {
+            "t": "17:45",
+            "d": "Head back to Rome"
+          },
+          {
+            "t": "19:10",
+            "d": "Arrive in Rome"
+          }
+        ],
+        "kids": "Tunnels and war history in the bunker, the view from the summit, the fortress prisons: a full, varied day.",
+        "lunch": "Packed lunch (there is nothing on the trail) or a trattoria in Sant'Oreste.",
+        "rain": "Skip the hike: bunker in the morning, then Forte Sangallo and the Agro Falisco Museum.",
+        "notes": [
+          "Bunker: only on calendar dates or special group openings, always by booking",
+          "Hike of about 3 hours with almost 500 m of ascent: hiking shoes",
+          "Forte Sangallo closed on Mondays (last entry 18:00)"
+        ]
+      },
+      "es": {
+        "title": "Monte Soratte y Civita Castellana: ermitas, búnker y fuerte papal",
+        "pitch": "Excursión a las ermitas del Soratte, visita a las galerías del búnker y, de vuelta, el Forte Sangallo y la catedral cosmatesca.",
+        "plan": [
+          {
+            "t": "08:15",
+            "d": "Salida de Roma"
+          },
+          {
+            "t": "09:25",
+            "d": "Sant'Oreste: subida a las ermitas y a San Silvestro en la cima"
+          },
+          {
+            "t": "12:30",
+            "d": "Comida de picnic en el pueblo o cerca de las ermitas"
+          },
+          {
+            "t": "14:00",
+            "d": "Búnker del Soratte: visita guiada por las galerías (reservada)"
+          },
+          {
+            "t": "15:45",
+            "d": "Traslado a Civita Castellana"
+          },
+          {
+            "t": "16:25",
+            "d": "Civita Castellana: Forte Sangallo con sus prisiones y la catedral cosmatesca"
+          },
+          {
+            "t": "17:45",
+            "d": "Regreso a Roma"
+          },
+          {
+            "t": "19:10",
+            "d": "Llegada a Roma"
+          }
+        ],
+        "kids": "Galerías e historia de la guerra en el búnker, vistas desde la cima, prisiones del fuerte: un día lleno y variado.",
+        "lunch": "Comida de picnic (en el sendero no hay nada) o trattoria en Sant'Oreste.",
+        "rain": "Saltarse la excursión: búnker por la mañana y luego Forte Sangallo y el Museo del Agro Falisco.",
+        "notes": [
+          "Búnker: solo en fechas del calendario o con apertura extraordinaria para grupos, siempre con reserva",
+          "Excursión de unas 3 horas con casi 500 m de desnivel: calzado de montaña",
+          "Forte Sangallo cierra los lunes (última entrada 18:00)"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1282 @@
+{
+ "ciociaria-papi": {
+  "stops": [
+   "anagni",
+   "fumone",
+   "alatri"
+  ],
+  "days": 1,
+  "themes": [
+   "medieval",
+   "faith",
+   "castle",
+   "history"
+  ],
+  "kids": 2,
+  "effort": 2,
+  "cost": 14,
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "text": {
+   "it": {
+    "title": "Ciociaria dei papi: Anagni, il castello di Fumone e le mura di Alatri",
+    "pitch": "Una giornata nel Medioevo dei papi: la cripta affrescata di Anagni, la prigione di Celestino V a Fumone e le mura gigantesche di Alatri.",
+    "plan": [
+     {
+      "t": "08:00",
+      "d": "Partenza da Roma"
+     },
+     {
+      "t": "09:15",
+      "d": "Anagni: visita prenotata del Museo della Cattedrale con la cripta di San Magno (circa un'ora)"
+     },
+     {
+      "t": "10:30",
+      "d": "Anagni: cattedrale, Palazzo di Bonifacio VIII e vie medievali con caccia al tesoro"
+     },
+     {
+      "t": "12:30",
+      "d": "Pranzo ad Anagni"
+     },
+     {
+      "t": "14:30",
+      "d": "Fumone: giro del borgo e belvedere, poi visita guidata del castello alla riapertura delle 15"
+     },
+     {
+      "t": "16:30",
+      "d": "Alatri: acropoli e mura poligonali, Porta Maggiore, cattedrale"
+     },
+     {
+      "t": "17:30",
+      "d": "Partenza da Alatri"
+     },
+     {
+      "t": "19:10",
+      "d": "Rientro a Roma"
+     }
+    ],
+    "kids": "Lo «schiaffo di Anagni», la cella del papa che si dimise e il bambino imbalsamato del castello sono storie che restano. Ad Alatri gara a squadre: chi stima meglio il peso dei blocchi delle mura.",
+    "lunch": "Trattoria ciociara ad Anagni (prenotate per il gruppo) oppure pranzo al sacco.",
+    "rain": "Cripta e castello sono al coperto: con la pioggia accorciate Alatri a cattedrale e Cristo nel Labirinto.",
+    "notes": [
+     "Prenotate il turno al MuCA di Anagni (obbligatorio; gruppi da 15 in su con guida) e avvisate il castello di Fumone.",
+     "Da novembre a febbraio alle 17 è buio: Alatri diventa una passeggiata breve. Di domenica il castello di Fumone fa orario continuato e si può anticipare."
+    ]
+   },
+   "en": {
+    "title": "Ciociaria of the popes: Anagni, Fumone castle and the walls of Alatri",
+    "pitch": "A day in the popes' Middle Ages: Anagni's frescoed crypt, Celestine V's prison at Fumone and the giant walls of Alatri.",
+    "plan": [
+     {
+      "t": "08:00",
+      "d": "Leave Rome"
+     },
+     {
+      "t": "09:15",
+      "d": "Anagni: booked visit to the Cathedral Museum and the crypt of San Magno (about an hour)"
+     },
+     {
+      "t": "10:30",
+      "d": "Anagni: cathedral, Palace of Boniface VIII and medieval streets with a treasure hunt"
+     },
+     {
+      "t": "12:30",
+      "d": "Lunch in Anagni"
+     },
+     {
+      "t": "14:30",
+      "d": "Fumone: village walk and viewpoint, then guided castle tour when it reopens at 15:00"
+     },
+     {
+      "t": "16:30",
+      "d": "Alatri: acropolis and polygonal walls, Porta Maggiore, cathedral"
+     },
+     {
+      "t": "17:30",
+      "d": "Leave Alatri"
+     },
+     {
+      "t": "19:10",
+      "d": "Back in Rome"
+     }
+    ],
+    "kids": "The 'slap of Anagni', the cell of the pope who resigned and the castle's embalmed child are stories that stick. In Alatri, a team contest: who best guesses the weight of the wall blocks.",
+    "lunch": "Ciociaria trattoria in Anagni (book for the group) or a packed lunch.",
+    "rain": "Crypt and castle are indoors: in the rain shorten Alatri to the cathedral and the Christ in the Labyrinth.",
+    "notes": [
+     "Book the MuCA slot in Anagni (compulsory; groups of 15+ need a guide) and let Fumone castle know you are coming.",
+     "From November to February it is dark by 17:00: Alatri becomes a short walk. On Sundays Fumone castle is open non-stop, so you can go earlier."
+    ]
+   },
+   "es": {
+    "title": "Ciociaria de los papas: Anagni, Fumone y las murallas de Alatri",
+    "pitch": "Un día en la Edad Media de los papas: la cripta pintada de Anagni, la prisión de Celestino V en Fumone y las murallas gigantes de Alatri.",
+    "plan": [
+     {
+      "t": "08:00",
+      "d": "Salida de Roma"
+     },
+     {
+      "t": "09:15",
+      "d": "Anagni: visita reservada al Museo de la Catedral con la cripta de San Magno (una hora aprox.)"
+     },
+     {
+      "t": "10:30",
+      "d": "Anagni: catedral, Palacio de Bonifacio VIII y calles medievales con búsqueda del tesoro"
+     },
+     {
+      "t": "12:30",
+      "d": "Comida en Anagni"
+     },
+     {
+      "t": "14:30",
+      "d": "Fumone: vuelta al pueblo y mirador, y visita guiada del castillo cuando reabre a las 15"
+     },
+     {
+      "t": "16:30",
+      "d": "Alatri: acrópolis y murallas poligonales, Porta Maggiore, catedral"
+     },
+     {
+      "t": "17:30",
+      "d": "Salida de Alatri"
+     },
+     {
+      "t": "19:10",
+      "d": "Llegada a Roma"
+     }
+    ],
+    "kids": "El «bofetón de Anagni», la celda del papa que renunció y el niño embalsamado del castillo son historias que se quedan. En Alatri, concurso por equipos: quién calcula mejor el peso de los bloques de la muralla.",
+    "lunch": "Trattoria ciociara en Anagni (reservad para el grupo) o comida de bocadillo.",
+    "rain": "Cripta y castillo están a cubierto: con lluvia, reducid Alatri a la catedral y el Cristo en el Laberinto.",
+    "notes": [
+     "Reservad el turno en el MuCA de Anagni (obligatorio; grupos de 15 o más con guía) y avisad al castillo de Fumone.",
+     "De noviembre a febrero a las 17 es de noche: Alatri queda en un paseo corto. Los domingos el castillo de Fumone abre sin interrupción y se puede adelantar."
+    ]
+   }
+  }
+ },
+ "ciociaria-certose": {
+  "stops": [
+   "collepardo",
+   "veroli"
+  ],
+  "days": 1,
+  "themes": [
+   "faith",
+   "nature",
+   "art",
+   "medieval"
+  ],
+  "kids": 2,
+  "effort": 2,
+  "cost": 2,
+  "months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "text": {
+   "it": {
+    "title": "Certosa di Trisulti, Pozzo d'Antullo e abbazia di Casamari",
+    "pitch": "Monasteri nel bosco e una voragine nella montagna al mattino, il borgo di Veroli e la grande abbazia cistercense di Casamari nel pomeriggio.",
+    "plan": [
+     {
+      "t": "08:00",
+      "d": "Partenza da Roma"
+     },
+     {
+      "t": "09:45",
+      "d": "Collepardo: Pozzo d'Antullo (apre alle 10), breve sentiero fino al bordo della voragine"
+     },
+     {
+      "t": "11:00",
+      "d": "Certosa di Trisulti: chiesa, chiostri e farmacia del Settecento (nel weekend visita guidata su prenotazione)"
+     },
+     {
+      "t": "12:45",
+      "d": "Pranzo al sacco nei boschi intorno alla certosa"
+     },
+     {
+      "t": "14:25",
+      "d": "Veroli: Basilica di Santa Maria Salome con la Scala Santa, salita alla Rocca di San Leucio"
+     },
+     {
+      "t": "15:45",
+      "d": "Abbazia di Casamari: chiesa gotica, chiostro, sala capitolare e negozio dei monaci"
+     },
+     {
+      "t": "16:45",
+      "d": "Partenza da Casamari"
+     },
+     {
+      "t": "18:25",
+      "d": "Rientro a Roma"
+     }
+    ],
+    "kids": "Il Pozzo d'Antullo con il bosco sul fondo, i dettagli bizzarri della farmacia di Trisulti e la «giornata del monaco» raccontata nel chiostro di Casamari.",
+    "lunch": "Pranzo al sacco nei boschi della certosa (parcheggio libero vicino); trattorie a Collepardo o Veroli in alternativa.",
+    "rain": "Certosa e Casamari sono al coperto: saltate il Pozzo d'Antullo e allungate la visita della certosa.",
+    "notes": [
+     "Certosa chiusa il lunedì; visite guidate del weekend solo su prenotazione (0775 47024). Gratis sotto i 18 anni.",
+     "Casamari: avvisate qualche giorno prima per una visita guidata (0775 282371); nessuna visita durante le funzioni.",
+     "La Grotta di Collepardo è chiusa fino a nuova comunicazione."
+    ]
+   },
+   "en": {
+    "title": "Trisulti charterhouse, Pozzo d'Antullo and Casamari Abbey",
+    "pitch": "Woodland monasteries and a giant sinkhole in the morning, the town of Veroli and the great Cistercian abbey of Casamari in the afternoon.",
+    "plan": [
+     {
+      "t": "08:00",
+      "d": "Leave Rome"
+     },
+     {
+      "t": "09:45",
+      "d": "Collepardo: Pozzo d'Antullo (opens at 10:00), short path to the rim of the sinkhole"
+     },
+     {
+      "t": "11:00",
+      "d": "Certosa di Trisulti: church, cloisters and 18th-century pharmacy (weekend guided tour by booking)"
+     },
+     {
+      "t": "12:45",
+      "d": "Picnic in the woods around the charterhouse"
+     },
+     {
+      "t": "14:25",
+      "d": "Veroli: Basilica of Santa Maria Salome with the Holy Stairs, climb to the Rocca di San Leucio"
+     },
+     {
+      "t": "15:45",
+      "d": "Casamari Abbey: Gothic church, cloister, chapter house and the monks' shop"
+     },
+     {
+      "t": "16:45",
+      "d": "Leave Casamari"
+     },
+     {
+      "t": "18:25",
+      "d": "Back in Rome"
+     }
+    ],
+    "kids": "The Pozzo d'Antullo with a forest at the bottom, the odd details of the Trisulti pharmacy and 'a monk's day' told in the Casamari cloister.",
+    "lunch": "Picnic in the charterhouse woods (free parking nearby); trattorias in Collepardo or Veroli as an alternative.",
+    "rain": "The charterhouse and Casamari are indoors: skip the Pozzo d'Antullo and spend longer at the charterhouse.",
+    "notes": [
+     "Charterhouse closed on Mondays; weekend guided tours by booking only (0775 47024). Free under 18.",
+     "Casamari: call a few days ahead for a guided tour (0775 282371); no visits during services.",
+     "The Collepardo cave is closed until further notice."
+    ]
+   },
+   "es": {
+    "title": "Cartuja de Trisulti, Pozzo d'Antullo y abadía de Casamari",
+    "pitch": "Monasterios en el bosque y una sima en la montaña por la mañana; el pueblo de Veroli y la gran abadía cisterciense de Casamari por la tarde.",
+    "plan": [
+     {
+      "t": "08:00",
+      "d": "Salida de Roma"
+     },
+     {
+      "t": "09:45",
+      "d": "Collepardo: Pozzo d'Antullo (abre a las 10), sendero corto hasta el borde de la sima"
+     },
+     {
+      "t": "11:00",
+      "d": "Certosa di Trisulti: iglesia, claustros y farmacia del siglo XVIII (visita guiada el fin de semana con reserva)"
+     },
+     {
+      "t": "12:45",
+      "d": "Comida de bocadillo en los bosques de la cartuja"
+     },
+     {
+      "t": "14:25",
+      "d": "Veroli: Basílica de Santa Maria Salome con la Escalera Santa, subida a la Rocca di San Leucio"
+     },
+     {
+      "t": "15:45",
+      "d": "Abadía de Casamari: iglesia gótica, claustro, sala capitular y tienda de los monjes"
+     },
+     {
+      "t": "16:45",
+      "d": "Salida de Casamari"
+     },
+     {
+      "t": "18:25",
+      "d": "Llegada a Roma"
+     }
+    ],
+    "kids": "El Pozzo d'Antullo con su bosque en el fondo, los detalles curiosos de la farmacia de Trisulti y «la jornada de un monje» contada en el claustro de Casamari.",
+    "lunch": "Bocadillo en los bosques de la cartuja (aparcamiento gratuito cerca); como alternativa, trattorias en Collepardo o Veroli.",
+    "rain": "La cartuja y Casamari están a cubierto: saltad el Pozzo d'Antullo y alargad la visita a la cartuja.",
+    "notes": [
+     "Cartuja cerrada los lunes; visitas guiadas del fin de semana solo con reserva (0775 47024). Gratis para menores de 18.",
+     "Casamari: avisad unos días antes para una visita guiada (0775 282371); sin visitas durante los oficios.",
+     "La cueva de Collepardo está cerrada hasta nuevo aviso."
+    ]
+   }
+  }
+ },
+ "liri-arpino": {
+  "stops": [
+   "isola-del-liri",
+   "arpino"
+  ],
+  "days": 1,
+  "themes": [
+   "waterfall",
+   "history",
+   "roman",
+   "village",
+   "panorama"
+  ],
+  "kids": 2,
+  "effort": 2,
+  "cost": 0,
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "text": {
+   "it": {
+    "title": "Valle del Liri: la cascata in città e l'arco antico di Arpino",
+    "pitch": "Una cascata che cade tra le case e, nel pomeriggio, la città di Cicerone con la sua acropoli preromana: giornata facile e quasi gratuita.",
+    "plan": [
+     {
+      "t": "08:30",
+      "d": "Partenza da Roma"
+     },
+     {
+      "t": "10:15",
+      "d": "Isola del Liri: Cascata Grande, giro dell'«isola» e Cascata del Valcatoio"
+     },
+     {
+      "t": "12:15",
+      "d": "Arpino: piazza del Municipio e centro storico"
+     },
+     {
+      "t": "13:00",
+      "d": "Pranzo ad Arpino"
+     },
+     {
+      "t": "14:15",
+      "d": "Salita all'acropoli di Civitavecchia: arco a sesto acuto, mura poligonali, Torre di Cicerone"
+     },
+     {
+      "t": "16:00",
+      "d": "Castello di Re Ladislao e sculture di Mastroianni, o tempo libero in piazza"
+     },
+     {
+      "t": "16:45",
+      "d": "Partenza da Arpino"
+     },
+     {
+      "t": "18:45",
+      "d": "Rientro a Roma"
+     }
+    ],
+    "kids": "La cascata «in piazza» e il passaggio sotto un arco più vecchio di Roma imperiale. Per i liceali, mini-quiz su Cicerone; per tutti, gioco di orientamento intorno all'isola fluviale.",
+    "lunch": "Trattoria ad Arpino oppure pranzo al sacco nel Parco fluviale di Isola del Liri o sull'acropoli.",
+    "rain": "Poco al coperto: con pioggia forte spostate il pomeriggio all'Abbazia di Casamari, non lontana da Isola del Liri.",
+    "notes": [
+     "Torre di Cicerone aperta sabato e domenica (10–13, 15–18); nei giorni feriali solo su prenotazione (329 7770903).",
+     "La cascata è più spettacolare in primavera e dopo le piogge."
+    ]
+   },
+   "en": {
+    "title": "Liri valley: the waterfall in town and Arpino's ancient arch",
+    "pitch": "A waterfall tumbling between houses and, in the afternoon, Cicero's town with its pre-Roman acropolis: an easy, almost free day.",
+    "plan": [
+     {
+      "t": "08:30",
+      "d": "Leave Rome"
+     },
+     {
+      "t": "10:15",
+      "d": "Isola del Liri: Cascata Grande, walk around the 'island' and the Valcatoio falls"
+     },
+     {
+      "t": "12:15",
+      "d": "Arpino: Piazza del Municipio and old centre"
+     },
+     {
+      "t": "13:00",
+      "d": "Lunch in Arpino"
+     },
+     {
+      "t": "14:15",
+      "d": "Up to the Civitavecchia acropolis: pointed arch, polygonal walls, Torre di Cicerone"
+     },
+     {
+      "t": "16:00",
+      "d": "Castle of King Ladislaus and Mastroianni's sculptures, or free time in the square"
+     },
+     {
+      "t": "16:45",
+      "d": "Leave Arpino"
+     },
+     {
+      "t": "18:45",
+      "d": "Back in Rome"
+     }
+    ],
+    "kids": "The waterfall 'on the square' and walking under an arch older than imperial Rome. For high-schoolers, a mini quiz on Cicero; for everyone, an orienteering game around the river island.",
+    "lunch": "Trattoria in Arpino or a packed lunch in the Isola del Liri riverside park or on the acropolis.",
+    "rain": "Little is indoors: in heavy rain move the afternoon to Casamari Abbey, not far from Isola del Liri.",
+    "notes": [
+     "Torre di Cicerone open Saturday and Sunday (10–13, 15–18); on weekdays by booking only (329 7770903).",
+     "The waterfall is most spectacular in spring and after rain."
+    ]
+   },
+   "es": {
+    "title": "Valle del Liri: la cascada en la ciudad y el arco antiguo de Arpino",
+    "pitch": "Una cascada que cae entre las casas y, por la tarde, la ciudad de Cicerón con su acrópolis prerromana: un día fácil y casi gratis.",
+    "plan": [
+     {
+      "t": "08:30",
+      "d": "Salida de Roma"
+     },
+     {
+      "t": "10:15",
+      "d": "Isola del Liri: Cascata Grande, vuelta a la «isla» y cascada del Valcatoio"
+     },
+     {
+      "t": "12:15",
+      "d": "Arpino: Piazza del Municipio y casco antiguo"
+     },
+     {
+      "t": "13:00",
+      "d": "Comida en Arpino"
+     },
+     {
+      "t": "14:15",
+      "d": "Subida a la acrópolis de Civitavecchia: arco apuntado, murallas poligonales, Torre di Cicerone"
+     },
+     {
+      "t": "16:00",
+      "d": "Castillo del rey Ladislao y esculturas de Mastroianni, o tiempo libre en la plaza"
+     },
+     {
+      "t": "16:45",
+      "d": "Salida de Arpino"
+     },
+     {
+      "t": "18:45",
+      "d": "Llegada a Roma"
+     }
+    ],
+    "kids": "La cascada «en la plaza» y pasar bajo un arco más antiguo que la Roma imperial. Para los de bachillerato, mini concurso sobre Cicerón; para todos, juego de orientación alrededor de la isla fluvial.",
+    "lunch": "Trattoria en Arpino o bocadillo en el parque fluvial de Isola del Liri o en la acrópolis.",
+    "rain": "Poco a cubierto: con lluvia fuerte, pasad la tarde en la abadía de Casamari, no lejos de Isola del Liri.",
+    "notes": [
+     "Torre di Cicerone abierta sábado y domingo (10–13, 15–18); entre semana solo con reserva (329 7770903).",
+     "La cascada luce más en primavera y después de las lluvias."
+    ]
+   }
+  }
+ },
+ "montecassino-pastena": {
+  "stops": [
+   "montecassino",
+   "pastena"
+  ],
+  "days": 1,
+  "themes": [
+   "faith",
+   "history",
+   "underground",
+   "nature"
+  ],
+  "kids": 3,
+  "effort": 2,
+  "cost": 10,
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "text": {
+   "it": {
+    "title": "Montecassino e le Grotte di Pastena: fede, memoria e avventura",
+    "pitch": "Mattina all'abbazia di San Benedetto e al cimitero polacco, tra fede e memoria della guerra; pomeriggio dentro una grotta con fiume, laghetti e pipistrelli.",
+    "plan": [
+     {
+      "t": "08:00",
+      "d": "Partenza da Roma"
+     },
+     {
+      "t": "10:05",
+      "d": "Abbazia di Montecassino: basilica, tomba di San Benedetto, chiostri e loggia panoramica (la domenica Messa in gregoriano alle 10:30)"
+     },
+     {
+      "t": "12:00",
+      "d": "Cimitero militare polacco, appena sotto l'abbazia: momento di silenzio e memoria"
+     },
+     {
+      "t": "12:30",
+      "d": "Pranzo al sacco veloce"
+     },
+     {
+      "t": "14:30",
+      "d": "Grotte di Pastena: visita guidata prenotata (partenza delle 15, circa un'ora)"
+     },
+     {
+      "t": "16:15",
+      "d": "Partenza da Pastena"
+     },
+     {
+      "t": "18:10",
+      "d": "Rientro a Roma"
+     }
+    ],
+    "kids": "Le foto dell'abbazia distrutta nel 1944 e le età dei soldati sulle tombe colpiscono i ragazzi; poi l'avventura in grotta, con la Sala del Lago Blu e le storie di briganti.",
+    "lunch": "Pranzo al sacco vicino all'abbazia, fuori dalle aree monastiche, o nell'area esterna delle grotte.",
+    "rain": "L'abbazia è al coperto; le grotte reggono la pioggia leggera ma chiudono dopo forti piogge: telefonate la mattina e, se chiuse, fermatevi più a lungo a Montecassino e rientrate prima.",
+    "notes": [
+     "Prenotate le grotte (0776 546322) e verificate l'apertura: dal 26/11/2026 sono chiuse per maltempo fino a nuove disposizioni.",
+     "In abbazia abbigliamento sobrio; visite sospese durante le celebrazioni. Il museo da novembre a marzo apre solo domenica e festivi.",
+     "Alternativa vicina: le Grotte di Falvaterra (visita breve o percorso speleo su prenotazione)."
+    ]
+   },
+   "en": {
+    "title": "Montecassino and the Pastena caves: faith, memory and adventure",
+    "pitch": "Morning at St Benedict's abbey and the Polish cemetery, between faith and war memory; afternoon inside a cave with a river, pools and bats.",
+    "plan": [
+     {
+      "t": "08:00",
+      "d": "Leave Rome"
+     },
+     {
+      "t": "10:05",
+      "d": "Montecassino Abbey: basilica, St Benedict's tomb, cloisters and panoramic loggia (Sunday Mass in Gregorian chant at 10:30)"
+     },
+     {
+      "t": "12:00",
+      "d": "Polish War Cemetery just below the abbey: a moment of silence and remembrance"
+     },
+     {
+      "t": "12:30",
+      "d": "Quick packed lunch"
+     },
+     {
+      "t": "14:30",
+      "d": "Pastena caves: booked guided tour (15:00 departure, about an hour)"
+     },
+     {
+      "t": "16:15",
+      "d": "Leave Pastena"
+     },
+     {
+      "t": "18:10",
+      "d": "Back in Rome"
+     }
+    ],
+    "kids": "Photos of the abbey destroyed in 1944 and the soldiers' ages on the graves move teens; then the cave adventure, with the Blue Lake hall and brigand stories.",
+    "lunch": "Packed lunch near the abbey, outside the monastic areas, or in the outdoor area at the caves.",
+    "rain": "The abbey is indoors; the caves cope with light rain but close after heavy rain: phone in the morning and, if closed, stay longer at Montecassino and head back earlier.",
+    "notes": [
+     "Book the caves (0776 546322) and check they are open: since 26/11/2026 they are closed for bad weather until further notice.",
+     "Modest clothing in the abbey; visits stop during services. From November to March the museum opens only on Sundays and holidays.",
+     "Nearby alternative: the Falvaterra caves (short tour or caving route by booking)."
+    ]
+   },
+   "es": {
+    "title": "Montecassino y las Grotte di Pastena: fe, memoria y aventura",
+    "pitch": "Mañana en la abadía de San Benito y el cementerio polaco, entre fe y memoria de la guerra; tarde dentro de una cueva con río, lagos y murciélagos.",
+    "plan": [
+     {
+      "t": "08:00",
+      "d": "Salida de Roma"
+     },
+     {
+      "t": "10:05",
+      "d": "Abadía de Montecassino: basílica, tumba de San Benito, claustros y logia con vistas (el domingo, misa en gregoriano a las 10:30)"
+     },
+     {
+      "t": "12:00",
+      "d": "Cementerio militar polaco, justo debajo de la abadía: momento de silencio y memoria"
+     },
+     {
+      "t": "12:30",
+      "d": "Comida rápida de bocadillo"
+     },
+     {
+      "t": "14:30",
+      "d": "Grotte di Pastena: visita guiada reservada (salida de las 15, una hora aprox.)"
+     },
+     {
+      "t": "16:15",
+      "d": "Salida de Pastena"
+     },
+     {
+      "t": "18:10",
+      "d": "Llegada a Roma"
+     }
+    ],
+    "kids": "Las fotos de la abadía destruida en 1944 y las edades de los soldados en las tumbas impresionan a los chicos; después, la aventura en la cueva, con la Sala del Lago Azul e historias de bandoleros.",
+    "lunch": "Bocadillo cerca de la abadía, fuera de las zonas monásticas, o en la zona exterior de las cuevas.",
+    "rain": "La abadía está a cubierto; las cuevas aguantan la lluvia ligera pero cierran tras lluvias fuertes: llamad por la mañana y, si están cerradas, quedaos más en Montecassino y volved antes.",
+    "notes": [
+     "Reservad las cuevas (0776 546322) y comprobad que están abiertas: desde el 26/11/2026 están cerradas por mal tiempo hasta nuevo aviso.",
+     "En la abadía, ropa sobria; visitas suspendidas durante las celebraciones. De noviembre a marzo el museo abre solo domingos y festivos.",
+     "Alternativa cercana: las Grotte di Falvaterra (visita corta o recorrido de espeleología con reserva)."
+    ]
+   }
+  }
+ },
+ "circeo": {
+  "stops": [
+   "sabaudia",
+   "san-felice-circeo",
+   "terracina"
+  ],
+  "days": 1,
+  "themes": [
+   "sea",
+   "nature",
+   "roman",
+   "panorama"
+  ],
+  "kids": 2,
+  "effort": 2,
+  "cost": 7,
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "text": {
+   "it": {
+    "title": "Costa di Ulisse: dune di Sabaudia, borgo di Circe e Tempio di Giove",
+    "pitch": "Natura del Parco del Circeo al mattino, il borgo della maga Circe a pranzo e un tempio romano sul mare nel pomeriggio.",
+    "plan": [
+     {
+      "t": "08:00",
+      "d": "Partenza da Roma"
+     },
+     {
+      "t": "09:55",
+      "d": "Sabaudia: Centro Visitatori e Museo del Parco (gratuito)"
+     },
+     {
+      "t": "11:00",
+      "d": "Lungolago di Paola e dune sul mare, sulle passerelle"
+     },
+     {
+      "t": "12:30",
+      "d": "San Felice Circeo: borgo, Torre dei Templari, belvedere e pranzo"
+     },
+     {
+      "t": "15:00",
+      "d": "Terracina: Tempio di Giove Anxur e panorama sul golfo"
+     },
+     {
+      "t": "16:15",
+      "d": "Terracina centro: Foro Emiliano con la Via Appia, Duomo e Pisco Montano"
+     },
+     {
+      "t": "17:15",
+      "d": "Partenza da Terracina"
+     },
+     {
+      "t": "19:25",
+      "d": "Rientro a Roma"
+     }
+    ],
+    "kids": "Leggete prima l'episodio di Circe dell'Odissea: dà il filo alla giornata. Al Pisco Montano, sfida a convertire in metri i numeri romani incisi sulla roccia.",
+    "lunch": "Pesce o pizza a San Felice, oppure pranzo al sacco nelle aree picnic della foresta del Circeo.",
+    "rain": "Al coperto c'è poco (museo del parco, Duomo di Terracina): con pioggia forte meglio rimandare.",
+    "notes": [
+     "Da giugno ad agosto traffico e parcheggi difficili sulla costa: preferite primavera e autunno.",
+     "Verificate orari e prezzo del Tempio di Giove; d'inverno chiude presto."
+    ]
+   },
+   "en": {
+    "title": "Ulysses' coast: Sabaudia dunes, Circe's village, Temple of Jupiter",
+    "pitch": "Circeo National Park nature in the morning, the sorceress Circe's village at lunch and a Roman temple above the sea in the afternoon.",
+    "plan": [
+     {
+      "t": "08:00",
+      "d": "Leave Rome"
+     },
+     {
+      "t": "09:55",
+      "d": "Sabaudia: Park Visitor Centre and Museum (free)"
+     },
+     {
+      "t": "11:00",
+      "d": "Lake Paola shore and sea dunes, on the boardwalks"
+     },
+     {
+      "t": "12:30",
+      "d": "San Felice Circeo: village, Torre dei Templari, viewpoint and lunch"
+     },
+     {
+      "t": "15:00",
+      "d": "Terracina: Temple of Jupiter Anxur and views over the gulf"
+     },
+     {
+      "t": "16:15",
+      "d": "Terracina centre: Foro Emiliano with the Via Appia, cathedral and Pisco Montano"
+     },
+     {
+      "t": "17:15",
+      "d": "Leave Terracina"
+     },
+     {
+      "t": "19:25",
+      "d": "Back in Rome"
+     }
+    ],
+    "kids": "Read the Circe episode of the Odyssey beforehand: it gives the day a thread. At Pisco Montano, a challenge to convert the Roman numerals carved in the rock into metres.",
+    "lunch": "Fish or pizza in San Felice, or a packed lunch in the Circeo forest picnic areas.",
+    "rain": "Little is indoors (park museum, Terracina cathedral): in heavy rain better postpone.",
+    "notes": [
+     "From June to August traffic and parking on the coast are hard: prefer spring and autumn.",
+     "Check Temple of Jupiter hours and price; in winter it closes early."
+    ]
+   },
+   "es": {
+    "title": "Costa de Ulises: dunas de Sabaudia, pueblo de Circe, Templo de Júpiter",
+    "pitch": "Naturaleza del Parque del Circeo por la mañana, el pueblo de la maga Circe a mediodía y un templo romano sobre el mar por la tarde.",
+    "plan": [
+     {
+      "t": "08:00",
+      "d": "Salida de Roma"
+     },
+     {
+      "t": "09:55",
+      "d": "Sabaudia: Centro de Visitantes y Museo del Parque (gratis)"
+     },
+     {
+      "t": "11:00",
+      "d": "Orilla del lago de Paola y dunas junto al mar, por las pasarelas"
+     },
+     {
+      "t": "12:30",
+      "d": "San Felice Circeo: pueblo, Torre dei Templari, mirador y comida"
+     },
+     {
+      "t": "15:00",
+      "d": "Terracina: Templo de Júpiter Anxur y vistas al golfo"
+     },
+     {
+      "t": "16:15",
+      "d": "Centro de Terracina: Foro Emiliano con la Vía Apia, catedral y Pisco Montano"
+     },
+     {
+      "t": "17:15",
+      "d": "Salida de Terracina"
+     },
+     {
+      "t": "19:25",
+      "d": "Llegada a Roma"
+     }
+    ],
+    "kids": "Leed antes el episodio de Circe de la Odisea: da hilo al día. En el Pisco Montano, reto de pasar a metros los números romanos grabados en la roca.",
+    "lunch": "Pescado o pizza en San Felice, o bocadillo en las zonas de picnic del bosque del Circeo.",
+    "rain": "Hay poco a cubierto (museo del parque, catedral de Terracina): con lluvia fuerte, mejor aplazar.",
+    "notes": [
+     "De junio a agosto el tráfico y el aparcamiento en la costa son complicados: mejor primavera y otoño.",
+     "Comprobad horario y precio del Templo de Júpiter; en invierno cierra pronto."
+    ]
+   }
+  }
+ },
+ "sperlonga-gaeta": {
+  "stops": [
+   "sperlonga",
+   "gaeta"
+  ],
+  "days": 1,
+  "themes": [
+   "sea",
+   "roman",
+   "faith",
+   "village",
+   "panorama"
+  ],
+  "kids": 3,
+  "effort": 2,
+  "cost": 1,
+  "months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "text": {
+   "it": {
+    "title": "Riviera di Ulisse: Sperlonga e la Montagna Spaccata di Gaeta",
+    "pitch": "Le statue dell'Odissea e il borgo bianco di Sperlonga, poi la spaccatura nella roccia e la grotta sul mare di Gaeta: giornata lunga ma spettacolare.",
+    "plan": [
+     {
+      "t": "07:30",
+      "d": "Partenza da Roma (presto: è la gita più lontana)"
+     },
+     {
+      "t": "10:00",
+      "d": "Sperlonga: Museo archeologico nazionale (Polifemo e Scilla) e area della villa di Tiberio"
+     },
+     {
+      "t": "11:15",
+      "d": "Salita al borgo bianco: vicoli, belvedere, Torre Truglia"
+     },
+     {
+      "t": "12:30",
+      "d": "Pranzo (in spiaggia fuori stagione)"
+     },
+     {
+      "t": "14:15",
+      "d": "Gaeta: Montagna Spaccata e Grotta del Turco (riapertura pomeridiana alle 14:30)"
+     },
+     {
+      "t": "15:45",
+      "d": "Quartiere medievale di Sant'Erasmo e lungomare"
+     },
+     {
+      "t": "17:00",
+      "d": "Partenza da Gaeta"
+     },
+     {
+      "t": "19:40",
+      "d": "Rientro a Roma"
+     }
+    ],
+    "kids": "Rileggete l'episodio di Polifemo prima del museo: ritrovarlo in marmo è un colpo. A Gaeta la «mano del Turco» nella roccia e i 275 gradini fino al mare.",
+    "lunch": "Pizza o pesce a Sperlonga, oppure pranzo al sacco in spiaggia; a Gaeta merenda con la tiella.",
+    "rain": "Museo di Sperlonga e santuario di Gaeta sono al coperto; con pioggia evitate i gradini della grotta e il giro del borgo.",
+    "notes": [
+     "Tanta strada in un giorno: se possibile alternate due autisti.",
+     "Museo di Sperlonga chiuso il lunedì, gratis sotto i 18 anni; gruppi da prenotare via email. La Grotta di Tiberio è temporaneamente chiusa per lavori.",
+     "Evitate luglio e agosto: traffico e parcheggi impossibili."
+    ]
+   },
+   "en": {
+    "title": "Riviera of Ulysses: Sperlonga and Gaeta's Split Mountain",
+    "pitch": "The Odyssey statues and white village of Sperlonga, then Gaeta's rock cleft and sea cave: a long but spectacular day.",
+    "plan": [
+     {
+      "t": "07:30",
+      "d": "Leave Rome (early: this is the furthest trip)"
+     },
+     {
+      "t": "10:00",
+      "d": "Sperlonga: National Archaeological Museum (Polyphemus and Scylla) and Tiberius's villa"
+     },
+     {
+      "t": "11:15",
+      "d": "Up to the white village: alleys, viewpoints, Torre Truglia"
+     },
+     {
+      "t": "12:30",
+      "d": "Lunch (on the beach off-season)"
+     },
+     {
+      "t": "14:15",
+      "d": "Gaeta: Montagna Spaccata and Grotta del Turco (afternoon reopening at 14:30)"
+     },
+     {
+      "t": "15:45",
+      "d": "Medieval Sant'Erasmo quarter and seafront"
+     },
+     {
+      "t": "17:00",
+      "d": "Leave Gaeta"
+     },
+     {
+      "t": "19:40",
+      "d": "Back in Rome"
+     }
+    ],
+    "kids": "Reread the Polyphemus episode before the museum: finding it in marble is a hit. At Gaeta, the 'Turk's hand' in the rock and the 275 steps down to the sea.",
+    "lunch": "Pizza or fish in Sperlonga, or a packed lunch on the beach; in Gaeta, tiella as an afternoon snack.",
+    "rain": "Sperlonga museum and Gaeta sanctuary are indoors; in the rain skip the cave steps and the village walk.",
+    "notes": [
+     "A lot of driving in one day: alternate two drivers if possible.",
+     "Sperlonga museum closed on Mondays, free under 18; groups book by email. Tiberius's cave is temporarily closed for works.",
+     "Avoid July and August: traffic and parking are impossible."
+    ]
+   },
+   "es": {
+    "title": "Riviera de Ulises: Sperlonga y la Montaña Partida de Gaeta",
+    "pitch": "Las estatuas de la Odisea y el pueblo blanco de Sperlonga, luego la grieta en la roca y la cueva marina de Gaeta: un día largo pero espectacular.",
+    "plan": [
+     {
+      "t": "07:30",
+      "d": "Salida de Roma (temprano: es la excursión más lejana)"
+     },
+     {
+      "t": "10:00",
+      "d": "Sperlonga: Museo Arqueológico Nacional (Polifemo y Escila) y zona de la villa de Tiberio"
+     },
+     {
+      "t": "11:15",
+      "d": "Subida al pueblo blanco: callejones, miradores, Torre Truglia"
+     },
+     {
+      "t": "12:30",
+      "d": "Comida (en la playa fuera de temporada)"
+     },
+     {
+      "t": "14:15",
+      "d": "Gaeta: Montagna Spaccata y Grotta del Turco (reapertura de tarde a las 14:30)"
+     },
+     {
+      "t": "15:45",
+      "d": "Barrio medieval de Sant'Erasmo y paseo marítimo"
+     },
+     {
+      "t": "17:00",
+      "d": "Salida de Gaeta"
+     },
+     {
+      "t": "19:40",
+      "d": "Llegada a Roma"
+     }
+    ],
+    "kids": "Releed el episodio de Polifemo antes del museo: encontrarlo en mármol es un éxito. En Gaeta, la «mano del Turco» en la roca y los 275 escalones hasta el mar.",
+    "lunch": "Pizza o pescado en Sperlonga, o bocadillo en la playa; en Gaeta, merienda con tiella.",
+    "rain": "El museo de Sperlonga y el santuario de Gaeta están a cubierto; con lluvia, evitad los escalones de la cueva y el paseo por el pueblo.",
+    "notes": [
+     "Mucha carretera en un día: si es posible, turnad dos conductores.",
+     "Museo de Sperlonga cerrado los lunes, gratis para menores de 18; los grupos reservan por email. La cueva de Tiberio está cerrada temporalmente por obras.",
+     "Evitad julio y agosto: tráfico y aparcamiento imposibles."
+    ]
+   }
+  }
+ },
+ "valle-santa": {
+  "stops": [
+   "greccio",
+   "rieti",
+   "poggio-bustone"
+  ],
+  "days": 1,
+  "themes": [
+   "faith",
+   "medieval",
+   "village",
+   "hike"
+  ],
+  "kids": 2,
+  "effort": 2,
+  "cost": 5,
+  "months": [
+   4,
+   5,
+   6,
+   9,
+   10,
+   12
+  ],
+  "text": {
+   "it": {
+    "title": "Valle Santa di San Francesco: Greccio, Rieti e Poggio Bustone",
+    "pitch": "Sulle orme di San Francesco: la grotta del primo presepe a Greccio, il centro medievale e sotterraneo di Rieti e il santuario del «Buongiorno, buona gente» a Poggio Bustone.",
+    "plan": [
+     {
+      "t": "08:00",
+      "d": "Partenza da Roma"
+     },
+     {
+      "t": "09:55",
+      "d": "Santuario di Greccio: grotta del presepe, dormitorio e refettorio dei frati"
+     },
+     {
+      "t": "11:15",
+      "d": "Borgo di Greccio e Museo Internazionale del Presepe"
+     },
+     {
+      "t": "12:55",
+      "d": "Rieti: pranzo"
+     },
+     {
+      "t": "14:00",
+      "d": "Rieti: piazza San Rufo («centro d'Italia»), Cattedrale e Palazzo Papale; Rieti Sotterranea se c'è un turno prenotato"
+     },
+     {
+      "t": "16:05",
+      "d": "Poggio Bustone: santuario di San Giacomo; salita al Sacro Speco solo con luce e tempo sufficienti"
+     },
+     {
+      "t": "17:15",
+      "d": "Partenza da Poggio Bustone"
+     },
+     {
+      "t": "19:15",
+      "d": "Rientro a Roma"
+     }
+    ],
+    "kids": "Raccontare la notte del primo presepe nella grotta dove avvenne, poi cercare al museo il presepe più strano del mondo. A Poggio Bustone il saluto di Francesco diventa il motto della giornata.",
+    "lunch": "Trattoria a Rieti (prenotate per il gruppo) o pranzo al sacco sui prati vicino al santuario di Greccio.",
+    "rain": "Santuari, museo del presepe e Rieti Sotterranea sono al coperto; con pioggia saltate la salita allo Speco.",
+    "notes": [
+     "Prenotate Rieti Sotterranea in anticipo: i turni sono soprattutto nel fine settimana (da verificare) e il costo non è compreso nella stima.",
+     "A dicembre Greccio è affollato nei weekend (rievocazioni del presepe e mercatino): arrivate presto.",
+     "Da novembre a febbraio alle 17 è buio: niente salita allo Speco nel pomeriggio."
+    ]
+   },
+   "en": {
+    "title": "St Francis's Holy Valley: Greccio, Rieti and Poggio Bustone",
+    "pitch": "In St Francis's footsteps: the cave of the first Nativity at Greccio, Rieti's medieval and underground centre, and the 'Good morning, good people' sanctuary at Poggio Bustone.",
+    "plan": [
+     {
+      "t": "08:00",
+      "d": "Leave Rome"
+     },
+     {
+      "t": "09:55",
+      "d": "Greccio sanctuary: Nativity cave, the friars' dormitory and refectory"
+     },
+     {
+      "t": "11:15",
+      "d": "Greccio village and International Nativity Museum"
+     },
+     {
+      "t": "12:55",
+      "d": "Rieti: lunch"
+     },
+     {
+      "t": "14:00",
+      "d": "Rieti: Piazza San Rufo ('centre of Italy'), cathedral and Papal Palace; Rieti Sotterranea if you have a booked slot"
+     },
+     {
+      "t": "16:05",
+      "d": "Poggio Bustone: San Giacomo sanctuary; climb to the Sacro Speco only with enough daylight and time"
+     },
+     {
+      "t": "17:15",
+      "d": "Leave Poggio Bustone"
+     },
+     {
+      "t": "19:15",
+      "d": "Back in Rome"
+     }
+    ],
+    "kids": "Telling the story of the first Nativity in the very cave where it happened, then hunting for the world's strangest crib in the museum. At Poggio Bustone, Francis's greeting becomes the motto of the day.",
+    "lunch": "Trattoria in Rieti (book for the group) or a packed lunch on the meadows near Greccio sanctuary.",
+    "rain": "Sanctuaries, the Nativity museum and Rieti Sotterranea are indoors; in the rain skip the climb to the Speco.",
+    "notes": [
+     "Book Rieti Sotterranea in advance: tours run mainly at weekends (to be checked) and the cost is not included in the estimate.",
+     "In December Greccio is crowded at weekends (Nativity re-enactments and market): arrive early.",
+     "From November to February it is dark by 17:00: no afternoon climb to the Speco."
+    ]
+   },
+   "es": {
+    "title": "El Valle Santo de San Francisco: Greccio, Rieti y Poggio Bustone",
+    "pitch": "Tras las huellas de San Francisco: la gruta del primer belén en Greccio, el centro medieval y subterráneo de Rieti y el santuario del «Buenos días, buena gente» en Poggio Bustone.",
+    "plan": [
+     {
+      "t": "08:00",
+      "d": "Salida de Roma"
+     },
+     {
+      "t": "09:55",
+      "d": "Santuario de Greccio: gruta del belén, dormitorio y refectorio de los frailes"
+     },
+     {
+      "t": "11:15",
+      "d": "Pueblo de Greccio y Museo Internacional del Belén"
+     },
+     {
+      "t": "12:55",
+      "d": "Rieti: comida"
+     },
+     {
+      "t": "14:00",
+      "d": "Rieti: Piazza San Rufo («centro de Italia»), catedral y Palacio Papal; Rieti Sotterranea si hay turno reservado"
+     },
+     {
+      "t": "16:05",
+      "d": "Poggio Bustone: santuario de San Giacomo; subida al Sacro Speco solo si hay luz y tiempo suficientes"
+     },
+     {
+      "t": "17:15",
+      "d": "Salida de Poggio Bustone"
+     },
+     {
+      "t": "19:15",
+      "d": "Llegada a Roma"
+     }
+    ],
+    "kids": "Contar la noche del primer belén en la misma gruta donde ocurrió y luego buscar en el museo el belén más raro del mundo. En Poggio Bustone, el saludo de Francisco se convierte en el lema del día.",
+    "lunch": "Trattoria en Rieti (reservad para el grupo) o bocadillo en los prados junto al santuario de Greccio.",
+    "rain": "Santuarios, museo del belén y Rieti Sotterranea están a cubierto; con lluvia, saltad la subida al Speco.",
+    "notes": [
+     "Reservad Rieti Sotterranea con antelación: los turnos son sobre todo el fin de semana (a verificar) y su precio no está incluido en la estimación.",
+     "En diciembre Greccio se llena los fines de semana (recreaciones del belén y mercadillo): llegad pronto.",
+     "De noviembre a febrero a las 17 es de noche: nada de subida al Speco por la tarde."
+    ]
+   }
+  }
+ },
+ "terminillo-neve": {
+  "stops": [
+   "terminillo"
+  ],
+  "days": 1,
+  "themes": [
+   "snow",
+   "nature",
+   "panorama",
+   "hike"
+  ],
+  "kids": 3,
+  "effort": 2,
+  "cost": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "text": {
+   "it": {
+    "title": "Giornata sulla neve al Terminillo, la montagna di Roma",
+    "pitch": "La neve più vicina a Roma: slittino, ciaspole e prima lezione di sci a Pian de' Valli, rientrando prima del buio.",
+    "plan": [
+     {
+      "t": "07:45",
+      "d": "Partenza da Roma (pneumatici invernali o catene a bordo)"
+     },
+     {
+      "t": "09:50",
+      "d": "Pian de' Valli: parcheggio e noleggio di slittini, ciaspole o sci"
+     },
+     {
+      "t": "10:15",
+      "d": "Mattina sulla neve: slittino sui prati e, per chi vuole, lezione con una scuola sci"
+     },
+     {
+      "t": "12:45",
+      "d": "Pranzo al sacco caldo o in un bar/rifugio"
+     },
+     {
+      "t": "13:45",
+      "d": "Ciaspolata facile nel bosco (verso Campoforogna o sul Sentiero dei Pianeti) o giochi sulla neve"
+     },
+     {
+      "t": "15:30",
+      "d": "Restituzione dei noleggi e partenza prima del buio e del ghiaccio"
+     },
+     {
+      "t": "17:50",
+      "d": "Rientro a Roma"
+     }
+    ],
+    "kids": "Gara di slittino a squadre, costruzione del pupazzo più alto, battaglia di palle di neve con regole chiare. Chi non ha mai sciato può provare con un maestro.",
+    "lunch": "Pranzo al sacco con thermos di bevande calde, oppure tavole calde e rifugi a Pian de' Valli.",
+    "rain": "Con pioggia o nebbia fitta la montagna non rende: rimandate. Con poca neve ripiegate su una passeggiata e merenda in rifugio.",
+    "notes": [
+     "Obbligo di pneumatici invernali o catene a bordo sulla SS4bis dal 15 novembre al 15 aprile.",
+     "Controllate webcam e apertura degli impianti il giorno prima; concordate in anticipo prezzi di noleggi, skipass e lezioni per il gruppo.",
+     "Per ogni ragazzo: pantaloni impermeabili, guanti di ricambio, cappello, occhiali da sole e crema."
+    ]
+   },
+   "en": {
+    "title": "Snow day at Terminillo, Rome's mountain",
+    "pitch": "The nearest snow to Rome: sledging, snowshoes and a first ski lesson at Pian de' Valli, heading back before dark.",
+    "plan": [
+     {
+      "t": "07:45",
+      "d": "Leave Rome (winter tyres or chains on board)"
+     },
+     {
+      "t": "09:50",
+      "d": "Pian de' Valli: parking and rental of sledges, snowshoes or skis"
+     },
+     {
+      "t": "10:15",
+      "d": "Morning on the snow: sledging on the meadows and, for those who want, a lesson with a ski school"
+     },
+     {
+      "t": "12:45",
+      "d": "Hot packed lunch or in a café/hut"
+     },
+     {
+      "t": "13:45",
+      "d": "Easy snowshoe walk in the woods (towards Campoforogna or on the Planets Trail) or snow games"
+     },
+     {
+      "t": "15:30",
+      "d": "Return rentals and leave before dark and ice"
+     },
+     {
+      "t": "17:50",
+      "d": "Back in Rome"
+     }
+    ],
+    "kids": "Team sledge race, tallest-snowman contest, a snowball fight with clear rules. Those who have never skied can try with an instructor.",
+    "lunch": "Packed lunch with thermos flasks of hot drinks, or snack bars and huts at Pian de' Valli.",
+    "rain": "In rain or thick fog the mountain is not worth it: postpone. With little snow, fall back on a walk and a snack at a hut.",
+    "notes": [
+     "Winter tyres or chains on board are compulsory on the SS4bis from 15 November to 15 April.",
+     "Check webcams and lift opening the day before; agree rental, ski-pass and lesson prices for the group in advance.",
+     "For each teen: waterproof trousers, spare gloves, hat, sunglasses and sunscreen."
+    ]
+   },
+   "es": {
+    "title": "Día de nieve en el Terminillo, la montaña de Roma",
+    "pitch": "La nieve más cercana a Roma: trineo, raquetas y primera clase de esquí en Pian de' Valli, volviendo antes de que oscurezca.",
+    "plan": [
+     {
+      "t": "07:45",
+      "d": "Salida de Roma (neumáticos de invierno o cadenas a bordo)"
+     },
+     {
+      "t": "09:50",
+      "d": "Pian de' Valli: aparcamiento y alquiler de trineos, raquetas o esquís"
+     },
+     {
+      "t": "10:15",
+      "d": "Mañana en la nieve: trineo en las praderas y, para quien quiera, clase con una escuela de esquí"
+     },
+     {
+      "t": "12:45",
+      "d": "Comida caliente de casa o en un bar/refugio"
+     },
+     {
+      "t": "13:45",
+      "d": "Ruta fácil con raquetas por el bosque (hacia Campoforogna o por el Sendero de los Planetas) o juegos en la nieve"
+     },
+     {
+      "t": "15:30",
+      "d": "Devolución del material y salida antes de que oscurezca y hiele"
+     },
+     {
+      "t": "17:50",
+      "d": "Llegada a Roma"
+     }
+    ],
+    "kids": "Carrera de trineos por equipos, concurso del muñeco más alto, guerra de bolas con reglas claras. Quien nunca ha esquiado puede probar con un monitor.",
+    "lunch": "Comida de casa con termos de bebida caliente, o bares y refugios en Pian de' Valli.",
+    "rain": "Con lluvia o niebla cerrada la montaña no compensa: aplazad. Con poca nieve, conformaos con un paseo y merienda en un refugio.",
+    "notes": [
+     "Neumáticos de invierno o cadenas a bordo obligatorios en la SS4bis del 15 de noviembre al 15 de abril.",
+     "Mirad webcams y apertura de remontes el día antes; acordad con antelación precios de alquiler, forfait y clases para el grupo.",
+     "Para cada chico: pantalón impermeable, guantes de repuesto, gorro, gafas de sol y crema."
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,2013 @@
+{
+  "soriano": {
+    "priority": "B",
+    "visit_h": 3,
+    "themes": [
+      "nature",
+      "hike",
+      "castle",
+      "village"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [],
+    "text": {
+      "it": {
+        "tagline": "Borgo sotto il Monte Cimino, con la faggeta UNESCO e un masso che oscilla",
+        "summary": "Soriano è un borgo medievale dominato dal Castello Orsini, ai piedi del Monte Cimino. Il vero motivo per venire con un gruppo è la Faggeta vetusta del Monte Cimino, patrimonio UNESCO, con il Sasso Menicante, un masso enorme che oscilla se lo spingi. Mezza giornata nella natura, da abbinare a Bomarzo o Vitorchiano.",
+        "see": [
+          "Faggeta del Monte Cimino: bosco di faggi secolari, patrimonio UNESCO dal 2017, con sentieri facili in cima",
+          "Sasso Menicante: masso di molte tonnellate che si muove spingendolo",
+          "Castello Orsini: fortezza medievale, a lungo usata come carcere; aperture limitate (da verificare)",
+          "Fontana di Papacqua: fontana manierista scolpita nella roccia, nel cortile di Palazzo Chigi-Albani",
+          "Torre di Chia e cascate di Chia: breve sentiero nel bosco nella frazione di Chia"
+        ],
+        "kids": "Il Sasso Menicante è una sfida garantita: tutti a spingere per farlo oscillare. Nella faggeta funzionano una caccia al tesoro naturalistica o un orienteering semplice, con pranzo al sacco nei prati della cima. Per chi ha gambe, il sentiero delle cascate di Chia è una piccola avventura.",
+        "tips": [
+          "La strada per la cima del Monte Cimino è stretta e piena di curve: con un pullman grande informarsi prima (da verificare)",
+          "In inverno in cima fa freddo e ci possono essere nebbia o ghiaccio",
+          "Aperture del Castello Orsini e della Fontana di Papacqua variabili: chiedere al Comune o alla Pro Loco (da verificare)",
+          "Scarpe da trekking leggere: nel bosco c'è fango dopo la pioggia"
+        ],
+        "food": "Castagne e funghi in autunno (sagra delle castagne a ottobre); pranzo al sacco nei prati della faggeta.",
+        "verdict": "Il borgo da solo vale poco, ma faggeta e Sasso Menicante ne fanno un'ottima tappa natura in una gita in Tuscia."
+      },
+      "en": {
+        "tagline": "Village below Monte Cimino, with a UNESCO beech forest and a rocking boulder",
+        "summary": "Soriano is a medieval village dominated by the Orsini Castle, at the foot of Monte Cimino. The real reason to come with a group is the ancient beech forest of Monte Cimino, a UNESCO World Heritage site, with the Sasso Menicante, a huge boulder that rocks when you push it. A half day in nature, best combined with Bomarzo or Vitorchiano.",
+        "see": [
+          "Monte Cimino beech forest: centuries-old beeches, UNESCO since 2017, with easy trails on the summit",
+          "Sasso Menicante: a boulder weighing many tonnes that moves when pushed",
+          "Orsini Castle: medieval fortress, long used as a prison; limited opening (to be checked)",
+          "Fontana di Papacqua: Mannerist fountain carved into the rock, in the courtyard of Palazzo Chigi-Albani",
+          "Torre di Chia and the Chia waterfalls: short woodland trail in the hamlet of Chia"
+        ],
+        "kids": "The Sasso Menicante is a guaranteed challenge: everyone pushes to make it rock. In the beech forest a nature treasure hunt or simple orienteering works well, with a packed lunch in the summit meadows. For fitter groups, the trail to the Chia waterfalls is a small adventure.",
+        "tips": [
+          "The road up Monte Cimino is narrow and winding: check beforehand if you come with a large coach (to be checked)",
+          "In winter the summit is cold, with possible fog or ice",
+          "Opening of the Orsini Castle and Fontana di Papacqua varies: ask the Comune or Pro Loco (to be checked)",
+          "Light hiking shoes: the forest is muddy after rain"
+        ],
+        "food": "Chestnuts and mushrooms in autumn (chestnut festival in October); packed lunch in the beech forest meadows.",
+        "verdict": "The village alone is not much, but the beech forest and the rocking stone make it a great nature stop on a Tuscia trip."
+      },
+      "es": {
+        "tagline": "Pueblo bajo el Monte Cimino, con un hayedo UNESCO y una roca que se balancea",
+        "summary": "Soriano es un pueblo medieval dominado por el Castillo Orsini, a los pies del Monte Cimino. El verdadero motivo para venir con un grupo es el hayedo antiguo del Monte Cimino, Patrimonio de la UNESCO, con el Sasso Menicante, una roca enorme que se balancea si la empujas. Media jornada de naturaleza, para combinar con Bomarzo o Vitorchiano.",
+        "see": [
+          "Hayedo del Monte Cimino: hayas centenarias, UNESCO desde 2017, con senderos fáciles en la cima",
+          "Sasso Menicante: roca de muchas toneladas que se mueve al empujarla",
+          "Castillo Orsini: fortaleza medieval, usada durante mucho tiempo como cárcel; apertura limitada (a verificar)",
+          "Fontana di Papacqua: fuente manierista tallada en la roca, en el patio del Palazzo Chigi-Albani",
+          "Torre di Chia y cascadas de Chia: sendero corto por el bosque en la aldea de Chia"
+        ],
+        "kids": "El Sasso Menicante es un reto asegurado: todos a empujar para que se balancee. En el hayedo funcionan una gincana de naturaleza o una orientación sencilla, con comida de picnic en los prados de la cima. Para los más andarines, el sendero de las cascadas de Chia es una pequeña aventura.",
+        "tips": [
+          "La carretera a la cima del Monte Cimino es estrecha y con curvas: con un autobús grande, infórmate antes (a verificar)",
+          "En invierno hace frío arriba y puede haber niebla o hielo",
+          "La apertura del Castillo Orsini y de la Fontana di Papacqua varía: pregunta al Comune o a la Pro Loco (a verificar)",
+          "Calzado de montaña ligero: en el bosque hay barro después de llover"
+        ],
+        "food": "Castañas y setas en otoño (fiesta de la castaña en octubre); picnic en los prados del hayedo.",
+        "verdict": "El pueblo solo no da para mucho, pero el hayedo y la roca oscilante lo convierten en una muy buena parada de naturaleza en la Tuscia."
+      }
+    },
+    "verify": [
+      {
+        "it": "Aperture del Castello Orsini e della Fontana di Papacqua",
+        "en": "Opening of the Orsini Castle and Fontana di Papacqua",
+        "es": "Apertura del Castillo Orsini y de la Fontana di Papacqua"
+      },
+      {
+        "it": "Accesso dei pullman alla cima del Monte Cimino",
+        "en": "Coach access to the Monte Cimino summit",
+        "es": "Acceso de autobuses a la cima del Monte Cimino"
+      }
+    ],
+    "sources": [
+      "https://museionline.info/lazio-musei-monumenti/castello-orsini-soriano-nel-cimino",
+      "https://www.idealista.it/news/node/483916"
+    ]
+  },
+  "vignanello": {
+    "priority": "C",
+    "visit_h": 2,
+    "themes": [
+      "castle",
+      "garden",
+      "village",
+      "food"
+    ],
+    "kids": 1,
+    "effort": 1,
+    "cost": 15,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "booking": true,
+    "web": [
+      "https://castelloruspoli.com"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Castello Ruspoli e uno dei giardini rinascimentali meglio conservati d'Europa",
+        "summary": "Piccolo borgo medievale famoso per il Castello Ruspoli, ancora della famiglia, e per il suo giardino all'italiana del Seicento, con siepi di bosso che disegnano lettere e figure geometriche. Si visita solo con guida e su prenotazione. Bello per chi ama giardini e storia, meno per i ragazzi.",
+        "see": [
+          "Castello Ruspoli: visita guidata di circa un'ora alle sale storiche",
+          "Giardino all'italiana: parterre di siepi di bosso con lettere e disegni geometrici",
+          "Centro storico con vie medievali e scorci sulla valle",
+          "Zona di vino e olio: in novembre festa del vino e dell'olio nuovo"
+        ],
+        "kids": "Con i più piccoli il giardino diventa un gioco: trovare le lettere nascoste nelle siepi. Per gli adolescenti è una visita tranquilla, da tenere breve e abbinare a Bomarzo o Soriano.",
+        "tips": [
+          "Castello solo con visita guidata e prenotazione online; aperto di solito venerdì–domenica e festivi, con pausa in parte dell'estate (da verificare)",
+          "Prezzo indicativo 15 € adulti e ragazzi sopra i 15 anni, ridotto per i più piccoli (da verificare)",
+          "Parcheggiare fuori dal centro storico e salire a piedi"
+        ],
+        "food": "Vino e olio nuovo in autunno; trattorie nel borgo o pranzo al sacco.",
+        "verdict": "Una chicca per gli amanti dei giardini, ma per un gruppo di ragazzi è solo una tappa di passaggio."
+      },
+      "en": {
+        "tagline": "Castello Ruspoli and one of Europe's best-preserved Renaissance gardens",
+        "summary": "A small medieval village known for the Castello Ruspoli, still owned by the family, and its 17th-century Italian garden, where box hedges form letters and geometric patterns. Visits are guided only and must be booked. Lovely for garden and history lovers, less so for teenagers.",
+        "see": [
+          "Castello Ruspoli: guided tour of about one hour through the historic rooms",
+          "Italian garden: box-hedge parterre forming letters and geometric designs",
+          "Old town with medieval streets and views over the valley",
+          "Wine and olive oil country: new wine and oil festival in November"
+        ],
+        "kids": "With younger kids the garden becomes a game: find the letters hidden in the hedges. For teenagers it is a quiet visit, best kept short and combined with Bomarzo or Soriano.",
+        "tips": [
+          "Castle by guided tour only, booked online; usually open Friday–Sunday and holidays, with a break in part of the summer (to be checked)",
+          "Indicative price €15 for adults and over-15s, reduced for younger children (to be checked)",
+          "Park outside the old town and walk up"
+        ],
+        "food": "New wine and olive oil in autumn; trattorias in the village or a packed lunch.",
+        "verdict": "A gem for garden lovers, but for a group of teenagers it is just a passing stop."
+      },
+      "es": {
+        "tagline": "Castello Ruspoli y uno de los jardines renacentistas mejor conservados de Europa",
+        "summary": "Pequeño pueblo medieval famoso por el Castello Ruspoli, todavía de la familia, y por su jardín italiano del siglo XVII, con setos de boj que dibujan letras y figuras geométricas. Solo se visita con guía y con reserva. Bonito para quien ama jardines e historia, menos para los chavales.",
+        "see": [
+          "Castello Ruspoli: visita guiada de una hora aprox. por las salas históricas",
+          "Jardín italiano: parterre de setos de boj con letras y dibujos geométricos",
+          "Casco antiguo con calles medievales y vistas al valle",
+          "Tierra de vino y aceite: en noviembre, fiesta del vino y del aceite nuevo"
+        ],
+        "kids": "Con los más pequeños el jardín se convierte en juego: encontrar las letras escondidas en los setos. Para los adolescentes es una visita tranquila, mejor corta y combinada con Bomarzo o Soriano.",
+        "tips": [
+          "Castillo solo con visita guiada y reserva online; suele abrir de viernes a domingo y festivos, con pausa en parte del verano (a verificar)",
+          "Precio orientativo 15 € adultos y mayores de 15 años, reducido para los pequeños (a verificar)",
+          "Aparca fuera del casco antiguo y sube a pie"
+        ],
+        "food": "Vino y aceite nuevo en otoño; trattorias en el pueblo o picnic.",
+        "verdict": "Una joya para amantes de los jardines, pero para un grupo de chavales es solo una parada de paso."
+      }
+    },
+    "verify": [
+      {
+        "it": "Giorni di apertura, orari delle visite e prezzo del Castello Ruspoli",
+        "en": "Castello Ruspoli opening days, tour times and price",
+        "es": "Días de apertura, horarios de visita y precio del Castello Ruspoli"
+      }
+    ],
+    "sources": [
+      "https://castelloruspoli.com",
+      "https://www.italia.it/it/lazio/viterbo/castello-ruspoli",
+      "https://siviaggia.it/idee-di-viaggio/castello-ruspoli-giardino/521377/amp/"
+    ]
+  },
+  "vitorchiano": {
+    "priority": "B",
+    "visit_h": 1.5,
+    "themes": [
+      "village",
+      "medieval",
+      "panorama"
+    ],
+    "kids": 2,
+    "effort": 1,
+    "cost": 0,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [
+      "https://comune.vitorchiano.vt.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Borgo di peperino a strapiombo sulle forre, con un vero moai scolpito da Rapa Nui",
+        "summary": "Vitorchiano sorge su uno sperone di peperino, la pietra vulcanica grigia della Tuscia, tra due forre: le case sembrano la continuazione della roccia. È piccolo e si gira in un'ora, ma è tra i borghi più fotogenici della zona. Nel 1990 artigiani dell'Isola di Pasqua scolpirono qui un moai in peperino.",
+        "see": [
+          "Il moai: statua alta circa 6 m scolpita nel 1990 da artigiani di Rapa Nui, appena fuori dal borgo",
+          "Le mura e le case sul ciglio della forra, viste dal belvedere",
+          "Vicoli medievali con i profferli, le scale esterne tipiche della Tuscia",
+          "Porta d'ingresso al borgo e piazze in pietra grigia"
+        ],
+        "kids": "Il moai è la sorpresa: si racconta la storia dell'Isola di Pasqua e si fa la foto di gruppo. Nel borgo funziona una caccia fotografica a porte, stemmi e profferli. Poco fuori c'è il Parco Cinque Sensi, con percorsi a piedi nudi, orienteering e geocaching per gruppi su prenotazione (aperture da verificare).",
+        "tips": [
+          "Parcheggio fuori dalle mura: il borgo si gira a piedi",
+          "Si visita in un'ora: perfetto tra Bomarzo e Viterbo",
+          "Parco Cinque Sensi: date di apertura e prezzi da chiedere direttamente al parco (da verificare)"
+        ],
+        "food": "Bar e trattorie nel borgo o picnic; a fine luglio Sagra del Cavatello.",
+        "verdict": "Bello e rapido: ottima tappa tra Bomarzo e Viterbo, non una meta per tutta la giornata."
+      },
+      "en": {
+        "tagline": "Peperino-stone village on a cliff edge, with a real moai carved by Rapa Nui islanders",
+        "summary": "Vitorchiano stands on a spur of peperino, Tuscia's grey volcanic stone, between two gorges: the houses look like a continuation of the rock. It is small and takes an hour, but it is one of the most photogenic villages in the area. In 1990 craftsmen from Easter Island carved a peperino moai here.",
+        "see": [
+          "The moai: a statue about 6 m tall carved in 1990 by Rapa Nui craftsmen, just outside the village",
+          "Walls and houses on the edge of the gorge, seen from the viewpoint",
+          "Medieval alleys with profferli, the outdoor staircases typical of Tuscia",
+          "Village gate and squares in grey stone"
+        ],
+        "kids": "The moai is the surprise: tell the story of Easter Island and take the group photo. In the village, a photo hunt for doors, coats of arms and outdoor staircases works well. Just outside is the Parco Cinque Sensi, with barefoot trails, orienteering and geocaching for groups by booking (opening to be checked).",
+        "tips": [
+          "Park outside the walls: the village is explored on foot",
+          "One hour is enough: ideal between Bomarzo and Viterbo",
+          "Parco Cinque Sensi: ask the park directly for opening dates and prices (to be checked)"
+        ],
+        "food": "Cafés and trattorias in the village or a picnic; Sagra del Cavatello (local pasta festival) at the end of July.",
+        "verdict": "Pretty and quick: a great stop between Bomarzo and Viterbo, not a full-day destination."
+      },
+      "es": {
+        "tagline": "Pueblo de peperino al borde del barranco, con un auténtico moai tallado por Rapa Nui",
+        "summary": "Vitorchiano se alza sobre un espolón de peperino, la piedra volcánica gris de la Tuscia, entre dos barrancos: las casas parecen continuar la roca. Es pequeño y se recorre en una hora, pero es de los pueblos más fotogénicos de la zona. En 1990 artesanos de la Isla de Pascua tallaron aquí un moai de peperino.",
+        "see": [
+          "El moai: estatua de unos 6 m tallada en 1990 por artesanos de Rapa Nui, justo fuera del pueblo",
+          "Murallas y casas al borde del barranco, vistas desde el mirador",
+          "Callejuelas medievales con profferli, las escaleras exteriores típicas de la Tuscia",
+          "Puerta de entrada y plazas de piedra gris"
+        ],
+        "kids": "El moai es la sorpresa: se cuenta la historia de la Isla de Pascua y se hace la foto de grupo. En el pueblo funciona una gincana fotográfica de puertas, escudos y escaleras. Muy cerca está el Parco Cinque Sensi, con recorridos descalzos, orientación y geocaching para grupos con reserva (apertura a verificar).",
+        "tips": [
+          "Aparcamiento fuera de las murallas: el pueblo se recorre a pie",
+          "Se ve en una hora: perfecto entre Bomarzo y Viterbo",
+          "Parco Cinque Sensi: fechas y precios hay que pedirlos al parque (a verificar)"
+        ],
+        "food": "Bares y trattorias en el pueblo o picnic; a finales de julio, Sagra del Cavatello (pasta local).",
+        "verdict": "Bonito y rápido: muy buena parada entre Bomarzo y Viterbo, no un destino para todo el día."
+      }
+    },
+    "verify": [
+      {
+        "it": "Aperture e prezzi del Parco Cinque Sensi per gruppi",
+        "en": "Parco Cinque Sensi opening and group prices",
+        "es": "Apertura y precios para grupos del Parco Cinque Sensi"
+      }
+    ],
+    "sources": [
+      "https://www.italia.it/it/lazio/vitorchiano",
+      "https://atlasobscura.com/places/the-moai-in-vitorchiano",
+      "https://www.parcocinquesensi.it/"
+    ]
+  },
+  "bomarzo": {
+    "priority": "A",
+    "visit_h": 2.5,
+    "themes": [
+      "garden",
+      "art",
+      "nature"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 15,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10
+    ],
+    "booking": true,
+    "web": [
+      "https://www.sacrobosco.eu"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Il Parco dei Mostri: orchi, draghi e una casa storta in un bosco del Cinquecento",
+        "summary": "Il Sacro Bosco di Bomarzo è un giardino del Cinquecento voluto dal principe Vicino Orsini, pieno di sculture giganti scolpite nella roccia: l'Orco con la bocca spalancata, il drago, l'elefante, la tartaruga e la casa pendente. È privato, aperto tutti i giorni, ed è una delle gite più originali vicino a Roma.",
+        "see": [
+          "L'Orco: si entra nella bocca spalancata, con la scritta «Ogni pensiero vola»",
+          "La Casa pendente: costruita storta apposta, dentro si perde l'equilibrio",
+          "L'Elefante con il soldato, il Drago assalito dalle belve, la Tartaruga gigante",
+          "Pegaso, le sirene, Proteo e il Tempietto in fondo al percorso",
+          "Il paese di Bomarzo con Palazzo Orsini, sopra il parco (facoltativo)"
+        ],
+        "kids": "Piace davvero a tutte le età: entrare nella bocca dell'Orco e attraversare la Casa pendente senza perdere l'equilibrio sono i momenti clou. Organizzate una caccia ai mostri a squadre con la mappa del parco (trovare tutte le sculture e le iscrizioni). C'è un'area picnic con tavoli e un piccolo parco giochi.",
+        "tips": [
+          "Biglietto 15 €, bambini 4–13 anni 9 €; gruppi di almeno 30 persone 13 € con lettera su carta intestata dell'ente (un accompagnatore gratis)",
+          "Tariffa GREST/oratori estivi 10 € e scuole 8 €: servono lettera firmata con elenco dei partecipanti e prenotazione almeno 5 giorni prima",
+          "Aperto tutti i giorni tranne il 25 dicembre: novembre–febbraio 9–17, marzo–settembre 9–19, ottobre fino alle 18 o 17; ultimo ingresso un'ora prima della chiusura",
+          "Vietato salire sulle sculture, correre e mangiare nell'area monumentale; cani non ammessi (box gratuiti all'ingresso)",
+          "In inverno e dopo la pioggia i sentieri sono fangosi: scarpe adatte"
+        ],
+        "food": "Area picnic ombreggiata con tavoli e barbecue dentro il parco; c'è anche un bar-ristorante (La Locanda del Mostro).",
+        "verdict": "Vale il viaggio da solo: il posto della Tuscia che i ragazzi ricorderanno di più."
+      },
+      "en": {
+        "tagline": "The Monster Park: ogres, dragons and a crooked house in a 16th-century wood",
+        "summary": "The Sacro Bosco of Bomarzo is a 16th-century garden created by Prince Vicino Orsini, full of giant sculptures carved into the rock: the Ogre with its gaping mouth, the dragon, the elephant, the tortoise and the leaning house. It is privately run, open every day, and one of the most original day trips near Rome.",
+        "see": [
+          "The Ogre: walk into its open mouth, inscribed «Ogni pensiero vola» (every thought flies)",
+          "The Leaning House: built crooked on purpose, inside you lose your balance",
+          "The Elephant with a soldier, the Dragon attacked by beasts, the giant Tortoise",
+          "Pegasus, the sirens, Proteus and the small Temple at the end of the path",
+          "The village of Bomarzo with Palazzo Orsini, above the park (optional)"
+        ],
+        "kids": "All ages love it: stepping into the Ogre's mouth and crossing the Leaning House without losing your balance are the highlights. Run a team monster hunt with the park map (find every sculpture and inscription). There is a picnic area with tables and a small playground.",
+        "tips": [
+          "Ticket €15, children 4–13 €9; groups of at least 30 €13 with a letter on the organisation's letterhead (one leader free)",
+          "Summer-camp/parish (GREST) rate €10 and school rate €8: a signed letter with the participant list and booking at least 5 days ahead are required",
+          "Open daily except 25 December: November–February 9–17, March–September 9–19, October until 18 or 17; last entry one hour before closing",
+          "No climbing on sculptures, running or eating in the monumental area; dogs not allowed (free kennels at the entrance)",
+          "In winter and after rain the paths are muddy: suitable shoes"
+        ],
+        "food": "Shaded picnic area with tables and barbecues inside the park; there is also a café-restaurant (La Locanda del Mostro).",
+        "verdict": "Worth the trip on its own: the place in Tuscia the kids will remember most."
+      },
+      "es": {
+        "tagline": "El Parque de los Monstruos: ogros, dragones y una casa torcida en un bosque del siglo XVI",
+        "summary": "El Sacro Bosco de Bomarzo es un jardín del siglo XVI creado por el príncipe Vicino Orsini, lleno de esculturas gigantes talladas en la roca: el Ogro con la boca abierta, el dragón, el elefante, la tortuga y la casa inclinada. Es privado, abre todos los días y es una de las excursiones más originales cerca de Roma.",
+        "see": [
+          "El Ogro: se entra en su boca abierta, con la inscripción «Ogni pensiero vola» (todo pensamiento vuela)",
+          "La Casa inclinada: construida torcida a propósito, dentro se pierde el equilibrio",
+          "El Elefante con el soldado, el Dragón atacado por fieras, la Tortuga gigante",
+          "Pegaso, las sirenas, Proteo y el Templete al final del recorrido",
+          "El pueblo de Bomarzo con el Palazzo Orsini, encima del parque (opcional)"
+        ],
+        "kids": "Gusta de verdad a todas las edades: entrar en la boca del Ogro y cruzar la Casa inclinada sin perder el equilibrio son los momentos estrella. Organizad una caza de monstruos por equipos con el mapa del parque (encontrar todas las esculturas e inscripciones). Hay zona de picnic con mesas y un pequeño parque infantil.",
+        "tips": [
+          "Entrada 15 €, niños de 4 a 13 años 9 €; grupos de al menos 30 personas 13 € con carta con membrete de la entidad (un acompañante gratis)",
+          "Tarifa GREST/campamentos parroquiales 10 € y escuelas 8 €: hace falta carta firmada con la lista de participantes y reserva con al menos 5 días",
+          "Abre todos los días salvo el 25 de diciembre: noviembre–febrero 9–17, marzo–septiembre 9–19, octubre hasta las 18 o 17; última entrada una hora antes del cierre",
+          "Prohibido subirse a las esculturas, correr y comer en la zona monumental; no se admiten perros (casetas gratuitas en la entrada)",
+          "En invierno y tras la lluvia hay barro: calzado adecuado"
+        ],
+        "food": "Zona de picnic con sombra, mesas y barbacoas dentro del parque; también hay bar-restaurante (La Locanda del Mostro).",
+        "verdict": "Merece el viaje por sí solo: el sitio de la Tuscia que los chavales recordarán más."
+      }
+    },
+    "verify": [
+      {
+        "it": "Condizioni delle tariffe gruppi/GREST (lettera, numero minimo, prenotazione)",
+        "en": "Conditions for group/GREST rates (letter, minimum size, booking)",
+        "es": "Condiciones de las tarifas de grupo/GREST (carta, mínimo, reserva)"
+      }
+    ],
+    "sources": [
+      "https://www.sacrobosco.eu/biglietti/",
+      "https://www.sacrobosco.eu/orari/",
+      "https://www.sacrobosco.eu/servizi/",
+      "https://www.sacrobosco.eu/regolamento/"
+    ]
+  },
+  "viterbo": {
+    "priority": "A",
+    "visit_h": 4,
+    "themes": [
+      "medieval",
+      "faith",
+      "history",
+      "underground",
+      "art"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 10,
+    "free_u18": false,
+    "train": true,
+    "rain": true,
+    "months": [
+      2,
+      3,
+      4,
+      5,
+      9,
+      10,
+      11,
+      12
+    ],
+    "booking": true,
+    "web": [],
+    "text": {
+      "it": {
+        "tagline": "La città dei Papi: il quartiere medievale di San Pellegrino e la loggia del conclave",
+        "summary": "Nel Duecento Viterbo fu sede papale: nel Palazzo dei Papi si tenne il conclave più lungo della storia (1268–1271), che portò alla regola di chiudere i cardinali «cum clave». Il quartiere di San Pellegrino è uno dei centri medievali meglio conservati d'Italia. È una città vera, con musei, chiese e sotterranei: regge una giornata intera e anche la pioggia.",
+        "see": [
+          "Palazzo dei Papi e la Loggia, nel complesso del Colle del Duomo con la Cattedrale di San Lorenzo",
+          "Quartiere di San Pellegrino: vicoli, archi, torri e profferli del Duecento",
+          "Santuario di Santa Rosa, patrona della città: il 3 settembre la sua «Macchina», alta circa 30 m, viene portata a spalla (patrimonio UNESCO)",
+          "Viterbo Sotterranea: percorso guidato nei cunicoli sotto il centro (orari e prezzi da verificare)",
+          "Piazza del Plebiscito con il Palazzo dei Priori",
+          "Museo Nazionale Etrusco nella Rocca Albornoz (statale, gratis sotto i 18 anni)"
+        ],
+        "kids": "La storia dei cardinali chiusi nel palazzo, con il tetto scoperchiato e pane e acqua per costringerli a decidere, funziona sempre. Viterbo Sotterranea è di solito il momento più apprezzato dai ragazzi. A San Pellegrino si può fare una caccia al tesoro tra stemmi, fontane e profferli.",
+        "tips": [
+          "Centro storico in ZTL: lasciare il mezzo nei parcheggi fuori dalle mura ed entrare a piedi",
+          "Polo del Colle del Duomo (Palazzo dei Papi): biglietto indicativo 10 € intero; per gruppi prenotare la visita (da verificare)",
+          "Raggiungibile in treno regionale da Roma (stazione di Porta Romana, vicino a San Pellegrino)",
+          "Il 3 settembre (Trasporto della Macchina di Santa Rosa) la città è piena: bellissimo ma con i gruppi servono organizzazione e prudenza"
+        ],
+        "food": "Trattorie con cucina della Tuscia (lombrichelli, acquacotta) e forni con pizza al taglio per un pranzo veloce.",
+        "verdict": "La base migliore della Tuscia: storia, fede e sotterranei in una sola città, anche con il brutto tempo."
+      },
+      "en": {
+        "tagline": "City of the Popes: the medieval San Pellegrino quarter and the conclave loggia",
+        "summary": "In the 13th century Viterbo was a papal seat: the Palazzo dei Papi hosted the longest conclave in history (1268–1271), which led to the rule of locking cardinals in «cum clave» (with a key). The San Pellegrino quarter is one of Italy's best-preserved medieval districts. It is a real city with museums, churches and underground passages: it fills a whole day, even in the rain.",
+        "see": [
+          "Palazzo dei Papi and its Loggia, in the Colle del Duomo complex with San Lorenzo Cathedral",
+          "San Pellegrino quarter: 13th-century alleys, arches, towers and outdoor staircases",
+          "Sanctuary of Santa Rosa, the city's patron: on 3 September her «Macchina», about 30 m tall, is carried on shoulders (UNESCO heritage)",
+          "Viterbo Sotterranea: guided tour of the tunnels under the centre (times and prices to be checked)",
+          "Piazza del Plebiscito with the Palazzo dei Priori",
+          "National Etruscan Museum in the Rocca Albornoz (state-run, free under 18)"
+        ],
+        "kids": "The story of the cardinals locked in the palace, with the roof removed and only bread and water to force a decision, always works. Viterbo Sotterranea is usually the teenagers' favourite part. In San Pellegrino you can run a treasure hunt among coats of arms, fountains and staircases.",
+        "tips": [
+          "The old town is a ZTL (restricted traffic zone): park outside the walls and walk in",
+          "Colle del Duomo complex (Palazzo dei Papi): indicative ticket €10 full price; book group visits (to be checked)",
+          "Reachable by regional train from Rome (Porta Romana station, near San Pellegrino)",
+          "On 3 September (Macchina di Santa Rosa procession) the city is packed: spectacular, but groups need planning and care"
+        ],
+        "food": "Trattorias with Tuscia cooking (lombrichelli pasta, acquacotta soup) and bakeries with pizza by the slice for a quick lunch.",
+        "verdict": "The best base in Tuscia: history, faith and underground tunnels in one city, even in bad weather."
+      },
+      "es": {
+        "tagline": "La ciudad de los Papas: el barrio medieval de San Pellegrino y la logia del cónclave",
+        "summary": "En el siglo XIII Viterbo fue sede papal: en el Palazzo dei Papi se celebró el cónclave más largo de la historia (1268–1271), que dio origen a la norma de encerrar a los cardenales «cum clave» (con llave). El barrio de San Pellegrino es uno de los centros medievales mejor conservados de Italia. Es una ciudad de verdad, con museos, iglesias y subterráneos: da para un día entero, incluso con lluvia.",
+        "see": [
+          "Palazzo dei Papi y su Logia, en el conjunto del Colle del Duomo con la catedral de San Lorenzo",
+          "Barrio de San Pellegrino: callejuelas, arcos, torres y escaleras exteriores del siglo XIII",
+          "Santuario de Santa Rosa, patrona de la ciudad: el 3 de septiembre su «Macchina», de unos 30 m, se lleva a hombros (Patrimonio UNESCO)",
+          "Viterbo Sotterranea: visita guiada por los túneles bajo el centro (horarios y precios a verificar)",
+          "Piazza del Plebiscito con el Palazzo dei Priori",
+          "Museo Nacional Etrusco en la Rocca Albornoz (estatal, gratis para menores de 18)"
+        ],
+        "kids": "La historia de los cardenales encerrados en el palacio, con el techo quitado y a pan y agua para obligarles a decidir, funciona siempre. Viterbo Sotterranea suele ser lo que más gusta a los chavales. En San Pellegrino se puede hacer una gincana entre escudos, fuentes y escaleras.",
+        "tips": [
+          "Casco antiguo con ZTL (tráfico restringido): aparca fuera de las murallas y entra a pie",
+          "Conjunto del Colle del Duomo (Palazzo dei Papi): entrada orientativa 10 €; reservar la visita para grupos (a verificar)",
+          "Se llega en tren regional desde Roma (estación de Porta Romana, junto a San Pellegrino)",
+          "El 3 de septiembre (traslado de la Macchina de Santa Rosa) la ciudad está llena: precioso, pero con grupos hay que organizarse y tener prudencia"
+        ],
+        "food": "Trattorias con cocina de la Tuscia (lombrichelli, acquacotta) y hornos con pizza al corte para una comida rápida.",
+        "verdict": "La mejor base de la Tuscia: historia, fe y subterráneos en una sola ciudad, también con mal tiempo."
+      }
+    },
+    "verify": [
+      {
+        "it": "Prezzo, orari e prenotazione gruppi del Palazzo dei Papi (Polo Colle del Duomo)",
+        "en": "Palazzo dei Papi (Colle del Duomo) price, hours and group booking",
+        "es": "Precio, horario y reserva de grupos del Palazzo dei Papi (Colle del Duomo)"
+      },
+      {
+        "it": "Orari e prezzo di Viterbo Sotterranea",
+        "en": "Viterbo Sotterranea times and price",
+        "es": "Horario y precio de Viterbo Sotterranea"
+      }
+    ],
+    "sources": [
+      "https://artsupp.com/it/viterbo/musei/polo-monumentale-colle-del-duomo",
+      "https://www.italia.it/it/lazio/viterbo/musei/polo-monumentale-colle-del-duomo"
+    ]
+  },
+  "bagnaia": {
+    "priority": "B",
+    "visit_h": 2,
+    "themes": [
+      "garden",
+      "art",
+      "village"
+    ],
+    "kids": 2,
+    "effort": 1,
+    "cost": 0,
+    "free_u18": true,
+    "train": false,
+    "rain": false,
+    "months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [
+      "https://cultura.gov.it/luogo/villa-lante"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Villa Lante: giardino rinascimentale fatto di fontane, gratis sotto i 18 anni",
+        "summary": "Villa Lante è uno dei più bei giardini all'italiana del Cinquecento, voluto dal cardinale Gambara: l'acqua scende dal bosco lungo una catena di fontane e cascatelle fino alla grande vasca quadrata. È un sito statale, quindi gratuito per i minorenni. Il borgo di Bagnaia, sotto la villa, è piccolo ma grazioso.",
+        "see": [
+          "La Catena d'acqua: un canale scolpito a forma di gambero, lo stemma del cardinale Gambara",
+          "Fontana dei Giganti e Fontana dei Lumini",
+          "Fontana del Quadrato, con i quattro Mori che reggono lo stemma",
+          "Le palazzine gemelle Gambara e Montalto e il parco boscoso",
+          "Il borgo medievale di Bagnaia, appena fuori dal cancello"
+        ],
+        "kids": "Seguire il percorso dell'acqua dalla cima fino alla vasca è un piccolo gioco di scoperta: i ragazzi possono cercare gamberi, stemmi e animali scolpiti. Nel parco boscoso c'è spazio per una pausa, ma non è un posto per correre o giocare a pallone.",
+        "tips": [
+          "Chiuso il lunedì; la domenica orario ridotto (10:30–13:30 secondo il sito del Ministero, da verificare)",
+          "Biglietto 8 €, ridotto 2 € (UE 18–25 anni), gratis sotto i 18 anni; ammessi gruppi fino a 30 persone più la guida",
+          "Il giardino può chiudere in caso di maltempo",
+          "Palazzina Gambara: visita guidata solo il mercoledì su prenotazione (massimo 15 persone)"
+        ],
+        "food": "Bar e trattorie nel borgo di Bagnaia; picnic meglio fuori dalla villa.",
+        "verdict": "Il giardino più bello della Tuscia e gratis per i ragazzi: perfetto abbinato a Viterbo."
+      },
+      "en": {
+        "tagline": "Villa Lante: a Renaissance garden of fountains, free for under-18s",
+        "summary": "Villa Lante is one of the finest 16th-century Italian gardens, built for Cardinal Gambara: water flows down from the woods through a chain of fountains and cascades to a large square pool. It is a state-run site, so free for minors. The village of Bagnaia, below the villa, is small but charming.",
+        "see": [
+          "The Water Chain: a channel carved in the shape of a crayfish (gambero), Cardinal Gambara's emblem",
+          "Fountain of the Giants and Fountain of the Lamps",
+          "Fountain of the Square, with four Moors holding up a coat of arms",
+          "The twin Gambara and Montalto pavilions and the wooded park",
+          "The medieval village of Bagnaia, just outside the gate"
+        ],
+        "kids": "Following the water from the top down to the pool is a small discovery game: the kids can look for crayfish, coats of arms and carved animals. The wooded park is fine for a break, but it is not a place to run or play football.",
+        "tips": [
+          "Closed on Mondays; short Sunday hours (10:30–13:30 according to the Ministry website, to be checked)",
+          "Ticket €8, reduced €2 (EU citizens 18–25), free under 18; groups of up to 30 plus a guide",
+          "The garden may close in bad weather",
+          "Palazzina Gambara: guided visit on Wednesdays only, by booking (max 15 people)"
+        ],
+        "food": "Cafés and trattorias in Bagnaia village; for a picnic, better outside the villa.",
+        "verdict": "Tuscia's most beautiful garden and free for teenagers: perfect combined with Viterbo."
+      },
+      "es": {
+        "tagline": "Villa Lante: jardín renacentista de fuentes, gratis para menores de 18",
+        "summary": "Villa Lante es uno de los jardines italianos más bellos del siglo XVI, creado para el cardenal Gambara: el agua baja desde el bosque por una cadena de fuentes y cascadas hasta un gran estanque cuadrado. Es un sitio estatal, así que gratis para menores. El pueblo de Bagnaia, bajo la villa, es pequeño pero bonito.",
+        "see": [
+          "La Cadena de agua: un canal tallado con forma de cangrejo de río (gambero), emblema del cardenal Gambara",
+          "Fuente de los Gigantes y Fuente de las Lámparas",
+          "Fuente del Cuadrado, con cuatro moros que sostienen el escudo",
+          "Los palacetes gemelos Gambara y Montalto y el parque boscoso",
+          "El pueblo medieval de Bagnaia, justo al salir"
+        ],
+        "kids": "Seguir el recorrido del agua desde arriba hasta el estanque es un pequeño juego de descubrimiento: los chavales pueden buscar cangrejos, escudos y animales tallados. En el parque boscoso hay sitio para una pausa, pero no es lugar para correr ni jugar al fútbol.",
+        "tips": [
+          "Cierra los lunes; domingo con horario reducido (10:30–13:30 según la web del Ministerio, a verificar)",
+          "Entrada 8 €, reducida 2 € (UE 18–25 años), gratis para menores de 18; grupos de hasta 30 personas más el guía",
+          "El jardín puede cerrar con mal tiempo",
+          "Palazzina Gambara: visita guiada solo los miércoles con reserva (máximo 15 personas)"
+        ],
+        "food": "Bares y trattorias en el pueblo de Bagnaia; para picnic, mejor fuera de la villa.",
+        "verdict": "El jardín más bonito de la Tuscia y gratis para los chavales: perfecto combinado con Viterbo."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orario della domenica e dei festivi a Villa Lante",
+        "en": "Villa Lante Sunday and holiday hours",
+        "es": "Horario de domingos y festivos de Villa Lante"
+      }
+    ],
+    "sources": [
+      "https://cultura.gov.it/luogo/villa-lante",
+      "https://direzioneregionalemuseilazio.cultura.gov.it/en/luoghi/villa-lante/"
+    ]
+  },
+  "tuscania": {
+    "priority": "B",
+    "visit_h": 3,
+    "themes": [
+      "medieval",
+      "faith",
+      "etruscan",
+      "art"
+    ],
+    "kids": 1,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": true,
+    "train": false,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "booking": true,
+    "web": [
+      "https://cultura.gov.it/luogo/chiesa-di-san-pietro",
+      "https://www.comune.tuscania.vt.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Basiliche romaniche sole su un colle e sarcofagi etruschi, nella campagna più quieta",
+        "summary": "Tuscania è una cittadina murata con torri medievali, ma il suo tesoro è appena fuori: le basiliche romaniche di San Pietro e Santa Maria Maggiore, isolate su un colle tra i campi. Il Museo Archeologico Nazionale conserva i sarcofagi etruschi delle famiglie del luogo. Atmosfera calma e campagna, poca folla.",
+        "see": [
+          "Basilica di San Pietro: facciata con rosone e mosaici cosmateschi, cripta a colonne (su prenotazione)",
+          "Santa Maria Maggiore: portale romanico scolpito e grande affresco del Giudizio (su prenotazione)",
+          "Museo Archeologico Nazionale, nell'ex convento di Santa Maria del Riposo: sarcofagi etruschi con i defunti sdraiati sul coperchio",
+          "Mura, torri e belvedere di Torre di Lavello sul centro storico",
+          "Necropoli etrusche nei dintorni, come la Tomba della Regina (aperture da verificare)"
+        ],
+        "kids": "Per i ragazzi è una visita «da adulti»: rende di più con una guida che racconti gli Etruschi davanti ai sarcofagi (chi erano, cosa tengono in mano, come banchettavano). Il prato davanti a San Pietro è un buon posto per una pausa e la foto di gruppo.",
+        "tips": [
+          "San Pietro: martedì–domenica 10–17, chiuso il lunedì; prenotazione obbligatoria (telefono sul sito del Ministero) e gruppi di massimo 15 persone: dividere il gruppo",
+          "Museo Archeologico Nazionale: biglietto 5 € dal 2025, gratis sotto i 18 anni (sito statale)",
+          "Santa Maria Maggiore solo su prenotazione (giorni da verificare)",
+          "Le basiliche sono fuori dalle mura: si raggiungono a piedi in qualche minuto; abbigliamento adeguato in chiesa"
+        ],
+        "food": "Trattorie del centro con cucina di campagna; a gennaio sagra della frittella di cavolfiore.",
+        "verdict": "Uno dei luoghi più belli della Tuscia per chi ama l'arte, ma per i ragazzi va abbinato a qualcosa di più movimentato."
+      },
+      "en": {
+        "tagline": "Romanesque basilicas alone on a hill and Etruscan sarcophagi, in quiet countryside",
+        "summary": "Tuscania is a walled town with medieval towers, but its treasure lies just outside: the Romanesque basilicas of San Pietro and Santa Maria Maggiore, standing alone on a hill among fields. The National Archaeological Museum holds the Etruscan sarcophagi of local families. Calm countryside atmosphere, few crowds.",
+        "see": [
+          "Basilica of San Pietro: façade with rose window and Cosmatesque mosaics, columned crypt (booking required)",
+          "Santa Maria Maggiore: carved Romanesque portal and large Last Judgement fresco (booking required)",
+          "National Archaeological Museum, in the former convent of Santa Maria del Riposo: Etruscan sarcophagi with the deceased reclining on the lid",
+          "Walls, towers and the Torre di Lavello viewpoint over the old town",
+          "Etruscan necropolises nearby, such as the Tomba della Regina (opening to be checked)"
+        ],
+        "kids": "For teenagers this is an «adult» visit: it works better with a guide telling the Etruscan story in front of the sarcophagi (who they were, what they hold, how they feasted). The lawn in front of San Pietro is a good spot for a break and the group photo.",
+        "tips": [
+          "San Pietro: Tuesday–Sunday 10–17, closed Mondays; booking mandatory (phone number on the Ministry website) and groups of max 15: split your group",
+          "National Archaeological Museum: €5 ticket since 2025, free under 18 (state site)",
+          "Santa Maria Maggiore by booking only (days to be checked)",
+          "The basilicas are outside the walls, a few minutes' walk; dress appropriately in church"
+        ],
+        "food": "Trattorias in the centre with country cooking; cauliflower fritter festival in January.",
+        "verdict": "One of Tuscia's most beautiful places for art lovers, but for teenagers combine it with something livelier."
+      },
+      "es": {
+        "tagline": "Basílicas románicas solas en una colina y sarcófagos etruscos, en el campo más tranquilo",
+        "summary": "Tuscania es una pequeña ciudad amurallada con torres medievales, pero su tesoro está justo fuera: las basílicas románicas de San Pietro y Santa Maria Maggiore, aisladas en una colina entre campos. El Museo Arqueológico Nacional guarda los sarcófagos etruscos de las familias del lugar. Ambiente tranquilo y rural, poca gente.",
+        "see": [
+          "Basílica de San Pietro: fachada con rosetón y mosaicos cosmatescos, cripta de columnas (con reserva)",
+          "Santa Maria Maggiore: portada románica esculpida y gran fresco del Juicio Final (con reserva)",
+          "Museo Arqueológico Nacional, en el antiguo convento de Santa Maria del Riposo: sarcófagos etruscos con los difuntos recostados sobre la tapa",
+          "Murallas, torres y mirador de Torre di Lavello sobre el casco antiguo",
+          "Necrópolis etruscas cercanas, como la Tomba della Regina (apertura a verificar)"
+        ],
+        "kids": "Para los chavales es una visita «de adultos»: funciona mejor con un guía que cuente los etruscos delante de los sarcófagos (quiénes eran, qué sostienen, cómo celebraban banquetes). El prado delante de San Pietro es buen sitio para una pausa y la foto de grupo.",
+        "tips": [
+          "San Pietro: de martes a domingo 10–17, cerrado los lunes; reserva obligatoria (teléfono en la web del Ministerio) y grupos de máximo 15 personas: divide el grupo",
+          "Museo Arqueológico Nacional: entrada 5 € desde 2025, gratis para menores de 18 (sitio estatal)",
+          "Santa Maria Maggiore solo con reserva (días a verificar)",
+          "Las basílicas están fuera de las murallas, a pocos minutos a pie; ropa adecuada en la iglesia"
+        ],
+        "food": "Trattorias del centro con cocina de campo; en enero, fiesta de la fritura de coliflor.",
+        "verdict": "Uno de los lugares más bonitos de la Tuscia para quien ama el arte, pero para los chavales hay que combinarlo con algo más movido."
+      }
+    },
+    "verify": [
+      {
+        "it": "Prenotazione e orari di San Pietro e Santa Maria Maggiore",
+        "en": "Booking and hours for San Pietro and Santa Maria Maggiore",
+        "es": "Reserva y horarios de San Pietro y Santa Maria Maggiore"
+      },
+      {
+        "it": "Aperture della Tomba della Regina e delle necropoli",
+        "en": "Opening of the Tomba della Regina and necropolises",
+        "es": "Apertura de la Tomba della Regina y las necrópolis"
+      }
+    ],
+    "sources": [
+      "https://cultura.gov.it/luogo/chiesa-di-san-pietro",
+      "https://cultura.gov.it/luogo/chiesa-di-santa-maria-maggiore-di-tuscania",
+      "https://direzioneregionalemuseilazio.cultura.gov.it/en/dal-5-agosto-2025-introduzione-del-biglietto-di-ingresso-per-il-museo-archeologico-nazionale-di-tuscania/"
+    ]
+  },
+  "celleno": {
+    "priority": "C",
+    "visit_h": 1.5,
+    "themes": [
+      "village",
+      "medieval",
+      "castle"
+    ],
+    "kids": 2,
+    "effort": 1,
+    "cost": 0,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [
+      "https://www.comune.celleno.vt.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Il borgo fantasma: case vuote sul tufo e un castello salvato da un artista",
+        "summary": "Il Celleno vecchio fu abbandonato nel Novecento per frane e terremoti: oggi è un borgo fantasma su uno sperone di tufo, con il Castello Orsini recuperato dal pittore Enrico Castellani. È piccolo e si vede in un'ora. In primavera i ciliegi in fiore lo rendono molto fotogenico.",
+        "see": [
+          "Borgo antico abbandonato: piazza, chiesa e case vuote",
+          "Castello Orsini, recuperato dall'artista Enrico Castellani (visite in giorni limitati)",
+          "Belvedere sulle valli di tufo",
+          "Ciliegi in fiore in primavera e Festa delle Ciliegie tra fine maggio e inizio giugno"
+        ],
+        "kids": "Un borgo fantasma accende la fantasia: storie di paura, caccia fotografica tra le case vuote, e il racconto del perché la gente se ne andò. Si abbina bene a Civita, che ha la stessa storia di frane.",
+        "tips": [
+          "Accesso al borgo libero; il castello si visita solo in alcune giornate o con volontari: chiedere alla Pro Loco o al Comune (da verificare)",
+          "Restare sui percorsi segnati: ci sono ruderi",
+          "Parcheggio in basso, nel paese nuovo"
+        ],
+        "food": "Ciliegie a fine primavera; bar e trattorie nel paese nuovo.",
+        "verdict": "Suggestivo per un'ora, ma solo come tappa sulla strada per Civita."
+      },
+      "en": {
+        "tagline": "The ghost village: empty houses on tuff and a castle saved by an artist",
+        "summary": "Old Celleno was abandoned in the 20th century after landslides and earthquakes: today it is a ghost village on a tuff spur, with the Orsini Castle restored by the painter Enrico Castellani. It is small and takes an hour. In spring the cherry blossom makes it very photogenic.",
+        "see": [
+          "Abandoned old village: square, church and empty houses",
+          "Orsini Castle, restored by the artist Enrico Castellani (visits on limited days)",
+          "Viewpoint over the tuff valleys",
+          "Cherry blossom in spring and the Cherry Festival in late May–early June"
+        ],
+        "kids": "A ghost village fires the imagination: spooky stories, a photo hunt among the empty houses, and the story of why people left. It pairs well with Civita, which shares the same landslide story.",
+        "tips": [
+          "Free access to the village; the castle opens only on some days or with volunteers: ask the Pro Loco or Comune (to be checked)",
+          "Stay on marked paths: there are ruins",
+          "Parking below, in the new town"
+        ],
+        "food": "Cherries in late spring; cafés and trattorias in the new town.",
+        "verdict": "Atmospheric for an hour, but only as a stop on the way to Civita."
+      },
+      "es": {
+        "tagline": "El pueblo fantasma: casas vacías sobre toba y un castillo salvado por un artista",
+        "summary": "El viejo Celleno se abandonó en el siglo XX por desprendimientos y terremotos: hoy es un pueblo fantasma sobre un espolón de toba, con el Castillo Orsini recuperado por el pintor Enrico Castellani. Es pequeño y se ve en una hora. En primavera los cerezos en flor lo hacen muy fotogénico.",
+        "see": [
+          "Pueblo antiguo abandonado: plaza, iglesia y casas vacías",
+          "Castillo Orsini, recuperado por el artista Enrico Castellani (visitas en días limitados)",
+          "Mirador sobre los valles de toba",
+          "Cerezos en flor en primavera y Fiesta de las Cerezas entre finales de mayo y principios de junio"
+        ],
+        "kids": "Un pueblo fantasma despierta la imaginación: historias de miedo, gincana fotográfica entre las casas vacías y la explicación de por qué se fue la gente. Combina bien con Civita, que tiene la misma historia de desprendimientos.",
+        "tips": [
+          "Acceso libre al pueblo; el castillo solo se visita algunos días o con voluntarios: pregunta a la Pro Loco o al Comune (a verificar)",
+          "Quedaos en los caminos señalizados: hay ruinas",
+          "Aparcamiento abajo, en el pueblo nuevo"
+        ],
+        "food": "Cerezas a finales de primavera; bares y trattorias en el pueblo nuevo.",
+        "verdict": "Sugerente durante una hora, pero solo como parada camino de Civita."
+      }
+    },
+    "verify": [
+      {
+        "it": "Giorni di visita del Castello Orsini di Celleno",
+        "en": "Visiting days of Celleno's Orsini Castle",
+        "es": "Días de visita del Castillo Orsini de Celleno"
+      }
+    ],
+    "sources": [
+      "https://fondoambiente.it/luoghi/borgo-antico-di-celleno",
+      "https://siviaggia.it/borghi/celleno-borgo-fantasma-tutelato-fai/214052/"
+    ]
+  },
+  "montefiascone": {
+    "priority": "C",
+    "visit_h": 1.5,
+    "themes": [
+      "panorama",
+      "lake",
+      "faith",
+      "food"
+    ],
+    "kids": 1,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [
+      "https://www.comune.montefiascone.vt.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Balcone sul Lago di Bolsena, con una grande cupola e la leggenda dell'Est! Est!! Est!!!",
+        "summary": "Montefiascone sta sul bordo del cratere del Lago di Bolsena: dalla Rocca dei Papi si ha una delle vedute più ampie della Tuscia. La cattedrale di Santa Margherita ha una grande cupola visibile da lontano. È tappa della Via Francigena e patria del vino Est! Est!! Est!!!.",
+        "see": [
+          "Rocca dei Papi: giardino panoramico sul lago e sulla campagna",
+          "Cattedrale di Santa Margherita con la grande cupola",
+          "Basilica di San Flaviano: due chiese sovrapposte e la tomba legata alla leggenda dell'Est! Est!! Est!!!",
+          "Un tratto della Via Francigena verso Bolsena o Viterbo"
+        ],
+        "kids": "La leggenda del servitore che scriveva «Est!» sulle osterie col vino buono si racconta bene anche ai ragazzi (senza degustazione!). Il panorama dalla Rocca è il momento migliore; per il resto è una visita breve.",
+        "tips": [
+          "Il centro è in salita: parcheggiare in basso e salire a piedi",
+          "Vento e freddo in inverno sulla Rocca",
+          "Orari di San Flaviano e della cattedrale da verificare; abbigliamento adeguato"
+        ],
+        "food": "Pesce di lago (coregone) nelle trattorie; ad agosto Fiera del vino.",
+        "verdict": "Bel panorama, poco altro per i ragazzi: fermati solo se passi verso Bolsena o Civita."
+      },
+      "en": {
+        "tagline": "Balcony over Lake Bolsena, with a huge dome and the Est! Est!! Est!!! legend",
+        "summary": "Montefiascone sits on the rim of the Lake Bolsena crater: the Rocca dei Papi offers one of the widest views in Tuscia. The cathedral of Santa Margherita has a large dome visible from afar. It is a stop on the Via Francigena and home of the Est! Est!! Est!!! wine.",
+        "see": [
+          "Rocca dei Papi: panoramic garden over the lake and countryside",
+          "Cathedral of Santa Margherita with its large dome",
+          "Basilica of San Flaviano: two churches one above the other and the tomb linked to the Est! Est!! Est!!! legend",
+          "A stretch of the Via Francigena towards Bolsena or Viterbo"
+        ],
+        "kids": "The legend of the servant who wrote «Est!» (it is here) on inns with good wine goes down well with teenagers too (no tasting!). The view from the Rocca is the best moment; otherwise it is a short visit.",
+        "tips": [
+          "The centre is uphill: park below and walk up",
+          "Wind and cold on the Rocca in winter",
+          "San Flaviano and cathedral hours to be checked; dress appropriately"
+        ],
+        "food": "Lake fish (coregone) in the trattorias; wine fair in August.",
+        "verdict": "Great view, little else for teenagers: stop only if you are heading to Bolsena or Civita."
+      },
+      "es": {
+        "tagline": "Balcón sobre el Lago de Bolsena, con una gran cúpula y la leyenda del Est! Est!! Est!!!",
+        "summary": "Montefiascone está en el borde del cráter del Lago de Bolsena: desde la Rocca dei Papi se tiene una de las vistas más amplias de la Tuscia. La catedral de Santa Margherita tiene una gran cúpula que se ve de lejos. Es etapa de la Vía Francígena y cuna del vino Est! Est!! Est!!!.",
+        "see": [
+          "Rocca dei Papi: jardín panorámico sobre el lago y el campo",
+          "Catedral de Santa Margherita con su gran cúpula",
+          "Basílica de San Flaviano: dos iglesias superpuestas y la tumba ligada a la leyenda del Est! Est!! Est!!!",
+          "Un tramo de la Vía Francígena hacia Bolsena o Viterbo"
+        ],
+        "kids": "La leyenda del criado que escribía «Est!» (aquí está) en las tabernas con buen vino se cuenta bien también a los chavales (¡sin cata!). La vista desde la Rocca es lo mejor; por lo demás, la visita es corta.",
+        "tips": [
+          "El centro está en cuesta: aparca abajo y sube a pie",
+          "Viento y frío en la Rocca en invierno",
+          "Horarios de San Flaviano y de la catedral a verificar; ropa adecuada"
+        ],
+        "food": "Pescado de lago (coregone) en las trattorias; en agosto, Feria del vino.",
+        "verdict": "Bonita vista y poco más para los chavales: para solo si vas hacia Bolsena o Civita."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari della cattedrale e di San Flaviano",
+        "en": "Cathedral and San Flaviano opening hours",
+        "es": "Horario de la catedral y de San Flaviano"
+      }
+    ],
+    "sources": []
+  },
+  "civita": {
+    "priority": "A",
+    "visit_h": 2,
+    "themes": [
+      "village",
+      "panorama",
+      "medieval",
+      "nature"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 5,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [
+      "https://www.civitadibagnoregio.cloud",
+      "https://www.comune.bagnoregio.vt.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "La «città che muore»: un borgo sul tufo raggiungibile solo da un lungo ponte pedonale",
+        "summary": "Civita è un minuscolo borgo di origine etrusca su un pinnacolo di tufo che si sgretola, in mezzo alla Valle dei Calanchi. Ci si arriva solo a piedi, su un ponte lungo e ripido: l'arrivo è uno spettacolo. È piccola e affollata nei weekend, ma l'effetto «wow» è garantito. Bagnoregio, il paese accanto, è la patria di San Bonaventura.",
+        "see": [
+          "Il ponte pedonale (circa 300 m, in salita) con la vista sulla Valle dei Calanchi",
+          "Porta Santa Maria, scavata nel tufo, con i leoni che stringono teste umane",
+          "Piazza e chiesa di San Donato, cuore del borgo",
+          "Grotte e cantine scavate nel tufo e i belvedere sui calanchi",
+          "Museo geologico e delle frane, per capire perché Civita crolla (biglietto a parte)",
+          "Belvedere di Lubriano (gratuito): la vista migliore sull'intero borgo"
+        ],
+        "kids": "La traversata del ponte è già un'avventura e i ragazzi capiscono subito cos'è l'erosione. Proponete una sfida fotografica e, al museo geologico, scoprite come si muovono le frane. A giugno e settembre c'è il Palio della Tonna, corsa di asini in piazza.",
+        "tips": [
+          "Biglietto 5 € a persona (gratis sotto i 6 anni; per le gite scolastiche un accompagnatore gratis ogni 10 alunni paganti); online o in biglietteria",
+          "Parcheggio a Bagnoregio (piazzale Battaglini): da lì circa 15 minuti a piedi o navetta fino al belvedere",
+          "Ponte ripido: scarpe comode. Nei weekend e nei ponti c'è moltissima gente: meglio un giorno feriale o la mattina presto",
+          "Orari di accesso e eventuali lavori al ponte da verificare prima di partire"
+        ],
+        "food": "Bruschette e panini nei locali del borgo, a prezzi turistici; meglio pranzare a Bagnoregio o al sacco.",
+        "verdict": "La vista più spettacolare della Tuscia: si vede in un'ora e mezza, quindi abbinala a Orvieto o Bolsena."
+      },
+      "en": {
+        "tagline": "«The dying town»: a village on tuff reached only by a long footbridge",
+        "summary": "Civita is a tiny village of Etruscan origin on a crumbling tuff pinnacle, in the middle of the Valle dei Calanchi (badlands). You can only reach it on foot, over a long, steep bridge: the arrival is spectacular. It is small and crowded at weekends, but the «wow» effect is guaranteed. Neighbouring Bagnoregio is the birthplace of Saint Bonaventure.",
+        "see": [
+          "The footbridge (about 300 m, uphill) with views over the badlands",
+          "Porta Santa Maria, cut into the tuff, with lions clutching human heads",
+          "Piazza and church of San Donato, the heart of the village",
+          "Caves and cellars dug into the tuff, and viewpoints over the badlands",
+          "Geological and Landslide Museum, to understand why Civita is crumbling (separate ticket)",
+          "Lubriano viewpoint (free): the best view of the whole village"
+        ],
+        "kids": "Crossing the bridge is an adventure in itself and the kids instantly grasp what erosion means. Set up a photo challenge and, at the geological museum, find out how landslides move. In June and September there is the Palio della Tonna, a donkey race in the square.",
+        "tips": [
+          "Ticket €5 per person (free under 6; school trips get one free leader per 10 paying pupils); online or at the ticket office",
+          "Park in Bagnoregio (piazzale Battaglini): from there about 15 minutes on foot or a shuttle to the viewpoint",
+          "Steep bridge: comfortable shoes. Very crowded at weekends and on long holiday weekends: go on a weekday or early in the morning",
+          "Check access hours and any bridge works before leaving"
+        ],
+        "food": "Bruschetta and sandwiches in the village at tourist prices; better to eat in Bagnoregio or bring a packed lunch.",
+        "verdict": "Tuscia's most spectacular view: you see it in an hour and a half, so combine it with Orvieto or Bolsena."
+      },
+      "es": {
+        "tagline": "«La ciudad que muere»: un pueblo sobre toba al que solo se llega por un largo puente",
+        "summary": "Civita es un pueblecito de origen etrusco sobre un pináculo de toba que se desmorona, en medio del Valle dei Calanchi (cárcavas). Solo se llega a pie, por un puente largo y empinado: la llegada es un espectáculo. Es pequeña y se llena los fines de semana, pero el efecto «guau» está garantizado. Bagnoregio, el pueblo vecino, es la cuna de San Buenaventura.",
+        "see": [
+          "El puente peatonal (unos 300 m, en subida) con vistas a las cárcavas",
+          "Porta Santa Maria, excavada en la toba, con leones que aferran cabezas humanas",
+          "Plaza e iglesia de San Donato, el corazón del pueblo",
+          "Cuevas y bodegas excavadas en la toba y miradores sobre las cárcavas",
+          "Museo geológico y de los desprendimientos, para entender por qué Civita se derrumba (entrada aparte)",
+          "Mirador de Lubriano (gratis): la mejor vista de todo el pueblo"
+        ],
+        "kids": "Cruzar el puente ya es una aventura y los chavales entienden enseguida qué es la erosión. Proponed un reto fotográfico y, en el museo geológico, descubrid cómo se mueven los desprendimientos. En junio y septiembre se celebra el Palio della Tonna, carrera de burros en la plaza.",
+        "tips": [
+          "Entrada 5 € por persona (gratis menores de 6; en excursiones escolares, un acompañante gratis por cada 10 alumnos de pago); online o en taquilla",
+          "Aparcamiento en Bagnoregio (piazzale Battaglini): desde allí unos 15 minutos a pie o lanzadera hasta el mirador",
+          "Puente empinado: calzado cómodo. Los fines de semana y puentes hay muchísima gente: mejor entre semana o temprano",
+          "Comprueba horarios de acceso y posibles obras en el puente antes de salir"
+        ],
+        "food": "Bruschette y bocadillos en los locales del pueblo, a precios turísticos; mejor comer en Bagnoregio o de picnic.",
+        "verdict": "La vista más espectacular de la Tuscia: se ve en hora y media, así que combínala con Orvieto o Bolsena."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari di accesso e lavori sul ponte di Civita",
+        "en": "Civita access hours and bridge works",
+        "es": "Horario de acceso y obras en el puente de Civita"
+      },
+      {
+        "it": "Prezzo e orari del Museo geologico e delle frane",
+        "en": "Geological and Landslide Museum price and hours",
+        "es": "Precio y horario del Museo geológico y de los desprendimientos"
+      }
+    ],
+    "sources": [
+      "https://www.civitadibagnoregio.cloud/it/informazioni-sul-ticket",
+      "https://cultura.gov.it/luogo/museo-geologico-delle-frane-di-civita-di-bagnoregio",
+      "https://commissari.gov.it/media/jeunpr11/id267_accoglienza-investimenti-bagnoregio_new.pdf"
+    ]
+  },
+  "bolsena": {
+    "priority": "B",
+    "visit_h": 3,
+    "themes": [
+      "lake",
+      "faith",
+      "medieval",
+      "castle"
+    ],
+    "kids": 2,
+    "effort": 1,
+    "cost": null,
+    "free_u18": false,
+    "train": false,
+    "rain": true,
+    "months": [
+      5,
+      6,
+      7,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [
+      "https://www.comune.bolsena.vt.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Lago vulcanico, castello e la basilica del miracolo eucaristico del Corpus Domini",
+        "summary": "Bolsena si affaccia sul più grande lago vulcanico d'Europa, con un borgo medievale che sale fino alla Rocca Monaldeschi. Nella Basilica di Santa Cristina avvenne nel 1263 il miracolo eucaristico legato alla festa del Corpus Domini. Fede, castello e lago: in estate anche il bagno.",
+        "see": [
+          "Basilica di Santa Cristina: l'altare del miracolo e le catacombe (visita a pagamento, da verificare)",
+          "Rocca Monaldeschi della Cervara con il museo del territorio e la vista sul lago",
+          "Borgo medievale in salita dal lungolago alla Rocca",
+          "Lungolago e spiagge: passeggiata, pedalò e, in estate, bagno",
+          "Area archeologica romana di Volsinii, sulla collina (aperture da verificare)"
+        ],
+        "kids": "In estate il lago è il premio: bagno, pedalò e partite sulla riva. La Rocca con le torri piace, e le catacombe sotto la basilica sono una piccola avventura sotterranea. Per un gruppo di fede, il racconto del miracolo del 1263 è il cuore della visita.",
+        "tips": [
+          "Il 23–24 luglio i Misteri di Santa Cristina e a Corpus Domini l'infiorata: belli ma molto affollati",
+          "Orari e prezzi di catacombe e Rocca da verificare",
+          "In estate parcheggi sul lungolago pieni e spesso a pagamento (da verificare)",
+          "Abbigliamento adeguato in basilica; d'estate portare costume e asciugamano"
+        ],
+        "food": "Pesce di lago (coregone, persico) nelle trattorie; picnic sul lungolago.",
+        "verdict": "Bella sosta di fede e lago, soprattutto da maggio a settembre: abbinala a Civita o Orvieto."
+      },
+      "en": {
+        "tagline": "Volcanic lake, castle and the basilica of the Corpus Domini Eucharistic miracle",
+        "summary": "Bolsena overlooks Europe's largest volcanic lake, with a medieval village climbing up to the Rocca Monaldeschi. In the Basilica of Santa Cristina the Eucharistic miracle of 1263, linked to the feast of Corpus Domini, took place. Faith, a castle and the lake: in summer, a swim too.",
+        "see": [
+          "Basilica of Santa Cristina: the altar of the miracle and the catacombs (paid visit, to be checked)",
+          "Rocca Monaldeschi della Cervara with the local museum and lake views",
+          "Medieval village climbing from the lakefront to the Rocca",
+          "Lakefront and beaches: walks, pedal boats and, in summer, swimming",
+          "Roman archaeological area of Volsinii on the hill (opening to be checked)"
+        ],
+        "kids": "In summer the lake is the reward: swimming, pedal boats and games on the shore. The towered castle goes down well, and the catacombs under the basilica are a small underground adventure. For a faith group, the story of the 1263 miracle is the heart of the visit.",
+        "tips": [
+          "Misteri di Santa Cristina on 23–24 July and the flower carpets at Corpus Domini: beautiful but very crowded",
+          "Catacomb and Rocca hours and prices to be checked",
+          "In summer lakefront car parks fill up and are often paid (to be checked)",
+          "Dress appropriately in the basilica; in summer bring swimsuit and towel"
+        ],
+        "food": "Lake fish (coregone, perch) in the trattorias; picnic on the lakefront.",
+        "verdict": "A fine stop for faith and the lake, especially May to September: combine it with Civita or Orvieto."
+      },
+      "es": {
+        "tagline": "Lago volcánico, castillo y la basílica del milagro eucarístico del Corpus Christi",
+        "summary": "Bolsena se asoma al mayor lago volcánico de Europa, con un pueblo medieval que sube hasta la Rocca Monaldeschi. En la Basílica de Santa Cristina ocurrió en 1263 el milagro eucarístico ligado a la fiesta del Corpus Christi. Fe, castillo y lago: en verano, también baño.",
+        "see": [
+          "Basílica de Santa Cristina: el altar del milagro y las catacumbas (visita de pago, a verificar)",
+          "Rocca Monaldeschi della Cervara con el museo del territorio y vistas al lago",
+          "Pueblo medieval en cuesta desde el paseo del lago hasta la Rocca",
+          "Paseo del lago y playas: paseo, hidropedales y, en verano, baño",
+          "Zona arqueológica romana de Volsinii, en la colina (apertura a verificar)"
+        ],
+        "kids": "En verano el lago es el premio: baño, hidropedales y partidos en la orilla. La Rocca con sus torres gusta, y las catacumbas bajo la basílica son una pequeña aventura subterránea. Para un grupo de fe, la historia del milagro de 1263 es el centro de la visita.",
+        "tips": [
+          "El 23–24 de julio, Misterios de Santa Cristina, y en el Corpus, alfombras de flores: bonitos pero muy concurridos",
+          "Horarios y precios de catacumbas y Rocca a verificar",
+          "En verano los aparcamientos del paseo se llenan y suelen ser de pago (a verificar)",
+          "Ropa adecuada en la basílica; en verano, bañador y toalla"
+        ],
+        "food": "Pescado de lago (coregone, perca) en las trattorias; picnic en el paseo del lago.",
+        "verdict": "Buena parada de fe y lago, sobre todo de mayo a septiembre: combínala con Civita u Orvieto."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari e prezzi delle catacombe di Santa Cristina e della Rocca Monaldeschi",
+        "en": "Hours and prices of the Santa Cristina catacombs and Rocca Monaldeschi",
+        "es": "Horario y precios de las catacumbas de Santa Cristina y la Rocca Monaldeschi"
+      }
+    ],
+    "sources": []
+  },
+  "cori": {
+    "priority": "B",
+    "visit_h": 2.5,
+    "themes": [
+      "roman",
+      "medieval",
+      "village",
+      "panorama"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [
+      "https://www.comune.cori.lt.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Un tempio romano in cima al borgo e mura fatte di massi giganti",
+        "summary": "Cori è divisa in due, Cori a monte e Cori a valle, ed è circondata da mura poligonali di enormi blocchi di pietra. In cima al paese c'è il Tempio di Ercole (I secolo a.C.), con le colonne doriche ancora in piedi e la vista sull'Agro Pontino. È terra di olio DOP e di vino.",
+        "see": [
+          "Tempio di Ercole sull'acropoli, con il colonnato dorico e il panorama",
+          "Tempio dei Dioscuri (Castore e Polluce) a Cori a valle",
+          "Mura poligonali e Ponte della Catena, ponte romano su una forra",
+          "Chiesa e chiostro di Sant'Oliva",
+          "Museo della Città e del Territorio (biglietto indicativo 5 €, ridotto 2,50 €, da verificare)"
+        ],
+        "kids": "Le mura di massi giganti fanno sempre effetto («chi li ha portati quassù?»): si può misurare un blocco e stimarne il peso. La salita al Tempio di Ercole tra vicoli e scalinate è una piccola sfida, premiata da un panorama fino al mare.",
+        "tips": [
+          "Il paese è tutto in salita con scalinate: parcheggiare in basso e prendersela con calma",
+          "Accesso all'area del Tempio di Ercole e orari del museo da verificare (museo aperto soprattutto nel fine settimana)",
+          "Ottima prima tappa per un giro con Norma, Ninfa e Sermoneta"
+        ],
+        "food": "Olio extravergine DOP e vini di Cori (Nero Buono, Bellone); forni e trattorie in centro.",
+        "verdict": "Tempio e mura valgono la sosta, ma con i ragazzi rende di più dentro un giro con Norma e Sermoneta."
+      },
+      "en": {
+        "tagline": "A Roman temple at the top of the village and walls made of giant boulders",
+        "summary": "Cori is split in two, upper and lower Cori, and is ringed by polygonal walls of huge stone blocks. At the top stands the Temple of Hercules (1st century BC), with its Doric columns still upright and views over the Pontine plain. It is olive oil (DOP) and wine country.",
+        "see": [
+          "Temple of Hercules on the acropolis, with its Doric colonnade and the view",
+          "Temple of the Dioscuri (Castor and Pollux) in lower Cori",
+          "Polygonal walls and the Ponte della Catena, a Roman bridge over a gorge",
+          "Church and cloister of Sant'Oliva",
+          "City and Territory Museum (indicative ticket €5, reduced €2.50, to be checked)"
+        ],
+        "kids": "Walls made of giant boulders always impress («who carried them up here?»): measure a block and estimate its weight. The climb to the Temple of Hercules through alleys and stairways is a small challenge, rewarded by a view all the way to the sea.",
+        "tips": [
+          "The whole village is uphill with stairways: park below and take your time",
+          "Access to the Temple of Hercules area and museum hours to be checked (museum mainly open at weekends)",
+          "A great first stop on a loop with Norma, Ninfa and Sermoneta"
+        ],
+        "food": "DOP extra-virgin olive oil and Cori wines (Nero Buono, Bellone); bakeries and trattorias in the centre.",
+        "verdict": "The temple and walls are worth a stop, but with teenagers it works best as part of a loop with Norma and Sermoneta."
+      },
+      "es": {
+        "tagline": "Un templo romano en lo alto del pueblo y murallas de bloques gigantes",
+        "summary": "Cori está dividida en dos, Cori alta y Cori baja, y rodeada de murallas poligonales de enormes bloques de piedra. En lo alto está el Templo de Hércules (siglo I a.C.), con sus columnas dóricas aún en pie y vistas al Agro Pontino. Es tierra de aceite DOP y de vino.",
+        "see": [
+          "Templo de Hércules en la acrópolis, con su columnata dórica y la vista",
+          "Templo de los Dioscuros (Cástor y Pólux) en Cori baja",
+          "Murallas poligonales y Ponte della Catena, puente romano sobre un barranco",
+          "Iglesia y claustro de Sant'Oliva",
+          "Museo de la Ciudad y del Territorio (entrada orientativa 5 €, reducida 2,50 €, a verificar)"
+        ],
+        "kids": "Las murallas de bloques gigantes siempre impresionan («¿quién los subió hasta aquí?»): se puede medir un bloque y calcular su peso. La subida al Templo de Hércules entre callejuelas y escalinatas es un pequeño reto, premiado con una vista hasta el mar.",
+        "tips": [
+          "Todo el pueblo es cuesta y escaleras: aparca abajo y ve con calma",
+          "Acceso a la zona del Templo de Hércules y horario del museo a verificar (el museo abre sobre todo el fin de semana)",
+          "Muy buena primera parada para una ruta con Norma, Ninfa y Sermoneta"
+        ],
+        "food": "Aceite de oliva virgen extra DOP y vinos de Cori (Nero Buono, Bellone); hornos y trattorias en el centro.",
+        "verdict": "El templo y las murallas merecen la parada, pero con chavales rinde más dentro de una ruta con Norma y Sermoneta."
+      }
+    },
+    "verify": [
+      {
+        "it": "Accesso al Tempio di Ercole e orari/prezzi del Museo della Città",
+        "en": "Access to the Temple of Hercules and City Museum hours/prices",
+        "es": "Acceso al Templo de Hércules y horario/precio del Museo de la Ciudad"
+      }
+    ],
+    "sources": [
+      "https://www.italia.it/it/lazio/cori/tempio-di-ercole",
+      "https://museionline.info/lazio-musei-monumenti/museo-della-citta-e-del-territorio-di-cori"
+    ]
+  },
+  "segni": {
+    "priority": "C",
+    "visit_h": 2,
+    "themes": [
+      "roman",
+      "history",
+      "village",
+      "panorama"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": null,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [
+      "https://www.comune.segni.rm.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Porta Saracena e mura ciclopiche: la città che ha dato il nome al cocciopesto",
+        "summary": "Segni, l'antica Signia, conserva imponenti mura poligonali con la famosa Porta Saracena. Sull'acropoli, la chiesa di San Pietro sorge sul podio di un tempio romano. Dalla città prende il nome l'opus signinum, il cocciopesto usato dai Romani per pavimenti e cisterne.",
+        "see": [
+          "Porta Saracena: porta ad arco ogivale fatta di enormi blocchi incastrati senza malta",
+          "Giro delle mura poligonali, in parte percorribile a piedi",
+          "Acropoli con la chiesa di San Pietro sul podio del tempio di Giunone Moneta e la grande cisterna romana",
+          "Museo archeologico comunale (orari da verificare)"
+        ],
+        "kids": "Le mura «ciclopiche», che secondo la leggenda solo dei giganti potevano costruire, sono il gancio perfetto: il giro delle mura diventa una piccola escursione a caccia del masso più grande. A Segni si scopre anche cos'è il cocciopesto, che porta il nome della città.",
+        "tips": [
+          "Il centro è in collina, con vicoli ripidi",
+          "Museo e acropoli: orari da verificare con il Comune",
+          "Buona sosta lungo la strada verso Cori o Carpineto"
+        ],
+        "food": "Trattorie in centro; a fine ottobre Sagra del Marrone (castagne).",
+        "verdict": "Interessante per gli appassionati di archeologia, ma da sola non giustifica la gita."
+      },
+      "en": {
+        "tagline": "Porta Saracena and Cyclopean walls: the town that named Roman cocciopesto",
+        "summary": "Segni, ancient Signia, keeps impressive polygonal walls with the famous Porta Saracena. On the acropolis, the church of San Pietro stands on the podium of a Roman temple. The town gave its name to opus signinum, the crushed-tile mortar the Romans used for floors and cisterns.",
+        "see": [
+          "Porta Saracena: pointed-arch gate made of huge blocks fitted without mortar",
+          "Walk along the polygonal walls, partly accessible on foot",
+          "Acropolis with San Pietro church on the podium of the temple of Juno Moneta, and the large Roman cistern",
+          "Municipal archaeological museum (hours to be checked)"
+        ],
+        "kids": "The «Cyclopean» walls, which legend says only giants could have built, are the perfect hook: walking the walls becomes a mini-hike hunting for the biggest boulder. In Segni the kids also learn what opus signinum is, named after the town.",
+        "tips": [
+          "The centre is on a hill, with steep alleys",
+          "Museum and acropolis: check hours with the Comune",
+          "A good stop on the way to Cori or Carpineto"
+        ],
+        "food": "Trattorias in the centre; chestnut festival (Sagra del Marrone) at the end of October.",
+        "verdict": "Interesting for archaeology fans, but not worth the trip on its own."
+      },
+      "es": {
+        "tagline": "Porta Saracena y murallas ciclópeas: la ciudad que dio nombre al opus signinum",
+        "summary": "Segni, la antigua Signia, conserva imponentes murallas poligonales con la famosa Porta Saracena. En la acrópolis, la iglesia de San Pietro se alza sobre el podio de un templo romano. La ciudad dio nombre al opus signinum, el mortero de teja triturada que los romanos usaban en suelos y cisternas.",
+        "see": [
+          "Porta Saracena: puerta de arco apuntado hecha con enormes bloques encajados sin argamasa",
+          "Recorrido por las murallas poligonales, en parte transitable a pie",
+          "Acrópolis con la iglesia de San Pietro sobre el podio del templo de Juno Moneta y la gran cisterna romana",
+          "Museo arqueológico municipal (horario a verificar)"
+        ],
+        "kids": "Las murallas «ciclópeas», que según la leyenda solo podían construir gigantes, son el gancho perfecto: recorrerlas se convierte en una pequeña excursión buscando el bloque más grande. En Segni se descubre además qué es el opus signinum, que lleva el nombre de la ciudad.",
+        "tips": [
+          "El centro está en una colina, con callejuelas empinadas",
+          "Museo y acrópolis: horarios a verificar con el Comune",
+          "Buena parada camino de Cori o Carpineto"
+        ],
+        "food": "Trattorias en el centro; a finales de octubre, Sagra del Marrone (castañas).",
+        "verdict": "Interesante para aficionados a la arqueología, pero por sí sola no justifica la excursión."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari e prezzo del Museo archeologico di Segni e accesso all'acropoli",
+        "en": "Segni archaeological museum hours/price and access to the acropolis",
+        "es": "Horario y precio del museo arqueológico de Segni y acceso a la acrópolis"
+      }
+    ],
+    "sources": []
+  },
+  "sermoneta": {
+    "priority": "A",
+    "visit_h": 3,
+    "themes": [
+      "castle",
+      "medieval",
+      "village",
+      "faith"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 8,
+    "free_u18": false,
+    "train": false,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12
+    ],
+    "booking": true,
+    "web": [
+      "https://www.giardinodininfa.eu/collections/castello-caetani-di-sermoneta"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Il borgo medievale più completo a sud di Roma, dominato dal Castello Caetani",
+        "summary": "Sermoneta è un borgo di pietra intatto, con vicoli, archi e scalinate che salgono fino al Castello Caetani, una delle fortezze meglio conservate del Lazio. La sua storia passa anche per i Borgia, che lo tolsero ai Caetani intorno al 1500. A pochi chilometri c'è l'Abbazia cistercense di Valvisciolo.",
+        "see": [
+          "Castello Caetani: torri, mura, mastio e sale storiche, con visita guidata",
+          "Vicoli, archi e porte del borgo e la cattedrale di Santa Maria",
+          "Mura e scorci sulla pianura pontina fino al mare",
+          "Abbazia di Valvisciolo (cistercense), sulla strada per Bassiano: nel chiostro il misterioso «quadrato del Sator»"
+        ],
+        "kids": "Il castello è il più «da film» della zona: torri, camminamenti e la storia dei Borgia. Nel borgo si può organizzare una caccia al tesoro tra archi e stemmi; a Valvisciolo i ragazzi possono provare a decifrare il quadrato magico del Sator.",
+        "tips": [
+          "Castello solo con visita guidata, nei giorni di apertura ufficiali (soprattutto weekend e festivi): 8 € + 0,25 € di prevendita online sul sito della Fondazione Caetani; gratis fino a 11 anni con un genitore; gruppi su richiesta",
+          "Lasciare il mezzo nei parcheggi sotto il paese e salire a piedi: il centro è pedonale e ripido",
+          "A Valvisciolo silenzio e abbigliamento adeguato: è un monastero abitato",
+          "Sotto Natale il borgo si anima con eventi e presepi (da verificare)"
+        ],
+        "food": "Trattorie nel borgo con cucina dei Lepini; picnic possibile fuori dalle mura.",
+        "verdict": "Se scegli un solo borgo a sud di Roma, è questo: castello, atmosfera e panorama."
+      },
+      "en": {
+        "tagline": "The most complete medieval village south of Rome, crowned by the Caetani Castle",
+        "summary": "Sermoneta is an intact stone village, with alleys, arches and stairways climbing up to the Caetani Castle, one of the best-preserved fortresses in Lazio. Its story includes the Borgias, who took it from the Caetani around 1500. A few kilometres away is the Cistercian Abbey of Valvisciolo.",
+        "see": [
+          "Caetani Castle: towers, walls, keep and historic rooms, by guided tour",
+          "Alleys, arches and gates of the village and the cathedral of Santa Maria",
+          "Walls and views over the Pontine plain to the sea",
+          "Valvisciolo Abbey (Cistercian), on the road to Bassiano: the mysterious «Sator square» in the cloister"
+        ],
+        "kids": "The castle is the most «movie-like» in the area: towers, walkways and the Borgia story. In the village you can run a treasure hunt among arches and coats of arms; at Valvisciolo the kids can try to decode the Sator magic square.",
+        "tips": [
+          "Castle by guided tour only, on official opening days (mainly weekends and holidays): €8 + €0.25 online booking fee on the Caetani Foundation website; free up to 11 with a parent; groups on request",
+          "Leave the vehicle in the car parks below the village and walk up: the centre is pedestrian and steep",
+          "At Valvisciolo keep silence and dress appropriately: monks live there",
+          "Around Christmas the village hosts events and nativity scenes (to be checked)"
+        ],
+        "food": "Trattorias in the village with Lepini cooking; picnic possible outside the walls.",
+        "verdict": "If you pick just one village south of Rome, make it this one: castle, atmosphere and views."
+      },
+      "es": {
+        "tagline": "El pueblo medieval más completo al sur de Roma, coronado por el Castillo Caetani",
+        "summary": "Sermoneta es un pueblo de piedra intacto, con callejuelas, arcos y escalinatas que suben hasta el Castillo Caetani, una de las fortalezas mejor conservadas del Lacio. Su historia pasa también por los Borgia, que se lo quitaron a los Caetani hacia 1500. A pocos kilómetros está la abadía cisterciense de Valvisciolo.",
+        "see": [
+          "Castillo Caetani: torres, murallas, torre del homenaje y salas históricas, con visita guiada",
+          "Callejuelas, arcos y puertas del pueblo y la catedral de Santa Maria",
+          "Murallas y vistas sobre la llanura pontina hasta el mar",
+          "Abadía de Valvisciolo (cisterciense), en la carretera a Bassiano: en el claustro, el misterioso «cuadrado Sator»"
+        ],
+        "kids": "El castillo es el más «de película» de la zona: torres, adarves y la historia de los Borgia. En el pueblo se puede organizar una gincana entre arcos y escudos; en Valvisciolo los chavales pueden intentar descifrar el cuadrado mágico Sator.",
+        "tips": [
+          "Castillo solo con visita guiada, en los días de apertura oficiales (sobre todo fines de semana y festivos): 8 € + 0,25 € de gastos online en la web de la Fundación Caetani; gratis hasta 11 años con un progenitor; grupos a petición",
+          "Deja el vehículo en los aparcamientos bajo el pueblo y sube a pie: el centro es peatonal y empinado",
+          "En Valvisciolo, silencio y ropa adecuada: es un monasterio habitado",
+          "En Navidad el pueblo se anima con eventos y belenes (a verificar)"
+        ],
+        "food": "Trattorias en el pueblo con cocina de los Lepinos; picnic posible fuera de las murallas.",
+        "verdict": "Si eliges un solo pueblo al sur de Roma, que sea este: castillo, ambiente y vistas."
+      }
+    },
+    "verify": [
+      {
+        "it": "Calendario e orari delle visite guidate al Castello Caetani",
+        "en": "Caetani Castle guided-tour calendar and times",
+        "es": "Calendario y horarios de las visitas guiadas al Castillo Caetani"
+      },
+      {
+        "it": "Orari di visita dell'Abbazia di Valvisciolo",
+        "en": "Valvisciolo Abbey visiting hours",
+        "es": "Horario de visita de la Abadía de Valvisciolo"
+      }
+    ],
+    "sources": [
+      "https://www.giardinodininfa.eu/collections/castello-caetani-di-sermoneta",
+      "https://www.giardinodininfa.eu/pages/contributi-di-ingresso"
+    ]
+  },
+  "ninfa": {
+    "priority": "A",
+    "visit_h": 1.5,
+    "themes": [
+      "garden",
+      "nature",
+      "medieval"
+    ],
+    "kids": 2,
+    "effort": 1,
+    "cost": 16,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "booking": true,
+    "web": [
+      "https://www.giardinodininfa.eu"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Il giardino romantico nato tra le rovine di una città medievale (solo in alcuni giorni)",
+        "summary": "Il Giardino di Ninfa è un giardino all'inglese creato dai Caetani tra le rovine della città medievale di Ninfa, con un fiume limpidissimo, ponticelli, torri e chiese avvolte dalle rose. È considerato uno dei giardini più belli del mondo. Apre però solo in giornate selezionate tra primavera e autunno, con prenotazione online obbligatoria e visita in gruppo.",
+        "see": [
+          "Rovine della città medievale (chiese, torre, municipio) tra rose, glicini e alberi rari",
+          "Il fiume Ninfa, trasparente, con ponticelli e cascatelle",
+          "Il laghetto e il castello con la torre",
+          "Parco Pantanello, oasi naturalistica accanto al giardino (aperture separate)"
+        ],
+        "kids": "È bellissimo ma si visita in gruppo con guida, a passo lento e senza uscire dal percorso: ai ragazzi più grandi piace se si prepara prima la storia della città abbandonata. Per i più vivaci meglio abbinarlo a qualcosa di movimentato, come le rovine di Norba o il castello di Sermoneta.",
+        "tips": [
+          "Aperto solo in giornate selezionate tra fine marzo e inizio novembre; il calendario 2027 non è ancora pubblicato (da verificare)",
+          "Prenotazione online obbligatoria: 15 € + 0,75 € di prevendita; gratis fino a 11 anni con un genitore; biglietti legati alla data e non rimborsabili",
+          "Gruppi organizzati: visita guidata su richiesta anche fuori dalle giornate ufficiali (modulo sul sito); le scuole hanno una procedura a parte",
+          "Vietato portare cibo nel giardino; parcheggio gratuito, ma nei giorni di apertura il posto per i pullman non è garantito"
+        ],
+        "food": "Bar e area ristoro all'uscita (tavoli su prenotazione); per il picnic meglio Norma o Sermoneta.",
+        "verdict": "Uno spettacolo unico, soprattutto in primavera, ma legato a calendario e prenotazione: organizzalo per tempo e con un piano B."
+      },
+      "en": {
+        "tagline": "The romantic garden grown among the ruins of a medieval town (open on few days)",
+        "summary": "The Giardino di Ninfa is an English-style garden created by the Caetani family among the ruins of the medieval town of Ninfa, with a crystal-clear river, small bridges, towers and churches covered in roses. It is considered one of the most beautiful gardens in the world. However, it opens only on selected days between spring and autumn, with mandatory online booking and group visits.",
+        "see": [
+          "Ruins of the medieval town (churches, tower, town hall) among roses, wisteria and rare trees",
+          "The clear Ninfa river with small bridges and cascades",
+          "The small lake and the castle with its tower",
+          "Parco Pantanello, a nature reserve next to the garden (separate opening days)"
+        ],
+        "kids": "It is stunning but visited in a guided group, at a slow pace and without leaving the path: older kids enjoy it more if you prepare the story of the abandoned town beforehand. For livelier groups, pair it with something active such as the ruins of Norba or Sermoneta castle.",
+        "tips": [
+          "Open only on selected days between late March and early November; the 2027 calendar is not published yet (to be checked)",
+          "Mandatory online booking: €15 + €0.75 fee; free up to 11 with a parent; tickets are date-specific and non-refundable",
+          "Organised groups: guided visits on request even outside official days (form on the website); schools follow a separate procedure",
+          "No food allowed in the garden; free parking, but coach parking is not guaranteed on opening days"
+        ],
+        "food": "Café and refreshment area at the exit (tables by reservation); for a picnic, Norma or Sermoneta are better.",
+        "verdict": "A unique sight, especially in spring, but tied to the calendar and booking: plan early and keep a plan B."
+      },
+      "es": {
+        "tagline": "El jardín romántico nacido entre las ruinas de una ciudad medieval (solo algunos días)",
+        "summary": "El Giardino di Ninfa es un jardín de estilo inglés creado por los Caetani entre las ruinas de la ciudad medieval de Ninfa, con un río cristalino, puentecillos, torres e iglesias cubiertas de rosas. Está considerado uno de los jardines más bonitos del mundo. Pero solo abre en días seleccionados entre primavera y otoño, con reserva online obligatoria y visita en grupo.",
+        "see": [
+          "Ruinas de la ciudad medieval (iglesias, torre, ayuntamiento) entre rosas, glicinias y árboles raros",
+          "El río Ninfa, transparente, con puentecillos y cascadas",
+          "El pequeño lago y el castillo con su torre",
+          "Parco Pantanello, oasis natural junto al jardín (apertura aparte)"
+        ],
+        "kids": "Es precioso, pero se visita en grupo con guía, a paso lento y sin salir del recorrido: a los mayores les gusta más si antes se prepara la historia de la ciudad abandonada. Para los más movidos, mejor combinarlo con algo activo, como las ruinas de Norba o el castillo de Sermoneta.",
+        "tips": [
+          "Abre solo en días seleccionados entre finales de marzo y principios de noviembre; el calendario 2027 aún no está publicado (a verificar)",
+          "Reserva online obligatoria: 15 € + 0,75 € de gastos; gratis hasta 11 años con un progenitor; entradas para una fecha concreta y no reembolsables",
+          "Grupos organizados: visita guiada a petición incluso fuera de los días oficiales (formulario en la web); los colegios tienen otro procedimiento",
+          "Prohibido entrar comida en el jardín; aparcamiento gratuito, pero en días de apertura no se garantiza sitio para autobuses"
+        ],
+        "food": "Bar y zona de descanso a la salida (mesas con reserva); para picnic, mejor Norma o Sermoneta.",
+        "verdict": "Un espectáculo único, sobre todo en primavera, pero atado a calendario y reserva: organízalo con tiempo y con un plan B."
+      }
+    },
+    "verify": [
+      {
+        "it": "Calendario di apertura 2027 del Giardino di Ninfa",
+        "en": "Giardino di Ninfa 2027 opening calendar",
+        "es": "Calendario de apertura 2027 del Giardino di Ninfa"
+      },
+      {
+        "it": "Condizioni e prezzi delle visite guidate per gruppi fuori calendario",
+        "en": "Conditions and prices of off-calendar guided group visits",
+        "es": "Condiciones y precios de las visitas guiadas para grupos fuera de calendario"
+      }
+    ],
+    "sources": [
+      "https://www.giardinodininfa.eu/",
+      "https://www.giardinodininfa.eu/pages/contributi-di-ingresso",
+      "https://www.giardinodininfa.eu/pages/prenotazione-gruppi-1",
+      "https://www.giardinodininfa.eu/pages/informazioni-utili-sulla-visita"
+    ]
+  },
+  "norma": {
+    "priority": "B",
+    "visit_h": 1.5,
+    "themes": [
+      "roman",
+      "panorama",
+      "village",
+      "history"
+    ],
+    "kids": 3,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [
+      "https://comune.norma.lt.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Paese a strapiombo sulla pianura e la città antica di Norba, con vista su Ninfa",
+        "summary": "Norma è un paese-balcone sul ciglio dei Monti Lepini, con una vista che va dalla pianura pontina al mare e al Circeo. Poco fuori ci sono i resti di Norba, città latina distrutta da Silla nell'82 a.C., con mura poligonali, porte e acropoli sparse in un grande pianoro. Dall'alto si vede anche il Giardino di Ninfa.",
+        "see": [
+          "Parco archeologico dell'antica Norba: mura poligonali, Porta Maggiore, acropoli e strade lastricate (accesso libero, da verificare)",
+          "Belvedere sul Giardino di Ninfa e sulla pianura fino al Circeo",
+          "Museo archeologico di Norma con i reperti di Norba (orari da verificare)",
+          "Pendio di decollo per parapendio e deltaplano: nei giorni giusti si vedono i voli"
+        ],
+        "kids": "Norba è perfetta per un gioco a squadre tipo «assedio alla città»: grandi spazi, mura e porte da esplorare in libertà. Spesso si vedono i parapendii decollare. È anche un ottimo posto per il pranzo al sacco con vista.",
+        "tips": [
+          "Area archeologica all'aperto e senza ombra: in estate acqua e cappelli",
+          "Parcheggio vicino all'ingresso di Norba (gratuito secondo le fonti, da verificare)",
+          "Lega bene Cori, Ninfa e Sermoneta; se Ninfa è chiusa, da qui la vedi almeno dall'alto"
+        ],
+        "food": "Pranzo al sacco nei prati di Norba; a fine ottobre Festa della Castagna in paese.",
+        "verdict": "Sottovalutata: spazio, rovine e panorama ne fanno una delle tappe più adatte ai ragazzi nei Lepini."
+      },
+      "en": {
+        "tagline": "A cliff-edge village over the plain and ancient Norba, with a view of Ninfa",
+        "summary": "Norma is a balcony village on the edge of the Lepini mountains, with views from the Pontine plain to the sea and Monte Circeo. Just outside lie the remains of Norba, a Latin city destroyed by Sulla in 82 BC, with polygonal walls, gates and an acropolis spread over a wide plateau. From above you can also see the Giardino di Ninfa.",
+        "see": [
+          "Archaeological park of ancient Norba: polygonal walls, Porta Maggiore, acropolis and paved streets (free access, to be checked)",
+          "Viewpoint over the Giardino di Ninfa and the plain to Monte Circeo",
+          "Norma archaeological museum with finds from Norba (hours to be checked)",
+          "Paragliding and hang-gliding launch slope: on the right days you can watch the flights"
+        ],
+        "kids": "Norba is perfect for a team game like «siege of the city»: wide open spaces, walls and gates to explore freely. Paragliders are often seen taking off. It is also a great spot for a packed lunch with a view.",
+        "tips": [
+          "Open-air site with no shade: water and hats in summer",
+          "Parking near the Norba entrance (free according to sources, to be checked)",
+          "Links Cori, Ninfa and Sermoneta well; if Ninfa is closed, at least you see it from above"
+        ],
+        "food": "Packed lunch in the Norba meadows; chestnut festival in the village at the end of October.",
+        "verdict": "Underrated: space, ruins and views make it one of the best stops for teenagers in the Lepini."
+      },
+      "es": {
+        "tagline": "Pueblo colgado sobre la llanura y la antigua Norba, con vistas a Ninfa",
+        "summary": "Norma es un pueblo-balcón al borde de los montes Lepinos, con vistas desde la llanura pontina hasta el mar y el Circeo. Muy cerca están los restos de Norba, ciudad latina destruida por Sila en el 82 a.C., con murallas poligonales, puertas y acrópolis repartidas por una amplia meseta. Desde arriba se ve también el Giardino di Ninfa.",
+        "see": [
+          "Parque arqueológico de la antigua Norba: murallas poligonales, Porta Maggiore, acrópolis y calles empedradas (acceso libre, a verificar)",
+          "Mirador sobre el Giardino di Ninfa y la llanura hasta el Circeo",
+          "Museo arqueológico de Norma con hallazgos de Norba (horario a verificar)",
+          "Ladera de despegue de parapente y ala delta: los días buenos se ven los vuelos"
+        ],
+        "kids": "Norba es perfecta para un juego por equipos tipo «asedio a la ciudad»: grandes espacios, murallas y puertas para explorar con libertad. A menudo se ven despegar parapentes. También es un sitio estupendo para comer de picnic con vistas.",
+        "tips": [
+          "Zona arqueológica al aire libre y sin sombra: en verano, agua y gorras",
+          "Aparcamiento cerca de la entrada de Norba (gratuito según las fuentes, a verificar)",
+          "Enlaza bien Cori, Ninfa y Sermoneta; si Ninfa está cerrado, al menos lo ves desde arriba"
+        ],
+        "food": "Picnic en los prados de Norba; a finales de octubre, Fiesta de la Castaña en el pueblo.",
+        "verdict": "Infravalorada: espacio, ruinas y vistas la convierten en una de las mejores paradas para chavales en los Lepinos."
+      }
+    },
+    "verify": [
+      {
+        "it": "Accesso e orari del parco archeologico di Norba e del museo di Norma",
+        "en": "Access and hours of the Norba archaeological park and Norma museum",
+        "es": "Acceso y horario del parque arqueológico de Norba y del museo de Norma"
+      }
+    ],
+    "sources": [
+      "https://www.italia.it/it/lazio/norma/parco-archeologico-dell-antica-norba",
+      "https://museionline.info/lazio-musei-monumenti/parco-archeologico-di-norba",
+      "https://fondoambiente.it/luoghi/parco-archeologico-di-norba"
+    ]
+  },
+  "carpineto": {
+    "priority": "C",
+    "visit_h": 2,
+    "themes": [
+      "hike",
+      "nature",
+      "faith",
+      "village"
+    ],
+    "kids": 2,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      5,
+      6,
+      7,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [
+      "https://www.comune.carpinetoromano.rm.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Il paese di papa Leone XIII, porta d'accesso ai sentieri del Monte Semprevisa",
+        "summary": "Carpineto Romano è un borgo di montagna dei Lepini, paese natale di papa Leone XIII (Gioacchino Pecci, nato nel 1810), il papa dell'enciclica Rerum Novarum. Il centro è raccolto e tranquillo. Il motivo migliore per venire con un gruppo è la montagna: prati, faggete e sentieri verso il Monte Semprevisa, la vetta più alta dei Lepini.",
+        "see": [
+          "Palazzo Pecci e i luoghi di Leone XIII nel centro storico (visite da verificare)",
+          "Chiese e vicoli del borgo medievale",
+          "Pian della Faggeta: prati e boschi di faggio per picnic e giochi",
+          "Sentiero verso il Monte Semprevisa: escursione vera, per gruppi allenati (percorso e tempi da verificare)"
+        ],
+        "kids": "In paese i ragazzi si annoiano presto, in montagna no: prati per giocare a pallone, faggete e, per i più allenati, l'escursione verso il Semprevisa. Per un gruppo di fede, la figura di Leone XIII e della Rerum Novarum si può raccontare sul posto.",
+        "tips": [
+          "Strade di montagna strette: in inverno possibili neve e ghiaccio",
+          "Per l'escursione servono scarponcini, acqua e un accompagnatore che conosca il percorso",
+          "Orari di visita di Palazzo Pecci da verificare con il Comune"
+        ],
+        "food": "Castagne in autunno e tartufo nero a fine inverno (sagra a febbraio); picnic nei prati di montagna.",
+        "verdict": "Da scegliere per una gita natura o per conoscere Leone XIII: il borgo da solo non basta."
+      },
+      "en": {
+        "tagline": "Pope Leo XIII's home town, gateway to the Monte Semprevisa trails",
+        "summary": "Carpineto Romano is a mountain village in the Lepini, birthplace of Pope Leo XIII (Gioacchino Pecci, born 1810), the pope of the encyclical Rerum Novarum. The centre is compact and quiet. The best reason to come with a group is the mountain: meadows, beech woods and trails towards Monte Semprevisa, the highest peak of the Lepini.",
+        "see": [
+          "Palazzo Pecci and the places of Leo XIII in the old town (visits to be checked)",
+          "Churches and alleys of the medieval village",
+          "Pian della Faggeta: meadows and beech woods for picnics and games",
+          "Trail towards Monte Semprevisa: a real hike for fit groups (route and timing to be checked)"
+        ],
+        "kids": "In the village teenagers get bored quickly, but not in the mountains: meadows for football, beech woods and, for the fittest, the hike towards Semprevisa. For a faith group, the story of Leo XIII and Rerum Novarum can be told on the spot.",
+        "tips": [
+          "Narrow mountain roads: snow and ice possible in winter",
+          "For the hike you need boots, water and a leader who knows the route",
+          "Check Palazzo Pecci visiting hours with the Comune"
+        ],
+        "food": "Chestnuts in autumn and black truffle in late winter (festival in February); picnic in the mountain meadows.",
+        "verdict": "Pick it for a nature day or to learn about Leo XIII: the village alone is not enough."
+      },
+      "es": {
+        "tagline": "El pueblo del papa León XIII, puerta a los senderos del Monte Semprevisa",
+        "summary": "Carpineto Romano es un pueblo de montaña de los Lepinos, cuna del papa León XIII (Gioacchino Pecci, nacido en 1810), el papa de la encíclica Rerum Novarum. El centro es recogido y tranquilo. El mejor motivo para venir con un grupo es la montaña: prados, hayedos y senderos hacia el Monte Semprevisa, la cima más alta de los Lepinos.",
+        "see": [
+          "Palazzo Pecci y los lugares de León XIII en el casco antiguo (visitas a verificar)",
+          "Iglesias y callejuelas del pueblo medieval",
+          "Pian della Faggeta: prados y hayedos para picnic y juegos",
+          "Sendero hacia el Monte Semprevisa: excursión de verdad, para grupos en forma (recorrido y tiempos a verificar)"
+        ],
+        "kids": "En el pueblo los chavales se aburren pronto, en la montaña no: prados para jugar al fútbol, hayedos y, para los más en forma, la excursión hacia el Semprevisa. Para un grupo de fe, la figura de León XIII y la Rerum Novarum se puede contar allí mismo.",
+        "tips": [
+          "Carreteras de montaña estrechas: en invierno puede haber nieve y hielo",
+          "Para la excursión: botas, agua y un acompañante que conozca el recorrido",
+          "Horario de visita del Palazzo Pecci a verificar con el Comune"
+        ],
+        "food": "Castañas en otoño y trufa negra a finales de invierno (fiesta en febrero); picnic en los prados de montaña.",
+        "verdict": "Para una excursión de naturaleza o para conocer a León XIII: el pueblo solo no basta."
+      }
+    },
+    "verify": [
+      {
+        "it": "Visite a Palazzo Pecci (casa natale di Leone XIII)",
+        "en": "Visits to Palazzo Pecci (Leo XIII's birthplace)",
+        "es": "Visitas al Palazzo Pecci (casa natal de León XIII)"
+      },
+      {
+        "it": "Sentiero, dislivello e tempi per il Monte Semprevisa",
+        "en": "Trail, elevation gain and timing for Monte Semprevisa",
+        "es": "Sendero, desnivel y tiempos al Monte Semprevisa"
+      }
+    ],
+    "sources": []
+  },
+  "bassiano": {
+    "priority": "B",
+    "visit_h": 1.5,
+    "themes": [
+      "village",
+      "medieval",
+      "food",
+      "panorama"
+    ],
+    "kids": 1,
+    "effort": 2,
+    "cost": 0,
+    "free_u18": false,
+    "train": false,
+    "rain": false,
+    "months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "booking": false,
+    "web": [],
+    "text": {
+      "it": {
+        "tagline": "Borgo a chiocciola sui Lepini, patria di Aldo Manuzio e del prosciutto",
+        "summary": "Bassiano è un borgo medievale costruito a spirale intorno al colle, con mura e torri ancora ben visibili. È il paese natale di Aldo Manuzio, il grande tipografo del Rinascimento che diffuse il carattere corsivo e i libri in piccolo formato. È famoso per il suo prosciutto. Attenzione: non è il paese più alto della provincia di Latina (lo è Rocca Massima).",
+        "see": [
+          "Il borgo a chiocciola con mura e torri medievali",
+          "Museo delle Scritture dedicato ad Aldo Manuzio (orari da verificare)",
+          "Scorci sulla pianura pontina",
+          "Sentieri dei Monti Lepini che partono dal paese"
+        ],
+        "kids": "Per i ragazzi è una tappa breve: funziona la sfida «chi arriva per primo in cima alla chiocciola» e, al museo, la storia di come si stampavano i libri prima dei computer. Da abbinare a Sermoneta.",
+        "tips": [
+          "Parcheggiare fuori dalle mura: dentro vicoli stretti e in salita",
+          "Museo con aperture limitate: telefonare prima (da verificare)",
+          "A fine luglio Sagra del Prosciutto (da verificare)"
+        ],
+        "food": "Prosciutto di Bassiano e salumi nelle botteghe; panini da portare per il picnic.",
+        "verdict": "Carino e autentico, ma da solo non basta: abbinalo a Sermoneta e Valvisciolo."
+      },
+      "en": {
+        "tagline": "Spiral village in the Lepini, home of Aldus Manutius and cured ham",
+        "summary": "Bassiano is a medieval village built in a spiral around its hill, with walls and towers still clearly visible. It is the birthplace of Aldus Manutius (Aldo Manuzio), the great Renaissance printer who spread italic type and small-format books. It is famous for its prosciutto. Note: it is not the highest town in the province of Latina (that is Rocca Massima).",
+        "see": [
+          "The spiral village with medieval walls and towers",
+          "Museo delle Scritture, dedicated to Aldus Manutius (hours to be checked)",
+          "Views over the Pontine plain",
+          "Lepini mountain trails starting from the village"
+        ],
+        "kids": "For teenagers it is a short stop: try the challenge «who reaches the top of the spiral first» and, at the museum, the story of how books were printed before computers. Combine it with Sermoneta.",
+        "tips": [
+          "Park outside the walls: narrow, steep alleys inside",
+          "Museum with limited opening: phone ahead (to be checked)",
+          "Prosciutto festival at the end of July (to be checked)"
+        ],
+        "food": "Bassiano prosciutto and cured meats in the shops; sandwiches to take for a picnic.",
+        "verdict": "Pretty and authentic, but not enough on its own: combine it with Sermoneta and Valvisciolo."
+      },
+      "es": {
+        "tagline": "Pueblo en espiral en los Lepinos, cuna de Aldo Manuzio y del jamón",
+        "summary": "Bassiano es un pueblo medieval construido en espiral alrededor de su colina, con murallas y torres todavía muy visibles. Es la cuna de Aldo Manuzio, el gran impresor del Renacimiento que difundió la letra cursiva y los libros de pequeño formato. Es famoso por su jamón. Ojo: no es el pueblo más alto de la provincia de Latina (lo es Rocca Massima).",
+        "see": [
+          "El pueblo en espiral con murallas y torres medievales",
+          "Museo delle Scritture dedicado a Aldo Manuzio (horario a verificar)",
+          "Vistas sobre la llanura pontina",
+          "Senderos de los montes Lepinos que salen del pueblo"
+        ],
+        "kids": "Para los chavales es una parada corta: funciona el reto «quién llega antes a lo alto de la espiral» y, en el museo, la historia de cómo se imprimían los libros antes de los ordenadores. Para combinar con Sermoneta.",
+        "tips": [
+          "Aparca fuera de las murallas: dentro, callejuelas estrechas y en cuesta",
+          "Museo con apertura limitada: llama antes (a verificar)",
+          "A finales de julio, Sagra del Prosciutto (a verificar)"
+        ],
+        "food": "Jamón de Bassiano y embutidos en las tiendas; bocadillos para el picnic.",
+        "verdict": "Bonito y auténtico, pero solo no basta: combínalo con Sermoneta y Valvisciolo."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari del Museo delle Scritture Aldo Manuzio",
+        "en": "Museo delle Scritture Aldo Manuzio opening hours",
+        "es": "Horario del Museo delle Scritture Aldo Manuzio"
+      }
+    ],
+    "sources": []
+  },
+  "fossanova": {
+    "priority": "B",
+    "visit_h": 1.5,
+    "themes": [
+      "faith",
+      "medieval",
+      "history",
+      "art"
+    ],
+    "kids": 2,
+    "effort": 1,
+    "cost": 0,
+    "free_u18": false,
+    "train": false,
+    "rain": true,
+    "months": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [
+      "https://cultura.gov.it/luogo/abbazia-di-fossanova"
+    ],
+    "text": {
+      "it": {
+        "tagline": "L'abbazia cistercense dove morì San Tommaso d'Aquino",
+        "summary": "Fossanova è una delle abbazie cistercensi più antiche e pure d'Italia, consacrata nel 1208: chiesa gotica spoglia e luminosa, chiostro, sala capitolare e refettorio. Qui morì San Tommaso d'Aquino il 7 marzo 1274, in viaggio verso il Concilio di Lione, e si visita la stanza della sua morte. Intorno, un piccolo borgo medievale silenzioso.",
+        "see": [
+          "Chiesa abbaziale gotico-cistercense, senza decorazioni: luce e proporzioni",
+          "Chiostro con colonnine e capitelli diversi l'uno dall'altro",
+          "Sala capitolare, refettorio e ambienti della vita dei monaci",
+          "Stanza di San Tommaso d'Aquino, dove morì nel 1274",
+          "Il borgo di Fossanova intorno all'abbazia"
+        ],
+        "kids": "Con una buona introduzione (chi erano i cistercensi, com'era una giornata in abbazia, chi era San Tommaso) diventa interessante anche per i ragazzi. Nel chiostro si può fare una caccia ai dettagli: capitelli, simboli, colonne tutte diverse. Il prato e il borgo permettono una pausa tranquilla.",
+        "tips": [
+          "Ingresso gratuito; aperto tutti i giorni, orari da verificare (le fonti indicano circa 8–18 in inverno, più tardi d'estate)",
+          "Durante le funzioni non si visita la chiesa; visite guidate su prenotazione telefonica per gruppi di almeno 10 persone",
+          "Abbigliamento adeguato e silenzio: è un luogo di culto",
+          "Le spoglie del santo sono a Tolosa dal 1369: qui si visita il luogo della sua morte"
+        ],
+        "food": "Trattorie nel borgo e a Priverno; pranzo al sacco nei dintorni.",
+        "verdict": "Imperdibile per un gruppo di fede o per chi studia il Medioevo; per gli altri è una sosta di un'ora."
+      },
+      "en": {
+        "tagline": "The Cistercian abbey where Saint Thomas Aquinas died",
+        "summary": "Fossanova is one of Italy's oldest and purest Cistercian abbeys, consecrated in 1208: a bare, luminous Gothic church, cloister, chapter house and refectory. Saint Thomas Aquinas died here on 7 March 1274, on his way to the Council of Lyon, and you can visit the room where he died. Around it lies a small, quiet medieval hamlet.",
+        "see": [
+          "Gothic-Cistercian abbey church without decoration: light and proportions",
+          "Cloister with small columns and capitals all different from each other",
+          "Chapter house, refectory and the rooms of monastic life",
+          "Room of Saint Thomas Aquinas, where he died in 1274",
+          "The hamlet of Fossanova around the abbey"
+        ],
+        "kids": "With a good introduction (who the Cistercians were, what a day in the abbey was like, who Saint Thomas was) it becomes interesting for teenagers too. In the cloister try a detail hunt: capitals, symbols, columns that are all different. The lawn and the hamlet allow a quiet break.",
+        "tips": [
+          "Free entry; open daily, hours to be checked (sources give roughly 8–18 in winter, later in summer)",
+          "The church cannot be visited during services; guided tours by phone booking for groups of at least 10",
+          "Dress appropriately and keep silence: it is a place of worship",
+          "The saint's remains have been in Toulouse since 1369: here you visit the place where he died"
+        ],
+        "food": "Trattorias in the hamlet and in Priverno; packed lunch nearby.",
+        "verdict": "A must for a faith group or anyone studying the Middle Ages; for others, a one-hour stop."
+      },
+      "es": {
+        "tagline": "La abadía cisterciense donde murió Santo Tomás de Aquino",
+        "summary": "Fossanova es una de las abadías cistercienses más antiguas y puras de Italia, consagrada en 1208: iglesia gótica desnuda y luminosa, claustro, sala capitular y refectorio. Aquí murió Santo Tomás de Aquino el 7 de marzo de 1274, de camino al Concilio de Lyon, y se visita la habitación donde murió. Alrededor, una pequeña aldea medieval silenciosa.",
+        "see": [
+          "Iglesia abacial gótico-cisterciense, sin decoración: luz y proporciones",
+          "Claustro con columnillas y capiteles distintos entre sí",
+          "Sala capitular, refectorio y estancias de la vida monástica",
+          "Habitación de Santo Tomás de Aquino, donde murió en 1274",
+          "La aldea de Fossanova alrededor de la abadía"
+        ],
+        "kids": "Con una buena introducción (quiénes eran los cistercienses, cómo era un día en la abadía, quién era Santo Tomás) resulta interesante también para los chavales. En el claustro se puede hacer una búsqueda de detalles: capiteles, símbolos, columnas todas distintas. El prado y la aldea permiten una pausa tranquila.",
+        "tips": [
+          "Entrada gratuita; abre todos los días, horario a verificar (las fuentes indican aprox. 8–18 en invierno, más tarde en verano)",
+          "Durante las celebraciones no se visita la iglesia; visitas guiadas con reserva telefónica para grupos de al menos 10 personas",
+          "Ropa adecuada y silencio: es un lugar de culto",
+          "Los restos del santo están en Toulouse desde 1369: aquí se visita el lugar de su muerte"
+        ],
+        "food": "Trattorias en la aldea y en Priverno; picnic en los alrededores.",
+        "verdict": "Imprescindible para un grupo de fe o para quien estudia la Edad Media; para los demás, una parada de una hora."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari di apertura dell'abbazia e delle funzioni",
+        "en": "Abbey opening hours and service times",
+        "es": "Horario de la abadía y de las celebraciones"
+      }
+    ],
+    "sources": [
+      "https://cultura.gov.it/luogo/abbazia-di-fossanova",
+      "https://www.viaggiando-italia.it/abbazia-di-fossanova-una-mini-guida-per-organizzare-una-visita/"
+    ]
+  },
+  "nettuno": {
+    "priority": "B",
+    "visit_h": 4,
+    "themes": [
+      "history",
+      "faith",
+      "sea",
+      "medieval"
+    ],
+    "kids": 2,
+    "effort": 1,
+    "cost": 0,
+    "free_u18": false,
+    "train": true,
+    "rain": true,
+    "months": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "booking": false,
+    "web": [
+      "https://www.abmc.gov/cemeteries-memorials/about-sicily-rome-american-cemetery/",
+      "https://www.sbarcodianzio.it",
+      "https://www.comune.nettuno.roma.it"
+    ],
+    "text": {
+      "it": {
+        "tagline": "Lo sbarco del 1944, il cimitero americano e il santuario di Santa Maria Goretti, sul mare",
+        "summary": "Nettuno e Anzio sono due cittadine di mare legate allo sbarco alleato del 22 gennaio 1944. A Nettuno ci sono il grande Cimitero americano (Sicily-Rome American Cemetery), il borgo medievale con il Forte Sangallo e il santuario dove riposa Santa Maria Goretti; ad Anzio il Museo dello Sbarco e il porto. Storia, fede e mare, raggiungibili anche in treno.",
+        "see": [
+          "Sicily-Rome American Cemetery: 7.845 sepolture e 3.095 nomi di dispersi, centro visitatori con filmati e storie personali; gratuito",
+          "Santuario di Nostra Signora delle Grazie e Santa Maria Goretti: la tomba della giovane santa, morta nel 1902 a 11 anni",
+          "Borgo medievale di Nettuno e Forte Sangallo (inizio Cinquecento), con antiquarium e sezione sullo sbarco",
+          "Museo dello Sbarco di Anzio a Villa Adele: divise, armi e documenti della battaglia (gratuito)",
+          "Anzio: porto, lungomare e resti della villa imperiale di Nerone, che qui nacque",
+          "Cimiteri di guerra del Commonwealth ad Anzio"
+        ],
+        "kids": "Al cimitero americano i ragazzi restano colpiti dalla distesa di croci e dalle storie del centro visitatori: preparare prima un piccolo lavoro sullo sbarco rende la visita molto intensa. Per un gruppo giovanile, la storia di Marietta Goretti, ragazza di 11 anni, è un tema di fede vicino a loro. Poi pausa sulla spiaggia o sul molo.",
+        "tips": [
+          "Cimitero americano: aperto tutti i giorni 9–17 (ultimo ingresso 16:45), chiuso 25 dicembre e 1° gennaio; gratuito e senza prenotazione. Comportamento rispettoso: niente corse né giochi",
+          "Museo dello Sbarco di Anzio: gratuito, secondo alcune fonti chiuso lunedì e mercoledì e aperto mattina e tardo pomeriggio; orari da verificare, prenotare per i gruppi",
+          "Forte Sangallo: orari diversi a seconda delle fonti, telefonare prima (da verificare)",
+          "Treno regionale Roma Termini–Nettuno con fermate ad Anzio e Nettuno vicino al centro",
+          "Abbigliamento adeguato al santuario; d'estate traffico e parcheggi difficili sul lungomare"
+        ],
+        "food": "Pizzerie e trattorie di pesce sul porto di Anzio o nel borgo di Nettuno; fuori stagione picnic in spiaggia.",
+        "verdict": "Gita di storia e di fede molto adatta a un gruppo giovanile, facile anche in treno; il mare è un bonus."
+      },
+      "en": {
+        "tagline": "The 1944 landing, the American Cemetery and Santa Maria Goretti's shrine, by the sea",
+        "summary": "Nettuno and Anzio are two seaside towns tied to the Allied landing of 22 January 1944. Nettuno has the large Sicily-Rome American Cemetery, a medieval quarter with Forte Sangallo and the sanctuary where Saint Maria Goretti rests; Anzio has the Landing Museum and its harbour. History, faith and the sea, also reachable by train.",
+        "see": [
+          "Sicily-Rome American Cemetery: 7,845 burials and 3,095 names of the missing, visitor centre with films and personal stories; free",
+          "Sanctuary of Nostra Signora delle Grazie and Santa Maria Goretti: the tomb of the young saint, who died in 1902 aged 11",
+          "Nettuno's medieval quarter and Forte Sangallo (early 16th century), with antiquarium and landing section",
+          "Anzio Landing Museum in Villa Adele: uniforms, weapons and documents from the battle (free)",
+          "Anzio: harbour, seafront and remains of the imperial villa of Nero, who was born here",
+          "Commonwealth war cemeteries in Anzio"
+        ],
+        "kids": "At the American Cemetery teenagers are struck by the sea of crosses and the stories in the visitor centre: preparing a small project on the landing beforehand makes the visit very powerful. For a youth group, the story of Marietta Goretti, an 11-year-old girl, is a faith theme close to them. Then a break on the beach or the pier.",
+        "tips": [
+          "American Cemetery: open daily 9–17 (last entry 16:45), closed 25 December and 1 January; free, no booking. Respectful behaviour: no running or games",
+          "Anzio Landing Museum: free; some sources say closed Monday and Wednesday, open mornings and late afternoons; check hours and book for groups",
+          "Forte Sangallo: hours differ between sources, phone ahead (to be checked)",
+          "Regional train Roma Termini–Nettuno, stopping at Anzio and Nettuno close to the centre",
+          "Dress appropriately at the sanctuary; in summer, heavy traffic and hard parking on the seafront"
+        ],
+        "food": "Pizzerias and seafood trattorias at Anzio harbour or in Nettuno's old quarter; off-season picnic on the beach.",
+        "verdict": "A history and faith outing very well suited to a youth group, easy by train too; the sea is a bonus."
+      },
+      "es": {
+        "tagline": "El desembarco de 1944, el cementerio americano y el santuario de Santa María Goretti",
+        "summary": "Nettuno y Anzio son dos ciudades costeras ligadas al desembarco aliado del 22 de enero de 1944. En Nettuno están el gran Cementerio Americano (Sicily-Rome American Cemetery), el barrio medieval con el Forte Sangallo y el santuario donde reposa Santa María Goretti; en Anzio, el Museo del Desembarco y el puerto. Historia, fe y mar, accesibles también en tren.",
+        "see": [
+          "Sicily-Rome American Cemetery: 7.845 tumbas y 3.095 nombres de desaparecidos, centro de visitantes con películas e historias personales; gratis",
+          "Santuario de Nostra Signora delle Grazie y Santa María Goretti: la tumba de la joven santa, muerta en 1902 a los 11 años",
+          "Barrio medieval de Nettuno y Forte Sangallo (principios del siglo XVI), con antiquarium y sección sobre el desembarco",
+          "Museo del Desembarco de Anzio en Villa Adele: uniformes, armas y documentos de la batalla (gratis)",
+          "Anzio: puerto, paseo marítimo y restos de la villa imperial de Nerón, que nació aquí",
+          "Cementerios de guerra de la Commonwealth en Anzio"
+        ],
+        "kids": "En el cementerio americano a los chavales les impresiona la extensión de cruces y las historias del centro de visitantes: preparar antes un pequeño trabajo sobre el desembarco hace la visita muy intensa. Para un grupo juvenil, la historia de Marietta Goretti, una chica de 11 años, es un tema de fe cercano. Después, pausa en la playa o en el muelle.",
+        "tips": [
+          "Cementerio americano: abre todos los días 9–17 (última entrada 16:45), cerrado el 25 de diciembre y el 1 de enero; gratis y sin reserva. Comportamiento respetuoso: nada de correr ni jugar",
+          "Museo del Desembarco de Anzio: gratis; según algunas fuentes cierra lunes y miércoles y abre por la mañana y a última hora de la tarde; horario a verificar, reservar para grupos",
+          "Forte Sangallo: los horarios varían según la fuente, llama antes (a verificar)",
+          "Tren regional Roma Termini–Nettuno, con paradas en Anzio y Nettuno cerca del centro",
+          "Ropa adecuada en el santuario; en verano, mucho tráfico y aparcamiento difícil en el paseo"
+        ],
+        "food": "Pizzerías y trattorias de pescado en el puerto de Anzio o en el barrio antiguo de Nettuno; fuera de temporada, picnic en la playa.",
+        "verdict": "Excursión de historia y fe muy adecuada para un grupo juvenil, fácil también en tren; el mar es un extra."
+      }
+    },
+    "verify": [
+      {
+        "it": "Orari del Museo dello Sbarco di Anzio e del Forte Sangallo di Nettuno",
+        "en": "Hours of the Anzio Landing Museum and Nettuno's Forte Sangallo",
+        "es": "Horario del Museo del Desembarco de Anzio y del Forte Sangallo de Nettuno"
+      },
+      {
+        "it": "Orari delle Messe e visite di gruppo al santuario di Santa Maria Goretti",
+        "en": "Mass times and group visits at the Santa Maria Goretti sanctuary",
+        "es": "Horario de misas y visitas de grupo al santuario de Santa María Goretti"
+      }
+    ],
+    "sources": [
+      "https://www.abmc.gov/cemeteries-memorials/about-sicily-rome-american-cemetery/",
+      "https://www.abmc.gov/plan/plan-your-visit-to-sicily-rome-american-cemetery/",
+      "https://cultura.gov.it/luogo/museo-dello-sbarco-di-anzio",
+      "https://www.sbarcodianzio.it/en/the-story-anzio-landing-museum",
+      "https://www.museionline.info/lazio-musei-monumenti/forte-sangallo-nettuno"
+    ]
+  }
+}
