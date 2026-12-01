@@ -5,7 +5,7 @@ stay in tools/cache/images.json and are shown on every place page.
 
 Usage: python3 tools/photos.py
 """
-import io, json, os, sys, time, urllib.error, urllib.request
+import io, json, os, re, sys, time, urllib.error, urllib.request
 
 from PIL import Image
 
@@ -41,12 +41,22 @@ def main():
             continue
         if all(os.path.exists(os.path.join(OUT, f"{pid}{suf}.jpg")) for suf, _, _ in SIZES):
             continue
-        url = img["thumb"].split("?")[0]
-        try:
-            raw = fetch(url)
-        except Exception as e:
+        url = img["thumb"].split("?")[0].replace("//upload.wikimedia.org/", "//thumb.wikimedia.org/")
+        candidates = [url]
+        if "/thumb/" not in url:   # original file (smaller than 960 px): ask the thumbnail service instead
+            m = re.match(r"https://thumb\.wikimedia\.org/wikipedia/commons/(\w/\w\w)/(.+)$", url)
+            if m:
+                candidates = [f"https://thumb.wikimedia.org/wikipedia/commons/thumb/{m.group(1)}/{m.group(2)}/{w}px-{m.group(2)}" for w in (500, 330)]
+        raw = None
+        for c in candidates:
+            try:
+                raw = fetch(c, tries=3)
+                break
+            except Exception as e:
+                print("..", pid, c[-60:], e)
+        if raw is None:
             failed.append(pid)
-            print("--", pid, e)
+            print("--", pid)
             continue
         im = Image.open(io.BytesIO(raw))
         im = im.convert("RGB")
