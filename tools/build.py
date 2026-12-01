@@ -40,6 +40,14 @@ def main():
                  "cost": None, "free_u18": False, "train": False, "rain": False, "months": [], "booking": False,
                  "web": [], "text": {}, "verify": [], "sources": []}
         img = images.get(p["id"])
+        if img:
+            img = dict(img)
+            big = os.path.join(ROOT, "assets", "img", p["id"] + ".jpg")
+            small = os.path.join(ROOT, "assets", "img", p["id"] + "-s.jpg")
+            if os.path.exists(big):
+                img["src"] = f"assets/img/{p['id']}.jpg"
+            if os.path.exists(small):
+                img["small"] = f"assets/img/{p['id']}-s.jpg"
         places.append({
             "id": p["id"], "name": p["name"], "zone": p["zone"], "region": p["region"], "prov": p["prov"],
             "new": p["new"], "lat": p["lat"], "lon": p["lon"], "min": p["min"], "km": p["km"], "extras": p["extras"],
@@ -48,7 +56,7 @@ def main():
             "train": c.get("train", False), "rain": c.get("rain", False), "months": c.get("months", []),
             "booking": c.get("booking", False), "web": c.get("web", []), "text": c.get("text", {}),
             "verify": c.get("verify", []), "sources": c.get("sources", []),
-            "img": None if not img else {k: img.get(k) for k in ("thumb", "page", "artist", "license", "license_url")},
+            "img": None if not img else {k: img.get(k) for k in ("thumb", "src", "small", "page", "artist", "license", "license_url") if img.get(k)},
         })
 
     trips = []

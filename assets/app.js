@@ -49,8 +49,9 @@
     document.body.appendChild(d); setTimeout(() => d.remove(), 1800);
   }
   function thumb(img, w) {
-    if (!img || !img.thumb) return "";
-    return w ? img.thumb.replace(/\/(\d+)px-/, `/${w}px-`) : img.thumb;
+    if (!img) return "";
+    if (img.src) return w && w <= 520 && img.small ? img.small : img.src;   // self-hosted copies
+    return img.thumb || "";
   }
 
   const ICON = {
@@ -153,6 +154,8 @@
       const on = a.dataset.nav === page || (page === "gita" && a.dataset.nav === "gite") || (page === "luogo" && a.dataset.nav === "luoghi");
       if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
+    const nav = $(".nav"), cur = $(".nav [aria-current]");
+    if (nav && cur && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = cur.offsetLeft - nav.clientWidth / 2 + cur.clientWidth / 2;
     killMaps();
     document.body.classList.toggle("is-map", page === "mappa");
     const pages = { gite: renderTrips, gita: renderTrip, mappa: renderMap, luoghi: renderPlaces, luogo: renderPlace, calendario: renderCalendar, componi: renderCompose, tutor: renderTutor };
